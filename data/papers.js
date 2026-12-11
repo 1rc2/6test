@@ -527,53 +527,53 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "The FAO concluded that farm animals.were producing more greenhouse gases than all modes of transportation combined.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 37,
      "statement": "Consumption of meat per person in developing countries is muchless than that in countries like the U.S.",
-     "answer": ""
+     "answer": "K"
     },
     {
      "no": 38,
      "statement": "TheFAOwas worthy of praise in that it admitted its mistake onceitwaspointed out.",
-     "answer": ""
+     "answer": "H"
     },
     {
      "no": 39,
      "statement": "",
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     },
     {
      "no": 40,
      "statement": "Recent research has shown that even if Americans quit eating meat altogether, the.resulting reduction of greenhouse gases in the U.S. would be slight.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 41,
      "statement": "More than half of the world's farmland is suitable only for animals like cows to graze on.",
-     "answer": ""
+     "answer": "M"
     },
     {
      "no": 42,
      "statement": "The allegation that farm animals produce the world's largest portion of greenhouse gases is responsibleformeat'sbadreputation.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 43,
      "statement": "Raising farm animals makes it easier to meet people's nutritional needs.",
-     "answer": ""
+     "answer": "L"
     },
     {
      "no": 44,
      "statement": "The author doesn't believe giving up meat and meat products will be a cure-all for the environmental problem.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 45,
      "statement": "Changes in America's farming technology and management in the past decades have increased SectionC unfinished statements.Foreach of them there arefourchoicesmarkedA)，B)，C）and D).Youshoulddecideonthebestchoiceandmark thecorrespondingletter-onAnswer Sheet2withasinglelinethroughthe'centre.",
-     "answer": "B"
+     "answer": "J"
     }
    ]
   },
@@ -708,7 +708,7 @@ window.CET6_PAPERS = [
        "Failing to mandate breaks for childbirth and care.",
        "Lacking resources to address biological problems."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      }
     ]
@@ -726,7 +726,7 @@ window.CET6_PAPERS = [
   "source": "2025.06英语六级真题第3套.pdf",
   "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：第3篇阅读文章。可对照原卷练习。",
   "answerNote": "缺答案10题[36, 37, 38, 39, 40, 41, 42, 43, 44, 55]",
-  "answerCount": 45,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -1262,52 +1262,52 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Lots of research demonstrates that being socially isolated is harmful to the elderly.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 37,
      "statement": "Being alone enables artists to think and observe,whichis amustfor their creation.",
-     "answer": "J"
+     "answer": "H"
     },
     {
      "no": 38,
      "statement": "To one writer,being forced to play with others was a penalty while being kept alone in a room was quite a pleasure.",
-     "answer": "M"
+     "answer": "B"
     },
     {
      "no": 39,
      "statement": "Recent research shows for the first time that there is a specific link between being creative and beingunsociable.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 40,
      "statement": "We must be willing to stay alone at least for some in time order to plot our own course.",
-     "answer": ""
+     "answer": "M"
     },
     {
      "no": 41,
      "statement": "According to new research,for people who prefer being alone，solitude can be beneficial to theirworklivesandemotionalhealth.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 42,
      "statement": "It may turn out to be better for one to cultivate a few steady relationships than to busy themselves socialising.",
-     "answer": ""
+     "answer": "O"
     },
     {
      "no": 43,
      "statement": "Allowing your mind to wander freely is conducive to sharpening your focus in the long run.",
-     "answer": "A"
+     "answer": "L"
     },
     {
      "no": 44,
      "statement": "Research conducted on artists and scientists indicates that creative people are less interested in hanging out with others. 6.8",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 45,
      "statement": "According to Feist,you will have difficulty knowing yourself if you do not stay alone occasionally.",
-     "answer": ""
+     "answer": "N"
     }
    ]
   },
@@ -1372,7 +1372,7 @@ window.CET6_PAPERS = [
        "Develop a deep level of understanding.",
        "Strive to connect closely with their leaders."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      }
     ]
@@ -1454,7 +1454,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2025-06-2.mp3",
   "source": "2025.06英语六级真题第2套.pdf",
   "answerNote": "缺答案7题[36, 39, 40, 41, 42, 44, 45]",
-  "answerCount": 47,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -1477,7 +1477,7 @@ window.CET6_PAPERS = [
         "Call the man's company.",
         "Visit Alpha Maintenance."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -1982,12 +1982,12 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "People going to the library in search of information can build connections with each other there. 37:According to advocates of libraries as community builders,librarians are not doing their job well if they donot change their communities.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 37,
      "statement": "",
-     "answer": "",
+     "answer": "C",
      "analysis": ""
     },
     {
@@ -1998,38 +1998,38 @@ window.CET6_PAPERS = [
     {
      "no": 39,
      "statement": "Libraries draw large crowds, thus creating lots of business opportunities in neighboring areas.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 40,
      "statement": "With the world more and more digitalized,people sometimes underestimate the role of libraries as community and cultural centers. betweenstudentsfrom.varyingeconomicbackgrounds.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 41,
      "statement": "",
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     },
     {
      "no": 42,
      "statement": "In an organized archive,people can do research on theirfamilyhistory and find out how their ancestors came to settle in the newland.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 43,
      "statement": "Public libraries organize cultural events, often allowing people of different income levels to attend free of charge.",
-     "answer": ""
+     "answer": "H"
     },
     {
      "no": 44,
      "statement": "Besides being an information provider, the library performs many other important services for thecommunity.",
-     "answer": "A"
+     "answer": "B"
     },
     {
      "no": 45,
      "statement": "Public libraries can helpbuild small communities of people with different backgrounds and ideologies.",
-     "answer": ""
+     "answer": "K"
     }
    ]
   },
@@ -2176,7 +2176,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2025-06-1.mp3",
   "source": "2025.06英语六级真题第1套.pdf",
   "answerNote": "缺答案9题[1, 36, 37, 39, 40, 41, 42, 43]",
-  "answerCount": 46,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -2591,7 +2591,7 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
@@ -2601,7 +2601,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "O",
      "analysis": ""
     },
     {
@@ -2611,7 +2611,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "I",
      "analysis": ""
     },
     {
@@ -2710,7 +2710,7 @@ window.CET6_PAPERS = [
     {
      "no": 38,
      "statement": "We feel greater independence than we actually possess because money allows us to buy things without building any relationships.",
-     "answer": "G"
+     "answer": "D"
     },
     {
      "no": 39,
@@ -2720,7 +2720,7 @@ window.CET6_PAPERS = [
     {
      "no": 40,
      "statement": "For their arguments to prevail, advocates of free trade must try to forge bonds of affection between consumers at home and producers overseas.",
-     "answer": "E"
+     "answer": "M"
     },
     {
      "no": 41,
@@ -2735,12 +2735,12 @@ window.CET6_PAPERS = [
     {
      "no": 43,
      "statement": "Few commodities in American homes are not reliant on people abroad in the process of manufacture and sale.",
-     "answer": "G"
+     "answer": "H"
     },
     {
      "no": 44,
      "statement": "Protectionists argue against free trade by referring to the losses suffered by domestic producers and communities.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 45,
@@ -2786,7 +2786,7 @@ window.CET6_PAPERS = [
        "It is in conflict with the suggestion that the left and right halves of the brain work together.",
        "It disrupts the idea that the right hemisphere of the brain controls the left side of the body."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -2863,7 +2863,7 @@ window.CET6_PAPERS = [
        "The new teaching model helps inform the teacher how their instruction is received.",
        "Science teachers will hardly know the confusion they create without a performance appraisal."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -2875,7 +2875,7 @@ window.CET6_PAPERS = [
        "How to recruit volunteers for a team.",
        "How to assess each teacher's performance. Part N"
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -2893,7 +2893,7 @@ window.CET6_PAPERS = [
   "source": "2024.12英语六级真题第3套.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案7题[26, 28, 30, 44, 48, 54, 55]",
-  "answerCount": 48,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -3338,12 +3338,12 @@ window.CET6_PAPERS = [
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "D",
      "analysis": ""
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "O",
      "analysis": ""
     },
     {
@@ -3421,12 +3421,12 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "We cannot see the moon at times when it is positioned right between the earth and the sun.",
-     "answer": "G"
+     "answer": "E"
     },
     {
      "no": 37,
      "statement": "Volcanic eruptions may cause the moon to assume a moody blue color.",
-     "answer": "L"
+     "answer": "K"
     },
     {
      "no": 38,
@@ -3436,37 +3436,37 @@ window.CET6_PAPERS = [
     {
      "no": 39,
      "statement": "There is nothing unusual about the super blood wolf moon, which will bear no resemblance to a bloody wolf head.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 40,
      "statement": "The moon will appear orange when the light reflecting from it travels through an atmosphere thicker than usual.",
-     "answer": "L"
+     "answer": "H"
     },
     {
      "no": 41,
      "statement": "It is contrary to logic to claim the name of wolf moon originates from the cultures of American Indians.",
-     "answer": "L"
+     "answer": "M"
     },
     {
      "no": 42,
      "statement": "As the moon's orbit is not a hundred-percent circle, its distance from the earth changes.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 43,
      "statement": "A full moon in a given month or season gets a specific name in different cultures.",
-     "answer": "L"
+     "answer": "N"
     },
     {
      "no": 44,
      "statement": "There are likely lots of people who know absolutely nothing about why the moon appears to change its size regularly but act like they know.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 45,
      "statement": "When a full moon appears twice in the same month, it is nicknamed a blue moon.",
-     "answer": "L"
+     "answer": "J"
     }
    ]
   },
@@ -3519,7 +3519,7 @@ window.CET6_PAPERS = [
        "It is likely to embrace foreign cultures.",
        "It will become increasingly diversified."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -3531,7 +3531,7 @@ window.CET6_PAPERS = [
        "It is less Hkely to stay static.",
        "It is less easy to envisage. Passage Two"
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -3548,7 +3548,7 @@ window.CET6_PAPERS = [
        "Many people have found it absurd.",
        "People have long been misled by it."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -3613,7 +3613,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2024-12-2.mp3",
   "source": "2024.12英语六级真题第2套.pdf",
   "answerNote": "缺答案8题[32, 33, 39, 42, 44, 49, 50, 51]",
-  "answerCount": 47,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -4043,22 +4043,22 @@ window.CET6_PAPERS = [
     },
     {
      "no": 29,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     },
     {
      "no": 31,
-     "answer": "",
+     "answer": "D",
      "analysis": ""
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
@@ -4150,7 +4150,7 @@ window.CET6_PAPERS = [
     {
      "no": 37,
      "statement": "Most of the world's food supply comes from a tiny number out of thousands of crops that have been grown for centuries.",
-     "answer": "H"
+     "answer": "C"
     },
     {
      "no": 38,
@@ -4160,7 +4160,7 @@ window.CET6_PAPERS = [
     {
      "no": 39,
      "statement": "High-yielding crops have occupied a dominant position in modern agriculture since the green revolution in the last century.",
-     "answer": "H"
+     "answer": "J"
     },
     {
      "no": 40,
@@ -4170,22 +4170,22 @@ window.CET6_PAPERS = [
     {
      "no": 41,
      "statement": "According to a professor, when the yields of staple crops fall, we will have to adapt to eating foods from alternative crops.",
-     "answer": "L"
+     "answer": "O"
     },
     {
      "no": 42,
      "statement": "Urgent measures have to be taken to provide food for the projected world population without aggravating the climate.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 43,
      "statement": "Colonial rule marginalised local crops by punishing Africans who grew them.",
-     "answer": "H"
+     "answer": "I"
     },
     {
      "no": 44,
      "statement": "As existing crops are endangered by global warming, we can increase food security by bringing back the many forgotten food crops.",
-     "answer": "H"
+     "answer": "E"
     },
     {
      "no": 45,
@@ -4243,7 +4243,7 @@ window.CET6_PAPERS = [
        "It allows them to learn what fear feels like and how to tackle it.",
        "It activates their evolved fear system and their unique fantasy."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -4255,7 +4255,7 @@ window.CET6_PAPERS = [
        "A profound sense of intense relief.",
        "A strong sense of being in control. Passage Two"
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -4337,7 +4337,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2024-12-1.mp3",
   "source": "2024.12英语六级真题第1套.pdf",
   "answerNote": "缺答案7题[29, 30, 31, 32, 42, 49, 50]",
-  "answerCount": 48,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
