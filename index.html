@@ -42,7 +42,8 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
 .nav-chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
 .nav-chips::-webkit-scrollbar{display:none}
 .nav-chips a{flex:0 0 auto;font-size:13px;padding:6px 14px;border-radius:20px;
-  background:#fff;border:1px solid var(--line);color:var(--sub);text-decoration:none}
+  background:#fff;border:1px solid var(--line);color:var(--sub);text-decoration:none;
+  cursor:pointer;font-family:inherit}
 .nav-chips a:hover{color:var(--blue);border-color:var(--blue)}
 
 /* 区块 */
@@ -120,7 +121,7 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
 /* 仔细阅读：桌面端双栏独立滚动 */
 .reading-split{display:grid;grid-template-columns:1fr 1fr;
   border:1px solid var(--line);border-radius:12px;overflow:hidden;
-  height:calc(100vh - 150px);min-height:420px;background:#fff}
+  height:calc(100vh - 210px);min-height:420px;background:#fff}
 .reading-col{overflow-y:auto;padding:16px;min-width:0}
 .reading-col.left{border-right:1px solid var(--line);background:#fcfdff}
 .reading-col h3{margin-top:0;font-size:15px}
@@ -273,12 +274,23 @@ function renderAll(){
 
 function renderNav(){
   const nav = document.getElementById("partNav");
-  nav.innerHTML = PART_DEFS.map(d=>'<a href="#'+d.id+'">'+d.name+'</a>').join("");
+  nav.innerHTML = PART_DEFS.map(d=>'<a onclick="jumpPart(\''+d.id+'\')">'+d.name+'</a>').join("");
+}
+function jumpPart(id){
+  const el = document.getElementById(id);
+  if(!el) return;
+  const head = document.querySelector("header.top");
+  const offset = (head?head.offsetHeight:56) + 10;
+  const y = el.getBoundingClientRect().top + window.scrollY - offset;
+  window.scrollTo({top:Math.max(0,y),behavior:"smooth"});
 }
 
 function renderBody(){
   const body = document.getElementById("paperBody");
   const p = current;
+  // 记录分栏滚动位置（答题会整页重渲染，否则文章栏会跳回顶部）
+  const prevScroll = [...body.querySelectorAll(".reading-col")].map(c=>c.scrollTop);
+  const prevPage = window.scrollY;
   let html = "";
   html += renderWriting(p);
   html += renderListening(p);
@@ -288,6 +300,10 @@ function renderBody(){
   html += renderTranslation(p);
   if(state.submitted) html = renderReport() + html;
   body.innerHTML = html;
+  [...body.querySelectorAll(".reading-col")].forEach((c,i)=>{
+    if(prevScroll[i] != null) c.scrollTop = prevScroll[i];
+  });
+  if(window.scrollY !== prevPage) window.scrollTo(0, prevPage);
   bindAudio();
 }
 
@@ -407,7 +423,7 @@ function renderMatching(p){
     return '<div class="q"><div class="qhead">'+tag+'<span class="num">'+q.no+
       '.</span><span>'+esc(q.statement)+'</span></div><div class="letter-picker">'+btns+'</div>'+ana+'</div>';
   }).join("");
-  return '<div class="part" id="matching" style="padding:12px"><h2>Part III Section B 长篇匹配 <span class="en">Matching</span></h2>'+
+  return '<div class="part" id="matching"><h2>Part III Section B 长篇匹配 <span class="en">Matching</span></h2>'+
     '<div class="reading-split">'+
     '<div class="reading-col left">'+paras+'</div>'+
     '<div class="reading-col right"><h3>题目（'+m.questions.length+'题）</h3>'+qs+'</div>'+
@@ -425,7 +441,7 @@ function renderCareful(p){
       +   g.questions.map(q=>renderMCQ(q)).join("")
       + '</div></div>';
   }).join('<div style="height:14px"></div>');
-  return '<div class="part" id="careful" style="padding:12px"><h2>Part III Section C 仔细阅读 <span class="en">Reading in Depth</span></h2>'+blocks+'</div>';
+  return '<div class="part" id="careful"><h2>Part III Section C 仔细阅读 <span class="en">Reading in Depth</span></h2>'+blocks+'</div>';
 }
 
 /* ---------- 翻译 ---------- */
