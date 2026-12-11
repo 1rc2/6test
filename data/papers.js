@@ -4797,7 +4797,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 35,
-     "answer": "H",
+     "answer": "B",
      "analysis": ""
     }
    ]
@@ -6228,7 +6228,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 35,
-     "answer": "C",
+     "answer": "N",
      "analysis": ""
     }
    ]
@@ -9089,7 +9089,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 35,
-     "answer": "E",
+     "answer": "F",
      "analysis": ""
     }
    ]
@@ -14822,7 +14822,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 31,
-     "answer": "F",
+     "answer": "C",
      "analysis": ""
     },
     {
@@ -15516,7 +15516,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 28,
-     "answer": "A",
+     "answer": "K",
      "analysis": ""
     },
     {
@@ -24146,7 +24146,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 31,
-     "answer": "L",
+     "answer": "B",
      "analysis": ""
     },
     {
@@ -24847,22 +24847,22 @@ window.CET6_PAPERS = [
     },
     {
      "no": 28,
-     "answer": "K",
-     "analysis": ""
-    },
-    {
-     "no": 29,
-     "answer": "C",
-     "analysis": ""
-    },
-    {
-     "no": 30,
      "answer": "N",
      "analysis": ""
     },
     {
+     "no": 29,
+     "answer": "M",
+     "analysis": ""
+    },
+    {
+     "no": 30,
+     "answer": "D",
+     "analysis": ""
+    },
+    {
      "no": 31,
-     "answer": "H",
+     "answer": "I",
      "analysis": ""
     },
     {
@@ -27735,7 +27735,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 32,
-     "answer": "D",
+     "answer": "O",
      "analysis": ""
     },
     {
