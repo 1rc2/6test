@@ -389,9 +389,8 @@ function renderBanked(p){
 /* ---------- 长篇匹配 ---------- */
 function renderMatching(p){
   const m = p.matching;
-  const paras = '<details class="fold"><summary>文章段落（'+m.paragraphs.length+'段）</summary>'+
-    '<div class="fold-body">'+m.paragraphs.map(x=>'<p><b>'+x.letter+'</b>  '+esc(x.text)+'</p>').join("")+
-    '</div></details>';
+  const paras = '<h3>文章 · 段落（'+m.paragraphs.length+'段）</h3>'+
+    m.paragraphs.map(x=>'<p><b>'+x.letter+'</b>  '+esc(x.text)+'</p>').join("");
   const qs = m.questions.map(q=>{
     const picked = state.answers[q.no];
     const btns = m.paragraphs.map(x=>{
@@ -408,8 +407,11 @@ function renderMatching(p){
     return '<div class="q"><div class="qhead">'+tag+'<span class="num">'+q.no+
       '.</span><span>'+esc(q.statement)+'</span></div><div class="letter-picker">'+btns+'</div>'+ana+'</div>';
   }).join("");
-  return '<div class="part" id="matching"><h2>Part III Section B 长篇匹配 <span class="en">Matching</span></h2>'+
-    paras+qs+'</div>';
+  return '<div class="part" id="matching" style="padding:12px"><h2>Part III Section B 长篇匹配 <span class="en">Matching</span></h2>'+
+    '<div class="reading-split">'+
+    '<div class="reading-col left">'+paras+'</div>'+
+    '<div class="reading-col right"><h3>题目（'+m.questions.length+'题）</h3>'+qs+'</div>'+
+    '</div></div>';
 }
 
 /* ---------- 仔细阅读 ---------- */
