@@ -36677,6 +36677,7 @@ window.CET6_PAPERS = [
   "title": "2017年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2017-06-1.mp3",
   "source": "卷一 2017年6月英语六级真题及答案.pdf",
+  "note": "选词填空答案按官方参考答案表录入，原表中存在重复字母（与“每个词仅用一次”的常规不一致），本题库保留原表未作改动，判分结果仅供参考。",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -37392,7 +37393,7 @@ window.CET6_PAPERS = [
   "title": "2016年12月大学英语六级真题（第3套）",
   "audio": "assets/audio/2016-12-3.mp3",
   "source": "卷三 2016年12月大学英语六级真题及答案.pdf",
-  "note": "听力与第1套相同",
+  "note": "选词填空答案按官方参考答案表录入，原表中存在重复字母（与“每个词仅用一次”的常规不一致），本题库保留原表未作改动，判分结果仅供参考。",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
