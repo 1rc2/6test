@@ -38,6 +38,27 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
 .progress i{display:block;height:100%;background:var(--blue);border-radius:6px;transition:width .3s}
 .paper-card .meta{margin-top:8px;font-size:13px;color:var(--sub);display:flex;justify-content:space-between}
 
+/* 模式切换 */
+.mode-switch{display:flex;gap:10px;margin:6px 0 18px;flex-wrap:wrap}
+.mode-item{flex:1;min-width:150px;background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:13px 16px;cursor:pointer;text-align:left;font-family:inherit;color:var(--text)}
+.mode-item.on{border-color:var(--blue);box-shadow:0 0 0 2px rgba(58,110,240,.13)}
+.mode-item .mt{font-weight:700;font-size:15px;display:block}
+.mode-item .md{font-size:12px;color:var(--sub);margin-top:3px;display:block;line-height:1.5}
+
+/* 模拟考试倒计时条 */
+.exam-bar{position:sticky;top:57px;z-index:40;background:#fff4e5;border:1px solid #f0c896;
+  border-radius:10px;padding:10px 14px;margin-bottom:10px;font-size:14px;font-weight:700;
+  color:#9a5b00;display:flex;justify-content:space-between;align-items:center;gap:8px}
+.exam-bar.warn{background:#fdeaea;border-color:#e8a3a3;color:#b3261e}
+.exam-bar .clock{font-variant-numeric:tabular-nums;font-size:15px;white-space:nowrap}
+
+/* 轻提示 */
+.toast{position:fixed;left:50%;bottom:90px;transform:translateX(-50%) translateY(16px);
+  background:#33405a;color:#fff;padding:10px 18px;border-radius:20px;font-size:13px;
+  opacity:0;transition:.25s;z-index:100;max-width:82vw;text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
 /* 分区导航 */
 .nav-chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
 .nav-chips::-webkit-scrollbar{display:none}
@@ -175,11 +196,26 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
       <h1>大学英语六级 · 在线刷题</h1>
       <p>在线答题、自动判分、逐题解析，进度自动保存在本机浏览器</p>
     </div>
+    <div class="mode-switch">
+      <button class="mode-item on" data-mode="practice" onclick="setAppMode('practice')">
+        <span class="mt">做题模式</span>
+        <span class="md">不限时自由作答，随时交卷看解析</span>
+      </button>
+      <button class="mode-item" data-mode="exam" onclick="setAppMode('exam')">
+        <span class="mt">模拟模式</span>
+        <span class="md">130 分钟倒计时，到点自动交卷</span>
+      </button>
+      <button class="mode-item" data-mode="train" onclick="setAppMode('train')">
+        <span class="mt">单项训练</span>
+        <span class="md">所有试卷按题型分类（即将上线）</span>
+      </button>
+    </div>
     <div id="paperList"></div>
   </section>
 
   <!-- ===== 视图：做题 ===== -->
   <section id="viewPaper" class="hidden">
+    <div class="exam-bar hidden" id="examBar"></div>
     <nav class="nav-chips" id="partNav"></nav>
     <div id="paperBody"></div>
   </section>
@@ -199,6 +235,30 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
 /* ================= 状态管理 ================= */
 let current = null;            // 当前试卷对象
 let state = {answers:{}, texts:{writing:"", translation:""}, submitted:false};
+const EXAM_DURATION = 130*60*1000;   // 六级考试总时长 130 分钟
+let appMode = localStorage.getItem("cet6_app_mode") || "practice";  // 首页选择的模式
+let activeMode = "practice";   // 本次打开试卷实际使用的模式
+let examTimer = null;
+
+function setAppMode(m){
+  if(m==="train"){
+    toast("单项训练正在开发中：将所有试卷按听力、阅读、写作、翻译等题型聚合，敬请期待");
+    return;
+  }
+  appMode = m;
+  localStorage.setItem("cet6_app_mode", m);
+  document.querySelectorAll(".mode-item").forEach(el=>
+    el.classList.toggle("on", el.dataset.mode===m));
+  renderHome();
+}
+function toast(msg){
+  let t = document.getElementById("toast");
+  if(!t){t = document.createElement("div");t.id="toast";t.className="toast";document.body.appendChild(t);}
+  t.textContent = msg;
+  t.classList.add("show");
+  clearTimeout(t._h);
+  t._h = setTimeout(()=>t.classList.remove("show"), 2800);
+}
 
 function storageKey(){return "cet6_" + current.id;}
 function saveState(){localStorage.setItem(storageKey(), JSON.stringify(state));}
@@ -216,23 +276,45 @@ function setText(kind, val){state.texts[kind] = val; saveState(); updateProgress
 
 /* ================= 路由 ================= */
 function goHome(){
+  stopExamTimer();
   document.getElementById("viewHome").classList.remove("hidden");
   document.getElementById("viewPaper").classList.add("hidden");
   document.getElementById("submitBar").classList.add("hidden");
   document.getElementById("backBtn").style.visibility = "hidden";
   document.getElementById("topName").textContent = "";
-  location.hash = "#/home"; renderHome();
+  if(location.hash !== "#/home") location.hash = "#/home";
+  renderHome();
 }
-function openPaper(id){
+function openPaper(id, mode){
   current = window.CET6_PAPERS.find(p => p.id === id);
   if(!current) return;
+  mode = mode || "practice";
   state = {answers:{}, texts:{writing:"", translation:""}, submitted:false};
   loadState();
+  activeMode = mode;
+  if(mode==="exam"){
+    if(state.submitted){
+      // 已有完成记录，直接查看报告
+    }else if(state.mode==="exam" && state.examStart){
+      // 恢复未完成的模拟
+      const remain = state.examStart + EXAM_DURATION - Date.now();
+      if(remain <= 0){ state.submitted = true; saveState(); }
+    }else{
+      // 开始新模拟
+      if(!confirm("模拟考试总时长 130 分钟。开始后倒计时持续进行，关闭页面也会计时，确定现在开始？")){
+        goHome(); return;
+      }
+      state = {answers:{}, texts:{writing:"", translation:""}, submitted:false,
+               mode:"exam", examStart:Date.now()};
+      saveState();
+    }
+  }
   document.getElementById("viewHome").classList.add("hidden");
   document.getElementById("viewPaper").classList.remove("hidden");
   document.getElementById("submitBar").classList.remove("hidden");
   document.getElementById("backBtn").style.visibility = "visible";
-  document.getElementById("topName").textContent = current.title;
+  document.getElementById("topName").textContent = current.title +
+    (activeMode==="exam" ? "（模拟考试）" : "");
   location.hash = "#/paper/" + id;
   renderAll();
 }
@@ -254,7 +336,7 @@ function renderHome(){
       '<span class="badge">'+status+'</span></div>'+
       '<div class="progress"><i style="width:'+pct+'%"></i></div>'+
       '<div class="meta"><span>客观题 55 道 · 含写作翻译</span><span>'+answered+'/55</span></div>';
-    card.onclick = ()=>openPaper(p.id);
+    card.onclick = ()=>openPaper(p.id, appMode);
     list.appendChild(card);
   });
 }
@@ -268,8 +350,44 @@ const PART_DEFS = [
 
 function renderAll(){
   renderNav(); renderBody(); updateProgressInfo();
-  document.getElementById("submitBtn").classList.toggle("hidden", state.submitted);
+  const inExam = activeMode==="exam" && !state.submitted;
+  if(inExam) startExamTimer(); else stopExamTimer();
+  const submitBtn = document.getElementById("submitBtn");
+  submitBtn.classList.toggle("hidden", state.submitted);
+  submitBtn.textContent = activeMode==="exam" ? "提前交卷" : "交卷判分";
   document.getElementById("resetBtn").classList.toggle("hidden", !state.submitted);
+}
+
+/* ---------- 模拟倒计时 ---------- */
+function fmtClock(ms){
+  const s = Math.max(0, Math.ceil(ms/1000));
+  const h = Math.floor(s/3600), m = Math.floor(s%3600/60), ss = s%60;
+  const p = n => String(n).padStart(2,"0");
+  return h+":"+p(m)+":"+p(ss);
+}
+function stopExamTimer(){
+  if(examTimer){clearInterval(examTimer); examTimer=null;}
+  const bar = document.getElementById("examBar");
+  if(bar) bar.classList.add("hidden");
+}
+function startExamTimer(){
+  const bar = document.getElementById("examBar");
+  function tick(){
+    const remain = state.examStart + EXAM_DURATION - Date.now();
+    if(remain <= 0){
+      stopExamTimer();
+      state.submitted = true; saveState(); renderAll();
+      window.scrollTo({top:0});
+      return;
+    }
+    bar.classList.remove("hidden");
+    bar.classList.toggle("warn", remain <= 10*60*1000);
+    bar.innerHTML = "<span>⏱ 模拟考试进行中</span>" +
+      "<span class=\"clock\">剩余 "+fmtClock(remain)+"</span>";
+  }
+  if(examTimer) clearInterval(examTimer);
+  tick();
+  examTimer = setInterval(tick, 1000);
 }
 
 function renderNav(){
@@ -473,15 +591,22 @@ function resultTag(no, answer){
                     : '<span class="tag no">✗ 错误</span>';
 }
 function submitPaper(){
-  const unanswered = allObjective().filter(q=>!state.answers[q.no]).length;
-  if(unanswered && !confirm("还有 "+unanswered+" 道客观题未作答，确定交卷吗？")) return;
+  if(activeMode==="exam"){
+    const remain = state.examStart + EXAM_DURATION - Date.now();
+    if(!confirm("距离考试结束还有 "+fmtClock(Math.max(0,remain))+"，确定提前交卷吗？")) return;
+  }else{
+    const unanswered = allObjective().filter(q=>!state.answers[q.no]).length;
+    if(unanswered && !confirm("还有 "+unanswered+" 道客观题未作答，确定交卷吗？")) return;
+  }
   state.submitted = true; saveState(); renderAll();
   window.scrollTo({top:0,behavior:"smooth"});
 }
 function resetPaper(){
   if(!confirm("将清空本套试卷的所有答案和记录，确定吗？")) return;
+  stopExamTimer();
   state = {answers:{},texts:{writing:"",translation:""},submitted:false};
-  saveState(); renderAll(); window.scrollTo({top:0});
+  saveState();
+  goHome();
 }
 function renderReport(){
   const items = allObjective();
@@ -515,17 +640,26 @@ function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>(
   {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
 
 /* ================= 启动 & hash 路由 ================= */
+function modeFromStorage(id){
+  try{
+    const s = JSON.parse(localStorage.getItem("cet6_"+id));
+    if(s && s.mode==="exam") return "exam";
+  }catch(e){}
+  return "practice";
+}
 window.addEventListener("hashchange",()=>{
   const h = location.hash;
   if(h.startsWith("#/paper/")){
     const id = h.split("/")[2];
-    if(!current || current.id !== id) openPaper(id);
-  }else goHome();
+    if(!current || current.id !== id) openPaper(id, modeFromStorage(id));
+  }else if(!h.startsWith("#/home")) goHome();
 });
 (function init(){
   document.getElementById("backBtn").style.visibility = "hidden";
+  document.querySelectorAll(".mode-item").forEach(el=>
+    el.classList.toggle("on", el.dataset.mode===appMode));
   const h = location.hash;
-  if(h.startsWith("#/paper/")) openPaper(h.split("/")[2]);
+  if(h.startsWith("#/paper/")) openPaper(h.split("/")[2], modeFromStorage(h.split("/")[2]));
   else goHome();
 })();
 </script>
