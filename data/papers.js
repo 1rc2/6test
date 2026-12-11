@@ -40087,6 +40087,14 @@ window.CET6_PAPERS = [
     {
      "letter": "O",
      "text": "Congress needs to find the courage to allow Medicare to pay preferentially for treatments proven to be superior. Sometimes the best treatment might be the most expensive. But overall, we suspect that spending would come down through elimination of a lot of unnecessary or even dangerous tests and treatments. [P] The House bill would authorize the secretary of health and human services to negotiate drug prices in Medicare and Medicaid. Some authoritative analysts doubt that the secretary would get better deals than private insurers already get. We believe negotiation could work. It does in other countries. [Q] Missing from these bills is any serious attempt to rein in malpractice costs. Malpractice awards do drive up insurance premiums for doctors in high-risk specialties, and there is some evidence that doctors engage in ''defensive medicine,, by performing tests and treatments primarily to prove they are not negligent should they get sued."
+    },
+    {
+     "letter": "P",
+     "text": "The House bill would authorize the secretary of health and human services to negotiate drug prices in Medicare and Medicaid. Some authoritative analysts doubt that the secretary would get better deals than private insurers already get. We believe negotiation could work. It does in other countries."
+    },
+    {
+     "letter": "Q",
+     "text": "Missing from these bills is any serious attempt to rein in malpractice costs. Malpractice awards do drive up insurance premiums for doctors in high-risk specialties, and there is some evidence that doctors engage in “defensive medicine” by performing tests and treatments primarily to prove they are not negligent should they get sued."
     }
    ],
    "questions": [
@@ -40133,7 +40141,7 @@ window.CET6_PAPERS = [
     {
      "no": 44,
      "statement": "Contrary to analysts' doubts, the author believes drug prices may be lowered through negotiation.",
-     "answer": ""
+     "answer": "P"
     },
     {
      "no": 45,
@@ -40285,7 +40293,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2016-06-2.mp3",
   "source": "卷二 2016年6月英语六级真题及答案.pdf",
   "answerNote": "缺答案2题[44, 45]",
-  "answerCount": 54,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
