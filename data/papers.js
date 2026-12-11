@@ -30,7 +30,7 @@ window.CET6_PAPERS = [
         "Informed the central office.at once.",
         "Designated an engineer to the case."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -54,7 +54,7 @@ window.CET6_PAPERS = [
         "Whether all data stored on the hard drive has got lost.",
         "Whether they need towipe the system directories clean. Questions5to8arebasedon theconversationyouhave justheard."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -83,7 +83,7 @@ window.CET6_PAPERS = [
         "Buying and selling property.",
         "Mediating land disputes."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -95,7 +95,7 @@ window.CET6_PAPERS = [
         "Courts can be frustrating and expensive.",
         "Courts can be frightening and arbitrary."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -107,7 +107,7 @@ window.CET6_PAPERS = [
         "The skill of foreseeing any potential stakes in their work.",
         "The ability to express themselves clearly and forcefully. SectionB Directions:In this section,you will hear two passages.At the end of each passage,you willhear three or four questions.Both the passage and thequestions will be spoken only once.After you hear a question,you must choose the best answer from the four choices marked A)，B），"
        ],
-       "answer": "A",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -124,7 +124,7 @@ window.CET6_PAPERS = [
         "Theyproposed an explanationfor old people's difficultyin retrievingmemories.",
         "They advanced a newmodel concerninghumaninformation storage andretrieval."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -165,7 +165,7 @@ window.CET6_PAPERS = [
         "They arerarely in control of many things related to their work.",
         "They are longing to share.the profit made from their work."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -177,7 +177,7 @@ window.CET6_PAPERS = [
         "The feeling of being time poor.",
         "The rising economic inequality."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -189,7 +189,7 @@ window.CET6_PAPERS = [
         "It liberates people from tedious and laborious work.",
         "It creates new work opportunities in the IT industry. 6.2"
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -201,7 +201,7 @@ window.CET6_PAPERS = [
         "Improvingrelationships in the community.",
         "Realizing one's social valuein theworkplace. SectionC Directions:Inthis section，you willhear threerecordingsoflectures ortalksfollowedby three orfour questions.Therecordingswillbe played only once.After youhear a question,youmust choose thebest answerfrom thefour choices markedA)，B)，C)and D).Then mark the correspondingletteronAnswerSheet1withasinglelinethrough.thecentre. Questions16to18arebased on therecordingyouhave just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -218,7 +218,7 @@ window.CET6_PAPERS = [
         "Outweigh IQ in importance.",
         "Impact academic achievements."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -242,7 +242,7 @@ window.CET6_PAPERS = [
         "Adapt themselves to different social contexts.",
         "Workhard tointeractwith experimenters. Questions19 to21arebasedontherecordingyouhavejustheard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -259,7 +259,7 @@ window.CET6_PAPERS = [
         "Scrutinizing individuals’defining traits.",
         "Suggesting ways for setting priorities."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -271,7 +271,7 @@ window.CET6_PAPERS = [
         "Readyyourself in the early dawn.",
         "Get prepared the night before."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -283,7 +283,7 @@ window.CET6_PAPERS = [
         "Leave time inbetween activities.",
         "Try to avoid possible hold-ups. 6·3 Questions 22 to 25 are based on the recordingyou have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -300,7 +300,7 @@ window.CET6_PAPERS = [
         "They have different customs.",
         "Theyhave different feels."
        ],
-       "answer": "A",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -312,7 +312,7 @@ window.CET6_PAPERS = [
         "They violate traffic rules more frequently.",
         "Theybecome more easily irritated ini public."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -324,7 +324,7 @@ window.CET6_PAPERS = [
         "It was adopted byBoston's upper class.",
         "It is not part of Boston's local culture."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -336,7 +336,7 @@ window.CET6_PAPERS = [
         "Learnfrom theworld'smajor cities inpromoting tourism.",
         "Take pride in its history and adhere to its cultural tradition. Part ⅢI"
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -377,6 +377,10 @@ window.CET6_PAPERS = [
     {
      "letter": "H",
      "word": "recurrence"
+    },
+    {
+     "letter": "I",
+     "word": "rigors"
     },
     {
      "letter": "J",
@@ -484,7 +488,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "H",
-     "text": "Ipointed out thisflawduring a speech tofellow scientists inSanFrancisco onMarch 22,2010, whichledtoafloodofmediacoverage.Toitscredit,theFAOimmediatelyowneduptoits error.Unfortunately，theagency'sinitial claim thatlivestockwasresponsibleforthelion'sshare of world greenhouse gas emissions had already received wide coverage. To.this day，we livestock produces 14.5percent of global greenhouse gas emissionsfrom human activities.There is no comparable full life-cycle assessment for transportation.However,as Stenfeld haspointed out,direct emissions from transportation versus livestock can be compared and amount to 14 versus5percent,respectively. 1)Many people continue to think that avoiding meat as infrequently as once a week will make a significant difference to the climate.But according to one recent study，even if Americans eliminatedall animalproteinfrom their diets,.theywouldreducegreenhousegasemissions by only 2.6percent.According to our research at the University of California,Davis,if the practice of Meatless Monday were 'tobe adopted by all Americans,we'd see a reduction.of only 0.5 percent. 6.3"
+     "text": "Ipointed out thisflawduring a speech tofellow scientists inSanFrancisco onMarch 22,2010, whichledtoafloodofmediacoverage.Toitscredit,theFAOimmediatelyowneduptoits error.Unfortunately，theagency'sinitial claim thatlivestockwasresponsibleforthelion'sshare of world greenhouse gas emissions had already received wide coverage. To.this day，we livestock produces 14.5percent of global greenhouse gas emissionsfrom human activities.There is no comparable full life-cycle assessment for transportation.However,as Stenfeld haspointed out,direct emissions from transportation versus livestock can be compared and amount to 14 versus5percent,respectively."
+    },
+    {
+     "letter": "I",
+     "text": "Many people continue to think that avoiding meat as infrequently as once a week will make a significant difference to the climate.But according to one recent study，even if Americans eliminatedall animalproteinfrom their diets,.theywouldreducegreenhousegasemissions by only 2.6percent.According to our research at the University of California,Davis,if the practice of Meatless Monday were 'tobe adopted by all Americans,we'd see a reduction.of only 0.5 percent. 6.3"
     },
     {
      "letter": "J",
@@ -496,7 +504,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Removing animals from U.S. agriculture would lower national greenhouse gas emissions to a small degree,but it would also make it harder to meet people's nutritional requirements. Many critics of animal agriculture are quick to point out that if farmers raised only plants,they that the United States has a calorie deficit,given its high national rates of adult and child obesity.Moreover,not all plant parts are edible.or desirable.Raising livestock is a way to add nutritional and economicvalue.toplant agriculture. M）As one example,the energy in plants that-livestock consume is most often contained in cellulose（纤维素），which is indigestible for humans and many other mammals.But cows， sheep and other ruminant（反乡的）animals can break cellulose down and release the solar energy contained in this vast resource.According to the FAO,as much as 70 percent of all livestock. N） The world population is currently projected to reach 9.8 billion by 2050.Feeding this many options, and ruminant animals largely thrive on feed that is not suitable for humans. Raising livestock also offers much-neededincome for small-scale farmersindeveloping nations. .Worldwide,livestock provides a livelihood for 1 billion people. O）Climate change demands urgent attention,and'thelivestock industryhas a large overall environmental footprint that affects air,water and land.These,combined with a rapidly rising world population，give us plenty of compelling reasons to continue to work for greater efficienciesin animal agriculture.I believethe place tostart iswith science-basedfacts. 6.4"
+     "text": "Removing animals from U.S. agriculture would lower national greenhouse gas emissions to a small degree,but it would also make it harder to meet people's nutritional requirements. Many critics of animal agriculture are quick to point out that if farmers raised only plants,they that the United States has a calorie deficit,given its high national rates of adult and child obesity.Moreover,not all plant parts are edible.or desirable.Raising livestock is a way to add nutritional and economicvalue.toplant agriculture."
+    },
+    {
+     "letter": "M",
+     "text": "As one example,the energy in plants that-livestock consume is most often contained in cellulose（纤维素），which is indigestible for humans and many other mammals.But cows， sheep and other ruminant（反乡的）animals can break cellulose down and release the solar energy contained in this vast resource.According to the FAO,as much as 70 percent of all livestock."
+    },
+    {
+     "letter": "N",
+     "text": "The world population is currently projected to reach 9.8 billion by 2050.Feeding this many options, and ruminant animals largely thrive on feed that is not suitable for humans. Raising livestock also offers much-neededincome for small-scale farmersindeveloping nations. .Worldwide,livestock provides a livelihood for 1 billion people."
+    },
+    {
+     "letter": "O",
+     "text": "Climate change demands urgent attention,and'thelivestock industryhas a large overall environmental footprint that affects air,water and land.These,combined with a rapidly rising world population，give us plenty of compelling reasons to continue to work for greater efficienciesin animal agriculture.I believethe place tostart iswith science-basedfacts. 6.4"
     }
    ],
    "questions": [
@@ -514,6 +534,12 @@ window.CET6_PAPERS = [
      "no": 38,
      "statement": "TheFAOwas worthy of praise in that it admitted its mistake onceitwaspointed out.",
      "answer": ""
+    },
+    {
+     "no": 39,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
     },
     {
      "no": 40,
@@ -549,18 +575,18 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "",
+    "passage": "Passage One Why are we so worried about our careers? Partly it's to do with money,but there's a psychological aspect to our fears as well. We worry because we suspect —-not wrongly —that the world is full of a frightening sort of person ready to judge us ruthlessly and swiftly: a person we can call a snob. conclusion about how much of their attention we deserve.In the past,that might be your ancestry and royal connections. Nowadays,the snob cares about one thing only: what you do for a living. This explains why the first question wewillbe asked in any new social context:is‘What do you do?’and according to how we answer, snobs will either welcome us with broad smiles, or. 6.5 leaveusin the cold. And that is why we are fired up by such a desperate urge to achieve and impress. Sometimes our behaviour is mistaken for greed and vanity,but it is more than this.A lot of our interest in fancy cars, jobs and houses has'nothing to do with materialism.It has to do with a hunger for the respect and esteem that is only available in our societies through the acquisition of material goods.It isn't the goods themselves we seek,it is the love we stand to gain through our possession of them.The next time we see someone driving aFerrari,we shouldn't condemn them fortheirgreed,we shouldpity themfor theintensity of theirneedforlovefromtheworld. At therootofsnobberyis alackofimaginationandconfidence abouthowtodecidewhointhe world isvaluable.Thesnobs arebrutallymisguidedandslavishintheirbeliefsabouthow the superior individuals can be identified.For snobs,it is-the already acclaimed and already successful who are the only ones worthy ofrespect.There is no.room in their timid regimentedminds to imagine that someonemightbe clever,kind orgood—andyet somehowhavebeen overlooked entirely by society, their qualities lying hidden·beneath an unfamiliar veil,and having as yet discoverednoobviousoutlet. The true answer tosnobberyisnottosaythat thereisnosuch thingasabetter orworse person,but to insist that better or worse exist in constantly unexpected places and carry none of the outward signs of distinction.And because we are such poor judges of the worth of others，our ultimate duty remains to be kind,good,curious and imaginative about pretty much everyone who ever crosses ourpath. A）Fear of being judged in a snobbish manner. B） The prospect of facing fault-finding managers. C）The ruthless way employees are often treated. D）Fright at the difficulty in hunting for a job.",
     "questions": [
      {
       "no": 46,
       "stem": "",
       "options": [
-       "",
-       "",
-       "",
-       ""
+       "Fear of being judged in a snobbish manner.",
+       "The prospect of facing fault-finding managers.",
+       "The ruthless way employees are often treated.",
+       "Fright at the difficulty in hunting for a job."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -572,7 +598,7 @@ window.CET6_PAPERS = [
        "They judge a person by their occupation.",
        "They tend to place people in a social context."
       ],
-      "answer": "A",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -596,7 +622,7 @@ window.CET6_PAPERS = [
        "Those with intelligence and imagination.",
        "Those with qualities lying hidden in disguise."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -604,11 +630,11 @@ window.CET6_PAPERS = [
       "stem": "What does the author imply. we should do to avoid being snobbish?",
       "options": [
        "Be aware there has never been such a thing as a better or worse person.",
-       "",
-       "Realize that better orworsekeepschanging inunexpectedways.",
-       "Judgepeople on thebasis of their distinctive character traits. PassageTwo"
+       "Be kind to and curious about those who we happen to meet in our lives.",
+       "Realize that better or worse keeps changing in unexpected ways.",
+       "Judge people on the basis of their distinctive character traits."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      }
     ]
@@ -625,7 +651,7 @@ window.CET6_PAPERS = [
        "It started to yawn.",
        "It remained substantial."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -637,19 +663,19 @@ window.CET6_PAPERS = [
        "The trend of women returning to work after childbirth started.",
        "The narrowing of the gender pay gap attracted more attention."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
       "no": 53,
       "stem": "What partly accounts for the slip in women’s salaries?",
       "options": [
-       "The insufficient motivation women generally have for carecr advancement.",
-       "The opportunities numerous women give·up for pay raise and promotion.",
+       "The insufficient motivation women generally have for career advancement.",
+       "The opportunities numerous women give up for pay raise and promotion.",
        "The huge amounts of time and energy women spend taking care of the family.",
-       ""
+       "The lack of policy support from government and business corporations."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -660,6 +686,23 @@ window.CET6_PAPERS = [
        "Giving birth to children and taking care of them.",
        "Itwouldhavebeenachievedwith the completeerasure ofgenderbiases.",
        "It would have been attained with the continuation of the 1980s trend."
+      ],
+      "answer": "D",
+      "analysis": ""
+     }
+    ]
+   },
+   {
+    "passage": "",
+    "questions": [
+     {
+      "no": 55,
+      "stem": "",
+      "options": [
+       "",
+       "",
+       "",
+       ""
       ],
       "answer": "",
       "analysis": ""
@@ -677,9 +720,9 @@ window.CET6_PAPERS = [
   "title": "2025年6月大学英语六级真题（第3套）",
   "audio": "assets/audio/2025-06-3.mp3",
   "source": "2025.06英语六级真题第3套.pdf",
-  "note": "听力与第1套相同",
-  "answerNote": "缺答案34题[2, 4, 6, 7, 9, 12, 13, 14, 15, 16]",
-  "answerCount": 21,
+  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：作文题干、第3篇阅读文章、听力第11题选项。可对照原卷练习。",
+  "answerNote": "缺答案10题[36, 37, 38, 39, 40, 41, 42, 43, 44, 55]",
+  "answerCount": 45,
   "totalCount": 55,
   "gradeable": true
  },
@@ -702,7 +745,7 @@ window.CET6_PAPERS = [
         "They hold different views on the procedure.",
         "Both candidates are quite competitive."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -714,7 +757,7 @@ window.CET6_PAPERS = [
         "Both Rachel andPeter excelled in their academic pursuit.",
         ""
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -726,7 +769,7 @@ window.CET6_PAPERS = [
         "His unusual state of mind.",
         "His knowledge about the company."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -738,7 +781,7 @@ window.CET6_PAPERS = [
         "Find a way to break the tie next time.",
         "Let John make the final decision. Questions 5to8arebased on the conversationyou havejustheard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -755,7 +798,7 @@ window.CET6_PAPERS = [
         "This season's new fashion.",
         "The head designer's role."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -767,7 +810,7 @@ window.CET6_PAPERS = [
         "Something slightly absurd.",
         "Something a bit ambiguous."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -791,7 +834,7 @@ window.CET6_PAPERS = [
         "Incorporating indigenous aspects into his work.",
         "Sharing more ideas with the woman next time. SectionB Directions:In this section,you willhear two passages.Atthe endof each passage，you willhear three hear a question,you must choose the best answer from the four choices marked A),B），"
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -808,7 +851,7 @@ window.CET6_PAPERS = [
         "They could be domesticated to act as our companions.",
         ""
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -820,7 +863,7 @@ window.CET6_PAPERS = [
         "Understanding how humans impact their behavior.",
         "Taking measures to reduce their numbers."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -832,7 +875,7 @@ window.CET6_PAPERS = [
         "Make them responsive to our commands.",
         "Watch their behavior and try to improve it. Questions12 to15 arebased onthepassageyou have justheard."
        ],
-       "answer": "A",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -861,7 +904,7 @@ window.CET6_PAPERS = [
         "To prevent germs from growing quickly.",
         "To keep the food cold as long as possible. 6·2"
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -873,7 +916,7 @@ window.CET6_PAPERS = [
         "On the inside of its doors.",
         "At the back of its bottom shelf."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -885,7 +928,7 @@ window.CET6_PAPERS = [
         "They will be contaminated.",
         "They will-be ruined. Questions16 to18arebased on the recordingyouhave justheard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -902,7 +945,7 @@ window.CET6_PAPERS = [
         "Hip fracture.",
         "Fatal infections."
        ],
-       "answer": "A",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -926,7 +969,7 @@ window.CET6_PAPERS = [
         "By making full use of her expertise.",
         "By combining multiple perspectives. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -943,7 +986,7 @@ window.CET6_PAPERS = [
         "They attach little importance to recipes.",
         "Theyhirevery few distinguished chefs."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -955,7 +998,7 @@ window.CET6_PAPERS = [
         "It's too demanding for them.",
         "It's a way of life to them."
        ],
-       "answer": "A",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -967,7 +1010,7 @@ window.CET6_PAPERS = [
         "Cultivate a habit of self-discipline.",
         "Learn from philosophers earnestly. 6.3"
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -984,7 +1027,7 @@ window.CET6_PAPERS = [
         "The basis for self-improvement.",
         "Thejustificationforself-confidence."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -996,7 +1039,7 @@ window.CET6_PAPERS = [
         "Use akey tool for setting ambitious goals.",
         "Stopimagining further progress in life."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -1008,7 +1051,7 @@ window.CET6_PAPERS = [
         "There are various misconceptions about goal setting.",
         ""
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -1020,7 +1063,7 @@ window.CET6_PAPERS = [
         "Measuringwherewe've come from instead of measuring against the goal.",
         "A proper conception of what we fail to notice in trying to achieve our goals. Part IⅢI"
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -1063,6 +1106,10 @@ window.CET6_PAPERS = [
      "word": "evasively"
     },
     {
+     "letter": "I",
+     "word": "formidable"
+    },
+    {
      "letter": "J",
      "word": "impetus"
     },
@@ -1095,7 +1142,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
@@ -1125,7 +1172,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "G",
      "analysis": ""
     },
     {
@@ -1135,7 +1182,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "N",
      "analysis": ""
     }
    ]
@@ -1172,7 +1219,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "H",
-     "text": "One reason for this is that such people are likely to spend sustained time alone working on their craft.Plus,Feist says,many artists“are trying to make sense of their internalworld and a lot of internal personal experiences that they're.tryingto give expression and.meaning to through their art.\"Solitude allowsfor the reflection and observation necessary for that creative process. 1)Arecent justification of'theseideas came from University at Buffalopsychologist Julie Bowker, who'researches social withdrawal. Social withdrawal is usually categorised into three types: shyness caused by fear or anxiety;avoidance，from a dislike of socialising; and unsociability，, from a preference.for solitude.A paper by Bowker and her colleagues was the first to show that a type of social withdrawal could have a positive effect—they found that creativity was linked 6.6 specifically tounsociability.They also found that unsociabilityhad no correlation with aggression(shyness and avoidance did).Thiswas significant because while previousresearch had suggested that unsociability might be harmless,Bowker and colleagues’paper showed that beingwithothers.\""
+     "text": "One reason for this is that such people are likely to spend sustained time alone working on their craft.Plus,Feist says,many artists“are trying to make sense of their internalworld and a lot of internal personal experiences that they're.tryingto give expression and.meaning to through their art.\"Solitude allowsfor the reflection and observation necessary for that creative process."
+    },
+    {
+     "letter": "I",
+     "text": "Arecent justification of'theseideas came from University at Buffalopsychologist Julie Bowker, who'researches social withdrawal. Social withdrawal is usually categorised into three types: shyness caused by fear or anxiety;avoidance，from a dislike of socialising; and unsociability，, from a preference.for solitude.A paper by Bowker and her colleagues was the first to show that a type of social withdrawal could have a positive effect—they found that creativity was linked 6.6 specifically tounsociability.They also found that unsociabilityhad no correlation with aggression(shyness and avoidance did).Thiswas significant because while previousresearch had suggested that unsociability might be harmless,Bowker and colleagues’paper showed that beingwithothers.\""
     },
     {
      "letter": "J",
@@ -1184,7 +1235,15 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Daydreaming in.the absence of such distractions activates the brain's default-mode network. Among other functions,，this network helps to consolidate memory and understand others' emotions. Givingfreereinto.awanderingmind not only helps withfocus in the long term but strengthensyour sense of both yourself and others.Paradoxically，therefore,periods of solitude actuallyhelpwhen it comes time to socialise oncemore.And the occasionalabsenceoffocus ultimatelyhelpsconcentrationinthelongrun. M)A more recent advocate of thoughtful and productive solitude is Susan Cain,author of Quiet: The Power of Introverts in aWorld That Can't Stop Talking and founder of Quiet Revolution,a company that promotes quiet and introvert-friendly workplaces.“These days，we tend to believe that creativity emerges from a decidedly unreserved socialising process,but in fact it requires sustained attention and deep focus,”\" she says. “Also,humans are such absorbent social beings that when we surround ourselves with others,we automatically take in their opinions and aesthetics.To truly chart our own path orvision,we have to be willing toisolate ourselves，at least for some period of time.\" can be adaptive and maladaptive, depending on how extreme they get,” Feist says. A disorder 6.7 couldpoint to anirrationalneglectof socialrelations..But creative unsociabilityis afarcryfrom this. In fact, Feist says,“there's a real danger with people who are never alone.\" It's hard to examine one's own thoughts，feelings and motives,to be self-aware,andfullyrelaxed unless you have occasional solitude.In addition,introverts tend to have fewer but stronger O）As with many things,quality reigns over quantity. Nurturing a few solid relationships without feeling the need to constantly populate your life with endless chatting ultimately may be better foryou. P） Thus, if your personality tends toward unsociability,you shouldn't feel the need to change. Of choosingsolituderatherthanbeingforcedintoit,youhaveatleast afewgoodfriends andyour solitude is good foryour well-being or productivity，there's nopoint agonising over how to fit a squarepersonalityintoaroundhole."
+     "text": "Daydreaming in.the absence of such distractions activates the brain's default-mode network. Among other functions,，this network helps to consolidate memory and understand others' emotions. Givingfreereinto.awanderingmind not only helps withfocus in the long term but strengthensyour sense of both yourself and others.Paradoxically，therefore,periods of solitude actuallyhelpwhen it comes time to socialise oncemore.And the occasionalabsenceoffocus ultimatelyhelpsconcentrationinthelongrun."
+    },
+    {
+     "letter": "M",
+     "text": "A more recent advocate of thoughtful and productive solitude is Susan Cain,author of Quiet: The Power of Introverts in aWorld That Can't Stop Talking and founder of Quiet Revolution,a company that promotes quiet and introvert-friendly workplaces.“These days，we tend to believe that creativity emerges from a decidedly unreserved socialising process,but in fact it requires sustained attention and deep focus,”\" she says. “Also,humans are such absorbent social beings that when we surround ourselves with others,we automatically take in their opinions and aesthetics.To truly chart our own path orvision,we have to be willing toisolate ourselves，at least for some period of time.\" can be adaptive and maladaptive, depending on how extreme they get,” Feist says. A disorder 6.7 couldpoint to anirrationalneglectof socialrelations..But creative unsociabilityis afarcryfrom this. In fact, Feist says,“there's a real danger with people who are never alone.\" It's hard to examine one's own thoughts，feelings and motives,to be self-aware,andfullyrelaxed unless you have occasional solitude.In addition,introverts tend to have fewer but stronger"
+    },
+    {
+     "letter": "O",
+     "text": "As with many things,quality reigns over quantity. Nurturing a few solid relationships without feeling the need to constantly populate your life with endless chatting ultimately may be better foryou. P） Thus, if your personality tends toward unsociability,you shouldn't feel the need to change. Of choosingsolituderatherthanbeingforcedintoit,youhaveatleast afewgoodfriends andyour solitude is good foryour well-being or productivity，there's nopoint agonising over how to fit a squarepersonalityintoaroundhole."
     }
    ],
    "questions": [
@@ -1253,7 +1312,7 @@ window.CET6_PAPERS = [
        "They call for enthusiastic support from the workforce.",
        "They often result from simulationlearning experiences."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -1265,19 +1324,19 @@ window.CET6_PAPERS = [
        "Encourage them torethink theirthoughtmodels.",
        "Stimulate them to embrace fresh opportunities."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
       "no": 48,
       "stem": "What does the passage say about lectures, training programs and workshops?",
       "options": [
-       "",
+       "They are generally incapable of changing workers' behaviors on the job.",
        "They are interventions different from simulations in creating stimuli for change.",
        "They aim at transforming the behaviors of the workers in an organization.",
-       "They help managers achieve the full effect of employee development efforts."
+       "They help managers achieve the fulleffect of employee development efforts."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -1288,6 +1347,18 @@ window.CET6_PAPERS = [
        "Its potential for learners to examine their skills,knowledge and learning process.",
        "Its capability of providing all participants with a practicallearning experience.",
        "Its potential for learners to explore,experiment and practice without any risk."
+      ],
+      "answer": "D",
+      "analysis": ""
+     },
+     {
+      "no": 50,
+      "stem": "",
+      "options": [
+       "",
+       "",
+       "",
+       ""
       ],
       "answer": "",
       "analysis": ""
@@ -1306,7 +1377,7 @@ window.CET6_PAPERS = [
        "It should be governments’chief concern.",
        "Itisanindicatorofgovernmentperformance."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -1318,7 +1389,7 @@ window.CET6_PAPERS = [
        "Happiness means different things to different people.",
        "Happiness depends on sustainable economicgrowth."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -1330,7 +1401,7 @@ window.CET6_PAPERS = [
        "Change people's behaviors to put social wealth to better use.",
        "Make use of advanced technologies to improve people's lives."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -1342,19 +1413,19 @@ window.CET6_PAPERS = [
        "Poormentalhealthisdetrimental toanation'seconomicsystem.",
        "Governments still take economic development as their priority."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
       "no": 55,
       "stem": "What message does the author try to convey at the end of the passage?",
       "options": [
-       "Governments' goal should be prosperity-driven.",
-       "Governments’goal should be people-oriented.",
-       "Governments should consider citizens’views in decision-making. Part.IV",
-       ""
+       "Governments'goal should be prosperity-driven.",
+       "Governments'goal should be people-oriented.",
+       "Governments should consider citizens’views in decision-making.",
+       "Governments should set sustained productivity as their top priority."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      }
     ]
@@ -1370,10 +1441,11 @@ window.CET6_PAPERS = [
   "title": "2025年6月大学英语六级真题（第2套）",
   "audio": "assets/audio/2025-06-2.mp3",
   "source": "2025.06英语六级真题第2套.pdf",
-  "answerNote": "缺答案39题[1, 2, 3, 4, 5, 6, 8, 9]",
-  "answerCount": 16,
+  "answerNote": "缺答案7题[36, 39, 40, 41, 42, 44, 45]",
+  "answerCount": 47,
   "totalCount": 55,
-  "gradeable": true
+  "gradeable": true,
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：作文题干、听力第2、9、12、24题选项。可对照原卷练习。"
  },
  {
   "writing": {
@@ -1406,7 +1478,7 @@ window.CET6_PAPERS = [
         "Informed the central office.at once.",
         "Designated an engineer to the case."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -1430,7 +1502,7 @@ window.CET6_PAPERS = [
         "Whether all data stored on the hard drive has got lost.",
         "Whether they need towipe the system directories clean. Questions5to8arebasedon theconversationyouhave justheard."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -1459,7 +1531,7 @@ window.CET6_PAPERS = [
         "Buying and selling property.",
         "Mediating land disputes."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -1471,7 +1543,7 @@ window.CET6_PAPERS = [
         "Courts can be frustrating and expensive.",
         "Courts can be frightening and arbitrary."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -1483,7 +1555,7 @@ window.CET6_PAPERS = [
         "The skill of foreseeing any potential stakes in their work.",
         "The ability to express themselves clearly and forcefully. SectionB Directions:In this section,you will hear two passages.At the end of each passage,you willhear three or four questions.Both the passage and thequestions will be spoken only once.After you hear a question,you must choose the best answer from the four choices marked A)，B），"
        ],
-       "answer": "A",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -1500,7 +1572,7 @@ window.CET6_PAPERS = [
         "Theyproposed an explanationfor old people's difficultyin retrievingmemories.",
         "They advanced a newmodel concerninghumaninformation storage andretrieval."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -1512,7 +1584,7 @@ window.CET6_PAPERS = [
         "Young adults accumulate knowledge much more quickly than older adults.",
         "Older adults generally perform cognitive tasks much slower than young adults."
        ],
-       "answer": "A",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -1541,7 +1613,7 @@ window.CET6_PAPERS = [
         "They arerarely in control of many things related to their work.",
         "They are longing to share.the profit made from their work."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -1553,7 +1625,7 @@ window.CET6_PAPERS = [
         "The feeling of being time poor.",
         "The rising economic inequality."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -1565,7 +1637,7 @@ window.CET6_PAPERS = [
         "It liberates people from tedious and laborious work.",
         "It creates new work opportunities in the IT industry. 6.2"
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -1577,7 +1649,7 @@ window.CET6_PAPERS = [
         "Improvingrelationships in the community.",
         "Realizing one's social valuein theworkplace. SectionC Directions:Inthis section，you willhear threerecordingsoflectures ortalksfollowedby three orfour questions.Therecordingswillbe played only once.After youhear a question,youmust choose thebest answerfrom thefour choices markedA)，B)，C)and D).Then mark the correspondingletteronAnswerSheet1withasinglelinethrough.thecentre. Questions16to18arebased on therecordingyouhave just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -1594,7 +1666,7 @@ window.CET6_PAPERS = [
         "Outweigh IQ in importance.",
         "Impact academic achievements."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -1618,7 +1690,7 @@ window.CET6_PAPERS = [
         "Adapt themselves to different social contexts.",
         "Workhard tointeractwith experimenters. Questions19 to21arebasedontherecordingyouhavejustheard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -1635,7 +1707,7 @@ window.CET6_PAPERS = [
         "Scrutinizing individuals’defining traits.",
         "Suggesting ways for setting priorities."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -1647,7 +1719,7 @@ window.CET6_PAPERS = [
         "Readyyourself in the early dawn.",
         "Get prepared the night before."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -1659,7 +1731,7 @@ window.CET6_PAPERS = [
         "Leave time inbetween activities.",
         "Try to avoid possible hold-ups. 6·3 Questions 22 to 25 are based on the recordingyou have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -1676,7 +1748,7 @@ window.CET6_PAPERS = [
         "They have different customs.",
         "Theyhave different feels."
        ],
-       "answer": "A",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -1688,7 +1760,7 @@ window.CET6_PAPERS = [
         "They violate traffic rules more frequently.",
         "Theybecome more easily irritated ini public."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -1700,7 +1772,7 @@ window.CET6_PAPERS = [
         "It was adopted byBoston's upper class.",
         "It is not part of Boston's local culture."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -1712,7 +1784,7 @@ window.CET6_PAPERS = [
         "Learnfrom theworld'smajor cities inpromoting tourism.",
         "Take pride in its history and adhere to its cultural tradition. Part ⅢI"
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -1739,6 +1811,10 @@ window.CET6_PAPERS = [
      "word": "conventionally"
     },
     {
+     "letter": "E",
+     "word": "emissions"
+    },
+    {
      "letter": "F",
      "word": "environment"
     },
@@ -1749,6 +1825,10 @@ window.CET6_PAPERS = [
     {
      "letter": "H",
      "word": "incidentally"
+    },
+    {
+     "letter": "I",
+     "word": "infringement"
     },
     {
      "letter": "J",
@@ -1860,7 +1940,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "H",
-     "text": "As Keith Richards. said, “The public library is the great equalizer.\" Despite the rising. costs of. concert and theater tickets，public library events（including concerts,author visits，and gallery displays）are often offered free of charge，enabling people of any income level to attend.In addition;library book groups allowpeople to explore and discuss the literary arts, and the Great Stories Clubintroduces at-riskyouth.toliterature.Thebestpart:it's allfree and open to thepublic. 1)In a time.when education isincreasingly expensive，publiclibraries provide information and educational opportunitiesfreeforall people，regardless of their socio-economic status.Offered bylibraries across the country,AmericanLibrary Association'sLet's Talk aboutIt programs are wonderful examples of scholar-facilitated learning opportunities in libraries.In addition,many libraries present classes and discussion programs,and some.even provide online continuing educationcoursessuchas theUniversalClassdatabase."
+     "text": "As Keith Richards. said, “The public library is the great equalizer.\" Despite the rising. costs of. concert and theater tickets，public library events（including concerts,author visits，and gallery displays）are often offered free of charge，enabling people of any income level to attend.In addition;library book groups allowpeople to explore and discuss the literary arts, and the Great Stories Clubintroduces at-riskyouth.toliterature.Thebestpart:it's allfree and open to thepublic."
+    },
+    {
+     "letter": "I",
+     "text": "In a time.when education isincreasingly expensive，publiclibraries provide information and educational opportunitiesfreeforall people，regardless of their socio-economic status.Offered bylibraries across the country,AmericanLibrary Association'sLet's Talk aboutIt programs are wonderful examples of scholar-facilitated learning opportunities in libraries.In addition,many libraries present classes and discussion programs,and some.even provide online continuing educationcoursessuchas theUniversalClassdatabase."
     },
     {
      "letter": "J",
@@ -1872,7 +1956,15 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Free tutoring，homework helpprograms,and summer readingprograms forkids.and teenshelp bridge the economic divide that impacts students’academic performance.The cost of hiring a private tutor is well beyondwhat many library patrons can afford,so libraries offer homework help and tutoring online,by phone,in person，and even through social media and homework Library and Information Science,students’reading skills get a boost from these popular nationwideevents. M) Through library collections,programs, and physical spaces, children learn to share, to be 6.7 engaged in their communities，to participate in the arts，and to explore their immediate world and the worldat large.There are surelyendless examples'of innovative library services for children,including the Middle Country Public Library's Nature Explorium, which engages childreninlearning about thenaturalworld. N)These examples are just a few of the many amazing things that public libraries around the United States（and the world）are doing to build and maintain strong community connections. We encourage you to try some of these ideas in your own libraries, and we hope that these ideaswillhelpyou be better able to convinceyour communityleaders of theimportant role that public libraries play in communities large and small."
+     "text": "Free tutoring，homework helpprograms,and summer readingprograms forkids.and teenshelp bridge the economic divide that impacts students’academic performance.The cost of hiring a private tutor is well beyondwhat many library patrons can afford,so libraries offer homework help and tutoring online,by phone,in person，and even through social media and homework Library and Information Science,students’reading skills get a boost from these popular nationwideevents."
+    },
+    {
+     "letter": "M",
+     "text": "Through library collections,programs, and physical spaces, children learn to share, to be 6.7 engaged in their communities，to participate in the arts，and to explore their immediate world and the worldat large.There are surelyendless examples'of innovative library services for children,including the Middle Country Public Library's Nature Explorium, which engages childreninlearning about thenaturalworld."
+    },
+    {
+     "letter": "N",
+     "text": "These examples are just a few of the many amazing things that public libraries around the United States（and the world）are doing to build and maintain strong community connections. We encourage you to try some of these ideas in your own libraries, and we hope that these ideaswillhelpyou be better able to convinceyour communityleaders of theimportant role that public libraries play in communities large and small."
     }
    ],
    "questions": [
@@ -1880,6 +1972,12 @@ window.CET6_PAPERS = [
      "no": 36,
      "statement": "People going to the library in search of information can build connections with each other there. 37:According to advocates of libraries as community builders,librarians are not doing their job well if they donot change their communities.",
      "answer": ""
+    },
+    {
+     "no": 37,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
     },
     {
      "no": 38,
@@ -1895,6 +1993,12 @@ window.CET6_PAPERS = [
      "no": 40,
      "statement": "With the world more and more digitalized,people sometimes underestimate the role of libraries as community and cultural centers. betweenstudentsfrom.varyingeconomicbackgrounds.",
      "answer": ""
+    },
+    {
+     "no": 41,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
     },
     {
      "no": 42,
@@ -1920,18 +2024,18 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "",
+    "passage": "Passage One Questions 46to50 arebased on thefollowingpassage. Nationally,one in six children miss 15or more daysof schoolin ayear.Education officials have deplored all this missedinstruction. Thesechronically absent students suffer academicallybecauseof all theclassroominstruction they miss out on. In 2015,·the U.S.secretary of.education responded to this crisis,urging communities tosupporteverystudentto attendeveryday andbe successful.in school.Hisopenletter stated that missing10%of'school days inayearfor any reason——excused or unexcused—is a primary cause of low academic achievement. Worrying about whether children attend school makes sense.After all,if students don't show up, teachers can't teach them. ButwhatifAmerica's attendancecrisisis aboutmuchmore than studentsmissingclass?What if,instead,it is a reflection of family and community crises these students face —such as being ejectedfromthefamilyapartment，fearingfor their safetyin theirneighborhoodor suffering an illness? Associalscientistsweinvestigatedhowexcusedandunexcusedabsencesrelate tochildren's academic achievement. Wefindthat absences excusedbyaparent dolittletoharm children'slearning.Infact, children withnounexcused absences—but15 to18excused-absences—have testscores equal to theirpeers.whohaveno absences. Meanwhile，theaverage.childwith evenjust'oneunexcusedabsence does muchworse academicallythanpeerswithnone. We believe unexcused absence is a strong signal of the many challenges children and families face,including economic and medical hardships.Unexcused absences canbe a.powerful signal of how those out-of-school challenges affect children's academic progress. Our evidence suggests unexcused absences are problematic,but for a different reason than people often think.Absence fromi school,.and especially unexcused absence, matters mainly as a signal of many crises children and theirfamilies maybefacing.It matters less as a cause of lower student achievement due tomissedinstruction. Howwe choose tothinkof schoolabsencesmattersfor educationalpolicy.School attendance policies typically hold schools and families.accountable for the days.children miss,regardless of whether they were excused or unexcused absences. These policies assume that missing school for any reason harms children academically because they are missing classroom instruction.They alsoassume that schools will be able to effectively intervenebyreducingstudent absences.Wefind neither tobe thecase. Asaresult,these attendance policies endup disproportionatelypunishingfamilies dealing with out-of-school crises in their lives and pressuring schools who serve them to get students to school more often. Weinstead suggest using unexcused absence from school as a signal to channel resources to the 6.9 children andfamilieswhoneed themmost. A）It is of vital importance to respond promptly to the school absence crisis. B)The academic performance of chronically absent students is deplorable. C)Lowacademicachievement is mainly attributed to school absences. D）The effect of school absences on American education is worrisome.",
     "questions": [
      {
       "no": 46,
       "stem": "",
       "options": [
-       "",
-       "",
-       "",
-       ""
+       "It is of vital importance to respond promptly to the school absence crisis.",
+       "The academic performance of chronically absent students is deplorable.",
+       "Low academic achievement is mainly attributed to school absences.",
+       "The effect of school absences on American education is worrisome."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -1943,7 +2047,7 @@ window.CET6_PAPERS = [
        "Excused absences lead to comparatively better school performance.",
        "Unexcused absences are a big challenge to both schools and families."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -1955,7 +2059,7 @@ window.CET6_PAPERS = [
        "They are matters the American government typically ignores when formulating educational policies.",
        "They give a clear signal to children and their families of the crises they are likely to face in the future."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -1967,7 +2071,7 @@ window.CET6_PAPERS = [
        "Schools as well as families should beheld responsiblefor out-of-school crises.",
        "Children’s academic performance is closely related to the quality of instruction."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -1979,7 +2083,7 @@ window.CET6_PAPERS = [
        "Directing resources to helping needy children.",
        "Pressuring schools to reduce unexcused ones. Passage Two"
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -1996,7 +2100,7 @@ window.CET6_PAPERS = [
        "Pursue their careers with passion.",
        "Dowhatever theyare.zealousfor."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -2008,7 +2112,7 @@ window.CET6_PAPERS = [
        "He was actually. right to follow it through.",
        "He was struck by its broad popularity."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -2020,19 +2124,19 @@ window.CET6_PAPERS = [
        "Hardwork and sacrifice of leisure time.",
        "Financial:backingand social connections."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
       "no": 54,
       "stem": "What happenswhen everyone is encouraged tofollow their passion?",
       "options": [
-       "",
-       "People are less concerned with socioeconomic inequality.",
+       "Many more career aspirants end up unemployed.",
+       "People are less concerned with socioeconomic inequality",
        "Socioeconomic inequality is likely to persist.",
-       "Career counselors are going to lose'credibility."
+       "Career counselors are going to lose credibility."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -2044,7 +2148,7 @@ window.CET6_PAPERS = [
        "Theylevel the.playingfield for theseworkers toreach their goals.",
        "They encourage these workers to realize their aspirations. Part IV."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      }
     ]
@@ -2060,10 +2164,11 @@ window.CET6_PAPERS = [
   "title": "2025年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2025-06-1.mp3",
   "source": "2025.06英语六级真题第1套.pdf",
-  "answerNote": "缺答案36题[1, 2, 4, 6, 7, 9, 12, 13]",
-  "answerCount": 19,
+  "answerNote": "缺答案9题[1, 36, 37, 39, 40, 41, 42, 43]",
+  "answerCount": 46,
   "totalCount": 55,
-  "gradeable": true
+  "gradeable": true,
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：作文题干、听力第11题选项。可对照原卷练习。"
  },
  {
   "writing": {
@@ -2410,8 +2515,12 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. About 23% of the global population lives in absolute poverty. In developing countries there is a low life expectancy, a high infant {{26}} rate, high levels of unemployment and illiteracy, nutritional levels below acceptable standards and widespread disease with very little or poor quality medical assistance. Others live {{27}} wealthy and luxurious lives and so the wealth is distributed in a very {{28}} manner. These are the central problems to questions of charity though charity also includes many other areas such as assisting the elderly. We all {{29}} when very rich people pledge to give away most of their billions, but they are usually left with millions to pass on, still much more than most people would expect to earn in their lifetime. Even comparatively {{30}} salaries in the west are very high when compared globally. Someone on £ 20,000 could easily afford to give away £2,000 per year and still have plenty to live on plus some luxuries. Most people agree that giving to charity is morally {{31}} but charitable behaviour tends to be regarded as above and beyond the call of duty. Some argue, however, that charitable behaviour is morally required. This means that to fail to behave charitably would be wrong. The majority of arguments in this vein refer to giving aid to poorer nations but they may also refer to giving time within one's {{32}} community. Arguments tend to place different requirements on people in different income brackets and {{33}} entirely people who are merely making ends meet. Some argue that people should all contribute a certain percentage of their earnings. I will {{34}} together all those arguments that place a moral requirement on people to give to charity, despite the fact that there is wide disagreement as to the {{35}} of that moral requirement. 试题册-2024年12月六级真题（三）17 A) applaud .",
+   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. About 23% of the global population lives in absolute poverty. In developing countries there is a low life expectancy, a high infant {{26}} rate, high levels of unemployment and illiteracy, nutritional levels below acceptable standards and widespread disease with very little or poor quality medical assistance. Others live {{27}} wealthy and luxurious lives and so the wealth is distributed in a very {{28}} manner. These are the central problems to questions of charity though charity also includes many other areas such as assisting the elderly. We all {{29}} when very rich people pledge to give away most of their billions, but they are usually left with millions to pass on, still much more than most people would expect to earn in their lifetime. Even comparatively {{30}} salaries in the west are very high when compared globally. Someone on £ 20,000 could easily afford to give away £2,000 per year and still have plenty to live on plus some luxuries. Most people agree that giving to charity is morally {{31}} but charitable behaviour tends to be regarded as above and beyond the call of duty. Some argue, however, that charitable behaviour is morally required. This means that to fail to behave charitably would be wrong. The majority of arguments in this vein refer to giving aid to poorer nations but they may also refer to giving time within one's {{32}} community. Arguments tend to place different requirements on people in different income brackets and {{33}} entirely people who are merely making ends meet. Some argue that people should all contribute a certain percentage of their earnings. I will {{34}} together all those arguments that place a moral requirement on people to give to charity, despite the fact that there is wide disagreement as to the {{35}} of that moral requirement. 试题册-2024年12月六级真题（三）17 A) applaud . I) moderate B) casualty J) mortality C) exclude K) overt D) extent L) praiseworthy E) group M) probe F) hierarchical N) sceptically G) immediate O) unequal",
    "bank": [
+    {
+     "letter": "A",
+     "word": "applaud"
+    },
     {
      "letter": "B",
      "word": "casualty"
@@ -2570,7 +2679,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "This is the greatest challenge facing defenders of free trade. It's exceedingly difficult for human beings to feel gratitude toward strangers, and the global marketplace that has made us so rich has also made us strangers to one another. Our brains are hardwired for tribal life, and tribes do not take kindly to strangers. Impressing a sense of dependence upon and gratitude toward foreign strangers is therefore an uphill task. M) If free-traders are going to win policy arguments in the future, they'll have to find a way of forging bonds of affection between American consumers and foreign producers. Only by de-anonymizing the men and women who supply us with the goods and services we enjoy from overseas and by creating a sense of solidarity and relationship across borders that transcends economic interest can free trade win the day. Otherwise, the inborn biological upper hand that protectionists have in the form of nationalist solidarity is bound to win the day at the ballot box. 试题册-2024年12月六级真题(三)19"
+     "text": "This is the greatest challenge facing defenders of free trade. It's exceedingly difficult for human beings to feel gratitude toward strangers, and the global marketplace that has made us so rich has also made us strangers to one another. Our brains are hardwired for tribal life, and tribes do not take kindly to strangers. Impressing a sense of dependence upon and gratitude toward foreign strangers is therefore an uphill task."
+    },
+    {
+     "letter": "M",
+     "text": "If free-traders are going to win policy arguments in the future, they'll have to find a way of forging bonds of affection between American consumers and foreign producers. Only by de-anonymizing the men and women who supply us with the goods and services we enjoy from overseas and by creating a sense of solidarity and relationship across borders that transcends economic interest can free trade win the day. Otherwise, the inborn biological upper hand that protectionists have in the form of nationalist solidarity is bound to win the day at the ballot box. 试题册-2024年12月六级真题(三)19"
     }
    ],
    "questions": [
@@ -3283,7 +3396,15 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "You may have heard that the super special second blue moon of 2018 was also a Paschal moon. This is true! That just means it was the first full moon of spring, which is often used to determine the date of Easter Sunday. All of this is just calendar nonsense and we refuse to go into it further. M) Sometimes you'll see a headline that promises a moon with so many qualifiers it makes your head spin. A super blue blood worm moon, perhaps? Or a super blood wolf moon? Lots of websites will tell you that 4<wolf moon,, is the traditional name of the first full moon of the year in w Native American,, cultures, which is kind of a weird thing to claim given that there are 573 registered Tribal Nations in the US alone today, not to mention historically. The idea that hungry, howling wolves were such a universal constant in January that all of North America with its different cultures, geographies^ and languages spontaneously came up with the same nickname is illogical. 试题册・2024年12月六级真题( 二) 13 N) Many cultures have traditional names for the full moon in a given month or season, so there's quite a list to draw from if you're trying to really juice up a story on a slightly-bigger-than-average view of the moon. But these are all based on human calendars and activities and folklore； you will not go outside and see a pink moon in April, though I wish it were so."
+     "text": "You may have heard that the super special second blue moon of 2018 was also a Paschal moon. This is true! That just means it was the first full moon of spring, which is often used to determine the date of Easter Sunday. All of this is just calendar nonsense and we refuse to go into it further."
+    },
+    {
+     "letter": "M",
+     "text": "Sometimes you'll see a headline that promises a moon with so many qualifiers it makes your head spin. A super blue blood worm moon, perhaps? Or a super blood wolf moon? Lots of websites will tell you that 4<wolf moon,, is the traditional name of the first full moon of the year in w Native American,, cultures, which is kind of a weird thing to claim given that there are 573 registered Tribal Nations in the US alone today, not to mention historically. The idea that hungry, howling wolves were such a universal constant in January that all of North America with its different cultures, geographies^ and languages spontaneously came up with the same nickname is illogical. 试题册・2024年12月六级真题( 二) 13"
+    },
+    {
+     "letter": "N",
+     "text": "Many cultures have traditional names for the full moon in a given month or season, so there's quite a list to draw from if you're trying to really juice up a story on a slightly-bigger-than-average view of the moon. But these are all based on human calendars and activities and folklore； you will not go outside and see a pink moon in April, though I wish it were so."
     }
    ],
    "questions": [
@@ -3995,7 +4116,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "There is a growing global momentum around forgotten foods, says Danielle Nierenberg, president of Food Tank, a US-based think tank. Other than CFF, which bills itself as the world's first research centre dedicated solely to under-utilised crops, there are other key groups championing agricultural diversity including Crop Trust, Slow Food, Icrisat and Bioversity International. Add to that more middle-income consumers searching for nutritious foods and others eager to try the unprocessed foods their grandparents once ate, she says. M) But the rising interest in forgotten foods in some quarters is overtaken by the global spread of Western­ style diets heavy in sugar, fat and processed foods in others. N) A key obstacle to promoting fading local crops in Malaysia, for example, is “ the obsession with imported products\"，says Jenifer Kuah, co-founder of a restaurant that champions locally-sourced food in an affluent suburb of Kuala Lumpur. Customers at Sitka, regarded as a pioneer in the country's 试题册-2024年12月六级真题(一)5 small farm-to-table dining scene, still seek foreign ingredients as a ustatus symbol\"，she says. O) The argument for forgotten foods feels intuitive. Some analysts say it is in fact inevitable. “Climate change is going to mean almost certainly tastes are going to be forced to change,“ says Tim Lang, professor of food policy at City, University of London. We “have to get used to eating other crops” as yields of staple crops fall, he says."
+     "text": "There is a growing global momentum around forgotten foods, says Danielle Nierenberg, president of Food Tank, a US-based think tank. Other than CFF, which bills itself as the world's first research centre dedicated solely to under-utilised crops, there are other key groups championing agricultural diversity including Crop Trust, Slow Food, Icrisat and Bioversity International. Add to that more middle-income consumers searching for nutritious foods and others eager to try the unprocessed foods their grandparents once ate, she says."
+    },
+    {
+     "letter": "M",
+     "text": "But the rising interest in forgotten foods in some quarters is overtaken by the global spread of Western­ style diets heavy in sugar, fat and processed foods in others."
+    },
+    {
+     "letter": "N",
+     "text": "A key obstacle to promoting fading local crops in Malaysia, for example, is “ the obsession with imported products\"，says Jenifer Kuah, co-founder of a restaurant that champions locally-sourced food in an affluent suburb of Kuala Lumpur. Customers at Sitka, regarded as a pioneer in the country's 试题册-2024年12月六级真题(一)5 small farm-to-table dining scene, still seek foreign ingredients as a ustatus symbol\"，she says."
+    },
+    {
+     "letter": "O",
+     "text": "The argument for forgotten foods feels intuitive. Some analysts say it is in fact inevitable. “Climate change is going to mean almost certainly tastes are going to be forced to change,“ says Tim Lang, professor of food policy at City, University of London. We “have to get used to eating other crops” as yields of staple crops fall, he says."
     }
    ],
    "questions": [
@@ -4707,7 +4840,15 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "If an organisation were to apply all 22 suggestions from Mroz and Allen's findings,the most noticeable difference would be a stark decrease in the total number of meetings on the schedule,Mroz says.Less time in meetings would ultimately lead to increased productivity,which is the ultimate objective of convening a meeting.While none of the counter-MRS ideas have been tested empirically yet,Allen says one trick with promise is for employees to identify things that quickly change their mood from negative to positive.As simple as it sounds,finding a personal happy place,going there and then coming straight back to work might be key to facilitating recovery. M)Leaders should see also themselves as “stewards of everyone else's valuable time”,adds Steven Rogelberg, author of The Surprising Science ofMeetings.Having the skills toforesee potential trapsand treat employees' endurance with care allows leaders to provide effective short-term deterrents to MRS. N)Most important,however,is for organisations to awaken to the concept of meetings being flexible,says Allen. By reshaping the way they prioritise employees'time,companies can eliminate the very sources of MRS in their tracks"
+     "text": "If an organisation were to apply all 22 suggestions from Mroz and Allen's findings,the most noticeable difference would be a stark decrease in the total number of meetings on the schedule,Mroz says.Less time in meetings would ultimately lead to increased productivity,which is the ultimate objective of convening a meeting.While none of the counter-MRS ideas have been tested empirically yet,Allen says one trick with promise is for employees to identify things that quickly change their mood from negative to positive.As simple as it sounds,finding a personal happy place,going there and then coming straight back to work might be key to facilitating recovery."
+    },
+    {
+     "letter": "M",
+     "text": "Leaders should see also themselves as “stewards of everyone else's valuable time”,adds Steven Rogelberg, author of The Surprising Science ofMeetings.Having the skills toforesee potential trapsand treat employees' endurance with care allows leaders to provide effective short-term deterrents to MRS."
+    },
+    {
+     "letter": "N",
+     "text": "Most important,however,is for organisations to awaken to the concept of meetings being flexible,says Allen. By reshaping the way they prioritise employees'time,companies can eliminate the very sources of MRS in their tracks"
     }
    ],
    "questions": [
@@ -5290,6 +5431,10 @@ window.CET6_PAPERS = [
      "word": "dismisses"
     },
     {
+     "letter": "I",
+     "word": "illegally"
+    },
+    {
      "letter": "J",
      "word": "lost"
     },
@@ -5619,7 +5764,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part,you are allowed 30 minutes to write an essay that begins with the sentence“There is a growing awareness of the importance of digital literacy and skills in today's world.You can make comments,cite examples or use yourpersonal experiences to develop your essay.You should write at least 150 words but no more than 200 words You should copy the sentence given in quotes at the beginning ofyour essay. I",
+   "prompt": "For this part,you are allowed 30 minutes to write an essay that begins with the sentence“There is a growing awareness of the importance of digital literacy and skills in today's world.You can make comments,cite examples or use yourpersonal experiences to develop your essay.You should write at least 150 words but no more than 200 words You should copy the sentence given in quotes at the beginning ofyour essay. PartI I",
    "sample": ""
   },
   "listening": {
@@ -6126,7 +6271,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "On top of all this,there is no hard evidence such a deed ever existed,despite the fact that deed records in Athens go back many decades before Jackson's death in 1876 and that it was supposed to have existed in 1890 in the archives according to the original anonymous news reporter who claims to have seen it. M)As you might imagine from all of this,few give credit to this side of the story.So how did all of this come about then? N)It is speculated to have been invented by the imagination of the said anonymous author at the Athens Weekly Banner in the aforementioned 1890 front page article titled“Deeded to Itself”,which by the way contained several elements that are much more easily proved to be false.As to why the author would do this,it's speculated perhaps it was a 19th century version of a click-bait thought exercise on whether it would be legal for someone to deed such a non-conscious living thing to itselfor not. O)Whatever the case,the next known instance of the TreeThat Owns Itselfbeing mentioned wasn't until 1901 in the Centennial Edition of that same paper,the Athens Weekly Banner.This featured another account very clearly just copying the original article published about a decade before,only slightly reworded.The next account was in 1906,again in the Athens Weekly Banner,again very clearly copying the original account, only slightly reworded,the 19th century equivalent of re-posts when the audience has forgotten about the original."
+     "text": "On top of all this,there is no hard evidence such a deed ever existed,despite the fact that deed records in Athens go back many decades before Jackson's death in 1876 and that it was supposed to have existed in 1890 in the archives according to the original anonymous news reporter who claims to have seen it."
+    },
+    {
+     "letter": "M",
+     "text": "As you might imagine from all of this,few give credit to this side of the story.So how did all of this come about then?"
+    },
+    {
+     "letter": "N",
+     "text": "It is speculated to have been invented by the imagination of the said anonymous author at the Athens Weekly Banner in the aforementioned 1890 front page article titled“Deeded to Itself”,which by the way contained several elements that are much more easily proved to be false.As to why the author would do this,it's speculated perhaps it was a 19th century version of a click-bait thought exercise on whether it would be legal for someone to deed such a non-conscious living thing to itselfor not."
+    },
+    {
+     "letter": "O",
+     "text": "Whatever the case,the next known instance of the TreeThat Owns Itselfbeing mentioned wasn't until 1901 in the Centennial Edition of that same paper,the Athens Weekly Banner.This featured another account very clearly just copying the original article published about a decade before,only slightly reworded.The next account was in 1906,again in the Athens Weekly Banner,again very clearly copying the original account, only slightly reworded,the 19th century equivalent of re-posts when the audience has forgotten about the original."
     }
    ],
    "questions": [
@@ -6348,7 +6505,7 @@ window.CET6_PAPERS = [
         "There is some indication of an issue with his blood circulation.",
         "He doesn't know he has long been suffering from poor health."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -6360,7 +6517,7 @@ window.CET6_PAPERS = [
         "Being unaware of the stress they are under.",
         "Suffering from illness without recognising it."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -6401,7 +6558,7 @@ window.CET6_PAPERS = [
         "To pursue a less competitive career.",
         "To stay away from his hostile teammates."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -6413,7 +6570,7 @@ window.CET6_PAPERS = [
         "It does not last long.",
         "It is not so profitable."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -6437,7 +6594,7 @@ window.CET6_PAPERS = [
         "Raise sufficient public funding.",
         "Train young basketball players. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A),B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -6454,7 +6611,7 @@ window.CET6_PAPERS = [
         "After publishing her first novel Behind the Scenes at the Museum.",
         "After winning the 1986 Woman's Own Short Story Competition."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -6495,7 +6652,7 @@ window.CET6_PAPERS = [
         "It is conducive to getting over a recession.",
         "It is necessary for learning a new task."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -6531,7 +6688,7 @@ window.CET6_PAPERS = [
         "Decide on new priorities speedily.",
         "Stick to original goals confidently. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre Questions 16 to 18 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -6560,7 +6717,7 @@ window.CET6_PAPERS = [
         "It is something only geniuses can achieve.",
         "It is something every human being can do."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -6572,7 +6729,7 @@ window.CET6_PAPERS = [
         "It uses existing ideas to create new ones.",
         "It repeats precedent on a regular basis. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -6589,7 +6746,7 @@ window.CET6_PAPERS = [
         "Dogs have an aptitude for developing skills to interact with humans.",
         "Dogs know when their human companions can no longer stand them."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -6601,7 +6758,7 @@ window.CET6_PAPERS = [
         "They are particularly sensitive to strange smells.",
         "They have an extremely powerful sense of smell."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -6613,7 +6770,7 @@ window.CET6_PAPERS = [
         "It can reduce owners' risk of getting cancer or diabetes.",
         "It can alert owners to the seriousness of their conditions. Questions 22 to 25 are based on the recording you have just heard."
        ],
-       "answer": "A",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -6630,7 +6787,7 @@ window.CET6_PAPERS = [
         "Look at how to reform technical and vocational education.",
         "Ensure creative arts students get better value for money."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -6642,7 +6799,7 @@ window.CET6_PAPERS = [
         "Extremely irrational.",
         "Apparently simplistic."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -7037,8 +7194,8 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2023-12-3.mp3",
   "source": "2023.12六级真题第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案33题[1, 2, 4, 5, 6, 7, 8, 9, 10, 11]",
-  "answerCount": 22,
+  "answerNote": "缺答案19题[4, 7, 10, 11, 13, 14, 16, 24, 25, 36]",
+  "answerCount": 36,
   "totalCount": 55,
   "gradeable": true
  },
@@ -7061,7 +7218,7 @@ window.CET6_PAPERS = [
         "Exploring more summer holiday resorts.",
         "Spending their holidays in a novel way."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -7114,7 +7271,7 @@ window.CET6_PAPERS = [
         "She has lagged behind most of her co-workers in output.",
         "Her physical health has deteriorated these past few weeks."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -7126,7 +7283,7 @@ window.CET6_PAPERS = [
         "Some problems at home.",
         "Penalty for curtailed output."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -7150,7 +7307,7 @@ window.CET6_PAPERS = [
         "The woman will be off work on the next two Mondays.",
         "The man will help the woman get back to her usual self. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -7167,7 +7324,7 @@ window.CET6_PAPERS = [
         "It can improve our financial status significantly.",
         "It can help us achieve better work performance."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -7179,7 +7336,7 @@ window.CET6_PAPERS = [
         "The wealthier one's spouse is, the healthier one becomes.",
         "The spouse's level of education can impact one's health."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -7191,7 +7348,7 @@ window.CET6_PAPERS = [
         "They had much in common with their spouses.",
         "They had more education than their spouses. Questions 12 to 15 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -7208,7 +7365,7 @@ window.CET6_PAPERS = [
         "Identifying the cities' geological features.",
         "Finding out the changing climate patterns."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -7232,7 +7389,7 @@ window.CET6_PAPERS = [
         "To forecast rapid floods in real time.",
         "To classify the flooding data processed."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -7244,7 +7401,7 @@ window.CET6_PAPERS = [
         "They used newly-developed supercomputing facilities.",
         "They observed the direction of water flow on the spot. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A),B),C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -7285,7 +7442,7 @@ window.CET6_PAPERS = [
         "More jobs requiring their holders to have a college degree nowadays.",
         "The sharp decline in marriage among men with no college degrees. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -7302,7 +7459,7 @@ window.CET6_PAPERS = [
         "An increasing number of people demand to free animals being kept in cages.",
         "An increasing number of people follow the latest trend of becoming vegetarians."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -7314,7 +7471,7 @@ window.CET6_PAPERS = [
         "Refrained from using chemicals in their products.",
         "Utilized a silk substitute made from mushrooms."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -7326,7 +7483,7 @@ window.CET6_PAPERS = [
         "Whether they can be considered sustainable.",
         "Whether they can be regarded as ethical. Questions 22 to 25 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -7343,7 +7500,7 @@ window.CET6_PAPERS = [
         "The environmental welfare has worsened in the world.",
         "The belief is less prevalent that the world is going to hell."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -7355,7 +7512,7 @@ window.CET6_PAPERS = [
         "They did not wish to live in the previous century.",
         "They were convinced by the statistics presented to them."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -7367,7 +7524,7 @@ window.CET6_PAPERS = [
         "Our psychological biases.",
         "Our ancestors' influence."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -7379,7 +7536,7 @@ window.CET6_PAPERS = [
         "Calculating dangerous risks to our survival.",
         "Paying attention to negative information. Part Ⅲ"
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -7551,7 +7708,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "George Bass is one of the pioneers of under-water archacology, and a researcher at Texas A&M University. He has testified in court against treasure hunters, but says archacology is not without its own serious problems. He believes archaeologists need to do a better job themselves instead of routinely criticizing treasure hunters.“Archacology has a terrible reputation for not publishing enough on its excavations (发掘) and finds,\" he says. Gathering data, unearthing and meticulously preserving and examining finds, verifying identity and origin, piecing together the larger story, and writing and publishing a comprehensive paper or book can take decades. A bit cynically, Bass describes colleagues who never published because they waited so long they became ill or died.Who is more at fault, Bass asks, the professional archacologist who carefully excavates a site and never publishes on it or the treasure hunter who locates a submerged wreck, salvages part, conserves part, and publishes a book on the operation? M) Pritchett concedes that his find deserves careful excavation and preservation.\"I think what I found should go in a museum,\" he says.“But I also think I should get paid for what I found.” Indeed, it's a bit of a mystery why governments, archaeologists, and treasure hunters can't work together—and why salvors aren't at least given a substantial finder's fee before the original owner takes possession of the vessel and its artifacts."
+     "text": "George Bass is one of the pioneers of under-water archacology, and a researcher at Texas A&M University. He has testified in court against treasure hunters, but says archacology is not without its own serious problems. He believes archaeologists need to do a better job themselves instead of routinely criticizing treasure hunters.“Archacology has a terrible reputation for not publishing enough on its excavations (发掘) and finds,\" he says. Gathering data, unearthing and meticulously preserving and examining finds, verifying identity and origin, piecing together the larger story, and writing and publishing a comprehensive paper or book can take decades. A bit cynically, Bass describes colleagues who never published because they waited so long they became ill or died.Who is more at fault, Bass asks, the professional archacologist who carefully excavates a site and never publishes on it or the treasure hunter who locates a submerged wreck, salvages part, conserves part, and publishes a book on the operation?"
+    },
+    {
+     "letter": "M",
+     "text": "Pritchett concedes that his find deserves careful excavation and preservation.\"I think what I found should go in a museum,\" he says.“But I also think I should get paid for what I found.” Indeed, it's a bit of a mystery why governments, archaeologists, and treasure hunters can't work together—and why salvors aren't at least given a substantial finder's fee before the original owner takes possession of the vessel and its artifacts."
     }
    ],
    "questions": [
@@ -7685,7 +7846,7 @@ window.CET6_PAPERS = [
        "The effect of human drives.",
        "The impact of competition."
       ],
-      "answer": "A",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -7749,8 +7910,8 @@ window.CET6_PAPERS = [
   "title": "2023年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2023-12-2.mp3",
   "source": "2023.12六级真题第2套.pdf",
-  "answerNote": "缺答案37题[1, 5, 6, 7, 8, 9, 10, 11]",
-  "answerCount": 18,
+  "answerNote": "缺答案19题[7, 13, 17, 36, 37, 38, 39, 40]",
+  "answerCount": 36,
   "totalCount": 55,
   "gradeable": true
  },
@@ -7773,7 +7934,7 @@ window.CET6_PAPERS = [
         "There is some indication of an issue with his blood circulation.",
         "He doesn't know he has long been suffering from poor health."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -7785,7 +7946,7 @@ window.CET6_PAPERS = [
         "Being unaware of the stress they are under.",
         "Suffering from illness without recognising it."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -7826,7 +7987,7 @@ window.CET6_PAPERS = [
         "To pursue a less competitive career.",
         "To stay away from his hostile teammates."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -7838,7 +7999,7 @@ window.CET6_PAPERS = [
         "It does not last long.",
         "It is not so profitable."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -7862,7 +8023,7 @@ window.CET6_PAPERS = [
         "Raise sufficient public funding.",
         "Train young basketball players. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A),B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -7879,7 +8040,7 @@ window.CET6_PAPERS = [
         "After publishing her first novel Behind the Scenes at the Museum.",
         "After winning the 1986 Woman's Own Short Story Competition."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -7920,7 +8081,7 @@ window.CET6_PAPERS = [
         "It is conducive to getting over a recession.",
         "It is necessary for learning a new task."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -7956,7 +8117,7 @@ window.CET6_PAPERS = [
         "Decide on new priorities speedily.",
         "Stick to original goals confidently. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre Questions 16 to 18 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -7985,7 +8146,7 @@ window.CET6_PAPERS = [
         "It is something only geniuses can achieve.",
         "It is something every human being can do."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -7997,7 +8158,7 @@ window.CET6_PAPERS = [
         "It uses existing ideas to create new ones.",
         "It repeats precedent on a regular basis. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -8014,7 +8175,7 @@ window.CET6_PAPERS = [
         "Dogs have an aptitude for developing skills to interact with humans.",
         "Dogs know when their human companions can no longer stand them."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -8026,7 +8187,7 @@ window.CET6_PAPERS = [
         "They are particularly sensitive to strange smells.",
         "They have an extremely powerful sense of smell."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -8038,7 +8199,7 @@ window.CET6_PAPERS = [
         "It can reduce owners' risk of getting cancer or diabetes.",
         "It can alert owners to the seriousness of their conditions. Questions 22 to 25 are based on the recording you have just heard."
        ],
-       "answer": "A",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -8055,7 +8216,7 @@ window.CET6_PAPERS = [
         "Look at how to reform technical and vocational education.",
         "Ensure creative arts students get better value for money."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -8067,7 +8228,7 @@ window.CET6_PAPERS = [
         "Extremely irrational.",
         "Apparently simplistic."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -8247,7 +8408,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "H",
-     "text": "One way of spreading knowledge is to link farms to big buyers of their harvests. When Diageo, a British drinks giant, built a brewery in western Kenya, it wanted to use local crops to make a beer cheap enough to compete with illicit home brew. It organised farmers into groups, improved supply chains for them to get seeds and fertiliser and then agreed to buy their grain.It now provides a market to about 17,000 farmers. Across the region it has doubled its use of local raw material to about 80over five years, says John O'Keeffe, who runs its Africa business. 1) An even more important change is the move from traditional farming to building businesses that can profitably bring technology and investment to small farmers. Taita Ngetich, a young Kenyan, was studying engineering when he wanted to earn a little money on the side. He scraped together 20,000 Kenyan shillings (about $200) to plant tomatoes. Everything went wrong. The crop was attacked by pests.\"Then there was a massive flood that swallowed all our capital,\" he says. Mr Ngetich persevered by looking into buying a greenhouse to protect his plants from bugs and rain. The cheapest ones cost more than $2,500 each, so he designed his own for half the price. Soon neighbouring farmers started placing orders with him, and now his firm, llluminum Greenhouses, has sold more than 1,400 greenhouses that provide livelihoods to about 6,000 people. The business does not stop there; he also supplies fertiliser, high-quality seedlings and smart sensors that increase yields"
+     "text": "One way of spreading knowledge is to link farms to big buyers of their harvests. When Diageo, a British drinks giant, built a brewery in western Kenya, it wanted to use local crops to make a beer cheap enough to compete with illicit home brew. It organised farmers into groups, improved supply chains for them to get seeds and fertiliser and then agreed to buy their grain.It now provides a market to about 17,000 farmers. Across the region it has doubled its use of local raw material to about 80over five years, says John O'Keeffe, who runs its Africa business."
+    },
+    {
+     "letter": "I",
+     "text": "An even more important change is the move from traditional farming to building businesses that can profitably bring technology and investment to small farmers. Taita Ngetich, a young Kenyan, was studying engineering when he wanted to earn a little money on the side. He scraped together 20,000 Kenyan shillings (about $200) to plant tomatoes. Everything went wrong. The crop was attacked by pests.\"Then there was a massive flood that swallowed all our capital,\" he says. Mr Ngetich persevered by looking into buying a greenhouse to protect his plants from bugs and rain. The cheapest ones cost more than $2,500 each, so he designed his own for half the price. Soon neighbouring farmers started placing orders with him, and now his firm, llluminum Greenhouses, has sold more than 1,400 greenhouses that provide livelihoods to about 6,000 people. The business does not stop there; he also supplies fertiliser, high-quality seedlings and smart sensors that increase yields"
     },
     {
      "letter": "J",
@@ -8389,7 +8554,7 @@ window.CET6_PAPERS = [
        "Integrity.",
        "Diversity."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -8401,7 +8566,7 @@ window.CET6_PAPERS = [
        "The editorial boards of the most important journals in psychology and neuroscience are male-dominated.",
        "The majority of editors in top psychology and neuroscience journals have relevant backgrounds. ·2023年12月六级真题(第一套)· 8"
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -8437,7 +8602,7 @@ window.CET6_PAPERS = [
        "Enlarge the body of female academics.",
        "Implement overall structural reforms. Part IV Translation (30 minutes) Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2. 在中国，随着老龄化社会的到来，养老受到普遍关注。人们谈论最多的是应当采取什么样的养老 模式。多数人认为，养老模式需要多元化。可以通过政府引导和社会参与，建立更多更好的养老服务 机构，改进社区服务中心，鼓励居家自助养老，还可以推行家庭养老与社会养老相结合的模式。随着 政府和社会对养老服务事业投入的持续增加，养老设施将不断升级，服务质量逐步改进，老年人的生 活将会更加方便舒适、健康快乐。 9 ·2023年12月六级真题(第一套)·"
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -8453,14 +8618,14 @@ window.CET6_PAPERS = [
   "title": "2023年12月大学英语六级真题（第1套）",
   "audio": "assets/audio/2023-12-1.mp3",
   "source": "2023.12六级真题第1套.pdf",
-  "answerNote": "缺答案41题[1, 2, 4, 5, 6, 7, 8, 9]",
-  "answerCount": 14,
+  "answerNote": "缺答案24题[4, 7, 10, 11, 13, 14, 16, 24]",
+  "answerCount": 31,
   "totalCount": 55,
-  "gradeable": false
+  "gradeable": true
  },
  {
   "writing": {
-   "prompt": "",
+   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"It is widely accepted that an important goal of education is to help students learn how to learn.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -8967,7 +9132,15 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "The \"trick\" to making tiny colleges affordable, if that's the right word, is simplicity. At its core, education is a human-to-human interaction. Reflecting on his own college education, President Garfield once commented that an ideal college would consist of nothing more than the legendary teacher Mark Hopkins on one end of a log and a student on the other. The economics of a tiny college, in other words, might be similar to that of a tiny house. Because it is small, a tiny house costs less to build and less to furnish, insure, and maintain. But the economic benefits of a small house don't end there. Tiny homes discourage homeowners from buying stuff that they really don't need, because there's no place to put it. M) I'm a late convert to the idea of tiny colleges, and I fully understand the need for many diverse types of educational institutions. Academic research and job training are important, but tiny colleges aren't suited for either. The educational needs of a complex society are themselves complex, and no single model can meet all of these needs. But I'm now convinced there's an educational need that's now going almost completely unmet: namely, the need to help young people transition into adulthood. Tiny colleges can do this better than any other type of educational institution. N) The ultimate justification for a tiny college is the conviction that each of us comes into our full humanity by close interaction with those who know and care for us, and that one of the basic purposes of higher education is social. Although we give lip service to the idea that a college education will make us better people, when all's said and done, we think of higher education primarily in economic terms. We've come to think of higher education as a means to make a living rather than make a life. We've also come to see higher education as a private good rather than a public one. Tiny colleges are not the answer to all of our educational requirements, but they're an answer to one of our most basic educational necessities; the need 2023 年6 月英语六级真题第3 套 第4 页，共6 页 to produce thoughtful, engaged, and compassionate human beings."
+     "text": "The \"trick\" to making tiny colleges affordable, if that's the right word, is simplicity. At its core, education is a human-to-human interaction. Reflecting on his own college education, President Garfield once commented that an ideal college would consist of nothing more than the legendary teacher Mark Hopkins on one end of a log and a student on the other. The economics of a tiny college, in other words, might be similar to that of a tiny house. Because it is small, a tiny house costs less to build and less to furnish, insure, and maintain. But the economic benefits of a small house don't end there. Tiny homes discourage homeowners from buying stuff that they really don't need, because there's no place to put it."
+    },
+    {
+     "letter": "M",
+     "text": "I'm a late convert to the idea of tiny colleges, and I fully understand the need for many diverse types of educational institutions. Academic research and job training are important, but tiny colleges aren't suited for either. The educational needs of a complex society are themselves complex, and no single model can meet all of these needs. But I'm now convinced there's an educational need that's now going almost completely unmet: namely, the need to help young people transition into adulthood. Tiny colleges can do this better than any other type of educational institution."
+    },
+    {
+     "letter": "N",
+     "text": "The ultimate justification for a tiny college is the conviction that each of us comes into our full humanity by close interaction with those who know and care for us, and that one of the basic purposes of higher education is social. Although we give lip service to the idea that a college education will make us better people, when all's said and done, we think of higher education primarily in economic terms. We've come to think of higher education as a means to make a living rather than make a life. We've also come to see higher education as a private good rather than a public one. Tiny colleges are not the answer to all of our educational requirements, but they're an answer to one of our most basic educational necessities; the need 2023 年6 月英语六级真题第3 套 第4 页，共6 页 to produce thoughtful, engaged, and compassionate human beings."
     }
    ],
    "questions": [
@@ -9173,7 +9346,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "",
+   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence “When faced with differing opinions, we should try to reach agreement through friendly discussion and reasonable argument.” You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -9881,7 +10054,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "",
+   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Today there is a growing awareness that mental well-being needs to be given as much attention as physical health.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -10388,7 +10561,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Some faith traditions incorporate such practices into the rhythm of daily life. For example, adherents of some religions offer prayers of thanksgiving every morning before rising and every night before lying down to sleep. Others offer thanks throughout the day, such as before meals. Other less frequent special events, such as births, deaths and marriages, may also be heralded by such prayers. M) When Defoe depicted Robinson Crusoe making thanksgiving a daily part of his island life, he was anticipating findings in social science and medicine that would not appear for hundreds of years. Yet he was also reflecting the wisdom of religious and philosophical traditions that extend back thousands of years. Gratitude is one of the healthiest and most nourishing of all states of mind, and those who adopt it as a habit are enriching not only their own lives but also the lives of those around them. 2023 年6 月英语六级真题第1 套 第6 页，共8 页"
+     "text": "Some faith traditions incorporate such practices into the rhythm of daily life. For example, adherents of some religions offer prayers of thanksgiving every morning before rising and every night before lying down to sleep. Others offer thanks throughout the day, such as before meals. Other less frequent special events, such as births, deaths and marriages, may also be heralded by such prayers."
+    },
+    {
+     "letter": "M",
+     "text": "When Defoe depicted Robinson Crusoe making thanksgiving a daily part of his island life, he was anticipating findings in social science and medicine that would not appear for hundreds of years. Yet he was also reflecting the wisdom of religious and philosophical traditions that extend back thousands of years. Gratitude is one of the healthiest and most nourishing of all states of mind, and those who adopt it as a habit are enriching not only their own lives but also the lives of those around them. 2023 年6 月英语六级真题第1 套 第6 页，共8 页"
     }
    ],
    "questions": [
@@ -10610,7 +10787,7 @@ window.CET6_PAPERS = [
         "In a kitchen.",
         "In a supermarket."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -10622,7 +10799,7 @@ window.CET6_PAPERS = [
         "She is a partial vegetarian.",
         "She is allergic to seafood."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -10634,7 +10811,7 @@ window.CET6_PAPERS = [
         "Following the same diet for years.",
         "Keeping awake at morning meetings."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -10646,7 +10823,7 @@ window.CET6_PAPERS = [
         "They only eat organic food.",
         "They are cutting back on coffee. Questions 5 to 8 are based on the conversation you have just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -10663,7 +10840,7 @@ window.CET6_PAPERS = [
         "The man paid attention to trivial things.",
         "The man got a poor evaluation from his colleagues."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -10687,7 +10864,7 @@ window.CET6_PAPERS = [
         "It is a must for rational judgment.",
         "It is more of a sin than a virtue."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -10699,7 +10876,7 @@ window.CET6_PAPERS = [
         "Preserving their power and prestige.",
         "Smoothing relationships in the workplace. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must 编者注：2023年3 月六级考试共考了一套听力、一套阅读、三篇写作和三篇翻译，请读者知悉。 1 • 2023年3 月六级真题（第一套）・ choose the best answer from the four choices marked"
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -10716,7 +10893,7 @@ window.CET6_PAPERS = [
         "They accomplish feats many of us cannot.",
         "They show genius which defies description."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -10728,7 +10905,7 @@ window.CET6_PAPERS = [
         "They take part in kids5 extra-curricular activities.",
         "They serve as spokespersons fbr luxury goods."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -10740,7 +10917,7 @@ window.CET6_PAPERS = [
         "Preventing certain athletes from getting in trouble with the law.",
         "Separating an athlete's professional life from their personal life. Questions 12 to 15 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -10757,7 +10934,7 @@ window.CET6_PAPERS = [
         "They are joyous and exciting occasions.",
         "They always cost more than expected."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -10769,7 +10946,7 @@ window.CET6_PAPERS = [
         "It cost $60,000.",
         "It was held in Las Vegas."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -10781,7 +10958,7 @@ window.CET6_PAPERS = [
         "Keep to her budget.",
         "Invite more guests."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -10834,7 +11011,7 @@ window.CET6_PAPERS = [
         "People share many personality traits despite their nationalities.",
         "The link between temperature and personality is fairly weak. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -10863,7 +11040,7 @@ window.CET6_PAPERS = [
         "Loneliness rarely results from living alone.",
         "Medication is available for treating loneliness."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -10875,7 +11052,7 @@ window.CET6_PAPERS = [
         "Meeting social expectations.",
         "Timely medical intervention. Questions 22 to 25 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -11100,7 +11277,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Our threatening housing crisis forces the difficult question of what type of society we would like to be. Will it be one where the elite command the vast bulk of wealth and regional culture is defined by an aggressive business world? We were recently treated to a taste of the latter, when local tech employee Justin Keller wrote an open letter to the city complaining about having to see homeless people on his way to work. M) It doesn't have to be this way. But solutions need to be implemented now, before angry crowds grow from a nuisance to serious concern. It may take less than you might think. And in fact, the solutions to our housing crisis are already fairly clear. We need to increase the density of housing units. We need to use existing technology to shorten travel times and break the land limits. There is a way to solve complex social and economic problems without abandoning social responsibility. This is the Bay Area's opportunity to prove that it can innovate more than just technology."
+     "text": "Our threatening housing crisis forces the difficult question of what type of society we would like to be. Will it be one where the elite command the vast bulk of wealth and regional culture is defined by an aggressive business world? We were recently treated to a taste of the latter, when local tech employee Justin Keller wrote an open letter to the city complaining about having to see homeless people on his way to work."
+    },
+    {
+     "letter": "M",
+     "text": "It doesn't have to be this way. But solutions need to be implemented now, before angry crowds grow from a nuisance to serious concern. It may take less than you might think. And in fact, the solutions to our housing crisis are already fairly clear. We need to increase the density of housing units. We need to use existing technology to shorten travel times and break the land limits. There is a way to solve complex social and economic problems without abandoning social responsibility. This is the Bay Area's opportunity to prove that it can innovate more than just technology."
     }
    ],
    "questions": [
@@ -11169,7 +11350,7 @@ window.CET6_PAPERS = [
        "People should cultivate a healthy eating habit.",
        "People should limit calorie intake to avoid obesity."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -11181,7 +11362,7 @@ window.CET6_PAPERS = [
        "People seeking dietary diversity tend to eat more.",
        "Big eaters are more likely to become overweight."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -11193,7 +11374,7 @@ window.CET6_PAPERS = [
        "Conventional wisdom about diet is seldom supported by science.",
        "Most dietary guidelines around the world contradict one another."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -11217,7 +11398,7 @@ window.CET6_PAPERS = [
        "They don't feel they have had enough until they overeat.",
        "They tend to consume more sweets, sugar and red meat. Passage Two"
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      }
     ]
@@ -11270,7 +11451,7 @@ window.CET6_PAPERS = [
        "The animals used received no training.",
        "It used a number of colors and shapes."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -11298,10 +11479,10 @@ window.CET6_PAPERS = [
   "title": "2023年3月大学英语六级真题（第1套）",
   "audio": "assets/audio/2023-03-1.mp3",
   "source": "2023年03月六级真题全3套【可复制可划线查词】.pdf",
-  "answerNote": "缺答案44题[1, 2, 3, 4, 5, 7, 8, 9]",
-  "answerCount": 11,
+  "answerNote": "缺答案23题[15, 16, 17, 19, 22, 23, 24, 25]",
+  "answerCount": 32,
   "totalCount": 55,
-  "gradeable": false
+  "gradeable": true
  },
  {
   "writing": {
@@ -11812,7 +11993,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Greenberg thinks that youthful energy needs to be harvested. Conductors don5t have to be arrogant and untouchable- they can be accessible. Perhaps there could even be a “bit of humor“ about them, he suggested, and an abandoning of pretension within the high-art institutions themselves. \"On one hand, these organizations are all saying the same thing： we want more general audiences, to break down cultural barriers,w he said. \"But then they come up with some very snooty （目中无人的）thing that makes you crazy.” M） John Terauds, a critic who has covered Toronto's classical music scene extensively, also wants to do away with the stuffiness. He suggested that the warmer an audience is, the better the musicians themselves will respond. \"But the producer or organizer has to let everyone know it's OK,\" he said. \"It's OK to enjoy yourself.w At the Toronto Symphony Orchestra, for example, conductor Peter Oundjian often stops between pieces, taking a moment to talk about the composer or the music in a very amiable way. And some nights, Terauds said, “at least a third“ of the audience consists of students who have purchased cheaper tickets. On these nights, the energy of the room drastically shifts. It becomes a less intimidating place. N） Back in February, Terauds wrote on his blog about how going to classical performances can be intimidating. Certain people “think they have to dress up,“ he wrote. \"They think they have to know something about the music before they go. And, Fm sure, sitting in a seat, trembling in fear that this might be the wrong time to applaud, is also one of the factors. w O） Everyone in the classical world agrees on the need for increased waccessibility,w but achieving it is often easier said than done. Nowadays, there are unknown, unorthodox opera singers wowing （博 得.的喝彩）viewers on TV programs like \"America's Got Talent\" and \"The Voice”. What can higher institutions do with any of that? And if they appeal to these outlets, do they risk compromising the integrity or the intelligence of the music? P) Vulgamore seems to understand this. She thinks an organization can have it both ways, claiming the new while keeping the old. And as she reorganizes the Philadelphia Orchestra, she will attempt to do just that. \"The world's most respected musicians brought together as an orchestra will always exist,“ she said. \"But it's essential that we be willing to experiment and fail.”"
+     "text": "Greenberg thinks that youthful energy needs to be harvested. Conductors don5t have to be arrogant and untouchable- they can be accessible. Perhaps there could even be a “bit of humor“ about them, he suggested, and an abandoning of pretension within the high-art institutions themselves. \"On one hand, these organizations are all saying the same thing： we want more general audiences, to break down cultural barriers,w he said. \"But then they come up with some very snooty （目中无人的）thing that makes you crazy.”"
+    },
+    {
+     "letter": "M",
+     "text": "John Terauds, a critic who has covered Toronto's classical music scene extensively, also wants to do away with the stuffiness. He suggested that the warmer an audience is, the better the musicians themselves will respond. \"But the producer or organizer has to let everyone know it's OK,\" he said. \"It's OK to enjoy yourself.w At the Toronto Symphony Orchestra, for example, conductor Peter Oundjian often stops between pieces, taking a moment to talk about the composer or the music in a very amiable way. And some nights, Terauds said, “at least a third“ of the audience consists of students who have purchased cheaper tickets. On these nights, the energy of the room drastically shifts. It becomes a less intimidating place."
+    },
+    {
+     "letter": "N",
+     "text": "Back in February, Terauds wrote on his blog about how going to classical performances can be intimidating. Certain people “think they have to dress up,“ he wrote. \"They think they have to know something about the music before they go. And, Fm sure, sitting in a seat, trembling in fear that this might be the wrong time to applaud, is also one of the factors. w"
+    },
+    {
+     "letter": "O",
+     "text": "Everyone in the classical world agrees on the need for increased waccessibility,w but achieving it is often easier said than done. Nowadays, there are unknown, unorthodox opera singers wowing （博 得.的喝彩）viewers on TV programs like \"America's Got Talent\" and \"The Voice”. What can higher institutions do with any of that? And if they appeal to these outlets, do they risk compromising the integrity or the intelligence of the music? P) Vulgamore seems to understand this. She thinks an organization can have it both ways, claiming the new while keeping the old. And as she reorganizes the Philadelphia Orchestra, she will attempt to do just that. \"The world's most respected musicians brought together as an orchestra will always exist,“ she said. \"But it's essential that we be willing to experiment and fail.”"
     }
    ],
    "questions": [
@@ -12524,7 +12717,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "And yet even this long-protected space could someday become less hospitable to nature. Over the past few years a lot of people and organizations have suggested developing parts of Discovery Park or the neighboring area. Most recently a plan proposed building 34 acres of much-needed affordable housing and parking spaces adjacent to the park, bringing with them noise, traffic and pollution. M) If anything like that happened, both the park and the people of Seattle could lose something vital. And that would continue the trend of chipping away at Seattle's—and the world's—natural spaces, leaving just tiny pocket parks and green-but-empty spaces that offer little real value to wildlife, plants or people. N) “It is true that any interaction with nature is better than none, but I don't want people to be satisfied with any small bit of grass and trees,“ Lev says. \"We have been in this cycle of environmental generational amnesia for a long time, where the baseline keeps shifting and we don't even realize what we're losing until it's gone. If we can get people to understand how much meaning and value can come from having more experiences with more wild forms of nature, then maybe we can stop this cycle and move toward conserving and restoring what we have left.w O) Building this understanding in an ever-more fearful and disconnected world may be the biggest challenge. Peter Kahn, the senior author of Lev's paper and the director of the Human Interaction with Nature Lab, made several suggestions for bridging this gap in this 2011 book, Technological Nature. They echo the recommendation about getting children into nature, but also include telling stories of how things used to be, imagining what things might be like in the future, and developing a common language about nature, “a way of speaking about wild and domestic interaction patterns, and the meaningful, deep and often joyful feelings that they generate.w P) No matter what techniques we use, this growing field of research illustrates that saving nature requires encouraging people to experience it more often and more deeply. That calls for additional research一 Lev and her coauthors have published a toolkit that other municipalities can follow to study the value of their own wild spaces—and clear communication of the results. \"If we can continue to show people the benefits of these wild spaces,“ Lev says, “maybe people will begin to see more value in keeping these areas undeveloped- for the sake of our mutual benefit.”"
+     "text": "And yet even this long-protected space could someday become less hospitable to nature. Over the past few years a lot of people and organizations have suggested developing parts of Discovery Park or the neighboring area. Most recently a plan proposed building 34 acres of much-needed affordable housing and parking spaces adjacent to the park, bringing with them noise, traffic and pollution."
+    },
+    {
+     "letter": "M",
+     "text": "If anything like that happened, both the park and the people of Seattle could lose something vital. And that would continue the trend of chipping away at Seattle's—and the world's—natural spaces, leaving just tiny pocket parks and green-but-empty spaces that offer little real value to wildlife, plants or people."
+    },
+    {
+     "letter": "N",
+     "text": "“It is true that any interaction with nature is better than none, but I don't want people to be satisfied with any small bit of grass and trees,“ Lev says. \"We have been in this cycle of environmental generational amnesia for a long time, where the baseline keeps shifting and we don't even realize what we're losing until it's gone. If we can get people to understand how much meaning and value can come from having more experiences with more wild forms of nature, then maybe we can stop this cycle and move toward conserving and restoring what we have left.w"
+    },
+    {
+     "letter": "O",
+     "text": "Building this understanding in an ever-more fearful and disconnected world may be the biggest challenge. Peter Kahn, the senior author of Lev's paper and the director of the Human Interaction with Nature Lab, made several suggestions for bridging this gap in this 2011 book, Technological Nature. They echo the recommendation about getting children into nature, but also include telling stories of how things used to be, imagining what things might be like in the future, and developing a common language about nature, “a way of speaking about wild and domestic interaction patterns, and the meaningful, deep and often joyful feelings that they generate.w P) No matter what techniques we use, this growing field of research illustrates that saving nature requires encouraging people to experience it more often and more deeply. That calls for additional research一 Lev and her coauthors have published a toolkit that other municipalities can follow to study the value of their own wild spaces—and clear communication of the results. \"If we can continue to show people the benefits of these wild spaces,“ Lev says, “maybe people will begin to see more value in keeping these areas undeveloped- for the sake of our mutual benefit.”"
     }
    ],
    "questions": [
@@ -13574,6 +13779,30 @@ window.CET6_PAPERS = [
        ],
        "answer": "C",
        "analysis": ""
+      },
+      {
+       "no": 10,
+       "stem": "",
+       "options": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "answer": "",
+       "analysis": ""
+      },
+      {
+       "no": 11,
+       "stem": "",
+       "options": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "answer": "",
+       "analysis": ""
       }
      ]
     },
@@ -13768,7 +13997,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) with a single line through the centre. You may not use any of the words in the bank more than once. The now extinct passenger pigeon has the dubious honor of being the last species anyone ever expected to disappear. At one point, there were more passenger pigeons than any other species of bird. Rough ____1L of their population went as high as five billion and they accounted for around 40 percent of the total indigenous bird population of North America in the early 19th century. Despite their huge population, passenger pigeons were ___J:J__ to human intrusion into their nesting territory. Their nests were shabby things and two weeks after the eggs 'the parent pigeons would abandon their offspring, leaving them to take care of themselves. People discovered that these baby pigeons were really tasty, and the adult birds were also quite ___12__. First the Native Americans and then the transplanted Europeans came to consider the birds a great ___J_Q__. By the 1850s, commercial trapping of passenger pigeons was proceeding at an _l1 pace. Hundreds of thousands of the birds were being harvested every day to be made into popular pigeon pies. In addition, large _____lL of the pigeons'nesting territory were being cleared away for planting crops and creating pasture land. As numerous as the passenger pigeons were, they were not an ____TI__ resource. By the 1880s, it was noticed that the bird population had become seriously _____11__. The last passenger pigeons killed in the wild were shot in 1899. Eventually those billions and billions of birds shrank to a single remaining ____lL, a passenger pigeon named Martha? who died on September 1, 1914, in captivity at the Cincinnati Zoo. In addition to being the end of an era, it was also the first time humans were able to exactly time the extinction of a species.",
+   "passage": "Reading Comprehension (40 minutes) with a single line through the centre. You may not use any of the words in the bank more than once. The now extinct passenger pigeon has the dubious honor of being the last species anyone ever expected to disappear. At one point, there were more passenger pigeons than any other species of bird. Rough {{26}} of their population went as high as five billion and they accounted for around 40 percent of the total indigenous bird population of North America in the early 19th century. Despite their huge population, passenger pigeons were {{27}} to human intrusion into their nesting territory. Their nests were shabby things and two weeks after the eggs 'the parent pigeons would abandon their offspring, leaving them to take care of themselves. People discovered that these baby pigeons were really tasty, and the adult birds were also quite {{28}} First the Native Americans and then the transplanted Europeans came to consider the birds a great {{29}} . By the 1850s, commercial trapping of passenger pigeons was proceeding at an _l1 pace. Hundreds of thousands of the birds were being harvested every day to be made into popular pigeon pies. In addition, large {{30}} of the pigeons'nesting territory were being cleared away for planting crops and creating pasture land. As numerous as the passenger pigeons were, they were not an {{31}} resource. By the 1880s, it was noticed that the bird population had become seriously {{32}} The last passenger pigeons killed in the wild were shot in 1899. Eventually those billions and billions of birds shrank to a single remaining {{33}} a passenger pigeon named Martha? who died on September 1, 1914, in captivity at the Cincinnati Zoo. In addition to being the end of an era, it was also the first time humans were able to exactly time the extinction of a species.",
    "bank": [
     {
      "letter": "A",
@@ -13825,6 +14054,10 @@ window.CET6_PAPERS = [
     {
      "letter": "N",
      "word": "depleted"
+    },
+    {
+     "letter": "O",
+     "word": "delicacy"
     }
    ],
    "questions": [
@@ -13928,7 +14161,15 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Even with the benefits and skill sets languages provide, recruiters and employers value computer skills more. According to the National Association of Colleges and Employers'2016 report, study abroad and foreign language fluency were not very influential in the employee hiring processes, but 55 percent of employers looked for computer skills on applicants' resumes. However, although 2016 computer science graduates can expect to make the second highest starting salary compared with other jobs this year, the Bureau of Labor predicts the demand for computer programmers will 2022年9月英语六级真题第1套第6页共11页一 decrease 8 percent or by 26,500 jobs by 2024 M) Ring says foreign language sk仆ls are important, but expresses doubt that school districts could work both coding and language into their curriculum in a significant way because they lack the time in the school day. \"Nothing against language,\" he says. \"I just think it's something you have to start early and not just have something that you do for a couple of years in high school,\" he says N) Zarrow agrees that foreign language education should begin earlier, but says it is possible to work both computer programming and foreign language learning into schools evenly. He suggests an immersive, dual language program where students spend half the day in English and half the day in another language, as several schools around the country have successfully implemented. \"The study of language fosters a respect for diversity, a respect for ethnicity and really a respect for language,\" Zarrow says 0) Though the benefits of computer programming skills are vast, foreign language and coding experts agree that computer science should be negotiated into cu订iculums rather than replacing foreign language outright. Mandyam says the two skill sets are essential but unrelated. \"Coding is an incredibly important 21st century skill for our kids to learn, and that's why we spend so much time trying to teach it,\" Mandyam says via email \"But I believe it is the same as or even really comparable to learning a foreign language. It would be a shame to lose something so important for the sake of adding something else, even something as important as coding. Clearly, education leaders must figure out a way to teach both.\""
+     "text": "Even with the benefits and skill sets languages provide, recruiters and employers value computer skills more. According to the National Association of Colleges and Employers'2016 report, study abroad and foreign language fluency were not very influential in the employee hiring processes, but 55 percent of employers looked for computer skills on applicants' resumes. However, although 2016 computer science graduates can expect to make the second highest starting salary compared with other jobs this year, the Bureau of Labor predicts the demand for computer programmers will 2022年9月英语六级真题第1套第6页共11页一 decrease 8 percent or by 26,500 jobs by 2024"
+    },
+    {
+     "letter": "M",
+     "text": "Ring says foreign language sk仆ls are important, but expresses doubt that school districts could work both coding and language into their curriculum in a significant way because they lack the time in the school day. \"Nothing against language,\" he says. \"I just think it's something you have to start early and not just have something that you do for a couple of years in high school,\" he says"
+    },
+    {
+     "letter": "N",
+     "text": "Zarrow agrees that foreign language education should begin earlier, but says it is possible to work both computer programming and foreign language learning into schools evenly. He suggests an immersive, dual language program where students spend half the day in English and half the day in another language, as several schools around the country have successfully implemented. \"The study of language fosters a respect for diversity, a respect for ethnicity and really a respect for language,\" Zarrow says 0) Though the benefits of computer programming skills are vast, foreign language and coding experts agree that computer science should be negotiated into cu订iculums rather than replacing foreign language outright. Mandyam says the two skill sets are essential but unrelated. \"Coding is an incredibly important 21st century skill for our kids to learn, and that's why we spend so much time trying to teach it,\" Mandyam says via email \"But I believe it is the same as or even really comparable to learning a foreign language. It would be a shame to lose something so important for the sake of adding something else, even something as important as coding. Clearly, education leaders must figure out a way to teach both.\""
     }
    ],
    "questions": [
@@ -14129,7 +14370,8 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案1题[23]",
   "answerCount": 52,
   "totalCount": 55,
-  "gradeable": true
+  "gradeable": true,
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：听力第10、11题选项。可对照原卷练习。"
  },
  {
   "writing": {
@@ -14533,6 +14775,10 @@ window.CET6_PAPERS = [
     {
      "letter": "N",
      "word": "signify"
+    },
+    {
+     "letter": "O",
+     "word": "surpass"
     }
    ],
    "questions": [
@@ -16561,6 +16807,18 @@ window.CET6_PAPERS = [
        "analysis": ""
       },
       {
+       "no": 23,
+       "stem": "",
+       "options": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "answer": "",
+       "analysis": ""
+      },
+      {
        "no": 24,
        "stem": "",
        "options": [
@@ -16753,7 +17011,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "One way to visualize this distinction is by mapping belies on a spectrum. If you divide this spectrum into 10 units and you find yourself at Position 7, then there is little sense in trying to convince someone at Position 1. The gap is too wide. When you’re at Position 7, your time is better spent connecting with people who are at Positions 6 and 8, gradually pulling them in your direction. [M] The most heated arguments often occur between people on opposite ends of the spectrum, but the most frequent learning occurs from people who are nearby. The closer you are to someone, the more likely it becomes that the one or two beliefs you don’t share will bleed over into your own mind and shape your thinking. The further away an idea is from your current position, the more likely you are to reject it outright. When it comes to changing people’s minds, it is very difficult to jump from one side to another. You can’t jump down the spectrum. You have to slide down it. [N]Any idea that is sufficiently different from your current worldview will feel threatening. And the best place to ponder a threatening idea is in a non-threatening environment. As a result, books are often a better vehicle, for transforming beliefs than conversations or debates. In conversation, people have to carefully consider their status and appearance. They want to save face and avoid looking stupid. When confronted with an uncomfortable set of facts, the tendency is often to double down on their current position rather than publicly admit to being wrong. Books resolve this tension. With a book, the conversation takes place inside someone’s head and without the risk of being judged by others, It’s easier to be open-minded when you aren’t feeling defensive. [O] There is another reason bad ideas continue to live on, which is that people continue to talk about them. Silence is death for any idea. An idea that is never spoken or written down dies with the person who conceived it. Ideas can only be remembered when they are repeated. They can only be believed when they are repeated, I have already pointed out that people repeat ideas to signal they are part of the same social group. But here’s a crucial point most people miss: People also repeat bad ideas when they complain about them. Before you can criticize an idea, you have to reference that idea. You end up repeating the ideas you’re hoping people will forget—but，of course, people can’t forget them because you keep talking about them. The more you repeat a bad idea, the more likely people are to believe it. [P] Let’s call this phenomenon Clear’s Law of Recurrence: The number of people who believe an idea is directly proportional to the number of times it has been repeated during the last year—even if the idea is false."
+     "text": "One way to visualize this distinction is by mapping belies on a spectrum. If you divide this spectrum into 10 units and you find yourself at Position 7, then there is little sense in trying to convince someone at Position 1. The gap is too wide. When you’re at Position 7, your time is better spent connecting with people who are at Positions 6 and 8, gradually pulling them in your direction."
+    },
+    {
+     "letter": "M",
+     "text": "The most heated arguments often occur between people on opposite ends of the spectrum, but the most frequent learning occurs from people who are nearby. The closer you are to someone, the more likely it becomes that the one or two beliefs you don’t share will bleed over into your own mind and shape your thinking. The further away an idea is from your current position, the more likely you are to reject it outright. When it comes to changing people’s minds, it is very difficult to jump from one side to another. You can’t jump down the spectrum. You have to slide down it."
+    },
+    {
+     "letter": "N",
+     "text": "Any idea that is sufficiently different from your current worldview will feel threatening. And the best place to ponder a threatening idea is in a non-threatening environment. As a result, books are often a better vehicle, for transforming beliefs than conversations or debates. In conversation, people have to carefully consider their status and appearance. They want to save face and avoid looking stupid. When confronted with an uncomfortable set of facts, the tendency is often to double down on their current position rather than publicly admit to being wrong. Books resolve this tension. With a book, the conversation takes place inside someone’s head and without the risk of being judged by others, It’s easier to be open-minded when you aren’t feeling defensive."
+    },
+    {
+     "letter": "O",
+     "text": "There is another reason bad ideas continue to live on, which is that people continue to talk about them. Silence is death for any idea. An idea that is never spoken or written down dies with the person who conceived it. Ideas can only be remembered when they are repeated. They can only be believed when they are repeated, I have already pointed out that people repeat ideas to signal they are part of the same social group. But here’s a crucial point most people miss: People also repeat bad ideas when they complain about them. Before you can criticize an idea, you have to reference that idea. You end up repeating the ideas you’re hoping people will forget—but，of course, people can’t forget them because you keep talking about them. The more you repeat a bad idea, the more likely people are to believe it. [P] Let’s call this phenomenon Clear’s Law of Recurrence: The number of people who believe an idea is directly proportional to the number of times it has been repeated during the last year—even if the idea is false."
     }
    ],
    "questions": [
@@ -16954,7 +17224,8 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案13题[33, 34, 35, 36, 37, 38, 39, 40]",
   "answerCount": 41,
   "totalCount": 55,
-  "gradeable": true
+  "gradeable": true,
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：听力第23题选项。可对照原卷练习。"
  },
  {
   "writing": {
@@ -17358,6 +17629,10 @@ window.CET6_PAPERS = [
     {
      "letter": "N",
      "word": "submit"
+    },
+    {
+     "letter": "O",
+     "word": "suppress"
     }
    ],
    "questions": [
@@ -17465,6 +17740,12 @@ window.CET6_PAPERS = [
     }
    ],
    "questions": [
+    {
+     "no": 36,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
+    },
     {
      "no": 37,
      "statement": "The COi technology allows the image of the deceased James Dean to be presented to young people in new settings.",
@@ -17654,7 +17935,7 @@ window.CET6_PAPERS = [
   "title": "2021年6月大学英语六级真题（第3套）",
   "audio": "assets/audio/2021-06-3.mp3",
   "source": "2021.06六级真题第3套.pdf",
-  "note": "听力与第1套相同",
+  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。",
   "answerNote": "缺答案7题[6, 28, 36, 39, 41, 47, 50]",
   "answerCount": 48,
   "totalCount": 55,
@@ -17662,7 +17943,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay based on the chart below. You should start your essay with a brief description of the chart and comment on China's achievements in higher education. You should write at least 150 words but no more than 200 words. Gross enrolment ratio in higher education in China (1990 - 2019) 60.0% • • •••• • • •••••• • ••••••• • • • • • • • • • • • • • • ••••••••• • • •• • • • • •• • • • • • •• • • • • • • • •••• • • •• • • • • • .... • • •••••• • • • • • • • • • • • • • ••. 48.1 r?. l.6% 45.7% 42.7% 45.0% ···----·-- ·········----············-------···-······-------···-······------····· 37.5%40:00-/o··· 30014.5% 26.95% 30.0% • ••· • • •·· ······ · · ---· · · • · · · ·· · -· ·• --·-·· ··-· -· · · · ------·-\"N:2%16:S% ·· · - • · 21 o/c 22% 23%23.3 17% 19% 0 - ! 13 3% 15% 15.0% •••••• ··········ii········· · 6.86o/c 0.00/o ,__.___ 1990 1995 2000 200120022003 2004 2005 2006 2007 2008 2009 2010 201120122013 2014 2015 2016 2017 2018 2019 Source: Ministry of Education Part ][",
+   "prompt": "For this part, you are allowed 30 minutes to write an essay based on the chart below. You should start your essay with a brief description of the chart and comment on China's achievements in higher education. You should write at least 150 words but no more than 200 words. Gross enrolment ratio in higher education in China (1990 - 2019) 60.0% • • •••• • • •••••• • ••••••• • • • • • • • • • • • • • • ••••••••• • • •• • • • • •• • • • • • •• • • • • • • • •••• • • •• • • • • • .... • • •••••• • • • • • • • • • • • • • ••. r?. l.6% 48. 1 45. 7% 0% ···----·-- ·········----············-------···-······-------···-······------····· 37.5%40:00-/o··· 42.7% 30014.5% 26. 95% 30. 0% • ••· • • •·· ······ · · ---· · · • · · · ·· · -· ·• --·-·· ··-· -· · · · ------·-\"N:2%16:S% ·· · - • · 22% 23%23.3 19% 21 o/c ! 15% 17% 0 - 15. 0% •••••• 13 3% ··········ii········· · · · 6. 86o/c 00/o ,__.___ 1990 1995 2000 200120022003 2004 2005 2006 2007 2008 2009 2010 201120122013 2014 2015 2016 2017 2018 2019 Source: Ministry of Education Part ][",
    "sample": ""
   },
   "listening": {
@@ -18041,7 +18322,15 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "I",
-     "word": "impetus"
+     "word": "She"
+    },
+    {
+     "letter": "J",
+     "word": "overhaul"
+    },
+    {
+     "letter": "K",
+     "word": "perm;mently"
     },
     {
      "letter": "L",
@@ -18054,6 +18343,10 @@ window.CET6_PAPERS = [
     {
      "letter": "N",
      "word": "shatter"
+    },
+    {
+     "letter": "O",
+     "word": "ultimately"
     }
    ],
    "questions": [
@@ -18354,7 +18647,8 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案6题[26, 27, 28, 36, 42, 51]",
   "answerCount": 49,
   "totalCount": 55,
-  "gradeable": true
+  "gradeable": true,
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。"
  },
  {
   "writing": {
@@ -18701,7 +18995,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension ( 40 minutes) with a single line through the centre. You may not use any of the words in the bank more than once . A new study has drawn a bleak picture of cultural inclusiveness reflected in the children's literature available in Australia. Dr. Helen Adam from Edith Cowan University's School of Education 26 the cultural diversity of children's books. She examined the books 27 in the kindergarten rooms of four day-'care centers in Western Australia. Just 18 percent of 2,413 books in the total collection contained any 28 of nonzwhite people. Minority cultures were often featured in stereotypical or tokenistic ways, for example, by 29 Asian culture with chopsticks and traditional dress. Characters that did represent a minority culture usually had 30 roles in the books. The main characters were mostly Caucasian. This causes concern as it can lead to an impression that whiteness is of greater value. Dr. Adam said children formed impressions about 'difference' and identity from a very young age. Evidence has shown they develop own-race . 31 from as young as three months of age. The books we /\\f& 2021 6 Jj share with young children can be a valuable opportunity to develop children's understanding of themselves and others. Books can also allow children to see diversity. They discover both similarities and differences between themselves and others. This can help develop understanding, acceptance andČ of diversity. Census data has shown Australians come from more than 200 countries. They speak over 300 languages at home. Additionally, Australians belong to more than 100 different religious groups. They also work in more than 1, OOO different occupations. \"Australia is a multicultural society. The current --1!_ promotion of white middle-class ideas and lifestyles risks _li__ children from minority groups. This can give white middle-class children a sense of 35 or privilege,\" Dr. Adam said.",
+   "passage": "Reading Comprehension ( 40 minutes) with a single line through the centre. You may not use any of the words in the bank more than once . A new study has drawn a bleak picture of cultural inclusiveness reflected in the children's literature available in Australia. Dr. Helen Adam from Edith Cowan University's School of Education {{26}} the cultural diversity of children's books. She examined the books {{27}} in the kindergarten rooms of four day-'care centers in Western Australia. Just 18 percent of 2,413 books in the total collection contained any {{28}} of nonzwhite people. Minority cultures were often featured in stereotypical or tokenistic ways, for example, by {{29}} Asian culture with chopsticks and traditional dress. Characters that did represent a minority culture usually had {{30}} roles in the books. The main characters were mostly Caucasian. This causes concern as it can lead to an impression that whiteness is of greater value. Dr. Adam said children formed impressions about 'difference' and identity from a very young age. Evidence has shown they develop own-race . {{31}} from as young as three months of age. The books we /\\f& 2021 6 Jj share with young children can be a valuable opportunity to develop children's understanding of themselves and others. Books can also allow children to see diversity. They discover both similarities and differences between themselves and others. This can help develop understanding, acceptance andČ of diversity. Census data has shown Australians come from more than 200 countries. They speak over 300 languages at home. Additionally, Australians belong to more than 100 different religious groups. They also work in more than 1, OOO different occupations. \"Australia is a multicultural society. The current --1!_ promotion of white middle-class ideas and lifestyles risks _li__ children from minority groups. This can give white middle-class children a sense of {{35}} or privilege,\" Dr. Adam said.",
    "bank": [
     {
      "letter": "A",
@@ -18740,6 +19034,14 @@ window.CET6_PAPERS = [
      "word": "representation"
     },
     {
+     "letter": "J",
+     "word": "safeguarded"
+    },
+    {
+     "letter": "K",
+     "word": "secondary"
+    },
+    {
      "letter": "L",
      "word": "superiority"
     },
@@ -18750,6 +19052,10 @@ window.CET6_PAPERS = [
     {
      "letter": "N",
      "word": "tentative"
+    },
+    {
+     "letter": "O",
+     "word": "threshold"
     }
    ],
    "questions": [
@@ -18806,7 +19112,52 @@ window.CET6_PAPERS = [
    ]
   },
   "matching": {
-   "paragraphs": [],
+   "paragraphs": [
+    {
+     "letter": "A",
+     "text": "A hundred years before iconic figures like Bill Gates and Steve Jobs permeated our lives, an Irish­ Italian inventor laid the foundation of the communication explosion of the 21st century. Guglielmo Marconi was arguably the first truly global figure in modern communication. Not only was he the first to communicate globally, he was the first to think globally about communication. Marconi may not have been the greatest inventor of his time, but more than anyone else, he brought about a fundamental shift in the way we communicate."
+    },
+    {
+     "letter": "B",
+     "text": "Today's globally networked media and conimunication system has its origins in the 19th century, when, for the first time, messages were sent electronically across great distances. The telegraph, the -telephone, and radio were the obvious predecessors of the-Internet, -iPotls, and-mobile phones. What made the link from then to now was the development of wireless communication. Marconi was the first to develop and perfect this system, using the recently-discovered \"air waves\" that make up the electromagnetic spectrum."
+    },
+    {
+     "letter": "C",
+     "text": "Between 1896, when he applied for his first patent in England at the age of 22, and his death in Italy in 1937, Marconi was at the center of every major innovation in electronic communication. He was also a skilled and sophisticated organizer, an entrepreneurial innovator, who mastered the use of corporate strategy, media relations, government lobbying, international diplomacy, patents, and prosecution. Marconi was really interested in only one thing: the extension of mobile, personal, long­ distance communication to the ends of the earth ( and beyond, if we can believe some reports) . Some like to refer to him as a genius, but if there was any genius to Marconi it was this vision."
+    },
+    {
+     "letter": "D",
+     "text": "In 1901 he succeeded in signaling across the Atlantic, from the west coast of England to Newfoundland in the USA, despite the claims of science that it could not be done. In 1924 he convinced the British government to encircle the world with a chain of wireless stations using the latest technology that he had devised, shortwave radio. There are some who say Marconi lost his edge when commercial broadcasting came along; he didn't see that radio could or should be used to frivolous (::JGJMJ(ID) ends. In one of his last public speeches, a radio broadcast to the United States in March 1937, he deplored that broadcasting had become a one-way means of communication and foresaw it moving in another '*\u0002 2021 \u0007 6 J=1 direction, toward communication as a means of exchange. That was visionary genius."
+    },
+    {
+     "letter": "E",
+     "text": "Marconi's career was devoted to making wireless communication happen cheaply, efficiently, smoothly, and with an elegance that would appear to be intuitive and uncomplicated to the user-user­ friendly, if you will. There is a direct connection from Marconi to today's social media, search engines, and program streaming that can best be summed up by an admittedly provocative exclamation: the 20th century did not exist. In a sense, Marconi's vision jumped from his time to our own."
+    },
+    {
+     "letter": "F",
+     "text": "Marconi invented the idea of global communication-or, more straightforwardly, globally networked, mobile, wireless communication. Initially, this was wireless Morse code telegraphy ( It fiBm. i-tU , the principal communication technology of his day. Marconi was the first to develop a practical method for wireless telegraphy using radio waves. He borrowed technical details from many sources, but what set him apart was a self-confident vision of the power of communication technology on the one hand, and, on the other, of the steps that needed to be taken to consolidate his own position as a player in that field. Tracing Marconi's lifeline leads us into the story of modern communication itself. There were other important figures, but Marconi towered over them all in reach, power, and influence, as well as in the grip he had on the popular imagination of his time. Marconi was quite simply the central figure in the emergence of a modern understanding of communication."
+    },
+    {
+     "letter": "G",
+     "text": "In his lifetime, Marconi foresaw the development of television and the fax machine, GPS, radar, and the portable hand-held telephone. Two months before he died, newspapers were reporting that he was working on a \"death ray,\" and that he had \"killed a rat with an intricate device at a distance of three feet.\" By then, anything Marconi said or did was newsworthy. Stock prices rose or sank according to his pronouncements. If Marconi said he thought it might rain, there was likely to be a run on umbrellas."
+    },
+    {
+     "letter": "H",
+     "text": "Marconi's biography is also a story about choices and the motivations behind them. At one level, Marconi could be fiercely autonomous and independent of the constraints of his own social class. On another scale, he was a perpetual outsider. Wherever he went, he was never \"of\" the group; he. was always the \"other,\" considered foreign in Britain, British in Italy, and \"not American\" in the United States. At the same time, he also suffered tremendously from a need for acceptance that drove, and sometimes stained, every one of his relationships."
+    },
+    {
+     "letter": "I",
+     "text": "Marconi placed a permanent stamp on the way we live. He was the first person to imagine a practical application for the wireless spectrum, and to develop it successfully into a global communication system-in both terms of the word; that is, worldwide and all-inclusive. He was able to do this because of a combination of factors-most important, timing and opportunity-but the single-mindedness and determination with which he carried out his self-imposed mission was fundamentally character-based; millions of Marconi's contemporaries had the same class, gender, race, and colonial privilege as he, but only a handful did anything with it. Marconi needed to achieve the goal that was set in his mind as an adolescent; by the time he reached adulthood, he understood, intuitively, that in order to have an impact he had to both develop an independent economic base and align himself with political power. Disciplined, uncritical loyalty to political power became his compass. for the choices he had to make."
+    },
+    {
+     "letter": "J",
+     "text": "At the same time, Marconi was uncompromisingly independent intellectually. Shortly after Marconi's death, the nuclear physicist Enrico Fermi-soon to be the developer of the Manhattan Project-wrote that Marconi proved that theory and experimentation were complementary features of progress. \"Experience can rarely, unless guided by a theoretical concept, arrive at results of any great significance ... on the other hand, an excessive ·trust in theoretical conviction would have prevented Marconi from persisting in experiments which were destined t0 bring about a revolution in the technique of radio-communications.\" In other words, Marconi had the advantage of not being burdened by preconceived assumptions. /\\\b 2021 6 Jl"
+    },
+    {
+     "letter": "K",
+     "text": "The most controversial aspect of Marconi's life-and the reason why there has been no satisfying biography of Marconi until now-was his uncritical embrace of Benito Mussolini. At first this was not problematic for him. But as the regressive ( fftliJH1g) nature of Mussolini's ·regime became clear, he began to suffer a crisis of conscience. However, after a lifetime of moving within the circles of power, he was unable to break with authority, and served Mussolini faithfully ( as president of Italy's national research council and royal academy, as well as a member of the Fascist Grand Council) until the day he died-conveniently-in 1937, shortly before he would have had to take a stand in the conflict that consumed a world that he had, in part, created."
+    }
+   ],
    "questions": [
     {
      "no": 36,
@@ -18846,7 +19197,7 @@ window.CET6_PAPERS = [
     {
      "no": 43,
      "statement": "In his later years, Marconi exerted a tremendous influence on all aspects of people's life.",
-     "answer": "M"
+     "answer": ""
     },
     {
      "no": 44,
@@ -18874,6 +19225,18 @@ window.CET6_PAPERS = [
        "Students' academic performance is determined by their genes. 4 7. What does the author think of the recent research?"
       ],
       "answer": "D",
+      "analysis": ""
+     },
+     {
+      "no": 47,
+      "stem": "",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "answer": "",
       "analysis": ""
      },
      {
@@ -18966,6 +19329,23 @@ window.CET6_PAPERS = [
       "analysis": ""
      }
     ]
+   },
+   {
+    "passage": "",
+    "questions": [
+     {
+      "no": 54,
+      "stem": "",
+      "options": [
+       "",
+       "",
+       "",
+       ""
+      ],
+      "answer": "",
+      "analysis": ""
+     }
+    ]
    }
   ],
   "translation": {
@@ -18979,9 +19359,10 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2021-06-1.mp3",
   "source": "2021.06六级真题第1套.pdf",
   "answerNote": "缺答案5题[6, 28, 37, 47, 49]",
-  "answerCount": 49,
+  "answerCount": 48,
   "totalCount": 55,
-  "gradeable": true
+  "gradeable": true,
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干、第3篇阅读文章。可对照原卷练习。"
  },
  {
   "writing": {
@@ -19492,7 +19873,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "If lifelong learning were to become a priority and the new norm, diplomas, just like passports, could be revalidated periodically. A time-determined revalidation would ease administration for everybody. Universities as well as employers and employees would know when they have to retrain. For instance, graduates from the year 2000 would have to come back in 2005. M) This could fix the main organisational challenges for the university, but not for the learners, due to lack of time, family obligations or funds. Here, online learning might be an option because it allows you to save your ‘travel time’, but it has its limits. So far, none of the major employers associated with online learning platforms such as Coursera and Udacity has committed to hire or even interview graduates of their new online programmes. N) Even if time were not an issue, who will pay for lifelong learning? That’s the eternal debate: should it be the learner’s responsibility, that of his employer, or of the state? For example, in Massachusetts, the healthcare professions require continuing education credits, which are carefully evidenced and documented. Yet the same state’s lawyers don’t require continuing legal education, although most lawyers do participate in it informally. One explanation is that technology is less of a factor in law than it is in healthcare. O) Europe has many scenarios, but the French and Swiss ones are interesting to compare. In France, every individual has a right to lifelong learning organised via a personal learning account that is credited as you work. In Switzerland, lifelong learning is a personal responsibility and not a government one. However, employers and the state encourage continuing education either by funding parts of it or by allowing employees to attend it. P) Universities have a fundamental role to play in this journey, and higher education is in for a change. Just like classical theatre, the old university model produced talent and value for society. We are not advocating its abolition but rather calling for the adaptation of its characteristics to meet the needs of today."
+     "text": "If lifelong learning were to become a priority and the new norm, diplomas, just like passports, could be revalidated periodically. A time-determined revalidation would ease administration for everybody. Universities as well as employers and employees would know when they have to retrain. For instance, graduates from the year 2000 would have to come back in 2005."
+    },
+    {
+     "letter": "M",
+     "text": "This could fix the main organisational challenges for the university, but not for the learners, due to lack of time, family obligations or funds. Here, online learning might be an option because it allows you to save your ‘travel time’, but it has its limits. So far, none of the major employers associated with online learning platforms such as Coursera and Udacity has committed to hire or even interview graduates of their new online programmes."
+    },
+    {
+     "letter": "N",
+     "text": "Even if time were not an issue, who will pay for lifelong learning? That’s the eternal debate: should it be the learner’s responsibility, that of his employer, or of the state? For example, in Massachusetts, the healthcare professions require continuing education credits, which are carefully evidenced and documented. Yet the same state’s lawyers don’t require continuing legal education, although most lawyers do participate in it informally. One explanation is that technology is less of a factor in law than it is in healthcare."
+    },
+    {
+     "letter": "O",
+     "text": "Europe has many scenarios, but the French and Swiss ones are interesting to compare. In France, every individual has a right to lifelong learning organised via a personal learning account that is credited as you work. In Switzerland, lifelong learning is a personal responsibility and not a government one. However, employers and the state encourage continuing education either by funding parts of it or by allowing employees to attend it. P) Universities have a fundamental role to play in this journey, and higher education is in for a change. Just like classical theatre, the old university model produced talent and value for society. We are not advocating its abolition but rather calling for the adaptation of its characteristics to meet the needs of today."
     }
    ],
    "questions": [
@@ -19690,7 +20083,7 @@ window.CET6_PAPERS = [
   "title": "2020年12月大学英语六级真题（第3套）",
   "audio": "assets/audio/2020-12-3.mp3",
   "source": "2020年12月英语六级真题第3套.pdf",
-  "note": "听力与第1套相同",
+  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。",
   "answerNote": "缺答案13题[3, 8, 11, 14, 15, 18, 21, 25, 28, 29]",
   "answerCount": 42,
   "totalCount": 55,
@@ -20077,7 +20470,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "I",
-     "word": "scale"
+     "word": "Amtrak"
     },
     {
      "letter": "J",
@@ -20402,7 +20795,8 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案8题[8, 10, 14, 18, 25, 29, 30, 53]",
   "answerCount": 47,
   "totalCount": 55,
-  "gradeable": true
+  "gradeable": true,
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。"
  },
  {
   "writing": {
@@ -20913,7 +21307,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "By comparison, our bodies are a contained environment. Agriculture takes place in nature, among ecosystems of interacting organisms and activity, and crop production takes place within that ecosystem environment. But these ecosystems are not contained. They are subject to climatic occurrences such as weather systems, which impact upon hemispheres as a whole, and from continent to continent. Therefore, understanding how to manage an agricultural environment means taking literally many hundreds if not thousands of factors into account. M) What may occur with the same seed and fertilizer program in the United States’ Midwest region is almost certainly unrelated to what may occur with the same seed and fertilizer program in Australia or South Africa. A few factors that could impact on variation would typically include the measurement of rain per unit of a crop planted, soil type, patterns of soil degradation, daylight hours, temperature and so forth. N) So the problem with deploying machine learning and artificial intelligence in agriculture is not that scientists lack the capacity to develop programs and protocols to begin to address the biggest of growers’ concerns; the problem is that in most cases, no two environments will be exactly alike, which makes the testing, validation and successful rollout of such technologies much more laborious than in most other industries. O) Practically, to say that Al and Machine Learning can be developed to solve all problems related to our physical environment is to basically say that we have a complete understanding of all aspects of the interaction of physical or material activity on the planet. After all, it is only through our understanding of ‘the nature of things’ that protocols and processes are designed for the rational capabilities of cognitive systems to take place. And, although Al and Machine Learning are teaching us many things about how to understand our environment, we are still far from being able to predict critical outcomes in fields like agriculture purely through the cognitive ability of machines. . P) Backed by the venture capital community, which is now investing billions of dollars in the sector, most agricultural technology startups today are pushed to complete development as quickly as possible and then encouraged to flood the market as quickly as possible with their products. Q) This usually results in a failure of a product, which leads to skepticism from the market and delivers a blow to the integrity of Machine Learning technology. In most cases, the problem is not that the technology does not work, the problem is that industry has not taken the time to respect that agriculture is one of the most uncontained environments to manage. For technology to truly make an impact on agriculture, more effort, skills, and funding is needed to test these technologies in farmers’ fields. R) There is huge potential for artificial intelligence and machine learning to revolutionize agriculture by integrating these technologies into critical markets on a global scale. Only then can it make a difference to the grower, where it really counts."
+     "text": "By comparison, our bodies are a contained environment. Agriculture takes place in nature, among ecosystems of interacting organisms and activity, and crop production takes place within that ecosystem environment. But these ecosystems are not contained. They are subject to climatic occurrences such as weather systems, which impact upon hemispheres as a whole, and from continent to continent. Therefore, understanding how to manage an agricultural environment means taking literally many hundreds if not thousands of factors into account."
+    },
+    {
+     "letter": "M",
+     "text": "What may occur with the same seed and fertilizer program in the United States’ Midwest region is almost certainly unrelated to what may occur with the same seed and fertilizer program in Australia or South Africa. A few factors that could impact on variation would typically include the measurement of rain per unit of a crop planted, soil type, patterns of soil degradation, daylight hours, temperature and so forth."
+    },
+    {
+     "letter": "N",
+     "text": "So the problem with deploying machine learning and artificial intelligence in agriculture is not that scientists lack the capacity to develop programs and protocols to begin to address the biggest of growers’ concerns; the problem is that in most cases, no two environments will be exactly alike, which makes the testing, validation and successful rollout of such technologies much more laborious than in most other industries."
+    },
+    {
+     "letter": "O",
+     "text": "Practically, to say that Al and Machine Learning can be developed to solve all problems related to our physical environment is to basically say that we have a complete understanding of all aspects of the interaction of physical or material activity on the planet. After all, it is only through our understanding of ‘the nature of things’ that protocols and processes are designed for the rational capabilities of cognitive systems to take place. And, although Al and Machine Learning are teaching us many things about how to understand our environment, we are still far from being able to predict critical outcomes in fields like agriculture purely through the cognitive ability of machines. . P) Backed by the venture capital community, which is now investing billions of dollars in the sector, most agricultural technology startups today are pushed to complete development as quickly as possible and then encouraged to flood the market as quickly as possible with their products. Q) This usually results in a failure of a product, which leads to skepticism from the market and delivers a blow to the integrity of Machine Learning technology. In most cases, the problem is not that the technology does not work, the problem is that industry has not taken the time to respect that agriculture is one of the most uncontained environments to manage. For technology to truly make an impact on agriculture, more effort, skills, and funding is needed to test these technologies in farmers’ fields. R) There is huge potential for artificial intelligence and machine learning to revolutionize agriculture by integrating these technologies into critical markets on a global scale. Only then can it make a difference to the grower, where it really counts."
     }
    ],
    "questions": [
@@ -21114,7 +21520,8 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案14题[3, 8, 11, 14, 15, 18, 21, 25]",
   "answerCount": 41,
   "totalCount": 55,
-  "gradeable": true
+  "gradeable": true,
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。"
  },
  {
   "writing": {
@@ -21240,6 +21647,30 @@ window.CET6_PAPERS = [
         "Helpfind new sources of fresh water.",
         "Robots.",
         "Satellites."
+       ],
+       "answer": "",
+       "analysis": ""
+      },
+      {
+       "no": 10,
+       "stem": "",
+       "options": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "answer": "",
+       "analysis": ""
+      },
+      {
+       "no": 11,
+       "stem": "",
+       "options": [
+        "",
+        "",
+        "",
+        ""
        ],
        "answer": "",
        "analysis": ""
@@ -21472,6 +21903,10 @@ window.CET6_PAPERS = [
      "word": "logistical"
     },
     {
+     "letter": "I",
+     "word": "magically"
+    },
+    {
      "letter": "J",
      "word": "outcomes"
     },
@@ -21565,11 +22000,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "H",
-     "text": "Many health plans and employers have rushed to offer the services and promote them as a convenient wayfor plan members to get medical care without leaving home or work.Nearly threequarters of large employers will offer virtual doctor visits as a benefit to employees this year,，up from 48% last year.Web companies such as Teladoc and American Well are expected to host some 1.2 million such virtual doctor visits this year, up 20% from last year, according to the American TelemedicineAssociation."
+     "text": "Many health plans and employers have rushed to offer the services and promote them as a convenient wayfor plan members to get medical care without leaving home or work.Nearly threequarters of large employers will offer virtual doctor visits as a benefit to employees this year,，up from 48% last year.Web companies such as Teladoc and American Well are expected to host some"
     },
     {
      "letter": "I",
-     "text": "But critics worry that such services may be sacrificing quality for convenience.Consulting a random doctorpatientswillnevermeet,theysay,furtherfrgments thehealth-care system,and evenminr issues such as upper respiratory（上呼吸道的）infections can't be thoroughly evaluated by a doctor patients with skin problems sought help from 16 telemedicine sites—with unsettling results. In 62 encounters，fewer than one-third disclosed clinicians'credential or let patients choose; only 32% discussed potential side effects of prescribed medications. Several sites misdiagnosed serious “Telemedicine holds enormous promise，but these sites are just not ready for prime time,”says JackResneck,the study'slead author."
+     "text": "2 million such virtual doctor visits this year, up 20% from last year, according to the American TelemedicineAssociation."
     },
     {
      "letter": "J",
@@ -21577,7 +22012,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Bills to expand Medicare coverage of telemedicine have bipartisan（两党的） support in Congress. Opponents worry that such expansion would be costly for taxpayers,but advocates say it would save money in the longrun. M)Experts saymore hospitals are likely to invest in telemedicine systems as they move away from feefor-service payments and into managed-care-type contracts that give them a setfee toprovide care N)Is the state-by-state regulatory system outdated?Historically，regulation of medicine has been left to 2020.9/3（第2套） individual states. But some industry members contend that having 50 different sets of rules, licensing fees and even definitions of “medical practice”makes less sense in the era of telemedicine and is hampering its growth. Currently,doctors must have a valid license in the state where the patient is located to provide medical care,which means virtual-visit companies can match users only with locally licensed clinicians. It also causes administrative hassles（麻烦）for world-class medical centers that attract patients from across the country. At the Mayo Clinic, doctors who treat out-ofstatepatients canfollow upwith themviaphone，email orwebchats when they return home，but they problem,the doctor has to be licensed in that state to discuss it.If not, the patient should talk to his O）To date,17 states have joined a compact that will allow a doctor licensed in one member state to quickly obtain a license in another.While welcoming the move, some telemedicine advocates would prefer states to automatically honor one another's licenses,as they do with drivers' licenses. But states aren't likely to surrender control of medical practice,and most are considering new regulations. This year,more than 200 telemedicine-related bills have been introduced in 42 states, manyregardingwhat services Medicaidwill cover and whether payers should reimbursefor remote patient monitoring.“A lot of states are still trying to define telemedicine,” says Lisa Robbin, chief advocacyofficerfortheFederationofStateMedicalBoards."
+     "text": "Bills to expand Medicare coverage of telemedicine have bipartisan（两党的） support in Congress. Opponents worry that such expansion would be costly for taxpayers,but advocates say it would save money in the longrun."
+    },
+    {
+     "letter": "M",
+     "text": "Experts saymore hospitals are likely to invest in telemedicine systems as they move away from feefor-service payments and into managed-care-type contracts that give them a setfee toprovide care"
+    },
+    {
+     "letter": "N",
+     "text": "Is the state-by-state regulatory system outdated?Historically，regulation of medicine has been left to 2020.9/3（第2套） individual states. But some industry members contend that having 50 different sets of rules, licensing fees and even definitions of “medical practice”makes less sense in the era of telemedicine and is hampering its growth. Currently,doctors must have a valid license in the state where the patient is located to provide medical care,which means virtual-visit companies can match users only with locally licensed clinicians. It also causes administrative hassles（麻烦）for world-class medical centers that attract patients from across the country. At the Mayo Clinic, doctors who treat out-ofstatepatients canfollow upwith themviaphone，email orwebchats when they return home，but they problem,the doctor has to be licensed in that state to discuss it.If not, the patient should talk to his"
+    },
+    {
+     "letter": "O",
+     "text": "To date,17 states have joined a compact that will allow a doctor licensed in one member state to quickly obtain a license in another.While welcoming the move, some telemedicine advocates would prefer states to automatically honor one another's licenses,as they do with drivers' licenses. But states aren't likely to surrender control of medical practice,and most are considering new regulations. This year,more than 200 telemedicine-related bills have been introduced in 42 states, manyregardingwhat services Medicaidwill cover and whether payers should reimbursefor remote patient monitoring.“A lot of states are still trying to define telemedicine,” says Lisa Robbin, chief advocacyofficerfortheFederationofStateMedicalBoards."
     }
    ],
    "questions": [
@@ -21629,7 +22076,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "Some people argue that the fact that different states have different regulations concerming medical services hinders the development of telemedicine.",
-     "answer": "D"
+     "answer": ""
     }
    ]
   },
@@ -21681,6 +22128,18 @@ window.CET6_PAPERS = [
        "The general public should not be encouraged to follow it.",
        "It may symbolise one's importance and success.",
        "It may well serve as a measure of self-discipline."
+      ],
+      "answer": "",
+      "analysis": ""
+     },
+     {
+      "no": 50,
+      "stem": "",
+      "options": [
+       "",
+       "",
+       "",
+       ""
       ],
       "answer": "",
       "analysis": ""
@@ -21763,9 +22222,9 @@ window.CET6_PAPERS = [
   "title": "2020年9月大学英语六级真题（第2套）",
   "audio": "assets/audio/2020-09-2.mp3",
   "source": "2020-9-六级真题2.pdf",
-  "note": "听力与第1套相同",
+  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：听力第8、10、11、12、16、18、25题选项。可对照原卷练习。",
   "answerNote": "缺答案51题[1, 3, 4, 5, 6, 7, 8, 9, 10, 11]",
-  "answerCount": 4,
+  "answerCount": 3,
   "totalCount": 55,
   "gradeable": false
  },
@@ -21893,6 +22352,30 @@ window.CET6_PAPERS = [
         "Helpfind new sources of fresh water.",
         "Robots.",
         "Satellites."
+       ],
+       "answer": "",
+       "analysis": ""
+      },
+      {
+       "no": 10,
+       "stem": "",
+       "options": [
+        "",
+        "",
+        "",
+        ""
+       ],
+       "answer": "",
+       "analysis": ""
+      },
+      {
+       "no": 11,
+       "stem": "",
+       "options": [
+        "",
+        "",
+        "",
+        ""
        ],
        "answer": "",
        "analysis": ""
@@ -22125,6 +22608,10 @@ window.CET6_PAPERS = [
      "word": "mastering"
     },
     {
+     "letter": "I",
+     "word": "momentum"
+    },
+    {
      "letter": "J",
      "word": "obsessed"
     },
@@ -22225,6 +22712,10 @@ window.CET6_PAPERS = [
      "text": "Sowhat does recentresearch say about thepotential benefits ofbilingualeducation?It turns out of those languages at a given moment--which is fundamentally a feat of paying attention.Saying instead of a red crayon（蜡笔），requires skills called“inhibition”and“task switching.”These skills are subsetsof an ability called executivefunction. ability to switch from one task to another,”says Sorace. complex.But Gigi Luk at Harvard cites at least one brain-imaging study on adolescents that shows similar changes in brain structure when compared with those who are bilingual from birth, even when they didn'tbegin practicing a secondlanguagein earnest beforelate childhood."
     },
     {
+     "letter": "H",
+     "text": "mastering 2020.9/3（第1套） SectionB statement containsinformation givenin ome of theparagraphs.Identify theparagraph from which the information is derived.Youmay choose a paragraph more than once. correspondingletteronAnswerSheet2. SixPotential BrainBenefits of Bilingual Education"
+    },
+    {
      "letter": "I",
      "text": "Young children being raised bilingual have to follow social cues to figure out which language to use with which person and in what seting.As a result, says Sorace,bilingual children as young as age 2020.9/4（第1套） are fundamental social and emotional skills."
     },
@@ -22234,7 +22725,15 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "K",
-     "text": "The research of Gigi Luk at Harvard offers a slightly different explanation.She has recently done a small studylooking at a group of100fourth-graders inMassachusets whohad similarreading scores on a standard test,but very different language experiences.Some were foreign-language dominant and others were English natives.Here's what's interesting. The students who were dominant in a Therefore,by deniton,theyhad amuch weakerEnglishvocabulary than thenative speaker.Yet comprehension.\" scored higher on tests of executive functioning.So,even though they didn't have huge mental dictionaries to draw on, they mayhave been great puzzle-solvers, taking into account higher-level conceptssuch aswhetherasingle sentencemade sense within an overall story line.They got to the sameresults as themonolinguals,bya differentpath. M)American public school classrooms as a whole are becoming more segregated by race and class. Dual-languageprogramscanbe anexception.Because theyarecomposed ofnativeEnglishspeakers deliberately placed together with recent immigrants, they tend to be more ethnically and economicallybalanced.And thereis someevidence that thishelpskids of allbackgroundsgain comfortwithdiversityanddifferentcultures. N) Several of the researchers also pointed out that，in bilingual education，non-English-dominant students andtheirfamiliestend tofeelthat their home languageis heard andvalued,comparedwith aclassroom’where the home languageis leftatthe door in favor of English.Thiscan improve students’sense of belonging and increase parents'involvement in their children's education， including behaviors like reading to children.“Many parents fear their language is an obstacle，a problem,andif they abandonit their childwillintegratebetter,”saysAntonellaSorace of theUniversity advocated for dual-language classrooms. Thomas and Collier have advised many school systems on international network of researchers who promotebilingual education projects.This type of advocacy among scientists is unusual;even more so because the“bilingual advantage hypothesis\"is beingchallengedonce again. ofpublishedstudies,thoughinaseparate analysis，the sumof effectswasstillsignificantlypositive. One potential explanation offered by the researchers is that advantages that are measurable in the very young and very old tend to fade when testing young adults at the peak of their cognitive powers.And,they countered that no negative effects of bilingual education have been found.So, even if the advantages are small, they are still worth it.Not to mention one obvious,outstanding"
+     "text": "The research of Gigi Luk at Harvard offers a slightly different explanation.She has recently done a small studylooking at a group of100fourth-graders inMassachusets whohad similarreading scores on a standard test,but very different language experiences.Some were foreign-language dominant and others were English natives.Here's what's interesting. The students who were dominant in a Therefore,by deniton,theyhad amuch weakerEnglishvocabulary than thenative speaker.Yet comprehension.\" scored higher on tests of executive functioning.So,even though they didn't have huge mental dictionaries to draw on, they mayhave been great puzzle-solvers, taking into account higher-level conceptssuch aswhetherasingle sentencemade sense within an overall story line.They got to the sameresults as themonolinguals,bya differentpath."
+    },
+    {
+     "letter": "M",
+     "text": "American public school classrooms as a whole are becoming more segregated by race and class. Dual-languageprogramscanbe anexception.Because theyarecomposed ofnativeEnglishspeakers deliberately placed together with recent immigrants, they tend to be more ethnically and economicallybalanced.And thereis someevidence that thishelpskids of allbackgroundsgain comfortwithdiversityanddifferentcultures."
+    },
+    {
+     "letter": "N",
+     "text": "Several of the researchers also pointed out that，in bilingual education，non-English-dominant students andtheirfamiliestend tofeelthat their home languageis heard andvalued,comparedwith aclassroom’where the home languageis leftatthe door in favor of English.Thiscan improve students’sense of belonging and increase parents'involvement in their children's education， including behaviors like reading to children.“Many parents fear their language is an obstacle，a problem,andif they abandonit their childwillintegratebetter,”saysAntonellaSorace of theUniversity advocated for dual-language classrooms. Thomas and Collier have advised many school systems on international network of researchers who promotebilingual education projects.This type of advocacy among scientists is unusual;even more so because the“bilingual advantage hypothesis\"is beingchallengedonce again. ofpublishedstudies,thoughinaseparate analysis，the sumof effectswasstillsignificantlypositive. One potential explanation offered by the researchers is that advantages that are measurable in the very young and very old tend to fade when testing young adults at the peak of their cognitive powers.And,they countered that no negative effects of bilingual education have been found.So, even if the advantages are small, they are still worth it.Not to mention one obvious,outstanding"
     }
    ],
    "questions": [
@@ -22242,6 +22741,60 @@ window.CET6_PAPERS = [
      "no": 36,
      "statement": "A study found that there are similar changes in brain structure between those who are bilingual from birth and those who start learning a second language later. 2020.9/5（第1套） use two languagesby middleschool. English texts. used to social and cultural diversity. concentratebetter onwhatthey aredoing. SectionC D).You should decide on the best choice and mark the corresponding letter on Answer Sheet2withasinglelinethroughthecentre. Passage One Questions 46 to50arebasedon thefollowingpassage. healthy eating disputed. Obesity raises susceptibility to cancer, and Britain is the sixth most obese solutions gets diverted by ideological arguments around responsibility and choice.And the water is muddied by lobbyingfrom theindustries thatprofitfrom consumption of obesity-inducingproducts. pollute and poison but it takes time，and success often starts small.So it is heartening to note that a programme in Leeds has achieved a reduction in childhood obesity，becoming the first UK city to When28%ofEnglishchildren aged twoto15are obese,anational shifton thescaleachievedbyLeeds beascheme calledHENRY，whichhelpsparents reward behaviours thatpreventobesityin children. Many members of parliament are uncomfortable even with their owngovernment's anti-obesity taxes can be blunt instruments，but their harshest critics can rarely suggest better methods. These critics justopposeregulation itself. The relationship between poor health and inequality is too pronounced for governments to be prone to diefrom avoidable causes than counterparts in more affluent places.As the structural nature of publichealth problemsbecomes harder toignore，the complaint about overprotective govermment loses potency. In fact,the polarised debate over public health interventions should have been abandoned long ago. Government action works when individuals aremotivated torespond.Individuals need governments that expand access to good choices. The HENRY programme was delivered in part through children's individual self-reliance.The function of a well-designed state interventionis not to deprive people of liberty but to build social capacity and infrastructure that helps people take responsibility for their 2020.9/6（第1套） wellbeing.The obesity crisis will not have a solution devised by let or right ideology—-but experience emergenciesseriously. 46. Why is the obesity problem in Britain so difficult to solve? A)Government health budgets are depleted. B）People disagree as to who should do what. C) Individuals are not ready to take their responsibilities. D）Industry lobbying makes it hard to get healthy foods. 47. What can we learn from the past experience in tackling public health emergencies? A)Governments have a role to play. B)Public health is a scientific issue. C）Priority should be given to deprived regions. D）Businesses'responsibility should be stressed. 48. What does the author imply about some critics of bans and taxes concerning unhealthy drinks? A)They are not aware of the consequences of obesity. B) They have not come up with anything more constructive. C)They are uncomfortable with parliament's anti-obesity debate. D) They have their own motives in opposing government regulation. 49.Why does the author stress the relationship between poor health and inequality? A) To demonstrate the dilemma of people living in deprived areas. C)To highlight the area deserving the most attention from the public. D）To justify govermment intervention in solving the obesity problem, 50.Whenwill govermment action be effective? A)When the polarised debate is abandoned. B）When ideological differences are resolved. C）Whenindividuals have the incentive to act accordingly. D)When theprivate sector realises the severityof the crisis. PassageTwo Questions 51 to 55 are based on the following passage. Home to virgin reefs,rare sharks andvast numbers of exoticfish,the Coral Sea is a unique haven ahead,the region will also become the world's largest marine protected area,with restrictions or bans on fishing,mining and marine farming. The Coral Sea reserve would cover almost 990 00 square kilometres and stretch as far as 1100 kilometres from the coast.Unveiled recently by environment minister Tony Burke,，the proposal would be the last in a series of proposed marine reserves around Australia's coast. But the scheme is attracting criticism from scientists and conservation groups,，who argue that the government hasn't gone far enough in protecting the Coral Sea, or in other marine reserves in the coastalnetwork. HughPossingham，director of the Centre of Excellence for Environmental Decisions at the University of Queensland,points out that little more than half of the Coral Sea reserve is proposed as “no take” area, in which all fishing would be banned. The world's largest existing marine reserve, established last year by the British government in the Indian Ocean,spans554 000 km²andis a no-take zone throughout. An alliance of campaigning conversation groups argues that more of the Coral Sea shouldreceive thislevel of protection. “I would like to have seen more protection for coral reefs,” says Terry Hughes, director of the them would be outside the no-take area and vulnerable to catch-and-release fishing\". As Nature went to press,the Australian government had not responded to specific criticisms of the 2020.9/7（第1套） area,”he says. alsolevelled at the CoralSeaplan. 51. What do we learn from the passage about the Coral Sea? A)It isexceptionally rich inmarine life. B）It is the biggest marine protected area. C)It remains largely undisturbed by humans. D）It is a unique haven of endangered species. 52. What does the Australian government plan to do according to Tony Burke? A)Make a new proposal to protect the Coral Sea. B)）Revise its conservation plan owing to criticisms. C)Upgrade the established reserves to protect marine life. D) Complete the series of marine reserves around its coast. 53.What is scientists'argument about the Coral Sea proposal? A）The government has not done enough for marine protection. B）It will not improve the marine reserves along Australia's coast. C）The government has not consulted them in drawing up theproposal. D）It is notbased on sufficient investigations into the ecological system. 54.WhatdoesmarinegeologistRobinBeamansay abouttheCoralSeaplan? A)It can compare with the British government's effort in the Indian Ocean. B)Itwillresultin theestablishmentof theworld'slargestmarinereserve. C)Itwillensure thesustainabilityof thefishingindustry around the coast. 55.What do critics thinkof the CoralSeaplan? A) It will do more harm than good to the environment. B)Itwill adversely affectAustralia'sfishing industry. C)Itwillprotectregions that actuallyrequire littleprotection. D）It willwin little supportfrom environmental organisations. PartIV",
      "answer": ""
+    },
+    {
+     "no": 37,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
+    },
+    {
+     "no": 38,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
+    },
+    {
+     "no": 39,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
+    },
+    {
+     "no": 40,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
+    },
+    {
+     "no": 41,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
+    },
+    {
+     "no": 42,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
+    },
+    {
+     "no": 43,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
+    },
+    {
+     "no": 44,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
+    },
+    {
+     "no": 45,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
     }
    ]
   },
@@ -22390,7 +22943,8 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案55题[1, 2, 3, 4, 5, 6, 7, 8]",
   "answerCount": 0,
   "totalCount": 55,
-  "gradeable": false
+  "gradeable": false,
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：听力第8、10、11、12、16、18、25题选项。可对照原卷练习。"
  },
  {
   "writing": {
@@ -22901,7 +23455,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Despite these obvious advances in the study of young children's thinking, it would be a grave mistake to dismiss the careful and systematic analyses compiled by Piaget and others before the new tests dominated the scene because the original methods revealed essential facts about how children think that the new methods cannot uncover. [M] There's no consensus in today's science community about how much we can infer from a look, a facial expression or a hand gesture. These behaviors clearly indicate a curiosity about what goes on in the mind of others , and probably a set of early intuitions coupled with a willingness to learn more. They pave the way to richer and more explicit forms of understanding of the minds of others. But they can in no way replace the child's growing ability to articulate and refine her understanding of how people behave and why."
+     "text": "Despite these obvious advances in the study of young children's thinking, it would be a grave mistake to dismiss the careful and systematic analyses compiled by Piaget and others before the new tests dominated the scene because the original methods revealed essential facts about how children think that the new methods cannot uncover."
+    },
+    {
+     "letter": "M",
+     "text": "There's no consensus in today's science community about how much we can infer from a look, a facial expression or a hand gesture. These behaviors clearly indicate a curiosity about what goes on in the mind of others , and probably a set of early intuitions coupled with a willingness to learn more. They pave the way to richer and more explicit forms of understanding of the minds of others. But they can in no way replace the child's growing ability to articulate and refine her understanding of how people behave and why."
     }
    ],
    "questions": [
@@ -23485,7 +24043,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "I",
-     "word": "particles"
+     "word": "Researchers"
     },
     {
      "letter": "J",
@@ -23569,7 +24127,7 @@ window.CET6_PAPERS = [
    "paragraphs": [
     {
      "letter": "A",
-     "text": "Though he didn't come from a farming family, from a young age Tim Joseph was fascinated by the idea of living off the land. Reading magazines like The Stockman Grass Farmer and Graze, he \"got hooked on the idea of grassfed agriculture—that all energy and wealth comes from the sun,” he explains, \"and the shorter the distance between the sun and the end product, \" the higher the profit to the farmer."
+     "text": "alternate B.crown C.determine D.generated"
     },
     {
      "letter": "B",
@@ -23614,6 +24172,10 @@ window.CET6_PAPERS = [
     {
      "letter": "L",
      "text": "But after General Mills bought EPIC in 2016, Collins and Forrest suddenly had sources they needed to expand their supply chain. So the company teamed up with Wisconsin-based rancher Northstar Bison. EPIC fronted the money for the purchase of S2.5 million worth of young bison that will be raised according to its grass-fed protocols, with a guaranteed purchase price."
+    },
+    {
+     "letter": "M",
+     "text": "switching N.synonymous O.trend Why more Farmers Are Switching to grass-Fed meat and dairy"
     }
    ],
    "questions": [
@@ -23747,7 +24309,7 @@ window.CET6_PAPERS = [
        "The melting ice cover will destroy the great Antarctic wilderness.",
        "The pristine waters around the Antarctic will disappear forever."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -23759,7 +24321,7 @@ window.CET6_PAPERS = [
        "Industrial fishing and climate change in the Antarctic region in recent years.",
        "Krill fishing in the Antarctic has worsened the pollution of the pristine waters."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -23795,7 +24357,7 @@ window.CET6_PAPERS = [
        "It is most likely to become the ultimate retreat for species like the king penguin.",
        "Only a few of its islands can serve as huge breeding grounds for king penguins. Part IV"
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -23811,10 +24373,10 @@ window.CET6_PAPERS = [
   "title": "2019年12月大学英语六级真题（第3套）",
   "audio": "assets/audio/2019-12-3.mp3",
   "source": "2019年12月六级（第三套）试题.pdf",
-  "answerNote": "缺答案41题[2, 3, 4, 7, 8, 9, 10, 11]",
-  "answerCount": 14,
+  "answerNote": "缺答案38题[2, 3, 4, 7, 8, 9, 10, 11]",
+  "answerCount": 17,
   "totalCount": 55,
-  "gradeable": false
+  "gradeable": true
  },
  {
   "writing": {
@@ -24035,7 +24597,7 @@ window.CET6_PAPERS = [
         "To understand the mechanism of the human brain.",
         "To see if they are inherent traits affecting learning."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -24088,7 +24650,7 @@ window.CET6_PAPERS = [
         "Technological advances would create many new jobs.",
         "Most workers could afford to have house of their own."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -24117,7 +24679,7 @@ window.CET6_PAPERS = [
         "It has become something of a joke among Germans.",
         "It has become a typical symbol of German efficiency."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -24227,12 +24789,12 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "K",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "C",
      "analysis": ""
     },
     {
@@ -24257,12 +24819,12 @@ window.CET6_PAPERS = [
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "H",
      "analysis": ""
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
@@ -24272,7 +24834,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     }
    ]
@@ -24325,7 +24887,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "But can people overdo protein? Pipitone says you do have to be careful. Too much protein can cause nausea, cramps, headaches, fatigue, and bloating. Dehydration is also a risk when you eat too much protein. Pipitone says if you increase protein, you also have to increase your fluid intake. “I always tell people to make sure they're drinking enough fluids,” which for the average person is 60 to 70 ounces a day, which translates into eight 8-ounce glasses of water or liquid per day. [M]There have been some indications that extra protein makes the kidneys work harder which could be problematic for individuals with a history of kidney disease and for them, the supplements may increase the risk of kidney stones, she says. [N]Bottom Line: if you think you need more protein in your diet, consider these questions: Are you are an extreme athlete; are you recovering from injury or surgery; or are you are 60 years or older? If so, adding high protein foods like eggs and meat products to your diet can be beneficial. And, if you're not sure, it is always a good idea to check with your primary care provide."
+     "text": "But can people overdo protein? Pipitone says you do have to be careful. Too much protein can cause nausea, cramps, headaches, fatigue, and bloating. Dehydration is also a risk when you eat too much protein. Pipitone says if you increase protein, you also have to increase your fluid intake. “I always tell people to make sure they're drinking enough fluids,” which for the average person is 60 to 70 ounces a day, which translates into eight 8-ounce glasses of water or liquid per day."
+    },
+    {
+     "letter": "M",
+     "text": "There have been some indications that extra protein makes the kidneys work harder which could be problematic for individuals with a history of kidney disease and for them, the supplements may increase the risk of kidney stones, she says."
+    },
+    {
+     "letter": "N",
+     "text": "Bottom Line: if you think you need more protein in your diet, consider these questions: Are you are an extreme athlete; are you recovering from injury or surgery; or are you are 60 years or older? If so, adding high protein foods like eggs and meat products to your diet can be beneficial. And, if you're not sure, it is always a good idea to check with your primary care provide."
+    },
+    {
+     "letter": "O",
+     "text": "warrant How Much Protein Do You Really Need?"
     }
    ],
    "questions": [
@@ -24430,7 +25004,7 @@ window.CET6_PAPERS = [
        "They are hypocritical.",
        "They lack willpower."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -24442,7 +25016,7 @@ window.CET6_PAPERS = [
        "Adjusting one&#39;s behavior gradually over a period of time.",
        "Considering ways of reducing one&#39;s psychological burdens. Industrial fishing for krill(磷虾) in the unspoilt waters around Antarctica is threatening the future of one of the worlds last great wildernesses, according to a new report. The study by Greenpeace analysed the movements of krill fishing vessels in the region and found they were increasingly operating &quot;in the immediate vicinity of penguin colonies and whale-feeding grounds&quot;.It also highlights incidents of fishing boats being involved in groundings, oil spills and accidents, which posed a serious threat to the Antarctic ecosystem. The report, published on Tuesday, comes amid growing concern about the impact of fishing and climate change on the Antarctic. A global campaign has been launched to create a network of ocean sanctuaries to protect the seas in the region and Greenpeace is calling for an immediate halt to fishing in areas being considered for sanctuary status. Frida Bengtsson from Greenpeace's Protect the Antarctic campaign said:\"If the krill industry wants to show it's a responsible player, then it should be voluntarily getting out of any area which is being proposed as an ocean sanctuary, and should instead be backing the protection of these huge tracts of the Antarctic.\" A global campaign has been launched to turn a huge tract of Antarctic seas into ocean sanctuaries protecting wildlife and banning not just krill fishing, but all fishing. One was created in the Ross Sea in 2016, another reserve is being proposed in a vast area of the Weddell Sea, and a third sanctuary is under consideration in the area west of the Antarctic Peninsula--a key krill fishing area. The Commission for the Conservation of Antarctic Marine Living Resources(CCAMLR) manages the seas around Antarctica. It will decide on the Weddell Sea sanctuary proposal at a conference in Australia in October, although a decision on the peninsula sanctuary is not expected until later. Keith Reid, a science manager at CCAMLR, said that the organisation sought\"a balance between protection, conservation and sustainable fishing in the Southern Ocean. He said although more fishing was taking place nearer penguin colonies it was often happening later in the season when these colonies were empty. The creation of a system of marine protected areas is a key part of ongoing scientific and policy discussions in CCAMLR, \" he added.\"Our long-term operation in the region depends on a healthy and thriving Antarctic marine ecosystem, which is why we have always had an open dialogue with the environmental non-governmental organisations. We strongly intend to continue this dialogue, including talks with Greenpeace, to discuss improvements based on the latest scientific data. We are not the ones to decide on the establishment of marine protected areas, but we hope to contribute positivelly with our knowledge and experience."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      }
     ]
@@ -24459,7 +25033,7 @@ window.CET6_PAPERS = [
        "It was carried out too close to the habitats of penguins and whales.",
        "It posed an unprecedented threat to the wildlife around Antarctica."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -24507,7 +25081,7 @@ window.CET6_PAPERS = [
        "A provider of the needed expertise.",
        "An initiator of marine sanctuaries. Part IV"
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -24523,8 +25097,8 @@ window.CET6_PAPERS = [
   "title": "2019年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2019-12-2.mp3",
   "source": "2019年12月六级（第二套）试题.pdf",
-  "answerNote": "缺答案31题[16, 18, 19, 20, 22, 24, 25, 26]",
-  "answerCount": 24,
+  "answerNote": "缺答案19题[18, 19, 24, 25, 34, 36, 37, 38]",
+  "answerCount": 36,
   "totalCount": 55,
   "gradeable": true
  },
@@ -25740,7 +26314,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Hobbyists and students are gaining access to technologies without being part of a long-standing amateur establishment. They're still constrained by funders, launch providers and a series of regulations - all of which rein in what CubeSat developers can and cannot do. But there's a danger they're ill-equipped to think through potential unintended consequences. What these unintended consequences might be is admittedly far from clear. Yet we know innovators can be remarkably creative with taking technologies in unexpected directions. Think of something as seemingly benign as the cellphone - we have microfinance and text-based social networking at one end of the spectrum, and improvised (临时制作的) explosive devices at the other. [M] This is where a culture of social responsibility around CubeSats becomes important - not simply to ensure that physical risks are minimized, but to engage with a much larger community in anticipating and managing less obvious consequences of the technology. This is not an easy task. Yet the 'evidence from AMSAT and other areas of technology development suggests that responsible amateur communities can and do emerge around novel technologies. The challenge here, of course, is ensuring that what an amateur communities considers to be responsible, actually is. Here's where there needs to be a much wider public conversation that extends beyond government agencies and scientific communities to include students, hobbyists, and anyone who may potentially stand to be affected by the use of CubeSat technology."
+     "text": "Hobbyists and students are gaining access to technologies without being part of a long-standing amateur establishment. They're still constrained by funders, launch providers and a series of regulations - all of which rein in what CubeSat developers can and cannot do. But there's a danger they're ill-equipped to think through potential unintended consequences. What these unintended consequences might be is admittedly far from clear. Yet we know innovators can be remarkably creative with taking technologies in unexpected directions. Think of something as seemingly benign as the cellphone - we have microfinance and text-based social networking at one end of the spectrum, and improvised (临时制作的) explosive devices at the other."
+    },
+    {
+     "letter": "M",
+     "text": "This is where a culture of social responsibility around CubeSats becomes important - not simply to ensure that physical risks are minimized, but to engage with a much larger community in anticipating and managing less obvious consequences of the technology. This is not an easy task. Yet the 'evidence from AMSAT and other areas of technology development suggests that responsible amateur communities can and do emerge around novel technologies. The challenge here, of course, is ensuring that what an amateur communities considers to be responsible, actually is. Here's where there needs to be a much wider public conversation that extends beyond government agencies and scientific communities to include students, hobbyists, and anyone who may potentially stand to be affected by the use of CubeSat technology."
     }
    ],
    "questions": [
@@ -26453,7 +27031,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Start with a trial program, and expect to change the details as you go. Any take-back program will likely change over time, depending on what works for your customers and company goals. Maybe you see low customer participation at first, or conversely, so much success that the cost of recycling becomes too high. Best Buy, for instance, has been bearing the lion’s share of e-waste volume since two of its largest competitors, Amazon and Wal-mart, do not have their own recycling programs. Since the launch of its program, Best Buy changed its policy to add a $25 fee for recycling old televisions in order to keep the program going. [M] Build a culture of collective values with customers. A stronger relationship between the retailer/producer and the consumer isn’t just about financial incentives. By creating more awareness around your efforts to reduce waste, and by developing a culture of responsibility, repair, and reuse, you can build customer loyalty based on shared values and responsibilities. [N] These examples are just the tip of the iceberg, but they demonstrate how helping customers get more use of their materials can transform value chains and operations. Reducing waste by incorporating used materials into production can cut costs and decrease the price of procurement (采购): less to be procured from the outside and more to be re-utilized from the inside. [O] Companies play a big role in creating a circular economy, in which value is generating less from extracting new resources and more from getting better use out of the resources we already have--but they must also get customers engaged in the process."
+     "text": "Start with a trial program, and expect to change the details as you go. Any take-back program will likely change over time, depending on what works for your customers and company goals. Maybe you see low customer participation at first, or conversely, so much success that the cost of recycling becomes too high. Best Buy, for instance, has been bearing the lion’s share of e-waste volume since two of its largest competitors, Amazon and Wal-mart, do not have their own recycling programs. Since the launch of its program, Best Buy changed its policy to add a $25 fee for recycling old televisions in order to keep the program going."
+    },
+    {
+     "letter": "M",
+     "text": "Build a culture of collective values with customers. A stronger relationship between the retailer/producer and the consumer isn’t just about financial incentives. By creating more awareness around your efforts to reduce waste, and by developing a culture of responsibility, repair, and reuse, you can build customer loyalty based on shared values and responsibilities."
+    },
+    {
+     "letter": "N",
+     "text": "These examples are just the tip of the iceberg, but they demonstrate how helping customers get more use of their materials can transform value chains and operations. Reducing waste by incorporating used materials into production can cut costs and decrease the price of procurement (采购): less to be procured from the outside and more to be re-utilized from the inside."
+    },
+    {
+     "letter": "O",
+     "text": "Companies play a big role in creating a circular economy, in which value is generating less from extracting new resources and more from getting better use out of the resources we already have--but they must also get customers engaged in the process."
     }
    ],
    "questions": [
@@ -27165,7 +27755,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "So far, the main thing many large retailers have done in response to all this is to open online stores, so people will come to them directly rather than to Amazon and its smaller online rivals．Many are having the same problem that newspapers have. Even if they get online traffic, they struggle to make enough money online to compensate for what they are losing offline. [M] A few seem to be making this work．Among large traditional retailers, Walmart recently reported the best results, leading its stock price to surge, while Macy’s, Target, and Nordstrom’s dropped. Yet Walmart’s year-over-year online sales only grew 7 percent, leading its CEO to lament (哀叹), “Growth here is too slow．”Part of the problem is that almost two decades after Amazon filed the one ．click patent, the online retail shopping and buying experience is filled with frictions．A recent study graded more than 600 internet retailers on how easy it was for consumers to shop, buy, and pay．Almost half of the sites didn’t get a passing grade and only 18 percent got an A or B. [N] The turmoil on the ground in physical retail is hard to square with the Census data．Unfortunately, part of the explanation is that the Census retail data are unreliable．Our deep 100k into those data and their preparation revealed serious problems．It seems likely that Census simply misclassifies a large chunk of online sales．It is certain that the Census procedures, which lump the online sales of major traditional retailers like Walmart with “non-store retailers\"1ike food trucks．can mask major changes in individual retail categories．The bureau could easily present their data in more useful ways．but they have chosen not to. [O] Despite the turmoil, brick and mortar won’t disappear any time soon．The big questions are which, if any, of the large traditional retailers will still be on the scene in a decade or two because they have successfully reinvented themselves, which new players will operate busy stores on Main Streets and maybe even in shopping malls, and how the shopping and buying experience will have changed in each retail category．Investors shouldn’t write off brick and mortar．Whether they should bet on the traditional players who run those stores now is another matter."
+     "text": "So far, the main thing many large retailers have done in response to all this is to open online stores, so people will come to them directly rather than to Amazon and its smaller online rivals．Many are having the same problem that newspapers have. Even if they get online traffic, they struggle to make enough money online to compensate for what they are losing offline."
+    },
+    {
+     "letter": "M",
+     "text": "A few seem to be making this work．Among large traditional retailers, Walmart recently reported the best results, leading its stock price to surge, while Macy’s, Target, and Nordstrom’s dropped. Yet Walmart’s year-over-year online sales only grew 7 percent, leading its CEO to lament (哀叹), “Growth here is too slow．”Part of the problem is that almost two decades after Amazon filed the one ．click patent, the online retail shopping and buying experience is filled with frictions．A recent study graded more than 600 internet retailers on how easy it was for consumers to shop, buy, and pay．Almost half of the sites didn’t get a passing grade and only 18 percent got an A or B."
+    },
+    {
+     "letter": "N",
+     "text": "The turmoil on the ground in physical retail is hard to square with the Census data．Unfortunately, part of the explanation is that the Census retail data are unreliable．Our deep 100k into those data and their preparation revealed serious problems．It seems likely that Census simply misclassifies a large chunk of online sales．It is certain that the Census procedures, which lump the online sales of major traditional retailers like Walmart with “non-store retailers\"1ike food trucks．can mask major changes in individual retail categories．The bureau could easily present their data in more useful ways．but they have chosen not to."
+    },
+    {
+     "letter": "O",
+     "text": "Despite the turmoil, brick and mortar won’t disappear any time soon．The big questions are which, if any, of the large traditional retailers will still be on the scene in a decade or two because they have successfully reinvented themselves, which new players will operate busy stores on Main Streets and maybe even in shopping malls, and how the shopping and buying experience will have changed in each retail category．Investors shouldn’t write off brick and mortar．Whether they should bet on the traditional players who run those stores now is another matter."
     }
    ],
    "questions": [
@@ -27877,7 +28479,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "In addition, you can take a cognitive break every 90 minutes to charge your batteries. Try to not have lunch at your desk, but instead spend time outside or with your friends—not talking about work. Take all of your paid time off, which not only gives you recovery periods, but raises your productivity and likelihood of promotion. [M] As for us, we’ve started using our plane time as a work-free zone, and thus time to dip into the recovery phase. The results have been fantastic. We are usually tired already by the time we get on a plane, and the crowded space and unstable internet connection make work more challenging. Now, instead of swimming upstream, we relax, sleep, watch movies, or listen to music. And when we get off the plane, instead of being depleted, we feel recovered and ready to return to the performance zone."
+     "text": "In addition, you can take a cognitive break every 90 minutes to charge your batteries. Try to not have lunch at your desk, but instead spend time outside or with your friends—not talking about work. Take all of your paid time off, which not only gives you recovery periods, but raises your productivity and likelihood of promotion."
+    },
+    {
+     "letter": "M",
+     "text": "As for us, we’ve started using our plane time as a work-free zone, and thus time to dip into the recovery phase. The results have been fantastic. We are usually tired already by the time we get on a plane, and the crowded space and unstable internet connection make work more challenging. Now, instead of swimming upstream, we relax, sleep, watch movies, or listen to music. And when we get off the plane, instead of being depleted, we feel recovered and ready to return to the performance zone."
     }
    ],
    "questions": [
@@ -28083,7 +28689,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "",
+   "prompt": "For this part, you are allowed 30 minutes to write an essay on how to balance job responsibilities and personal interests. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -28590,7 +29196,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Merian was correct about the giant bird-eating spiders, ants building bridges with their bodies and other details. But in the same drawing, she incorrectly lumped together army and leaf-cutter ants. And instead of showing just the typical pair of eggs in a hummingbird nest, she painted four. She made other mistakes in Metamorphosis Insectorum Surinamensium as well: not every caterpillar and butterfly matched. [M] Perhaps one explanation for her mistakes is that she cut short her Suriname trip after getting sick, and completed the book at home in Amsterdam. And errors are common among some of history's most-celebrated scientific minds, too. “These errors no more invalidate Ms. Merian's work than do well-known misconceptions published by Charles Darwin or Isaac Newton,” Dr. Etheridge wrote in a paper that argued that too many have wrongly focused on the mistakes of her work. [N] Merian’s paintings inspired artists and ecologists. In an 1801 drawing from his book, General Zoology Amphibia, George Shaw, an English botanist and zoologist, credited Merian for describing a frog in the account of her South American expedition, and named the young tree frog after her in his portrayal of it. It wouldn't be fair to give Merian all the credit. She received assistance naming plants, making sketches and referencing the work of others. Her daughters helped her color her drawings. [O] Merian also made note of the help she received from the natives of Suriname, as well as slaves or servants that assisted her. In some instances she wrote moving passages that included her helpers in descriptions. As she wrote in her description of the peacock flower, “The Indians, who are not treated well by their Dutch masters, use the seeds to abort their children, so that they will not become slaves like themselves. The black slaves from Guinea and Angola have demanded to be well treated, threatening to refuse to have children. In fact, they sometimes take their own lives because they are treated so badly, and because they believe they will be born again, free and living in their own land. They told me this themselves.” [P] Londa Schiebinger, a professor of the history of science at Stanford University, called this passage rather astonishing. It's particularly striking centuries later when these issues are still prominent in public discussions about social justice and women’s rights. “She was ahead of her time,” Dr. Etheridge said."
+     "text": "Merian was correct about the giant bird-eating spiders, ants building bridges with their bodies and other details. But in the same drawing, she incorrectly lumped together army and leaf-cutter ants. And instead of showing just the typical pair of eggs in a hummingbird nest, she painted four. She made other mistakes in Metamorphosis Insectorum Surinamensium as well: not every caterpillar and butterfly matched."
+    },
+    {
+     "letter": "M",
+     "text": "Perhaps one explanation for her mistakes is that she cut short her Suriname trip after getting sick, and completed the book at home in Amsterdam. And errors are common among some of history's most-celebrated scientific minds, too. “These errors no more invalidate Ms. Merian's work than do well-known misconceptions published by Charles Darwin or Isaac Newton,” Dr. Etheridge wrote in a paper that argued that too many have wrongly focused on the mistakes of her work."
+    },
+    {
+     "letter": "N",
+     "text": "Merian’s paintings inspired artists and ecologists. In an 1801 drawing from his book, General Zoology Amphibia, George Shaw, an English botanist and zoologist, credited Merian for describing a frog in the account of her South American expedition, and named the young tree frog after her in his portrayal of it. It wouldn't be fair to give Merian all the credit. She received assistance naming plants, making sketches and referencing the work of others. Her daughters helped her color her drawings."
+    },
+    {
+     "letter": "O",
+     "text": "Merian also made note of the help she received from the natives of Suriname, as well as slaves or servants that assisted her. In some instances she wrote moving passages that included her helpers in descriptions. As she wrote in her description of the peacock flower, “The Indians, who are not treated well by their Dutch masters, use the seeds to abort their children, so that they will not become slaves like themselves. The black slaves from Guinea and Angola have demanded to be well treated, threatening to refuse to have children. In fact, they sometimes take their own lives because they are treated so badly, and because they believe they will be born again, free and living in their own land. They told me this themselves.” [P] Londa Schiebinger, a professor of the history of science at Stanford University, called this passage rather astonishing. It's particularly striking centuries later when these issues are still prominent in public discussions about social justice and women’s rights. “She was ahead of her time,” Dr. Etheridge said."
     }
    ],
    "questions": [
@@ -28791,7 +29409,8 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案23题[4, 11, 12, 14, 17, 26, 27, 28]",
   "answerCount": 32,
   "totalCount": 55,
-  "gradeable": true
+  "gradeable": true,
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。"
  },
  {
   "writing": {
@@ -29138,7 +29757,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Just off the coast of Southern California sits Santa Cruz Island, where a magical creature called the island fox {{26}} . A decade ago, this island’s ecosystem was in {{27}} . Wild pigs attracted golden eagles from the mainland, and those flying {{28}} crashed the fox population. So the Nature Conservancy launched a {{29}} war against the pigs, complete with helicopters and sharp shooters. And it worked. Today, federal agencies are pulling the island fox from the Endangered Species List. It’s the fastest-ever recovery of a mammal, joining peers like the Louisiana black bear as glowing successes in the history of the Endangered Species Act. But the recovery of Santa Cruz Island isn’t just about the fox. The Nature Conservancy has {{30}} war on a multitude of invasive species here, from sheep to plants to the {{31}} Argentine ant. “Our philosophy with the island has always been, ‘OK, {{32}} the threats and let the island go back to what it was,’” says ecologist Christina Boser. And it appears to be working. Native plants are coming back, and the fox once again bounds about carefree. But keeping those foxes from harm will occupy Boser and her colleagues for years to come. You see, humans are still allowed on Santa Cruz Island, and they bring dogs. So Boser has to vaccinate her foxes against various diseases. “We’re obligated to keep a pulse on the population for at least five years after the foxes are delisted,” says Boser. That includes tagging the foxes and {{33}} their numbers to ensure nothing goes wrong. This is the story of the little fox that has come back, and the people who have {{34}} their lives to protecting it. This is the story of wildlife conservation in the age of mass {{35}} .",
+   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Just off the coast of Southern California sits Santa Cruz Island, where a magical creature called the island fox {{26}} . A decade ago, this island’s ecosystem was in {{27}} . Wild pigs attracted golden eagles from the mainland, and those flying {{28}} crashed the fox population. So the Nature Conservancy launched a {{29}} war against the pigs, complete with helicopters and sharp shooters. And it worked. Today, federal agencies are pulling the island fox from the Endangered Species List. It’s the fastest-ever recovery of a mammal, joining peers like the Louisiana black bear as glowing successes in the history of the Endangered Species Act. But the recovery of Santa Cruz Island isn’t just about the fox. The Nature Conservancy has {{30}} war on a multitude of invasive species here, from sheep to plants to the {{31}} Argentine ant. “Our philosophy with the island has always been, ‘OK, {{32}} the threats and let the island go back to what it was,’” says ecologist Christina Boser. And it appears to be working. Native plants are coming back, and the fox once again bounds about carefree. But keeping those foxes from harm will occupy Boser and her colleagues for years to come. You see, humans are still allowed on Santa Cruz Island, and they bring dogs. So Boser has to vaccinate her foxes against various diseases. “We’re obligated to keep a pulse on the population for at least five years after the foxes are delisted,” says Boser. That includes tagging the foxes and {{33}} their numbers to ensure nothing goes wrong. This is the story of the little fox that has come back, and the people who have {{34}} their lives to protecting it. This is the story of wildlife conservation in the age of mass {{35}} ",
    "bank": [
     {
      "letter": "A",
@@ -29302,7 +29921,15 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Some parents find the best route for them is not to share at all. Bridget O’Hanlon and her husband, who live in Cleveland, decided before their daughter was born that they would not post her photos online. When a few family members did post pictures, O’Hanlon and her husband made their wishes clear. “It’s been hard not to share pictures of her because people always want to know how babies and toddlers (学走路的孩子) are doing and to see pictures, but we made the decision to have social media while she did not,” O’Hanlon said. Similarly, Alison Jamison of New York decided with her husband that their child had a right to their own online identity. They did use an invitation-only photo sharing platform so that friends and family, including those far away, could see the photos, but they stood firm, simply refusing to put their child’s photos on other social media platforms. [M] “For most families, it’s a journey. Sometimes it goes wrong, but most of the time it doesn’t,” says Swanson, who recommends starting to ask children permission to post narratives or photos around ages 6 to 8. “We’ll learn more and more what our tolerance is. We can ask our kids to help us learn as a society what’s okay and what’s not.” [N] Indeed, that learning process goes both ways. Bria Dunham, a mother in Somerville, Massachusetts, was so excited to watch a moment of brotherly bonding while her first-grader and baby took a bath together that she snapped a few photos. But when she considered posting them online, she took the perspective of her son: How would he feel if his classmates’ parents saw photos of him chest-up in the bathtub? “It made me think about how I’m teaching him to have ownership of his own body and how what is shared today endures into the future,” Dunham says. “So I kept the pictures to myself and accepted this as one more step in supporting his increasing autonomy.”"
+     "text": "Some parents find the best route for them is not to share at all. Bridget O’Hanlon and her husband, who live in Cleveland, decided before their daughter was born that they would not post her photos online. When a few family members did post pictures, O’Hanlon and her husband made their wishes clear. “It’s been hard not to share pictures of her because people always want to know how babies and toddlers (学走路的孩子) are doing and to see pictures, but we made the decision to have social media while she did not,” O’Hanlon said. Similarly, Alison Jamison of New York decided with her husband that their child had a right to their own online identity. They did use an invitation-only photo sharing platform so that friends and family, including those far away, could see the photos, but they stood firm, simply refusing to put their child’s photos on other social media platforms."
+    },
+    {
+     "letter": "M",
+     "text": "“For most families, it’s a journey. Sometimes it goes wrong, but most of the time it doesn’t,” says Swanson, who recommends starting to ask children permission to post narratives or photos around ages 6 to 8. “We’ll learn more and more what our tolerance is. We can ask our kids to help us learn as a society what’s okay and what’s not.”"
+    },
+    {
+     "letter": "N",
+     "text": "Indeed, that learning process goes both ways. Bria Dunham, a mother in Somerville, Massachusetts, was so excited to watch a moment of brotherly bonding while her first-grader and baby took a bath together that she snapped a few photos. But when she considered posting them online, she took the perspective of her son: How would he feel if his classmates’ parents saw photos of him chest-up in the bathtub? “It made me think about how I’m teaching him to have ownership of his own body and how what is shared today endures into the future,” Dunham says. “So I kept the pictures to myself and accepted this as one more step in supporting his increasing autonomy.”"
     }
    ],
    "questions": [
@@ -29916,52 +30543,52 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "D",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "N",
      "analysis": ""
     },
     {
      "no": 29,
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "F",
      "analysis": ""
     },
     {
      "no": 31,
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "C",
      "analysis": ""
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "B",
      "analysis": ""
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "O",
      "analysis": ""
     }
    ]
@@ -30014,7 +30641,15 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": ". Likewise, star faculty is not always found where you’d expect. Big name schools are not necessarily the best places for professors ； plus, many professors split teaching time between multiple colleges and/or universities. This means, for instance, a CUNY student could reasonably expect to receive the same quality of instruction from a prestigious professor as they would if they were enrolled in the same class at NYU. [M]. It’s possible that some hiring managers may be drawn to candidates with a particular educational résumé, but it’s no guarantee. According to a 2012 survey described in The Atlantic, college reputation ranked lowest in relative importance of attributes in evaluating graduates for hire, beaten out by top factors like internships, employment during college, college major, volunteer experience, and extracurriculars. [N]. Maybe students who choose less prestigious universities are bound to succeed because they are determined to. I tend to think so. In any case, if I could do it again, I’d still make the same choice. Today I’m debt-free, resourceful—and I understand that even the shiniest packaging can’t predict what you’ll find on the inside."
+     "text": ". Likewise, star faculty is not always found where you’d expect. Big name schools are not necessarily the best places for professors ； plus, many professors split teaching time between multiple colleges and/or universities. This means, for instance, a CUNY student could reasonably expect to receive the same quality of instruction from a prestigious professor as they would if they were enrolled in the same class at NYU."
+    },
+    {
+     "letter": "M",
+     "text": ". It’s possible that some hiring managers may be drawn to candidates with a particular educational résumé, but it’s no guarantee. According to a 2012 survey described in The Atlantic, college reputation ranked lowest in relative importance of attributes in evaluating graduates for hire, beaten out by top factors like internships, employment during college, college major, volunteer experience, and extracurriculars."
+    },
+    {
+     "letter": "N",
+     "text": ". Maybe students who choose less prestigious universities are bound to succeed because they are determined to. I tend to think so. In any case, if I could do it again, I’d still make the same choice. Today I’m debt-free, resourceful—and I understand that even the shiniest packaging can’t predict what you’ll find on the inside."
     }
    ],
    "questions": [
@@ -30213,8 +30848,8 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-06-3.mp3",
   "source": "第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案34题[1, 2, 3, 4, 5, 6, 7, 8, 9, 11]",
-  "answerCount": 21,
+  "answerNote": "缺答案24题[1, 2, 3, 4, 5, 6, 7, 8, 9, 11]",
+  "answerCount": 31,
   "totalCount": 55,
   "gradeable": true
  },
@@ -30629,52 +31264,52 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "K",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "C",
      "analysis": ""
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "M",
      "analysis": ""
     },
     {
      "no": 29,
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "H",
      "analysis": ""
     },
     {
      "no": 31,
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "N",
      "analysis": ""
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "I",
      "analysis": ""
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "F",
      "analysis": ""
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     }
    ]
@@ -30921,8 +31556,8 @@ window.CET6_PAPERS = [
   "title": "2018年6月大学英语六级真题（第2套）",
   "audio": "assets/audio/2018-06-2.mp3",
   "source": "第2套.pdf",
-  "answerNote": "缺答案33题[1, 2, 3, 4, 5, 6, 7, 8]",
-  "answerCount": 22,
+  "answerNote": "缺答案23题[1, 2, 3, 4, 5, 6, 7, 8]",
+  "answerCount": 32,
   "totalCount": 55,
   "gradeable": true
  },
@@ -31337,52 +31972,52 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "K",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "M",
      "analysis": ""
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     },
     {
      "no": 29,
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "F",
      "analysis": ""
     },
     {
      "no": 31,
-     "answer": "",
+     "answer": "D",
      "analysis": ""
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "I",
      "analysis": ""
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "O",
      "analysis": ""
     }
    ]
@@ -31633,8 +32268,8 @@ window.CET6_PAPERS = [
   "title": "2018年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2018-06-1.mp3",
   "source": "第1套.pdf",
-  "answerNote": "缺答案32题[1, 2, 3, 4, 5, 6, 7, 8]",
-  "answerCount": 23,
+  "answerNote": "缺答案22题[1, 2, 3, 4, 5, 6, 7, 8]",
+  "answerCount": 33,
   "totalCount": 55,
   "gradeable": true
  },
@@ -32107,7 +32742,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "B",
-     "text": "After revelations by the former National Security Agency contractor Edward J. Snowden in 2013 that the government both cozied up to ( 讨好) certain tech companies and hacked into others to gain access to private data on an enormous scale, tech giants began to recognize the United States government as a hostile actor. But if the confrontation has crystallized in this latest battle, it may already be heading toward a predictable conclusion: In the long run, the tech companies are destined to emerge victorious."
+     "text": "After revelations by the former National Security Agency contractor Edward"
     },
     {
      "letter": "C",
@@ -32139,7 +32774,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "J",
-     "text": "Apple and other tech companies hold another ace: the technical means to keep making their devices more and more inaccessible. Note that Apple’s public opposition to the government’s request is itself a hindrance to mass government intrusion. And to get at the contents of a single iPhone, the government says it needs a court order and Apple’s help to write new code; in earlier versions of the iPhone, ones that were created before Apple found religion on ( 热衷于) privacy, the F.B.I. may have been able to break into the device by itself."
+     "text": "Snowden in 2013 that the government both cozied up to ( 讨好) certain tech companies and hacked into others to gain access to private data on an enormous scale, tech giants began to recognize the United States government as a hostile actor. But if the confrontation has crystallized in this latest battle, it may already be heading toward a predictable conclusion: In the long run, the tech companies are destined to emerge victorious."
     },
     {
      "letter": "K",
@@ -32147,7 +32782,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "That’s not to say that the outcome of the San Bernardino case is insignificant. As Apple and several security experts have argued, an order compelling Apple to write software that gives the F.B.I. access to the iPhone in question would establish an unsettling precedent. The order essentially asks Apple to hack its own devices, and once it is in place, the precedent could be used to justify law enforcement efforts to get around encryption technologies in other investigations far removed from national security threats. [M] Once armed with a method for gaining access to iPhones, the government could ask to use it proactively ( 先发制人地), before a suspected terrorist attack - leaving Apple in a bind as to whether to comply or risk an attack and suffer a publicrelations nightmare. “This is a brand-new salvo in the war against encryption,” Mr. Opsahl said. “We’ve had plenty of debates in Congress and the media over whether the government should have a backdoor, and this is an end run around that - here they come with an order to create that backdoor.” [N] Yet it’s worth noting that even if Apple ultimately loses this case, it has plenty of technical means to close a backdoor over time. “If they’re anywhere near worth their salt as engineers, I bet they’re rethinking their threat model as we speak,” said Jonathan Zdziarski, a digital forensic expert who studies the iPhone and its vulnerabilities. [O] One relatively simple fix, Mr. Zdziarski said, would be for Apple to modify future versions of the iPhone to require a user to enter a passcode before the phone will accept the sort of modified operating system that the F.B.I. wants Apple to create. That way, Apple could not unilaterally introduce a code that weakens the iPhone — a user would have to consent to it. [P] “Nothing is 100 percent hacker-proof,” Mr. Zdziarski said, but he pointed out that the judge’s order in this case required Apple to provide “reasonable security assistance” to unlock Mr. Farook’s phone. If Apple alters the security model of future iPhones so that even its own engineers’ “reasonable assistance” will not be able to crack a given device when compelled by the government, a precedent set in this case might lose its lasting force. In other words, even if the F.B.I. wins this case, in the long run, it loses."
+     "text": "That’s not to say that the outcome of the San Bernardino case is insignificant. As Apple and several security experts have argued, an order compelling Apple to write software that gives the F.B.I. access to the iPhone in question would establish an unsettling precedent. The order essentially asks Apple to hack its own devices, and once it is in place, the precedent could be used to justify law enforcement efforts to get around encryption technologies in other investigations far removed from national security threats."
+    },
+    {
+     "letter": "M",
+     "text": "Once armed with a method for gaining access to iPhones, the government could ask to use it proactively ( 先发制人地), before a suspected terrorist attack - leaving Apple in a bind as to whether to comply or risk an attack and suffer a publicrelations nightmare. “This is a brand-new salvo in the war against encryption,” Mr. Opsahl said. “We’ve had plenty of debates in Congress and the media over whether the government should have a backdoor, and this is an end run around that - here they come with an order to create that backdoor.”"
+    },
+    {
+     "letter": "N",
+     "text": "Yet it’s worth noting that even if Apple ultimately loses this case, it has plenty of technical means to close a backdoor over time. “If they’re anywhere near worth their salt as engineers, I bet they’re rethinking their threat model as we speak,” said Jonathan Zdziarski, a digital forensic expert who studies the iPhone and its vulnerabilities."
+    },
+    {
+     "letter": "O",
+     "text": "One relatively simple fix, Mr. Zdziarski said, would be for Apple to modify future versions of the iPhone to require a user to enter a passcode before the phone will accept the sort of modified operating system that the F.B.I. wants Apple to create. That way, Apple could not unilaterally introduce a code that weakens the iPhone — a user would have to consent to it. [P] “Nothing is 100 percent hacker-proof,” Mr. Zdziarski said, but he pointed out that the judge’s order in this case required Apple to provide “reasonable security assistance” to unlock Mr. Farook’s phone. If Apple alters the security model of future iPhones so that even its own engineers’ “reasonable assistance” will not be able to crack a given device when compelled by the government, a precedent set in this case might lose its lasting force. In other words, even if the F.B.I. wins this case, in the long run, it loses."
     }
    ],
    "questions": [
@@ -32860,7 +33507,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Despite complications and concerns, the upsides of sharing can be significant. For example, when information is uploaded to a repository, a digital object identifier(DOI)is assigned. Scientists can use a DOI to publish each step of the research life cycle, not just the final paper. In so doing, they can potentially get three citations- one each for the data and software. in addition to the paper itself. And although some say that citations for software or data have little currency in academia, they can have other benefits. [M] Many advocates think that transparent data procedures with a date and time stamp will protect scientists from being scooped. \"This is the sweet spot between sharing and getting credit for it. while discouraging plagiarism( 剽窃). \" says Ivo Grigorov, a project coordinator at the National Institute of Aquatic Resources Research Secretariat in Charlottenlund, Denmark. Hogg says that scooping is less of a problem than many think. \"The two cases I'm familiar with didn't involve open data or code, \"he says. [N] Open science also offers junior researchers the chance to level the playing field by gaining better access to crucial date. Ross Mounce, a postdoc studying evolutionary biology at the University of Cambridge, UK, is a vocal champion of open science, partly because his fossil based research on access to others' data. He says that more openness in science could help to discourage what some perceive as a common practice of shutting out early-career scientists' requests for data. [O] Communication also helps for those who worry about jeopardizing a collaboration, he says, Concerns about open science should be discussed at the outset of a study. “Whenever you start a project with someone, you have to establish a clear understanding of expectations for who owns the data, at what point they go public and who can do what with them,” he says. [P] In the end, sharing data, software and materials with colleagues can help an early -career researcher to gain recognition--a crucial component of success. \"The thing you are searching for reputation\" says Titus Brown, a genomics( 基因组学) researcher at the University of California, Davis. \"To get grants and jobs you have to be relevant and achieve some level of public recognition. Anything you do that advances your presence- especially in a larger sphere, outside the communities you know- is a net win.\""
+     "text": "Despite complications and concerns, the upsides of sharing can be significant. For example, when information is uploaded to a repository, a digital object identifier(DOI)is assigned. Scientists can use a DOI to publish each step of the research life cycle, not just the final paper. In so doing, they can potentially get three citations- one each for the data and software. in addition to the paper itself. And although some say that citations for software or data have little currency in academia, they can have other benefits."
+    },
+    {
+     "letter": "M",
+     "text": "Many advocates think that transparent data procedures with a date and time stamp will protect scientists from being scooped. \"This is the sweet spot between sharing and getting credit for it. while discouraging plagiarism( 剽窃). \" says Ivo Grigorov, a project coordinator at the National Institute of Aquatic Resources Research Secretariat in Charlottenlund, Denmark. Hogg says that scooping is less of a problem than many think. \"The two cases I'm familiar with didn't involve open data or code, \"he says."
+    },
+    {
+     "letter": "N",
+     "text": "Open science also offers junior researchers the chance to level the playing field by gaining better access to crucial date. Ross Mounce, a postdoc studying evolutionary biology at the University of Cambridge, UK, is a vocal champion of open science, partly because his fossil based research on access to others' data. He says that more openness in science could help to discourage what some perceive as a common practice of shutting out early-career scientists' requests for data."
+    },
+    {
+     "letter": "O",
+     "text": "Communication also helps for those who worry about jeopardizing a collaboration, he says, Concerns about open science should be discussed at the outset of a study. “Whenever you start a project with someone, you have to establish a clear understanding of expectations for who owns the data, at what point they go public and who can do what with them,” he says. [P] In the end, sharing data, software and materials with colleagues can help an early -career researcher to gain recognition--a crucial component of success. \"The thing you are searching for reputation\" says Titus Brown, a genomics( 基因组学) researcher at the University of California, Davis. \"To get grants and jobs you have to be relevant and achieve some level of public recognition. Anything you do that advances your presence- especially in a larger sphere, outside the communities you know- is a net win.\""
     }
    ],
    "questions": [
@@ -33572,7 +34231,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "I have a confession. Even though I study habit-forming technology for a living, disconnecting is not easy for me. I'm online far more than I'd like. Like Schwartz and so many others, I often find myself distracted and off tack. I wanted to know why so I began self-monitoring to try to understand my behavior. That's when I discovered an uncomfortable truth. I use technology as an escape. When I'm doing something I'd rather not do, or when I'm someplace I'd rather not be, I use my phone to port myself elsewhere. I found that this ability to instantly shift my attention was often a good thing, like when passing time on public transportation, But frequently my tech use was not so benign. When I faced difficult work, like thinking through an article idea or editing the same draft for the hundredth time, for example, a more sinister screen would draw me in. I could easily escape discomfort. temporarily. by answering email or browsing the web under the pretense of so-called “research.” Though I desperately wanted to lay blame elsewhere, I finally had to admit that my bad habits had less to do with new-age. technology and more to do with old-fashioned procrastination(拖延） [M] It's easy to blame technology for being so distracting, but distraction is nothing new. Aristotle and Socrates debated the nature of “akrasia”--our tendency to do things against our interests. If we're honest with ourselves, tech is just another way to occupy our time and minds, If we weren’t on our devices. We’d likely do similarly unproductive. [N] Personal technology is indeed more engaging than ever, and there's no doubt companies are engineering their products and services to be more compelling and attractive. But would we want it any other way? The intended result of making something better is that people use it more. That's not necessarily a problem, that's progress. [O] These improvements don't mean we shouldn't attempt to control our use of technology. In order to make sure it doesn't control us, we should come to terms with the fact that it's more than the technology itself that’s responsible for our habits. Our workplace culture, social norms and individual behaviors all play a part. To put technology in its place, we must be conscious not only of how technology is changing, but also of how it is changing us."
+     "text": "I have a confession. Even though I study habit-forming technology for a living, disconnecting is not easy for me. I'm online far more than I'd like. Like Schwartz and so many others, I often find myself distracted and off tack. I wanted to know why so I began self-monitoring to try to understand my behavior. That's when I discovered an uncomfortable truth. I use technology as an escape. When I'm doing something I'd rather not do, or when I'm someplace I'd rather not be, I use my phone to port myself elsewhere. I found that this ability to instantly shift my attention was often a good thing, like when passing time on public transportation, But frequently my tech use was not so benign. When I faced difficult work, like thinking through an article idea or editing the same draft for the hundredth time, for example, a more sinister screen would draw me in. I could easily escape discomfort. temporarily. by answering email or browsing the web under the pretense of so-called “research.” Though I desperately wanted to lay blame elsewhere, I finally had to admit that my bad habits had less to do with new-age. technology and more to do with old-fashioned procrastination(拖延）"
+    },
+    {
+     "letter": "M",
+     "text": "It's easy to blame technology for being so distracting, but distraction is nothing new. Aristotle and Socrates debated the nature of “akrasia”--our tendency to do things against our interests. If we're honest with ourselves, tech is just another way to occupy our time and minds, If we weren’t on our devices. We’d likely do similarly unproductive."
+    },
+    {
+     "letter": "N",
+     "text": "Personal technology is indeed more engaging than ever, and there's no doubt companies are engineering their products and services to be more compelling and attractive. But would we want it any other way? The intended result of making something better is that people use it more. That's not necessarily a problem, that's progress."
+    },
+    {
+     "letter": "O",
+     "text": "These improvements don't mean we shouldn't attempt to control our use of technology. In order to make sure it doesn't control us, we should come to terms with the fact that it's more than the technology itself that’s responsible for our habits. Our workplace culture, social norms and individual behaviors all play a part. To put technology in its place, we must be conscious not only of how technology is changing, but also of how it is changing us."
     }
    ],
    "questions": [
@@ -34255,7 +34926,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "E",
-     "text": "One of the largest feeders for high school math competitions 一 including those that eventually lead to the IMO — is a middle school program called MathCounts. About 100,000 students around the country participate in the program’s competition series, which culminates in a national game-show-style contest held each May. The most recent one took place last week in Washington, D.C. Students join a team through their schools, which provide a volunteer coach and pay a nominal fee to send students to regional and state competitions. The 224 students who make it to the national competition get an allexpenses-paid trip."
+     "text": "One of the largest feeders for high school math competitions 一 including those that eventually lead to the IMO — is a middle school program called MathCounts. About 100,000 students around the country participate in the program’s competition series, which culminates in a national game-show-style contest held each May. The most recent one took place last week in Washington,"
     },
     {
      "letter": "F",
@@ -34283,7 +34954,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "But there are initiatives in place to try to get more underrepresented students involved in accelerated math. A New York City-based nonprofit called Bridge to Enter Mathematics runs a residential summer program aimed at getting underserved students, mostly black and Hispanic, working toward math and science careers. The summer after 7th grade, students spend three weeks on a college campus studying advanced math for seven hours a day. Over the next five years, the group helps the students get into other elite summer math programs, high-performing high schools, and eventually college. About 250 students so far have gone through the program, which receives funding from the Jack Kent Cooke Foundation. [M]“If you look at a lot of low-income communities in the United States, there are programs that are serving them, but they’re primarily centered around ‘Let’s get these kids’ grades up，’ and not around ‘let’s get these kids access to the same kinds of opportunities as more-affluent kids，’” said Daniel Zaharopol, the founder and executive director of the program. “We’re trying to create that pathway. ” Students apply to the program directly through their schools. “We want to reach parents who are not plugged into the system，” said Zaharopol. [N] In the past few years, MathCounts added two new middle school programs to try to diversify its participant pool 一the National Math Club and the Math Video Challenge. Schools or teachers who sign up for the National Math Club receive a kit fall of activities and resources, but there’s no special teacher training and no competition attached. [O] The Math Video Challenge is a competition, but a collaborative one. Teams of four students make a video illustrating a math problem and its real-world application. After the high-pressure Countdown round at this year’s national MathCounts competition, in which the top 12 students went head to head solving complex problems in rapid fire, the finalists for the Math Video Challenge took the stage to show their videos. The demographics of that group looked quite different from those in the competition round~of the 16 video finalists, 13 were girls and eight were African-American students. The video challenge does not put individual students on the hot seat — so it ’ s less intimidating by design. It also adds the element of artistic creativity to attract a new pool of students who may not see themselves as “math people.”"
+     "text": "But there are initiatives in place to try to get more underrepresented students involved in accelerated math. A New York City-based nonprofit called Bridge to Enter Mathematics runs a residential summer program aimed at getting underserved students, mostly black and Hispanic, working toward math and science careers. The summer after 7th grade, students spend three weeks on a college campus studying advanced math for seven hours a day. Over the next five years, the group helps the students get into other elite summer math programs, high-performing high schools, and eventually college. About 250 students so far have gone through the program, which receives funding from the Jack Kent Cooke Foundation."
+    },
+    {
+     "letter": "M",
+     "text": "“If you look at a lot of low-income communities in the United States, there are programs that are serving them, but they’re primarily centered around ‘Let’s get these kids’ grades up，’ and not around ‘let’s get these kids access to the same kinds of opportunities as more-affluent kids，’” said Daniel Zaharopol, the founder and executive director of the program. “We’re trying to create that pathway. ” Students apply to the program directly through their schools. “We want to reach parents who are not plugged into the system，” said Zaharopol."
+    },
+    {
+     "letter": "N",
+     "text": "In the past few years, MathCounts added two new middle school programs to try to diversify its participant pool 一the National Math Club and the Math Video Challenge. Schools or teachers who sign up for the National Math Club receive a kit fall of activities and resources, but there’s no special teacher training and no competition attached."
+    },
+    {
+     "letter": "O",
+     "text": "The Math Video Challenge is a competition, but a collaborative one. Teams of four students make a video illustrating a math problem and its real-world application. After the high-pressure Countdown round at this year’s national MathCounts competition, in which the top 12 students went head to head solving complex problems in rapid fire, the finalists for the Math Video Challenge took the stage to show their videos. The demographics of that group looked quite different from those in the competition round~of the 16 video finalists, 13 were girls and eight were African-American students. The video challenge does not put individual students on the hot seat — so it ’ s less intimidating by design. It also adds the element of artistic creativity to attract a new pool of students who may not see themselves as “math people.”"
     }
    ],
    "questions": [
@@ -34331,6 +35014,12 @@ window.CET6_PAPERS = [
      "no": 44,
      "statement": "Some math training programs primarily focus on raising students ’ math scores. 41. Some intensive summer programs are very expensive but most of them provide scholarships. Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2with a single line through the centre. Passage One Questions 46 to 50 are based on the following passage. We live today indebted to McCardell, Cashin, Hawes, Wilkins, and Maxwell, and other women who liberated American fashion from the confines of Parisian design. Independence came in tying, wrapping, storing, harmonizing, and rationalizing that wardrobe. These designers established the modem dress code, letting play suits and other active wear outfits suffice for casual clothing, allowing pants to enter the wardrobe, and prizing rationalism and versatility in dress, in contradiction to dressing for an occasion or allotment of the day. Fashion in America was logical and answerable to the will of the women who wore it. Implicitly or explicitly, American fashion addressed a democracy, whereas traditional Paris-based fashion was prescriptive and imposed on women, willing or not. In an earlier time, American fashion had also followed the dictates of Paris, or even copied and pirated specific French designs. Designer sportswear was not modeled on that of Europe, as “modem art” would later be; it was genuinely invented and developed in America. Its designers were not high-end with supplementary lines. The design objective and the business commitment were to sportswear, and the distinctive traits were problem-solving ingenuity and realistic lifestyle applications. Ease of care was most important: summer dresses and outfits, in particular, were chiefly cotton, readily capable of being washed and pressed at home. Closings were simple, practical, and accessible, as the modem woman depended on no personal maid to dress her. American designers prized resourcefulness and the freedom of women who wore the clothing. Many have argued that the women designers of this time were able to project their own clothing values into a new style. Of course, much of this argument in the 1930s-40s was advanced because there was little or no experience in justifying（月艮装）on the basis of utility. If Paris was cast aside, the tradition of beauty was also to some degree slighted. Designer sportswear would have to be verified by a standard other than that of pure beauty; the emulation of a designer’s life in designer sportswear was a crude version of this relationship. The consumer was ultimately to be mentioned as well, especially by the likes of Dorothy Shaver, who could point to the sales figures at Lord & Taylor. Could utility alone justify the new ideas of the American designers? Fashion is often regarded as a pursuit of beauty, and some cherished fashion’s trivial relationship to the fine arts. What the designers of American sportswear proved was that fashion is a genuine design art, answering to the demanding needs of service. Of course these practical, insightful designers have determined the course of late twentieth-century fashion. They were the pioneers of gender equity, in their useful, adaptable clothing, which was both made for the masses and capable of self-expression. 46. What contribution did the women designers make to American fashion? A) They made some improvements on the traditional Parisian design. B) They formulated a dress code with distinctive American features. C) They came up with a brand new set of design procedures. D) They made originality a top priority in their fashion design. 47. What do we learn about American designer sportswear? A) It imitated the European model. B) It laid emphasis on woman’s beauty. C) It represented genuine American art. D) It was a completely new invention. 48. What characterized American designer sportswear? A) Pursuit of beauty. B) Decorative closings. C) Ease of care. D) Fabric quality. 49. What occurred in the design of women’s apparel in America during the 1930s-40s? A) A shift of emphasis from beauty to utility. B) The emulation of traditional Parisian design. C) A search for balance between tradition and novelty. D) The involvement of more women in fashion design. 50. What do we learn about designers of American sportswear? A) They catered to the taste of the younger generation. B) They radically changed people’s concept of beauty. C) They advocated equity between men and women. D) They became rivals of their Parisian counterparts. Passage Two Questions 51 to 55 are based on the following passage. Massive rubbish dumps and sprawling landfills constitute one of the more uncomfortable impacts that humans have on wildlife. They have led some birds to give up on migration. Instead of flying thousands of miles in search of food, they make the waste sites their winter feeding grounds. Researchers in Germany used miniature GPS tags to track the migrations of 70 white storks from different sites across Europe and Asia during the first five months of their lives. While many birds travelled along well-known routes to warmer climates, others stopped short and spent the winter on landfills, feeding on food waste, and the multitudes of insects that thrive on the dumps. In the short-term, the birds seem to benefit from overwintering( 过冬) on rubbish dumps. Andrea Flack of the Max Planck Institute found that birds following traditional migration routes were more likely to die than German storks that flew only as far as northern Morocco, and spent the winter there on rubbish dumps. “For the birds it’s a very convenient way to get food. There are huge clusters of organic waste they can feed on,” said Flack. The meals are not particularly appetising, or even safe. Much of the waste is discarded rotten meat, mixed in with other human debris such as plastic bags and old toys. “It’s very risky. The birds can easily eat pieces of plastic or rubber bands and they can die,” said Flack. “And we don’t know about the long-term consequences. They might eat something toxic and damage their health. We cannot estimate that yet.” The scientists tracked white storks from different colonies in Europe and Africa. The Russian, Greek and Polish storks flew as far as South Africa, while those from Spain, Tunisia and Germany flew only as far as the Sahel. Landfill sites on the Iberian peninsula have long attracted local white storks, but all of the Spanish birds tagged in the study flew across the Sahara desert to the western Sahel. Writing in the journal, the scientists describe how the storks from Germany were clearly affected by the presence of waste sites, with four out of six birds that survived for at least five months overwintering on rubbish dumps in northern Morocco, instead of migrating to the Sahel. Flack said it was too early to know whether the benefits of plentiful food outweighed the risks of feeding on landfills. But that’s not the only uncertainty. Migrating birds affect ecosystems both at home and at their winter destinations, and disrupting the traditional routes could have unexpected side effects. White storks feed on（螳虫）and other insects that can become pests if their numbers get out of hand. “They provide a useful service,” said Flack. 51. What is the impact of rubbish dumps on wildlife? A) They have forced white storks to search for safer winter shelters. B) They have seriously polluted the places where birds spend winter. C) They have accelerated the reproduction of some harmful insects. D) They have changed the previous migration habits of certain birds. 52.What do we learn about birds following the traditional migration routes? A) They can multiply at an accelerating rate. B) They can better pull through the winter. C) They help humans kill harmful insects. D) They are more likely to be at risk of dying. 53. What does Andrea Flack say about the birds overwintering on rubbish dumps? A) They may end up staying there permanently. B) They may eat something harmful. C) They may evolve new feeding habits. D) They may have trouble getting adequate food. 54. What can be inferred about the Spanish birds tagged in the study? A) They gradually lose the habit of migrating in winter. B) They prefer rubbish dumps far away to those at home. C) They are not attracted to the rubbish dumps on their migration routes. D) They join the storks form Germany on rubbish dumps in Morocco. 55. What is scientists，other concern about white storks feeding on landfills? A) The potential harm to the ecosystem. B) The genetic change in the stork species. C) The spread of epidemics to their homeland. D) The damaging effect on bio-diversity. Part IV",
      "answer": "M"
+    },
+    {
+     "no": 45,
+     "statement": "",
+     "answer": "",
+     "analysis": ""
     }
    ]
   },
@@ -34991,7 +35680,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "The survey also probed attitudes and anxieties. Interestingly, parents’ attitudes toward education do not seem to reflect their own educational background as much as a belief in the importance of education for upward mobility. Most American parents say they are not concerned about their children’s grades as long as they work hard. But 50% of poor parents say it is extremely important to them that their children earn a college degree, compared with 39% of wealthier parents. [M] Less-educated parents, and poorer and black and Latino parents are more likely to believe that there is no such thing as too much involvement in a child’s education. Parents who are white, wealthy or college-educated say too much involvement can be bad. Parental anxieties reflect their circumstances. High-earning parents are much more likely to say they live in a good neighborhood for raising children. While bullying is parents’ greatest concern over all, nearly half of low-income parents worry their child will get shot, compared with one-fifth of high-income parents. They are more worried about their children being depressed or anxious. [N] In the Pew survey, middle-class families earning between $30,000 and $75,000 a year fell right between working-class and high-earning parents on issues like the quality of their neighborhood for raising children, participation in extracurricular activities and involvement in their children’s education. [O] Children were not always raised so differently. The achievement gap between children from high- and low-income families is 30-40% larger among children born in 2001 than those born 25 years earlier, according to Mr. Reardon’s research. People used to live near people of different income levels; neighborhoods are now more segregated by income. More than a quarter of children live in singleparent households — a historic high, according to Pew — and these children are three times as likely to live in poverty as those who live with married parents. Meanwhile, growing income inequality has coincided with the increasing importance of a college degree for earning a middle-class wage. [P] Yet there are recent signs that the gap could be starting to shrink. In the past decade, even as income inequality has grown, some of the socioeconomic differences in parenting, like reading to children and going to libraries, have narrowed. [Q] Public policies aimed at young children have helped, including public preschool programs and reading initiatives. Addressing differences in the earliest years, it seems, could reduce inequality in the next, generation."
+     "text": "The survey also probed attitudes and anxieties. Interestingly, parents’ attitudes toward education do not seem to reflect their own educational background as much as a belief in the importance of education for upward mobility. Most American parents say they are not concerned about their children’s grades as long as they work hard. But 50% of poor parents say it is extremely important to them that their children earn a college degree, compared with 39% of wealthier parents."
+    },
+    {
+     "letter": "M",
+     "text": "Less-educated parents, and poorer and black and Latino parents are more likely to believe that there is no such thing as too much involvement in a child’s education. Parents who are white, wealthy or college-educated say too much involvement can be bad. Parental anxieties reflect their circumstances. High-earning parents are much more likely to say they live in a good neighborhood for raising children. While bullying is parents’ greatest concern over all, nearly half of low-income parents worry their child will get shot, compared with one-fifth of high-income parents. They are more worried about their children being depressed or anxious."
+    },
+    {
+     "letter": "N",
+     "text": "In the Pew survey, middle-class families earning between $30,000 and $75,000 a year fell right between working-class and high-earning parents on issues like the quality of their neighborhood for raising children, participation in extracurricular activities and involvement in their children’s education."
+    },
+    {
+     "letter": "O",
+     "text": "Children were not always raised so differently. The achievement gap between children from high- and low-income families is 30-40% larger among children born in 2001 than those born 25 years earlier, according to Mr. Reardon’s research. People used to live near people of different income levels; neighborhoods are now more segregated by income. More than a quarter of children live in singleparent households — a historic high, according to Pew — and these children are three times as likely to live in poverty as those who live with married parents. Meanwhile, growing income inequality has coincided with the increasing importance of a college degree for earning a middle-class wage. [P] Yet there are recent signs that the gap could be starting to shrink. In the past decade, even as income inequality has grown, some of the socioeconomic differences in parenting, like reading to children and going to libraries, have narrowed. [Q] Public policies aimed at young children have helped, including public preschool programs and reading initiatives. Addressing differences in the earliest years, it seems, could reduce inequality in the next, generation."
     }
    ],
    "questions": [
@@ -35703,7 +36404,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "The nations participating at COP 21 are focusing on quantitative emissions-reduction commitments. Economic reasoning shows that the least expensive way for each country is to put a price on carbon emissions. The reason is that when carbon is priced, those emissions reductions that are least costly to implement will happen first. The International Monetary Fund calculates that countries can generate substantial fiscal revenues by eliminating fossil fuel subsidies and levying carbon charges that capture the domestic damage caused by emissions. A tax on upstream carbon sources is one easy way to put a price on carbon emissions, although some countries may wish to use other methods, such as emissions trading schemes. In order to maximize global welfare, every country’s carbon pricing should reflect not only the purely domestic damage from emissions, but also the damage to foreign countries. [M] Setting the right carbon price will therefore efficiently align the costs paid by carbon users with the true social opportunity cost of using carbon. By raising relative demand for clean energy sources，a carbon price would also help align the market return to clean-energy innovation with its social return, spurring the refinement of existing technologies and the development of new ones. And it would raise the demand for technologies such as carbon capture and storage, spurring their further development. If not corrected by the appropriate carbon price, low fossil fuel prices are not accurately signaling to markets the true social profitability of clean energy. While alternative estimates of the damage from carbon emissions differ, and it’s especially hard to reckon the likely costs of possible catastrophic climate events, most estimates suggest substantial negative effects. [N] Direct subsidies to research and development have been adopted by some governments but are a poor substitute for a carbon price; they do only part of the job, leaving in place market incentives to overuse fossil fuels and thereby add to the stock of atmospheric greenhouse gases without regard to the collateral (附带的）costs. [O] The hope is that the success of COP 21 opens the door to future international agreement on carbon prices. Agreement on an international carbon-price floor would be a good starting point in that process. Failure to address comprehensively the problem of greenhouse gas emissions, however, exposes all generations, present and future, to incalculable risks."
+     "text": "The nations participating at COP 21 are focusing on quantitative emissions-reduction commitments. Economic reasoning shows that the least expensive way for each country is to put a price on carbon emissions. The reason is that when carbon is priced, those emissions reductions that are least costly to implement will happen first. The International Monetary Fund calculates that countries can generate substantial fiscal revenues by eliminating fossil fuel subsidies and levying carbon charges that capture the domestic damage caused by emissions. A tax on upstream carbon sources is one easy way to put a price on carbon emissions, although some countries may wish to use other methods, such as emissions trading schemes. In order to maximize global welfare, every country’s carbon pricing should reflect not only the purely domestic damage from emissions, but also the damage to foreign countries."
+    },
+    {
+     "letter": "M",
+     "text": "Setting the right carbon price will therefore efficiently align the costs paid by carbon users with the true social opportunity cost of using carbon. By raising relative demand for clean energy sources，a carbon price would also help align the market return to clean-energy innovation with its social return, spurring the refinement of existing technologies and the development of new ones. And it would raise the demand for technologies such as carbon capture and storage, spurring their further development. If not corrected by the appropriate carbon price, low fossil fuel prices are not accurately signaling to markets the true social profitability of clean energy. While alternative estimates of the damage from carbon emissions differ, and it’s especially hard to reckon the likely costs of possible catastrophic climate events, most estimates suggest substantial negative effects."
+    },
+    {
+     "letter": "N",
+     "text": "Direct subsidies to research and development have been adopted by some governments but are a poor substitute for a carbon price; they do only part of the job, leaving in place market incentives to overuse fossil fuels and thereby add to the stock of atmospheric greenhouse gases without regard to the collateral (附带的）costs."
+    },
+    {
+     "letter": "O",
+     "text": "The hope is that the success of COP 21 opens the door to future international agreement on carbon prices. Agreement on an international carbon-price floor would be a good starting point in that process. Failure to address comprehensively the problem of greenhouse gas emissions, however, exposes all generations, present and future, to incalculable risks."
     }
    ],
    "questions": [
@@ -36414,7 +37127,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Moen and her colleagues may have found the solution. In a 2011 study, she investigated the effects of implementing a Results Only Work Environment (ROWE) on the productivity and well-being of employees at Best Buy's corporate headquarters. [M] For the study, 325 employees spent six months taking part in ROWE, while a control group of 334 employees continued with their normal workflow. The ROWE participants were allowed to freely determine when, where and how they worked — the only thing that mattered was that they got the job done. The results were striking. After six months, the employees who participated in ROWE reported reduced work-family conflict and a better sense of control of their time, and they were getting a full hour of extra sleep each night. The employees were less likely to leave their jobs, resulting in reduced turnover. It's important to note that the increased flexibility didn't encourage them to work around the clock. \"They didn't work anywhere and all the time — they were better able to manage their work,\" Moen said. \"Flexibility and control is key,\" she continued."
+     "text": "Moen and her colleagues may have found the solution. In a 2011 study, she investigated the effects of implementing a Results Only Work Environment (ROWE) on the productivity and well-being of employees at Best Buy's corporate headquarters."
+    },
+    {
+     "letter": "M",
+     "text": "For the study, 325 employees spent six months taking part in ROWE, while a control group of 334 employees continued with their normal workflow. The ROWE participants were allowed to freely determine when, where and how they worked — the only thing that mattered was that they got the job done. The results were striking. After six months, the employees who participated in ROWE reported reduced work-family conflict and a better sense of control of their time, and they were getting a full hour of extra sleep each night. The employees were less likely to leave their jobs, resulting in reduced turnover. It's important to note that the increased flexibility didn't encourage them to work around the clock. \"They didn't work anywhere and all the time — they were better able to manage their work,\" Moen said. \"Flexibility and control is key,\" she continued."
     }
    ],
    "questions": [
@@ -37126,7 +37843,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "As some countries expand operations in Antarctica, the United States maintains three year- .round stations on the continent with more than 1, 000 people during the southern hemisphere's summer, including those at the Amundsen-Scott station, built in 1956 at an elevation of 9,301 feet on a plateau at the South Pole. But US researchers quietly complain about budget restraints and having far fewer icebreakers the Russia, limiting the reach of the United States in Antarctica. [M] Scholars warn that Antarctica's political drift could blur the distinction between military and civilian activities long before the continent's treaties come up for renegotiation, especially in parts of Antarctica that are ideal for intercepting (拦 截)signals from satellites or retasking satellite systems, potentially enhancing global electronic intelligence operations. [N] Some countries have had a hard time here, Brazil opened a research station in 1984, but it was largely destroyed by a fire that killed two members of the navy in 2012, the same year that a diesel-laden Brazilian barge sank near the base. As if that were not enough, a Brazilian C-130 Hercules military transport plane has remained stranded near the runway of Chile's air base here since it crash-landed in 2014. [O] However, Brazil's stretch of misfortune has created opportunities for China, with a Chinese company winning the $ 100 million contract in 2015 to rebuild the Brazilian station. [P] Amid all the changes, Antarctica maintains its allure. South Korea opened its second Antarctic research base in 2014, describing it as a way to test robots developed by Korean researchers for use in extreme conditions. With Russia's help, Belarus is preparing to build its first Antarctic base. Colombia said this year that it planned to join other South American nations with bases in Antarctica. [Q] \"The old days o£ the Antarctic being dominated by the interests and wishes of white men from European, Australasian and North American states are over,\" Said Klaus Dodds, a politics scholar at the University of London who specialises in Antarctica. \"The reality is that Antarctica is geopolitically contested."
+     "text": "As some countries expand operations in Antarctica, the United States maintains three year- .round stations on the continent with more than 1, 000 people during the southern hemisphere's summer, including those at the Amundsen-Scott station, built in 1956 at an elevation of 9,301 feet on a plateau at the South Pole. But US researchers quietly complain about budget restraints and having far fewer icebreakers the Russia, limiting the reach of the United States in Antarctica."
+    },
+    {
+     "letter": "M",
+     "text": "Scholars warn that Antarctica's political drift could blur the distinction between military and civilian activities long before the continent's treaties come up for renegotiation, especially in parts of Antarctica that are ideal for intercepting (拦 截)signals from satellites or retasking satellite systems, potentially enhancing global electronic intelligence operations."
+    },
+    {
+     "letter": "N",
+     "text": "Some countries have had a hard time here, Brazil opened a research station in 1984, but it was largely destroyed by a fire that killed two members of the navy in 2012, the same year that a diesel-laden Brazilian barge sank near the base. As if that were not enough, a Brazilian C-130 Hercules military transport plane has remained stranded near the runway of Chile's air base here since it crash-landed in 2014."
+    },
+    {
+     "letter": "O",
+     "text": "However, Brazil's stretch of misfortune has created opportunities for China, with a Chinese company winning the $ 100 million contract in 2015 to rebuild the Brazilian station. [P] Amid all the changes, Antarctica maintains its allure. South Korea opened its second Antarctic research base in 2014, describing it as a way to test robots developed by Korean researchers for use in extreme conditions. With Russia's help, Belarus is preparing to build its first Antarctic base. Colombia said this year that it planned to join other South American nations with bases in Antarctica. [Q] \"The old days o£ the Antarctic being dominated by the interests and wishes of white men from European, Australasian and North American states are over,\" Said Klaus Dodds, a politics scholar at the University of London who specialises in Antarctica. \"The reality is that Antarctica is geopolitically contested."
     }
    ],
    "questions": [
@@ -39261,7 +39990,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "The final legislation might throw a public plan into the competition, but thanks to the fierce opposition of the insurance industry and Republican critics, it might not save much money. The one in the House bill would have to negotiate rates with providers, rather than using Medicare rates, as many reformers wanted. [M] The presidents stimulus package is pumping money into research to compare how well various treatments work. Is surgery, radiation or careful monitoring best for prostate （前列腺）cancer? Is the latest and most expensive cholesterol-lowering drug any better than its common competitors? The pending bills would spend additional money to accelerate this effort. [N] Critics have charged that this sensible idea would lead to rationing of care. （That would be true only if you believed that patients should have an unrestrained right to treatments proven to be inferior.）As a result, the bills do not require, as they should, that the results of these studies be used to set payment rates in Medicare. [O] Congress needs to find the courage to allow Medicare to pay preferentially for treatments proven to be superior. Sometimes the best treatment might be the most expensive. But overall, we suspect that spending would come down through elimination of a lot of unnecessary or even dangerous tests and treatments. [P] The House bill would authorize the secretary of health and human services to negotiate drug prices in Medicare and Medicaid. Some authoritative analysts doubt that the secretary would get better deals than private insurers already get. We believe negotiation could work. It does in other countries. [Q] Missing from these bills is any serious attempt to rein in malpractice costs. Malpractice awards do drive up insurance premiums for doctors in high-risk specialties, and there is some evidence that doctors engage in ''defensive medicine,, by performing tests and treatments primarily to prove they are not negligent should they get sued."
+     "text": "The final legislation might throw a public plan into the competition, but thanks to the fierce opposition of the insurance industry and Republican critics, it might not save much money. The one in the House bill would have to negotiate rates with providers, rather than using Medicare rates, as many reformers wanted."
+    },
+    {
+     "letter": "M",
+     "text": "The presidents stimulus package is pumping money into research to compare how well various treatments work. Is surgery, radiation or careful monitoring best for prostate （前列腺）cancer? Is the latest and most expensive cholesterol-lowering drug any better than its common competitors? The pending bills would spend additional money to accelerate this effort."
+    },
+    {
+     "letter": "N",
+     "text": "Critics have charged that this sensible idea would lead to rationing of care. （That would be true only if you believed that patients should have an unrestrained right to treatments proven to be inferior.）As a result, the bills do not require, as they should, that the results of these studies be used to set payment rates in Medicare."
+    },
+    {
+     "letter": "O",
+     "text": "Congress needs to find the courage to allow Medicare to pay preferentially for treatments proven to be superior. Sometimes the best treatment might be the most expensive. But overall, we suspect that spending would come down through elimination of a lot of unnecessary or even dangerous tests and treatments. [P] The House bill would authorize the secretary of health and human services to negotiate drug prices in Medicare and Medicaid. Some authoritative analysts doubt that the secretary would get better deals than private insurers already get. We believe negotiation could work. It does in other countries. [Q] Missing from these bills is any serious attempt to rein in malpractice costs. Malpractice awards do drive up insurance premiums for doctors in high-risk specialties, and there is some evidence that doctors engage in ''defensive medicine,, by performing tests and treatments primarily to prove they are not negligent should they get sued."
     }
    ],
    "questions": [
@@ -39961,7 +40702,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "I",
-     "text": "But there are also many examples of growing wealth by trashing the environment, in rich and poor parts of the world alike, whether through unregulated mineral extraction, drastic water use for agriculture, slash-and-bum farming, or fossil-fuel-guzzling (大量消耗)transport. Of course, such growth may not persist in the long term 一which is what Mr. Brown and the Stockholm declaration were both attempting to point out. Perhaps the best example of boom growth and bust decline is the Grand Banks fishery. For almost five centuries a very large supply of cod ( 绣 鱼)provided abundant raw material for an industry which at its peak employed about 40,000 people, sustaining entire communities in Newfoundland. Then, abruptly, the cod population collapsed. There were no longer enough fish in the sea for the stock to maintain itself；let alone an industry. More than a decade later, there was no sign of the ecosystem rebuilding itself. It had, apparently, been fished out of existence; and the once mighty Newfoundland fleet now gropes about frantically for crab on the sea floor. [J ] There is a view that modem humans are inevitably sowing the seeds of a global Grand Banks-style disaster. The idea is that we are taking more out of what you might call the planets environmental bank balance than it can sustain; we are living beyond our ecological means. One recent study attempted to calculate the extent of this \"ecological overshoot of the human economy\", and found that we are using 1.2 Earth's-worth of environmental goods and services—the implication being that at some point the debt will be called in, and all those services 一the tings which the planet does for us for free—will grind to a halt."
+     "text": "But there are also many examples of growing wealth by trashing the environment, in rich and poor parts of the world alike, whether through unregulated mineral extraction, drastic water use for agriculture, slash-and-bum farming, or fossil-fuel-guzzling (大量消耗)transport. Of course, such growth may not persist in the long term 一which is what Mr. Brown and the Stockholm declaration were both attempting to point out. Perhaps the best example of boom growth and bust decline is the Grand Banks fishery. For almost five centuries a very large supply of cod ( 绣 鱼)provided abundant raw material for an industry which at its peak employed about 40,000 people, sustaining entire communities in Newfoundland. Then, abruptly, the cod population collapsed. There were no longer enough fish in the sea for the stock to maintain itself；let alone an industry. More than a decade later, there was no sign of the ecosystem rebuilding itself. It had, apparently, been fished out of existence; and the once mighty Newfoundland fleet now gropes about frantically for crab on the sea floor."
+    },
+    {
+     "letter": "J",
+     "text": "There is a view that modem humans are inevitably sowing the seeds of a global Grand Banks-style disaster. The idea is that we are taking more out of what you might call the planets environmental bank balance than it can sustain; we are living beyond our ecological means. One recent study attempted to calculate the extent of this \"ecological overshoot of the human economy\", and found that we are using 1.2 Earth's-worth of environmental goods and services—the implication being that at some point the debt will be called in, and all those services 一the tings which the planet does for us for free—will grind to a halt."
     },
     {
      "letter": "K",
@@ -39969,7 +40714,19 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "This view assumes that rich societies will invest in environmental care. But is this right? Do things get better or worse as we get richer? Here the Stockholm declaration is ambiguous. In the developing countries,\" it says, \"most of the environmental problems are caused by under-development. So it is saying that economic development should make for a cleaner world? Not necessarily; In the industrialized countries, environmental problems are generally related to industrialization and technological development,\" it continues. In other words, poor and rich both over-exploit the natural world, but for different reasons. Ifs simply not true that economic growth will surely make our world cleaner. [M] Clearly, richer societies are able to provide environmental improvements which lie well beyond the reach of poorer communities. Citizens of wealthy nations demand national parks, clean rivers, clean air and poison-free food. They also, however, use far more natural resources—fuel, water (all those baths and golf courses) and building materials. [N]A case can be made that rich nations export environmental problems, the most graphic example being climate change. As a country's wealth grows, so do its greenhouse gas emissions. The figures available will not be completely accurate. Measuring emissions is not a precise science, particularly when it comes to issues surrounding land use; not all nations have released up-to-date data, and in any case, emissions from some sectors such as aviation are not included in national statistics. But the data is exact enough for a clear trend to be easily discernible. As countries become richer, they produce more greenhouse gases; and the impact of those gases will fall primarily in poor parts of the world. [O]Wealth is not, of course, the only factor involved. The average Norwegian is better or than the average US citizen, but contributes about half as much to climate change. But could Norway keep its standard of living and yet cut its emissions to Moroccan or even Ethiopian levels? That question, repeated across a dozen environmental issues and across our diverse planet, is what will ultimately determine whether the human race is living beyond its ecological means as it pursues economic revival."
+     "text": "This view assumes that rich societies will invest in environmental care. But is this right? Do things get better or worse as we get richer? Here the Stockholm declaration is ambiguous. In the developing countries,\" it says, \"most of the environmental problems are caused by under-development. So it is saying that economic development should make for a cleaner world? Not necessarily; In the industrialized countries, environmental problems are generally related to industrialization and technological development,\" it continues. In other words, poor and rich both over-exploit the natural world, but for different reasons. Ifs simply not true that economic growth will surely make our world cleaner."
+    },
+    {
+     "letter": "M",
+     "text": "Clearly, richer societies are able to provide environmental improvements which lie well beyond the reach of poorer communities. Citizens of wealthy nations demand national parks, clean rivers, clean air and poison-free food. They also, however, use far more natural resources—fuel, water (all those baths and golf courses) and building materials."
+    },
+    {
+     "letter": "N",
+     "text": "A case can be made that rich nations export environmental problems, the most graphic example being climate change. As a country's wealth grows, so do its greenhouse gas emissions. The figures available will not be completely accurate. Measuring emissions is not a precise science, particularly when it comes to issues surrounding land use; not all nations have released up-to-date data, and in any case, emissions from some sectors such as aviation are not included in national statistics. But the data is exact enough for a clear trend to be easily discernible. As countries become richer, they produce more greenhouse gases; and the impact of those gases will fall primarily in poor parts of the world."
+    },
+    {
+     "letter": "O",
+     "text": "Wealth is not, of course, the only factor involved. The average Norwegian is better or than the average US citizen, but contributes about half as much to climate change. But could Norway keep its standard of living and yet cut its emissions to Moroccan or even Ethiopian levels? That question, repeated across a dozen environmental issues and across our diverse planet, is what will ultimately determine whether the human race is living beyond its ecological means as it pursues economic revival."
     }
    ],
    "questions": [
@@ -40177,7 +40934,7 @@ window.CET6_PENDING = [
   "date": "2021年12月",
   "set": 3,
   "id": "2021-12-3",
-  "why": "选项不全1题[46]；选词词库0/空0；匹配段0/题10；阅读2篇/6题；缺答案45题[1, 2, 3, 4, 5, 7, 8, 9]"
+  "why": "选项不全1题[46]；选词词库1/空0；阅读2篇/6题；缺答案45题[1, 2, 3, 4, 5, 7, 8, 9]"
  },
  {
   "date": "2022年6月",

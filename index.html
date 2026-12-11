@@ -120,6 +120,8 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
   background:#fff;cursor:pointer;color:var(--sub)}
 .speed-btns button.on{background:var(--blue);border-color:var(--blue);color:#fff}
 .audio-note{font-size:12px;color:var(--amber);margin-top:8px}
+.qmiss{font-size:12px;color:var(--amber);background:#fff8ec;border:1px solid #f5e2bd;
+  border-radius:6px;padding:6px 10px;margin-top:8px}
 
 /* 题目 */
 .group-intro{font-size:13px;color:var(--sub);background:#f7f9fe;border-radius:8px;padding:8px 12px;margin-bottom:12px}
@@ -331,7 +333,7 @@ function setAnswer(no, val){
   if(state.submitted) return;
   if(state.answers[no] === val) delete state.answers[no];
   else state.answers[no] = val;
-  saveState(); renderAll();
+  saveState(); renderSoon();
 }
 function setText(kind, val){state.texts[kind] = val; saveState(); updateProgressInfo();}
 
@@ -493,13 +495,26 @@ const PART_DEFS = [
 ];
 
 function renderAll(){
+  // 记住滚动位置：每次作答都会重建 DOM，不恢复会让页面跳回顶部
+  const sy = window.scrollY, sx = window.scrollX;
+  const cols = Array.from(document.querySelectorAll(".reading-col")).map(c=>c.scrollTop);
   renderNav(); renderBody(); updateProgressInfo();
+  const cols2 = document.querySelectorAll(".reading-col");
+  cols.forEach((t,i)=>{ if(cols2[i]) cols2[i].scrollTop = t; });
+  window.scrollTo(sx, sy);
   const inExam = activeMode==="exam" && !state.submitted;
   if(inExam) startExamTimer(); else stopExamTimer();
   const submitBtn = document.getElementById("submitBtn");
   submitBtn.classList.toggle("hidden", state.submitted || current.gradeable === false);
   submitBtn.textContent = activeMode==="exam" ? "提前交卷" : "交卷判分";
   document.getElementById("resetBtn").classList.toggle("hidden", !state.submitted);
+}
+
+let renderQueued = false;
+function renderSoon(){
+  if(renderQueued) return;
+  renderQueued = true;
+  requestAnimationFrame(()=>{ renderQueued = false; renderAll(); });
 }
 
 /* ---------- 模拟倒计时 ---------- */
@@ -636,8 +651,10 @@ function renderMCQ(q){
   });
   let head = state.submitted ? resultTag(q.no, q.answer) + ' ' : '';
   let ana = state.submitted ? '<div class="ana"><b>答案 '+(q.answer||"待校对")+'</b>'+(q.analysis?' · '+esc(q.analysis):'')+'</div>' : "";
+  const missing = (q.options||[]).filter(o=>!String(o||"").trim()).length;
+  const miss = missing ? '<div class="qmiss">本题原卷选项缺失 '+missing+' 项（扫描件识别不全），可对照原卷作答</div>' : '';
   return '<div class="q"><div class="qhead"><span class="num">'+q.no+'.</span><span>'+
-    (q.stem?esc(q.stem):"（听音频作答）")+'</span></div><div class="opts">'+opts+'</div>'+ana+'</div>';
+    (q.stem?esc(q.stem):(q.no>=46?"（题干原卷缺失，请对照原卷）":"（听音频作答）"))+'</span></div><div class="opts">'+opts+'</div>'+miss+ana+'</div>';
 }
 
 /* ---------- 选词填空 ---------- */
