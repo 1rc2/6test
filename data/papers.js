@@ -2710,7 +2710,7 @@ window.CET6_PAPERS = [
     {
      "no": 38,
      "statement": "We feel greater independence than we actually possess because money allows us to buy things without building any relationships.",
-     "answer": "D"
+     "answer": "I"
     },
     {
      "no": 39,
@@ -9162,7 +9162,7 @@ window.CET6_PAPERS = [
     {
      "no": 37,
      "statement": "Much to the author's disappointment, the three institutions of higher learning where she taught largely ignore students' growth as social beings.",
-     "answer": "I"
+     "answer": "D"
     },
     {
      "no": 38,
@@ -9182,12 +9182,12 @@ window.CET6_PAPERS = [
     {
      "no": 41,
      "statement": "In a certain tiny college, rigorous academic work and traditional manual labor are integrated.",
-     "answer": "H"
+     "answer": "D"
     },
     {
      "no": 42,
      "statement": "Tiny colleges focus on educating students to become well-rounded citizens instead of seeking their own expansion.",
-     "answer": "D"
+     "answer": "C"
     },
     {
      "no": 43,
@@ -9202,7 +9202,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "Tiny colleges are justified as it is believed that our growth into full humanity comes through interaction with people near and dear to us.",
-     "answer": "L"
+     "answer": "N"
     }
    ]
   },
@@ -9881,7 +9881,7 @@ window.CET6_PAPERS = [
     {
      "no": 39,
      "statement": "It is found that perfectionism is getting more and more prevalent among college students.",
-     "answer": "B"
+     "answer": "C"
     },
     {
      "no": 40,
@@ -9891,12 +9891,12 @@ window.CET6_PAPERS = [
     {
      "no": 41,
      "statement": "Some therapists warn that young adults tend to pursue perfection in their work.",
-     "answer": "A"
+     "answer": "B"
     },
     {
      "no": 42,
      "statement": "Psychologist Amy Bach encourages her students to aim high but be content with something less than perfect.",
-     "answer": "I"
+     "answer": "D"
     },
     {
      "no": 43,
@@ -10597,7 +10597,7 @@ window.CET6_PAPERS = [
     {
      "no": 39,
      "statement": "Good deeds can sometimes make people feel uncomfortable.",
-     "answer": "I"
+     "answer": "D"
     },
     {
      "no": 40,
@@ -10617,12 +10617,12 @@ window.CET6_PAPERS = [
     {
      "no": 43,
      "statement": "Of all states of mind, feeling grateful is considered one of the most healthy and beneficial.",
-     "answer": "L"
+     "answer": "M"
     },
     {
      "no": 44,
      "statement": "The principles underlying the research into gratitude are nothing new at all.",
-     "answer": "K"
+     "answer": "B"
     },
     {
      "no": 45,
@@ -14235,7 +14235,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "A distinguished high school language teacher also believes it is advisable to start learning a foreign language at an earlier age 2022年9月英语六级真题第1套第7页共11页一 Section C Directions: There are 2 passages in this section.",
-     "answer": "L"
+     "answer": "N"
     }
    ]
   },
@@ -17755,7 +17755,7 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "",
-     "answer": "",
+     "answer": "G",
      "analysis": ""
     },
     {
@@ -17766,22 +17766,22 @@ window.CET6_PAPERS = [
     {
      "no": 38,
      "statement": "It is very likely that the COi-recreated image of a deceased celebrity will fail to match the real actor especially in facial expressions.",
-     "answer": "A"
+     "answer": "J"
     },
     {
      "no": 39,
      "statement": "The use of digital technology can bring images of deceased celebrities back to the screen.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 40,
      "statement": "Recreating a deceased famous actor or actress may violate their legitimate rights.",
-     "answer": "L"
+     "answer": "F"
     },
     {
      "no": 41,
      "statement": "More COi-recreated images of deceased celebrities are expected to appear on screen.",
-     "answer": ""
+     "answer": "L"
     },
     {
      "no": 42,
@@ -17796,7 +17796,7 @@ window.CET6_PAPERS = [
     {
      "no": 44,
      "statement": "A lot of actors today are likely to make use of the COi technology to have their images stored for the benefit of their families.",
-     "answer": "I"
+     "answer": "E"
     },
     {
      "no": 45,
@@ -17949,7 +17949,7 @@ window.CET6_PAPERS = [
   "source": "2021.06六级真题第3套.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案7题[6, 28, 36, 39, 41, 47, 50]",
-  "answerCount": 48,
+  "answerCount": 51,
   "totalCount": 55,
   "gradeable": true
  },
@@ -18465,7 +18465,7 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "The total amount of pamage to Notre Dame Cathedral can be assessed only when its structure is considered safe.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 37,
@@ -18480,7 +18480,7 @@ window.CET6_PAPERS = [
     {
      "no": 39,
      "statement": "The roof of Notre Dame Cathedral was built with large numbers of densely laid-out wood beams.",
-     "answer": "J"
+     "answer": "F"
     },
     {
      "no": 40,
@@ -18495,7 +18495,7 @@ window.CET6_PAPERS = [
     {
      "no": 42,
      "statement": "The timely action of the firefighters prevented the fire from reaching the Cathedral's bell towers.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 43,
@@ -18657,7 +18657,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2021-06-2.mp3",
   "source": "2021.06六级真题第2套.pdf",
   "answerNote": "缺答案6题[26, 27, 28, 36, 42, 51]",
-  "answerCount": 49,
+  "answerCount": 51,
   "totalCount": 55,
   "gradeable": true
  },
@@ -19903,7 +19903,7 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Students should develop the key skills before they start a project.",
-     "answer": "G"
+     "answer": "H"
     },
     {
      "no": 37,
@@ -19913,7 +19913,7 @@ window.CET6_PAPERS = [
     {
      "no": 38,
      "statement": "The easy access to learning and rapid technological changes have brought the traditional model of education under challenge.",
-     "answer": "K"
+     "answer": "D"
     },
     {
      "no": 39,
@@ -19928,7 +19928,7 @@ window.CET6_PAPERS = [
     {
      "no": 41,
      "statement": "A new model of college education should provide students with the knowledge and skills that will make them more inventive and capable of lifelong learning.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 42,
@@ -19938,7 +19938,7 @@ window.CET6_PAPERS = [
     {
      "no": 43,
      "statement": "The question of who will bear the cost of lifelong learning is a topic of constant debate.",
-     "answer": "L"
+     "answer": "N"
     },
     {
      "no": 44,
@@ -19948,7 +19948,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "Students who are burdened with family duties might choose to take online courses.",
-     "answer": "L"
+     "answer": "M"
     }
    ]
   },
@@ -20096,7 +20096,7 @@ window.CET6_PAPERS = [
   "source": "2020年12月英语六级真题第3套.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案13题[3, 8, 11, 14, 15, 18, 21, 25, 28, 29]",
-  "answerCount": 42,
+  "answerCount": 43,
   "totalCount": 55,
   "gradeable": true
  },
@@ -20622,7 +20622,7 @@ window.CET6_PAPERS = [
     {
      "no": 38,
      "statement": "Urgent attention should be paid to the ecological problems we have created in our pursuit of a comfortable life.",
-     "answer": "D"
+     "answer": "C"
     },
     {
      "no": 39,
@@ -20657,7 +20657,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "Technology has given us humans the power to change the natural world, but we have paid a price for the change.",
-     "answer": "A"
+     "answer": "B"
     }
    ]
   },
@@ -21330,6 +21330,18 @@ window.CET6_PAPERS = [
     {
      "letter": "O",
      "text": "Practically, to say that Al and Machine Learning can be developed to solve all problems related to our physical environment is to basically say that we have a complete understanding of all aspects of the interaction of physical or material activity on the planet. After all, it is only through our understanding of ‘the nature of things’ that protocols and processes are designed for the rational capabilities of cognitive systems to take place. And, although Al and Machine Learning are teaching us many things about how to understand our environment, we are still far from being able to predict critical outcomes in fields like agriculture purely through the cognitive ability of machines. . P) Backed by the venture capital community, which is now investing billions of dollars in the sector, most agricultural technology startups today are pushed to complete development as quickly as possible and then encouraged to flood the market as quickly as possible with their products. Q) This usually results in a failure of a product, which leads to skepticism from the market and delivers a blow to the integrity of Machine Learning technology. In most cases, the problem is not that the technology does not work, the problem is that industry has not taken the time to respect that agriculture is one of the most uncontained environments to manage. For technology to truly make an impact on agriculture, more effort, skills, and funding is needed to test these technologies in farmers’ fields. R) There is huge potential for artificial intelligence and machine learning to revolutionize agriculture by integrating these technologies into critical markets on a global scale. Only then can it make a difference to the grower, where it really counts."
+    },
+    {
+     "letter": "P",
+     "text": "Backed by the venture capital community, which is now investing billions of dollars in the sector, most agricultural technology startups are pushed to complete development as quickly as possible and then encouraged to flood the market as quickly as possible with their products."
+    },
+    {
+     "letter": "Q",
+     "text": "This usually results in a failure of a product, which leads to skepticism from the market and delivers a blow to the integrity of Machine Learning technology. In most cases, the problem is not that the technology does not work, the problem is that industry has not taken the time to respect that agriculture is one of the most uncontained environments to manage. For technology to truly make an impact on agriculture, more effort, skills, and funding is needed to test these technologies in farmers' fields."
+    },
+    {
+     "letter": "R",
+     "text": "There is huge potential for artificial intelligence and machine learning to revolutionize agriculture by integrating these technologies into critical markets on a global scale. Only then can it make a difference to the grower, where it really counts."
     }
    ],
    "questions": [
@@ -21351,7 +21363,7 @@ window.CET6_PAPERS = [
     {
      "no": 39,
      "statement": "The application of artificial intelligence to agriculture is much more challenging than to most other industries.",
-     "answer": "L"
+     "answer": "N"
     },
     {
      "no": 40,
@@ -21361,7 +21373,7 @@ window.CET6_PAPERS = [
     {
      "no": 41,
      "statement": "The pressure for quick results leads to product failure, which, in turn, arouses doubts about the applicability of Al technology to agriculture.",
-     "answer": "L"
+     "answer": "Q"
     },
     {
      "no": 42,
@@ -21381,7 +21393,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "The same seed and fertilizer program may yield completely different outcomes in different places.",
-     "answer": "L"
+     "answer": "M"
     }
    ]
   },
@@ -29983,22 +29995,22 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Steinberg argued parental sharing online can be beneficial.",
-     "answer": "B"
+     "answer": "H"
     },
     {
      "no": 37,
      "statement": "According to an expert, when children reach school age, they can help their parents learn what can and cannot be done.",
-     "answer": ""
+     "answer": "M"
     },
     {
      "no": 38,
      "statement": "One mother refrained from posting her son’s photos online when she considered the matter from her son’s perspective.",
-     "answer": ""
+     "answer": "N"
     },
     {
      "no": 39,
      "statement": "According to a study, more children than parents think there should be rules on parents’ sharing.",
-     "answer": "B"
+     "answer": "E"
     },
     {
      "no": 40,
@@ -30013,22 +30025,22 @@ window.CET6_PAPERS = [
     {
      "no": 42,
      "statement": "A woman pediatrician tries to help other parents by sharing her own parenting experience.",
-     "answer": "B"
+     "answer": "J"
     },
     {
      "no": 43,
      "statement": "There are people who decide simply not to share their children’s photos online.",
-     "answer": "B"
+     "answer": "L"
     },
     {
      "no": 44,
      "statement": "Parents and physicians should realize sharing information online about children may involve risks.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 45,
      "statement": "Parents who share their parenting experiences may find themselves intruding into their children’s privacy.",
-     "answer": "A"
+     "answer": "D"
     }
    ]
   },
@@ -30175,7 +30187,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-12-1.mp3",
   "source": "2018年12月6级真题第一套.pdf",
   "answerNote": "缺答案24题[1, 4, 11, 12, 13, 14, 15, 16]",
-  "answerCount": 31,
+  "answerCount": 34,
   "totalCount": 55,
   "gradeable": true
  },
@@ -40121,7 +40133,7 @@ window.CET6_PAPERS = [
     {
      "no": 44,
      "statement": "Contrary to analysts' doubts, the author believes drug prices may be lowered through negotiation.",
-     "answer": "I"
+     "answer": ""
     },
     {
      "no": 45,
@@ -40273,7 +40285,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2016-06-2.mp3",
   "source": "卷二 2016年6月英语六级真题及答案.pdf",
   "answerNote": "缺答案2题[44, 45]",
-  "answerCount": 55,
+  "answerCount": 54,
   "totalCount": 55,
   "gradeable": true
  },
