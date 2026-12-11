@@ -1,0 +1,8 @@
+# 听力音频等大文件保留在本地，不入库（方案A：规避版权与容量限制）
+assets/
+# 系统与编辑器文件
+.DS_Store
+Thumbs.db
+*.log
+.vscode/
+.idea/

@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>英语六级在线题库</title>
+<style>
+:root{
+  --blue:#2b5ce6; --blue-d:#1e44b8; --bg:#f4f6fb; --card:#fff;
+  --line:#e4e8f0; --text:#1f2733; --sub:#6b7686;
+  --green:#18a058; --red:#e03f3f; --amber:#e8930c;
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,sans-serif;
+  background:var(--bg);color:var(--text);line-height:1.65;-webkit-font-smoothing:antialiased}
+.wrap{max-width:860px;margin:0 auto;padding:0 14px 90px}
+header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.top-inner{max-width:860px;margin:0 auto;padding:12px 14px;display:flex;align-items:center;gap:10px}
+.logo{font-size:18px;font-weight:700;color:var(--blue)}
+.top .back{border:1px solid var(--line);background:#fff;border-radius:9px;
+  padding:5px 12px;font-size:14px;cursor:pointer;color:var(--text)}
+.top .back:hover{border-color:var(--blue);color:var(--blue)}
+.top .paper-name{font-size:14px;color:var(--sub);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* 首页 */
+.hero{padding:26px 4px 16px}
+.hero h1{font-size:24px;margin-bottom:6px}
+.hero p{color:var(--sub);font-size:14px}
+.paper-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;margin-bottom:14px;cursor:pointer;transition:.15s}
+.paper-card:hover{border-color:var(--blue);box-shadow:0 6px 20px rgba(43,92,230,.1);transform:translateY(-1px)}
+.paper-card .row1{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.paper-card .t{font-size:17px;font-weight:700}
+.paper-card .badge{font-size:12px;background:#eef3ff;color:var(--blue);border-radius:20px;padding:3px 10px;white-space:nowrap}
+.progress{margin-top:12px;height:8px;background:#edf0f6;border-radius:6px;overflow:hidden}
+.progress i{display:block;height:100%;background:var(--blue);border-radius:6px;transition:width .3s}
+.paper-card .meta{margin-top:8px;font-size:13px;color:var(--sub);display:flex;justify-content:space-between}
+
+/* 分区导航 */
+.nav-chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
+.nav-chips::-webkit-scrollbar{display:none}
+.nav-chips a{flex:0 0 auto;font-size:13px;padding:6px 14px;border-radius:20px;
+  background:#fff;border:1px solid var(--line);color:var(--sub);text-decoration:none}
+.nav-chips a:hover{color:var(--blue);border-color:var(--blue)}
+
+/* 区块 */
+.part{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:18px;margin-bottom:16px}
+.part h2{font-size:18px;display:flex;align-items:center;gap:8px;margin-bottom:12px}
+.part h2 .en{color:var(--sub);font-size:13px;font-weight:400}
+.part h3{font-size:15px;margin:16px 0 8px}
+.prompt{background:#f7f9fe;border-left:3px solid var(--blue);border-radius:8px;
+  padding:12px 14px;font-size:14px;color:#33405a}
+textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;
+  font-size:14px;font-family:inherit;resize:vertical;min-height:150px;line-height:1.7}
+textarea:focus{outline:none;border-color:var(--blue)}
+.word-count{font-size:12px;color:var(--sub);text-align:right;margin-top:5px}
+details.fold{margin-top:12px;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+details.fold summary{padding:10px 14px;cursor:pointer;font-size:14px;font-weight:600;background:#fafbfe;list-style:none}
+details.fold summary::before{content:"▸ ";color:var(--blue)}
+details.fold[open] summary::before{content:"▾ "}
+details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
+.passage{font-size:14.5px;color:#2c3648;white-space:pre-wrap}
+.passage p{margin-bottom:10px}
+
+/* 音频 */
+.audio-box{background:#f7f9fe;border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:14px}
+.audio-box audio{width:100%;margin-bottom:10px}
+.speed-btns{display:flex;gap:6px;flex-wrap:wrap}
+.speed-btns button{font-size:12px;padding:4px 12px;border-radius:16px;border:1px solid var(--line);
+  background:#fff;cursor:pointer;color:var(--sub)}
+.speed-btns button.on{background:var(--blue);border-color:var(--blue);color:#fff}
+.audio-note{font-size:12px;color:var(--amber);margin-top:8px}
+
+/* 题目 */
+.group-intro{font-size:13px;color:var(--sub);background:#f7f9fe;border-radius:8px;padding:8px 12px;margin-bottom:12px}
+.q{padding:14px 0;border-top:1px dashed var(--line)}
+.q:first-of-type{border-top:none;padding-top:4px}
+.q .qhead{display:flex;gap:8px;font-size:14.5px;margin-bottom:10px;font-weight:600}
+.q .qhead .num{color:var(--blue);flex:0 0 auto}
+.opts{display:grid;gap:8px}
+.opt{display:flex;gap:9px;align-items:flex-start;border:1px solid var(--line);
+  border-radius:10px;padding:9px 12px;cursor:pointer;font-size:14px;transition:.12s;background:#fff}
+.opt:hover{border-color:var(--blue)}
+.opt .k{flex:0 0 auto;width:22px;height:22px;border-radius:50%;border:1.5px solid var(--line);
+  display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:700;color:var(--sub)}
+.opt.picked{border-color:var(--blue);background:#f2f6ff}
+.opt.picked .k{background:var(--blue);border-color:var(--blue);color:#fff}
+.opt.correct{border-color:var(--green);background:#eefaf3}
+.opt.correct .k{background:var(--green);border-color:var(--green);color:#fff}
+.opt.wrong{border-color:var(--red);background:#fdeeee}
+.opt.wrong .k{background:var(--red);border-color:var(--red);color:#fff}
+.opt.disabled{cursor:default}
+.ana{margin-top:10px;font-size:13.5px;background:#fafbfd;border-radius:9px;padding:10px 12px;color:#3d485c}
+.ana b{color:var(--blue)}
+.tag{display:inline-block;font-size:12px;font-weight:700;border-radius:6px;padding:1px 8px;margin-right:6px}
+.tag.ok{background:#e6f7ee;color:var(--green)}
+.tag.no{background:#fbe6e6;color:var(--red)}
+.tag.skip{background:#f3f4f7;color:var(--sub)}
+
+/* 选词填空 */
+.bank-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin:12px 0}
+.bank-word{border:1px solid var(--line);border-radius:9px;padding:7px 10px;font-size:13.5px;display:flex;gap:7px;align-items:center}
+.bank-word .l{font-weight:700;color:var(--blue)}
+.bank-word.used{background:#f2f6ff;border-color:var(--blue)}
+.blank-slot{display:inline-flex;min-width:34px;height:24px;border:1px solid var(--blue);
+  border-radius:6px;background:#f2f6ff;color:var(--blue);font-size:12px;font-weight:700;
+  align-items:center;justify-content:center;padding:0 6px;vertical-align:baseline;margin:0 2px}
+.blank-slot.empty{border-style:dashed;border-color:var(--sub);background:transparent;color:var(--sub)}
+.letter-picker{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.letter-picker button{min-width:38px;padding:6px 0;border:1px solid var(--line);border-radius:8px;
+  background:#fff;font-size:13px;cursor:pointer;color:var(--sub)}
+.letter-picker button.picked{background:var(--blue);border-color:var(--blue);color:#fff;font-weight:700}
+.letter-picker button.correct{background:var(--green);border-color:var(--green);color:#fff}
+.letter-picker button.wrong{background:var(--red);border-color:var(--red);color:#fff}
+.letter-picker button.clear{width:auto;padding:6px 12px}
+
+/* 底部操作条 */
+.submit-bar{position:fixed;left:0;right:0;bottom:0;z-index:60;background:rgba(255,255,255,.96);
+  backdrop-filter:blur(8px);border-top:1px solid var(--line);padding:10px 14px}
+.submit-inner{max-width:860px;margin:0 auto;display:flex;align-items:center;gap:12px}
+.submit-bar .info{flex:1;font-size:13px;color:var(--sub)}
+.submit-bar .info b{color:var(--blue)}
+.btn{border:none;border-radius:10px;padding:11px 26px;font-size:15px;font-weight:700;cursor:pointer}
+.btn-primary{background:var(--blue);color:#fff}
+.btn-primary:hover{background:var(--blue-d)}
+.btn-ghost{background:#fff;border:1px solid var(--line);color:var(--text)}
+.btn-line{background:#fff;border:1px solid var(--red);color:var(--red);padding:9px 18px;font-size:13px}
+
+/* 报告 */
+.report-head{background:linear-gradient(135deg,#2b5ce6,#5b82f5);color:#fff;border-radius:var(--radius);
+  padding:22px;margin:16px 0}
+.report-head .score{font-size:40px;font-weight:800;line-height:1.1}
+.report-head .score small{font-size:15px;font-weight:400;opacity:.85}
+.report-head .stats{display:flex;gap:18px;margin-top:14px;font-size:13.5px;flex-wrap:wrap}
+.report-head .stats span{opacity:.92}
+.report-head .stats b{font-size:17px}
+.report-note{font-size:12.5px;color:var(--sub);background:#fff8ec;border:1px solid #f5e2bd;
+  border-radius:10px;padding:10px 12px;margin-bottom:16px}
+.hidden{display:none}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <button class="back" id="backBtn" onclick="goHome()">← 首页</button>
+    <span class="logo">六级题库</span>
+    <span class="paper-name" id="topName"></span>
+  </div>
+</header>
+
+<div class="wrap">
+  <!-- ===== 视图：首页 ===== -->
+  <section id="viewHome">
+    <div class="hero">
+      <h1>大学英语六级 · 在线刷题</h1>
+      <p>在线答题、自动判分、逐题解析，进度自动保存在本机浏览器</p>
+    </div>
+    <div id="paperList"></div>
+  </section>
+
+  <!-- ===== 视图：做题 ===== -->
+  <section id="viewPaper" class="hidden">
+    <nav class="nav-chips" id="partNav"></nav>
+    <div id="paperBody"></div>
+  </section>
+</div>
+
+<!-- 底部操作条 -->
+<div class="submit-bar hidden" id="submitBar">
+  <div class="submit-inner">
+    <div class="info" id="progressInfo"></div>
+    <button class="btn btn-ghost hidden" id="resetBtn" onclick="resetPaper()">重新作答</button>
+    <button class="btn btn-primary" id="submitBtn" onclick="submitPaper()">交卷判分</button>
+  </div>
+</div>
+
+<script src="data/papers.js"></script>
+<script>
+/* ================= 状态管理 ================= */
+let current = null;            // 当前试卷对象
+let state = {answers:{}, texts:{writing:"", translation:""}, submitted:false};
+
+function storageKey(){return "cet6_" + current.id;}
+function saveState(){localStorage.setItem(storageKey(), JSON.stringify(state));}
+function loadState(){
+  const s = localStorage.getItem(storageKey());
+  if(s){try{state = JSON.parse(s);}catch(e){}}
+}
+function setAnswer(no, val){
+  if(state.submitted) return;
+  if(state.answers[no] === val) delete state.answers[no];
+  else state.answers[no] = val;
+  saveState(); renderAll();
+}
+function setText(kind, val){state.texts[kind] = val; saveState(); updateProgressInfo();}
+
+/* ================= 路由 ================= */
+function goHome(){
+  document.getElementById("viewHome").classList.remove("hidden");
+  document.getElementById("viewPaper").classList.add("hidden");
+  document.getElementById("submitBar").classList.add("hidden");
+  document.getElementById("backBtn").style.visibility = "hidden";
+  document.getElementById("topName").textContent = "";
+  location.hash = "#/home"; renderHome();
+}
+function openPaper(id){
+  current = window.CET6_PAPERS.find(p => p.id === id);
+  if(!current) return;
+  state = {answers:{}, texts:{writing:"", translation:""}, submitted:false};
+  loadState();
+  document.getElementById("viewHome").classList.add("hidden");
+  document.getElementById("viewPaper").classList.remove("hidden");
+  document.getElementById("submitBar").classList.remove("hidden");
+  document.getElementById("backBtn").style.visibility = "visible";
+  document.getElementById("topName").textContent = current.title;
+  location.hash = "#/paper/" + id;
+  renderAll();
+}
+
+/* ================= 首页 ================= */
+function renderHome(){
+  const list = document.getElementById("paperList");
+  list.innerHTML = "";
+  window.CET6_PAPERS.forEach(p=>{
+    let saved = null;
+    try{saved = JSON.parse(localStorage.getItem("cet6_"+p.id));}catch(e){}
+    const answered = saved ? Object.keys(saved.answers||{}).length : 0;
+    const pct = Math.round(answered / 55 * 100);
+    const status = saved && saved.submitted ? "已完成" : (answered ? "进行中" : "未开始");
+    const card = document.createElement("div");
+    card.className = "paper-card";
+    card.innerHTML =
+      '<div class="row1"><span class="t">'+p.date+' 第'+p.set+'套</span>'+
+      '<span class="badge">'+status+'</span></div>'+
+      '<div class="progress"><i style="width:'+pct+'%"></i></div>'+
+      '<div class="meta"><span>客观题 55 道 · 含写作翻译</span><span>'+answered+'/55</span></div>';
+    card.onclick = ()=>openPaper(p.id);
+    list.appendChild(card);
+  });
+}
+
+/* ================= 做题页渲染 ================= */
+const PART_DEFS = [
+  {id:"writing", name:"写作"},{id:"listening", name:"听力"},
+  {id:"banked", name:"选词"},{id:"matching", name:"匹配"},
+  {id:"careful", name:"仔细阅读"},{id:"translation", name:"翻译"}
+];
+
+function renderAll(){
+  renderNav(); renderBody(); updateProgressInfo();
+  document.getElementById("submitBtn").classList.toggle("hidden", state.submitted);
+  document.getElementById("resetBtn").classList.toggle("hidden", !state.submitted);
+}
+
+function renderNav(){
+  const nav = document.getElementById("partNav");
+  nav.innerHTML = PART_DEFS.map(d=>'<a href="#'+d.id+'">'+d.name+'</a>').join("");
+}
+
+function renderBody(){
+  const body = document.getElementById("paperBody");
+  const p = current;
+  let html = "";
+  html += renderWriting(p);
+  html += renderListening(p);
+  html += renderBanked(p);
+  html += renderMatching(p);
+  html += renderCareful(p);
+  html += renderTranslation(p);
+  if(state.submitted) html = renderReport() + html;
+  body.innerHTML = html;
+  bindAudio();
+}
+
+/* ---------- 写作 ---------- */
+function renderWriting(p){
+  const w = p.writing;
+  const txt = state.texts.writing || "";
+  const words = txt.trim() ? txt.trim().split(/\s+/).length : 0;
+  return '<div class="part" id="writing"><h2>Part I 写作 <span class="en">Writing · 30分钟</span></h2>'+
+    '<div class="prompt">'+esc(w.prompt)+'</div>'+
+    (state.submitted ? "" : '<div style="margin-top:12px"><textarea placeholder="在此输入你的作文……" '+
+      'oninput="setText(\'writing\', this.value)">'+esc(txt)+'</textarea>'+
+      '<div class="word-count">'+words+' 词（要求150–200词）</div></div>')+
+    '<details class="fold" '+(state.submitted?"open":"")+'><summary>参考范文</summary>'+
+    '<div class="fold-body">'+esc(w.sample)+'</div></details></div>';
+}
+
+/* ---------- 听力 ---------- */
+function bindAudio(){
+  const au = document.querySelector("audio#audioPlayer");
+  if(!au) return;
+  document.querySelectorAll(".speed-btns button").forEach(b=>{
+    b.onclick = ()=>{
+      document.querySelectorAll(".speed-btns button").forEach(x=>x.classList.remove("on"));
+      b.classList.add("on"); au.playbackRate = parseFloat(b.dataset.speed);
+    };
+  });
+}
+function renderListening(p){
+  let groups = "";
+  p.listening.groups.forEach(g=>{
+    groups += '<div class="group-intro">'+esc(g.intro)+'</div>';
+    groups += g.questions.map(q=>renderMCQ(q)).join("");
+  });
+  return '<div class="part" id="listening"><h2>Part II 听力理解 <span class="en">Listening · 30分钟</span></h2>'+
+    '<div class="audio-box"><audio id="audioPlayer" controls preload="none" src="'+esc(p.audio)+'"></audio>'+
+    '<div class="speed-btns">'+[0.75,1,1.25,1.5].map((s,i)=>
+      '<button data-speed="'+s+'" class="'+(i===1?"on":"")+'">'+s+'x</button>').join("")+'</div>'+
+    '<div class="audio-note">提示：音频文件仅保存在本地，部署到 GitHub 后在线版无法播放，需将音频一并上传或在本地练习</div></div>'+
+    groups+'</div>';
+}
+function renderMCQ(q){
+  const picked = state.answers[q.no];
+  let opts = "";
+  q.options.forEach((o,i)=>{
+    const k = "ABCD"[i];
+    let cls = "opt";
+    if(state.submitted){
+      cls += " disabled";
+      if(q.answer === k) cls += " correct";
+      else if(picked === k) cls += " wrong";
+    }else if(picked === k) cls += " picked";
+    const click = state.submitted ? "" : 'onclick="setAnswer('+q.no+',\''+k+'\')"';
+    opts += '<div class="'+cls+'" '+click+'><span class="k">'+k+'</span><span>'+esc(o)+'</span></div>';
+  });
+  let head = state.submitted ? resultTag(q.no, q.answer) + ' ' : '';
+  let ana = state.submitted ? '<div class="ana"><b>答案 '+q.answer+'</b> · '+esc(q.analysis)+'</div>' : "";
+  return '<div class="q"><div class="qhead"><span class="num">'+q.no+'.</span><span>'+
+    (q.stem?esc(q.stem):"（听音频作答）")+'</span></div><div class="opts">'+opts+'</div>'+ana+'</div>';
+}
+
+/* ---------- 选词填空 ---------- */
+function renderBanked(p){
+  const b = p.banked;
+  // 词库
+  const usedLetters = Object.values(state.answers).filter(v=>/^[A-O]$/.test(v));
+  let bank = '<div class="bank-grid">'+b.bank.map(w=>
+    '<div class="bank-word '+(usedLetters.includes(w.letter)?"used":"")+'"><span class="l">'+w.letter+
+    '</span><span>'+esc(w.word)+'</span></div>').join("")+'</div>';
+  // 文章：{{no}} 替换为空格
+  const passage = b.passage.split(/(\{\{\d+\}\})/).map(seg=>{
+    const m = seg.match(/\{\{(\d+)\}\}/);
+    if(!m) return esc(seg);
+    const no = parseInt(m[1]); const v = state.answers[no];
+    return '<span class="blank-slot '+(v?"":"empty")+'">'+(v||no)+'</span>';
+  }).join("");
+  // 每题字母选择
+  let qs = "";
+  b.questions.forEach(q=>{
+    const picked = state.answers[q.no];
+    let btns = b.bank.map(w=>{
+      let cls = picked===w.letter ? "picked" : "";
+      if(state.submitted){
+        if(q.answer===w.letter) cls="correct";
+        else if(picked===w.letter) cls="wrong";
+      }
+      const click = state.submitted?"":'onclick="setAnswer('+q.no+',\''+w.letter+'\')"';
+      return '<button class="'+cls+'" '+click+'>'+w.letter+'</button>';
+    }).join("");
+    const tag = state.submitted ? resultTag(q.no, q.answer) : "";
+    const ana = state.submitted ? '<div class="ana">'+esc(q.analysis)+'</div>' : "";
+    qs += '<div class="q"><div class="qhead">'+tag+'<span class="num">'+q.no+'</span></div>'+
+      '<div class="letter-picker">'+btns+'</div>'+ana+'</div>';
+  });
+  return '<div class="part" id="banked"><h2>Part III Section A 选词填空 <span class="en">Banked Cloze</span></h2>'+
+    bank+'<h3>文章</h3><div class="passage">'+passage+'</div><h3>作答</h3>'+qs+'</div>';
+}
+
+/* ---------- 长篇匹配 ---------- */
+function renderMatching(p){
+  const m = p.matching;
+  const paras = '<details class="fold"><summary>文章段落（'+m.paragraphs.length+'段）</summary>'+
+    '<div class="fold-body">'+m.paragraphs.map(x=>'<p><b>'+x.letter+'</b>  '+esc(x.text)+'</p>').join("")+
+    '</div></details>';
+  const qs = m.questions.map(q=>{
+    const picked = state.answers[q.no];
+    const btns = m.paragraphs.map(x=>{
+      let cls = picked===x.letter ? "picked" : "";
+      if(state.submitted){
+        if(q.answer===x.letter) cls="correct";
+        else if(picked===x.letter) cls="wrong";
+      }
+      const click = state.submitted?"":'onclick="setAnswer('+q.no+',\''+x.letter+'\')"';
+      return '<button class="'+cls+'" '+click+'>'+x.letter+'</button>';
+    }).join("");
+    const tag = state.submitted ? resultTag(q.no, q.answer) : "";
+    const ana = state.submitted ? '<div class="ana">'+esc(q.analysis)+'</div>' : "";
+    return '<div class="q"><div class="qhead">'+tag+'<span class="num">'+q.no+
+      '.</span><span>'+esc(q.statement)+'</span></div><div class="letter-picker">'+btns+'</div>'+ana+'</div>';
+  }).join("");
+  return '<div class="part" id="matching"><h2>Part III Section B 长篇匹配 <span class="en">Matching</span></h2>'+
+    paras+qs+'</div>';
+}
+
+/* ---------- 仔细阅读 ---------- */
+function renderCareful(p){
+  let inner = "";
+  p.careful.forEach((g,idx)=>{
+    inner += '<h3>Passage '+(idx===1?"Two":"One")+'</h3><div class="passage">'+esc(g.passage)+'</div>';
+    inner += g.questions.map(q=>renderMCQ(q)).join("");
+  });
+  return '<div class="part" id="careful"><h2>Part III Section C 仔细阅读 <span class="en">Reading in Depth</span></h2>'+inner+'</div>';
+}
+
+/* ---------- 翻译 ---------- */
+function renderTranslation(p){
+  const t = p.translation;
+  const txt = state.texts.translation || "";
+  return '<div class="part" id="translation"><h2>Part IV 翻译 <span class="en">Translation · 30分钟</span></h2>'+
+    '<div class="prompt">'+esc(t.prompt)+'</div>'+
+    (state.submitted ? "" : '<div style="margin-top:12px"><textarea placeholder="在此输入你的英文译文……" '+
+      'oninput="setText(\'translation\', this.value)">'+esc(txt)+'</textarea></div>')+
+    '<details class="fold" '+(state.submitted?"open":"")+'><summary>参考译文</summary>'+
+    '<div class="fold-body">'+esc(t.reference)+'</div></details></div>';
+}
+
+/* ================= 判分 ================= */
+function allObjective(){
+  const p = current;
+  const list = [];
+  p.listening.groups.forEach(g=>g.questions.forEach(q=>list.push({no:q.no,answer:q.answer,part:"听力"})));
+  p.banked.questions.forEach(q=>list.push({no:q.no,answer:q.answer,part:"选词"}));
+  p.matching.questions.forEach(q=>list.push({no:q.no,answer:q.answer,part:"匹配"}));
+  p.careful.forEach(g=>g.questions.forEach(q=>list.push({no:q.no,answer:q.answer,part:"仔细阅读"})));
+  return list;
+}
+function resultTag(no, answer){
+  const v = state.answers[no];
+  if(!v) return '<span class="tag skip">未答</span>';
+  return v===answer ? '<span class="tag ok">✓ 正确</span>'
+                    : '<span class="tag no">✗ 错误</span>';
+}
+function submitPaper(){
+  const unanswered = allObjective().filter(q=>!state.answers[q.no]).length;
+  if(unanswered && !confirm("还有 "+unanswered+" 道客观题未作答，确定交卷吗？")) return;
+  state.submitted = true; saveState(); renderAll();
+  window.scrollTo({top:0,behavior:"smooth"});
+}
+function resetPaper(){
+  if(!confirm("将清空本套试卷的所有答案和记录，确定吗？")) return;
+  state = {answers:{},texts:{writing:"",translation:""},submitted:false};
+  saveState(); renderAll(); window.scrollTo({top:0});
+}
+function renderReport(){
+  const items = allObjective();
+  let right = 0, wrong = 0, skip = 0;
+  const byPart = {};
+  items.forEach(q=>{
+    const v = state.answers[q.no];
+    byPart[q.part] = byPart[q.part] || {right:0,total:0};
+    byPart[q.part].total++;
+    if(!v) skip++;
+    else if(v===q.answer){right++;byPart[q.part].right++;}
+    else wrong++;
+  });
+  const pct = Math.round(right/items.length*100);
+  const stats = Object.keys(byPart).map(k=>
+    '<span>'+k+' <b>'+byPart[k].right+'/'+byPart[k].total+'</b></span>').join("");
+  return '<div class="report-head"><div class="score">'+pct+'<small> 分（百分制正确率）</small></div>'+
+    '<div class="stats"><span>✓ 正确 <b>'+right+'</b></span><span>✗ 错误 <b>'+wrong+'</b></span>'+
+    '<span>未答 <b>'+skip+'</b></span></div><div class="stats">'+stats+'</div></div>'+
+    '<div class="report-note">说明：四六级考试报道总分为 710 分且经等值换算，无法由单套练习精确折算，'+
+    '这里以百分制正确率反映掌握情况；写作与翻译为主观题，请对照参考范文/译文自评。</div>';
+}
+
+/* ================= 工具 ================= */
+function updateProgressInfo(){
+  const n = Object.keys(state.answers).length;
+  const info = document.getElementById("progressInfo");
+  if(info) info.innerHTML = '客观题已答 <b>'+n+'</b>/55';
+}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,c=>(
+  {"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));}
+
+/* ================= 启动 & hash 路由 ================= */
+window.addEventListener("hashchange",()=>{
+  const h = location.hash;
+  if(h.startsWith("#/paper/")){
+    const id = h.split("/")[2];
+    if(!current || current.id !== id) openPaper(id);
+  }else goHome();
+});
+(function init(){
+  document.getElementById("backBtn").style.visibility = "hidden";
+  const h = location.hash;
+  if(h.startsWith("#/paper/")) openPaper(h.split("/")[2]);
+  else goHome();
+})();
+</script>
+</body>
+</html>
