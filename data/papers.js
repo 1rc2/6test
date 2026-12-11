@@ -1,7 +1,7 @@
 window.CET6_PAPERS = [
  {
   "writing": {
-   "prompt": "",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence given in quotes. You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.\n【说明】本题要求写的主题是「大学生应为未来的职业生涯做好更充分的准备」，原卷引号内英文句子在扫描件中缺失，可对照纸质原卷抄写。",
    "sample": ""
   },
   "listening": {
@@ -711,7 +711,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "自古以来，中国的水资源北缺南丰，分布极不均衡。为了有效解决北方严重缺水问题，中国 政府实施了南水北调工程（theSouth-to-NorthWaterDiversionProject)。这是一项跨区域配置 水资源的宏大水利工程。历经数十年的规划与筹备，工程于2002年开工建设，分为东、中、西三 条线路，总长4350公里，惠及人口将超过4亿。自2014年通水以来，工程向北方调水累计已超 500亿立方米，为北方地区的人民提供了可靠的水资源，同时也极大地改善了这一地区的生态 环境，促进了经济的可持续健康发展。 未得到监考教师指令前，不得翻阅该试题册！ （请于正式开考后半小时内完成该部分，之后将进行听力考试） 请用黑色签字笔在答题卡1指定区域内作答作文题，在试题册上的作答无效！ 请认真填写以下信息： 准考证号： 错填、未填以上信息，按违规处理",
+   "prompt": "自古以来，中国的水资源北缺南丰，分布极不均衡。为了有效解决北方严重缺水问题，中国政府实施了南水北调工程（theSouth-to-NorthWaterDiversionProject)。这是一项跨区域配置水资源的宏大水利工程。历经数十年的规划与筹备，工程于2002年开工建设，分为东、中、西三条线路，总长4350公里，惠及人口将超过4亿。自2014年通水以来，工程向北方调水累计已超 500亿立方米，为北方地区的人民提供了可靠的水资源，同时也极大地改善了这一地区的生态环境，促进了经济的可持续健康发展。 未得到监考教师指令前，不得翻阅该试题册！ （请于正式开考后半小时内完成该部分，之后将进行听力考试） 请用黑色签字笔在答题卡1指定区域内作答作文题，在试题册上的作答无效！ 请认真填写以下信息： 准考证号： 错填、未填以上信息，按违规处理",
    "reference": ""
   },
   "id": "2025-06-3",
@@ -720,7 +720,7 @@ window.CET6_PAPERS = [
   "title": "2025年6月大学英语六级真题（第3套）",
   "audio": "assets/audio/2025-06-3.mp3",
   "source": "2025.06英语六级真题第3套.pdf",
-  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：作文题干、第3篇阅读文章、听力第11题选项。可对照原卷练习。",
+  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：第3篇阅读文章、第55题、听力第11题选项。可对照原卷练习。",
   "answerNote": "缺答案10题[36, 37, 38, 39, 40, 41, 42, 43, 44, 55]",
   "answerCount": 45,
   "totalCount": 55,
@@ -728,7 +728,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"As social media is used more and more extensively, there is a growing awareness of the importance of using it properly and responsibly.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -1432,7 +1432,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "粤港澳大湾区（Guangdong-HongKong-MacaoGreaterBayArea）具有得天独厚的地理 位置，拥有完善的交通基础设施和丰富的产业资源。大湾区是中国开放程度最高、经济活力最 强的区域之一，在国家经济发展中具有重要的战略地位。大湾区不仅将建成充满活力的世界级 城市群和具有全球影响力的国际科技创新中心，还将打造成适合工作、购物、旅游的优质生活 圈。随着改革开放的不断深人，大湾区的建设将进一步推动区域经济发展。到2035年，大湾区 将实现成为国际一流湾区的目标。 未得到监考教师指令前，不得翻阅该试题册！ （请于正式开考后半小时内完成该部分，之后将进行听力考试） 请用黑色签字笔在答题卡1指定区域内作答作文题，在试题册上的作答无效！ 请认真填写以下信息 准考证号： 错填、未填以上信息，按违规处理",
+   "prompt": "粤港澳大湾区（Guangdong-HongKong-MacaoGreaterBayArea）具有得天独厚的地理位置，拥有完善的交通基础设施和丰富的产业资源。大湾区是中国开放程度最高、经济活力最强的区域之一，在国家经济发展中具有重要的战略地位。大湾区不仅将建成充满活力的世界级城市群和具有全球影响力的国际科技创新中心，还将打造成适合工作、购物、旅游的优质生活圈。随着改革开放的不断深人，大湾区的建设将进一步推动区域经济发展。到2035年，大湾区将实现成为国际一流湾区的目标。 未得到监考教师指令前，不得翻阅该试题册！ （请于正式开考后半小时内完成该部分，之后将进行听力考试） 请用黑色签字笔在答题卡1指定区域内作答作文题，在试题册上的作答无效！ 请认真填写以下信息准考证号： 错填、未填以上信息，按违规处理",
    "reference": ""
   },
   "id": "2025-06-2",
@@ -1445,11 +1445,11 @@ window.CET6_PAPERS = [
   "answerCount": 47,
   "totalCount": 55,
   "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：作文题干、听力第2、9、12、24题选项。可对照原卷练习。"
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第50题、听力第2、9、12、24题选项。可对照原卷练习。"
  },
  {
   "writing": {
-   "prompt": "",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"With the increasing application of AI technology, there is a growing concern that it may negatively impact human creativity.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -2155,7 +2155,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "天宫空间站（TiangongSpaceStation）是中国首个太空实验室，拥有110多立方米使用空 间，可驻留三名宇航员，在距地球表面400-450公里的轨道上运行。天宫空间站已实施180多 个科学研究与应用项目，涉及空间生命科学、太空医学、空间材料科学等领域。天宫空间站的研 究成果在我国得到了广泛应用，产生了显著的经济效益。例如，太空育种创造的直接经济效益 高达数千亿元。这不仅标志中国在航天技术上取得了巨大进步，也表明中国为全球的太空研究 和应用做出了重大贡献。 未得到监考教师指令前，不得翻阅该试题册！ （请于正式开考后半小时内完成该部分，之后将进行听力考试） 请用黑色签字笔在答题卡1指定区域内作答作文题，在试题册上的作答无效！ 请认真填写以下信息 准考证号： 错填、未填以上信息，按违规处理",
+   "prompt": "天宫空间站（TiangongSpaceStation）是中国首个太空实验室，拥有110多立方米使用空间，可驻留三名宇航员，在距地球表面400-450公里的轨道上运行。天宫空间站已实施180多个科学研究与应用项目，涉及空间生命科学、太空医学、空间材料科学等领域。天宫空间站的研究成果在我国得到了广泛应用，产生了显著的经济效益。例如，太空育种创造的直接经济效益高达数千亿元。这不仅标志中国在航天技术上取得了巨大进步，也表明中国为全球的太空研究和应用做出了重大贡献。 未得到监考教师指令前，不得翻阅该试题册！ （请于正式开考后半小时内完成该部分，之后将进行听力考试） 请用黑色签字笔在答题卡1指定区域内作答作文题，在试题册上的作答无效！ 请认真填写以下信息准考证号： 错填、未填以上信息，按违规处理",
    "reference": ""
   },
   "id": "2025-06-1",
@@ -2168,11 +2168,11 @@ window.CET6_PAPERS = [
   "answerCount": 46,
   "totalCount": 55,
   "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：作文题干、听力第11题选项。可对照原卷练习。"
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：听力第11题选项。可对照原卷练习。"
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence MCollege provides a great opportunity for students to explore various possibilities and find the right path for themselves. You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay. Part H",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence MCollege provides a great opportunity for students to explore various possibilities and find the right path for themselves. You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -2872,7 +2872,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "遨游太空历来是中华民族的梦想。2003年，神舟五号飞船发射成功，杨利伟成为第一个飞入太空的中 国宇航员。2008年,神舟七号升空，翟志刚成为中国历史上首位进行太空行走的宇航员。近年来，中国航 天进入创新发展“快车道”，太空基础设施建设稳步推进，中国空间站于2022年全面建成。中国航天事业 的迅速发展在中华民族的历史上写下了辉煌一页，也为人类文明进步做出了巨大贡献。未来，中国探索太 空的脚步将迈得更稳、更远。 试题册・2024年12月六级真题（三）22",
+   "prompt": "遨游太空历来是中华民族的梦想。2003年，神舟五号飞船发射成功，杨利伟成为第一个飞入太空的中国宇航员。2008年,神舟七号升空，翟志刚成为中国历史上首位进行太空行走的宇航员。近年来，中国航天进入创新发展“快车道”，太空基础设施建设稳步推进，中国空间站于2022年全面建成。中国航天事业的迅速发展在中华民族的历史上写下了辉煌一页，也为人类文明进步做出了巨大贡献。未来，中国探索太空的脚步将迈得更稳、更远。 试题册・2024年12月六级真题（三）22",
    "reference": ""
   },
   "id": "2024-12-3",
@@ -2889,7 +2889,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence MNowadays, more and more students have realized the importance of self-discipline in their personal growth. ” You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of yoor essay. Section A",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence MNowadays, more and more students have realized the importance of self-discipline in their personal growth. ” You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -3593,7 +3593,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "洋山港(Yangshan Port)是上海航运中心的重要组成部分，是中国第一个深水港,也是世界上规模最大 的深水港之一。经过近2 0 年的发展，洋山港已实现高度自动化。数字技术和人工智能的使用大大减少了 用工成本和碳排放。自主研发的码头管理系统可以在百公里之外对大型设备进行远程操控。洋山港看上 去一片繁忙，现场却见不到人工操作，而且能够2 4 小时不间断运作。洋山港将不断发展，为把上海建成一 个全球航运中心做出更大贡献。 试题册-2024年12月六级真题（二）16",
+   "prompt": "洋山港(Yangshan Port)是上海航运中心的重要组成部分，是中国第一个深水港,也是世界上规模最大的深水港之一。经过近2 0 年的发展，洋山港已实现高度自动化。数字技术和人工智能的使用大大减少了用工成本和碳排放。自主研发的码头管理系统可以在百公里之外对大型设备进行远程操控。洋山港看上去一片繁忙，现场却见不到人工操作，而且能够2 4 小时不间断运作。洋山港将不断发展，为把上海建成一个全球航运中心做出更大贡献。 试题册-2024年12月六级真题（二）16",
    "reference": ""
   },
   "id": "2024-12-2",
@@ -3609,7 +3609,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"To increase the likelihood of success, one should set realistic goals and work persistently towards them. \" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay. Section A",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"To increase the likelihood of success, one should set realistic goals and work persistently towards them. \" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -4317,7 +4317,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "色d ：(Beidou)卫星导航系统的成功研制是中国自改革开放以来取得的一项重大科技成就。研发人员 经过不懈努力，攻克了一系列技术难题，北斗系统最终实现了全球覆盖和高精度定位，使中国成为世界上 少数几个独立拥有全球卫星导航系统的国家之一。北斗系统已广泛应用于交通运输、灾害救援、天气预 报、公共安全等诸多领域。北斗系统现在已经在国际上得到广泛认可，开始为越来越多的国家和地区提供 优质服务。 试题册・2024年12月六级真题（一）8",
+   "prompt": "色d ：(Beidou)卫星导航系统的成功研制是中国自改革开放以来取得的一项重大科技成就。研发人员经过不懈努力，攻克了一系列技术难题，北斗系统最终实现了全球覆盖和高精度定位，使中国成为世界上少数几个独立拥有全球卫星导航系统的国家之一。北斗系统已广泛应用于交通运输、灾害救援、天气预报、公共安全等诸多领域。北斗系统现在已经在国际上得到广泛认可，开始为越来越多的国家和地区提供优质服务。 试题册・2024年12月六级真题（一）8",
    "reference": ""
   },
   "id": "2024-12-1",
@@ -4333,7 +4333,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part,you are allowed 30 minutes to write an essay that begins with the sentence“Nowadays cultivating independent learning ability is becoming increasingly crucial for personal development.”You can make comments,cite examples or use your personal experiences to develop your essay.You should write at least 150 words but no more than 200 words. Youshouldcopythesentencegivenin quotes atthebeginning ofyour essay. PartII",
+   "prompt": "Directions: For this part,you are allowed 30 minutes to write an essay that begins with the sentence“Nowadays cultivating independent learning ability is becoming increasingly crucial for personal development.”You can make comments,cite examples or use your personal experiences to develop your essay.You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -4437,7 +4437,7 @@ window.CET6_PAPERS = [
         "Use professional equipment.",
         "Climb to the nearby heights",
         "Fix their eyes due north",
-        "Make use ofphone apps 1 ·2024年6月六级真题(第一套) · Section B Directions: In this section,you will hear twopassages.At the end of each passage,you will hear three or four questions.Both thepassage and the questions will be spoken only once.After you hear a question,you must choose the best answer from the four choices marked"
+        "Make use ofphone apps Section B Directions: In this section,you will hear twopassages.At the end of each passage,you will hear three or four questions.Both thepassage and the questions will be spoken only once.After you hear a question,you must choose the best answer from the four choices marked A),B),C)and D).Then mark the corresponding letter on Answer Sheet I with a single line through the centre Questions 9 to 11 are based on the passage you have just heard."
        ],
        "answer": "D",
        "analysis": ""
@@ -4531,7 +4531,7 @@ window.CET6_PAPERS = [
         "It is key to a company's survival.",
         "It shapes and focuses problems.",
         "It is essential to meeting challenges",
-        "It thrives best when constrained. Section C Directions:In this section,you will hear three recordingsoflectures or talks followed by three or four questions. The recordings will be played only once.After you hear a question,you must choose the best answer from the four choices marked"
+        "It thrives best when constrained. Section C Directions:In this section,you will hear three recordingsoflectures or talks followed by three or four questions. The recordings will be played only once.After you hear a question,you must choose the best answer from the four choices marked A),B),C)and D).Then mark the corresponding letter onAnswer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you havejust heard."
        ],
        "answer": "D",
        "analysis": ""
@@ -4572,7 +4572,7 @@ window.CET6_PAPERS = [
         "The fox.",
         "The owl.",
         "The shark",
-        "The turtle. ·2024年6月六级真题(第一套) · 2 Questions 19 to 21 are based on the recording you have just heard."
+        "The turtle. Questions 19 to 21 are based on the recording you have just heard."
        ],
        "answer": "B",
        "analysis": ""
@@ -5037,7 +5037,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "扇子自古以来就深受中国人喜爱，但现在已不只是消暑纳凉的工具，而更多地作为艺术品供人欣赏。 许多扇子造型优美、做工精良，并绘有山水、花鸟、人物等精美图案，具有很高的艺术价值。中国许多 著名画家和书法家喜欢在扇子上作诗绘画，展示其艺术品味。扇子常作为礼物赠予他人，表达美好的祝 福和真挚的情感。如今，扇子的实用功能已大为减弱，但作为一种文化符号和艺术形式，扇子仍然在中 国传统文化中扮演着重要角色。",
+   "prompt": "扇子自古以来就深受中国人喜爱，但现在已不只是消暑纳凉的工具，而更多地作为艺术品供人欣赏。 许多扇子造型优美、做工精良，并绘有山水、花鸟、人物等精美图案，具有很高的艺术价值。中国许多著名画家和书法家喜欢在扇子上作诗绘画，展示其艺术品味。扇子常作为礼物赠予他人，表达美好的祝福和真挚的情感。如今，扇子的实用功能已大为减弱，但作为一种文化符号和艺术形式，扇子仍然在中国传统文化中扮演着重要角色。",
    "reference": ""
   },
   "id": "2024-06-3",
@@ -5053,7 +5053,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part,you are allowed 30 minutes to write an essay that begins with the sentence“Nowadays more and more college students have come to realize social practice and academic learning are equally important. ”You can make comments,cite examples or use your personal experiences to develop your essay.You should write at least 150 words but no more than 200 words. You should copy the sentence given in quotes at the beginning of your essay. PartII",
+   "prompt": "Directions: For this part,you are allowed 30 minutes to write an essay that begins with the sentence“Nowadays more and more college students have come to realize social practice and academic learning are equally important. ”You can make comments,cite examples or use your personal experiences to develop your essay.You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -5749,7 +5749,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "中国盛产竹子，是最早开发利用竹资源的国家。竹子在中国分布广泛，品种丰富。竹子实用性强， 用于生产和生活的许多方面，如筷子、桌椅的制作和桥梁、房屋的建造。中国人爱竹，自古以来就有无 数文人以竹为主题，创作了绚丽多彩的文学和绘画作品。竹子主干(stem) 笔直，象征正直的品格。竹 子具有强大的生命力和适应能力，无论环境多么恶劣，都能够顽强生存，因而寓意坚韧不拔的精神。几 千年来，竹子一直被视为中华民族品格的象征。",
+   "prompt": "中国盛产竹子，是最早开发利用竹资源的国家。竹子在中国分布广泛，品种丰富。竹子实用性强， 用于生产和生活的许多方面，如筷子、桌椅的制作和桥梁、房屋的建造。中国人爱竹，自古以来就有无数文人以竹为主题，创作了绚丽多彩的文学和绘画作品。竹子主干(stem) 笔直，象征正直的品格。竹子具有强大的生命力和适应能力，无论环境多么恶劣，都能够顽强生存，因而寓意坚韧不拔的精神。几千年来，竹子一直被视为中华民族品格的象征。",
    "reference": ""
   },
   "id": "2024-06-2",
@@ -5764,7 +5764,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part,you are allowed 30 minutes to write an essay that begins with the sentence“There is a growing awareness of the importance of digital literacy and skills in today's world.You can make comments,cite examples or use yourpersonal experiences to develop your essay.You should write at least 150 words but no more than 200 words You should copy the sentence given in quotes at the beginning ofyour essay. PartI I",
+   "prompt": "Directions: For this part,you are allowed 30 minutes to write an essay that begins with the sentence“There is a growing awareness of the importance of digital literacy and skills in today's world.You can make comments,cite examples or use yourpersonal experiences to develop your essay.You should write at least 150 words but no more than 200 words You should copy the sentence given in quotes at the beginning ofyour essay. PartI I",
    "sample": ""
   },
   "listening": {
@@ -5868,7 +5868,7 @@ window.CET6_PAPERS = [
         "Use professional equipment.",
         "Climb to the nearby heights",
         "Fix their eyes due north",
-        "Make use ofphone apps 1 ·2024年6月六级真题(第一套) · Section B Directions: In this section,you will hear twopassages.At the end of each passage,you will hear three or four questions.Both thepassage and the questions will be spoken only once.After you hear a question,you must choose the best answer from the four choices marked"
+        "Make use ofphone apps Section B Directions: In this section,you will hear twopassages.At the end of each passage,you will hear three or four questions.Both thepassage and the questions will be spoken only once.After you hear a question,you must choose the best answer from the four choices marked A),B),C)and D).Then mark the corresponding letter on Answer Sheet I with a single line through the centre Questions 9 to 11 are based on the passage you have just heard."
        ],
        "answer": "D",
        "analysis": ""
@@ -5962,7 +5962,7 @@ window.CET6_PAPERS = [
         "It is key to a company's survival.",
         "It shapes and focuses problems.",
         "It is essential to meeting challenges",
-        "It thrives best when constrained. Section C Directions:In this section,you will hear three recordingsoflectures or talks followed by three or four questions. The recordings will be played only once.After you hear a question,you must choose the best answer from the four choices marked"
+        "It thrives best when constrained. Section C Directions:In this section,you will hear three recordingsoflectures or talks followed by three or four questions. The recordings will be played only once.After you hear a question,you must choose the best answer from the four choices marked A),B),C)and D).Then mark the corresponding letter onAnswer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you havejust heard."
        ],
        "answer": "D",
        "analysis": ""
@@ -6003,7 +6003,7 @@ window.CET6_PAPERS = [
         "The fox.",
         "The owl.",
         "The shark",
-        "The turtle. ·2024年6月六级真题(第一套) · 2 Questions 19 to 21 are based on the recording you have just heard."
+        "The turtle. Questions 19 to 21 are based on the recording you have just heard."
        ],
        "answer": "B",
        "analysis": ""
@@ -6472,7 +6472,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "中国的传统婚礼习俗历史悠久，从周朝开始就逐渐形成了一套完整的婚礼仪式，有些一直沿用至 今。如今的中式婚礼习俗已有很大变化，但婚礼庆典仍然十分隆重。婚礼场地经过精心装饰，以象征 的红色为主色调，摆放着许多祝愿新人幸福的物件。在婚礼上，新人要拜天地(bow Earth),拜父母和相互对拜，然后设宴招待宾客，并向宾客敬酒致谢。今天，许多年轻 人依然钟情于传统的中式婚礼，体验独特而美好的中国式浪漫。",
+   "prompt": "中国的传统婚礼习俗历史悠久，从周朝开始就逐渐形成了一套完整的婚礼仪式，有些一直沿用至今。如今的中式婚礼习俗已有很大变化，但婚礼庆典仍然十分隆重。婚礼场地经过精心装饰，以象征的红色为主色调，摆放着许多祝愿新人幸福的物件。在婚礼上，新人要拜天地(bow Earth),拜父母和相互对拜，然后设宴招待宾客，并向宾客敬酒致谢。今天，许多年轻人依然钟情于传统的中式婚礼，体验独特而美好的中国式浪漫。",
    "reference": ""
   },
   "id": "2024-06-1",
@@ -6488,7 +6488,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part. you are allowed 30 minutes to write an essay that begins with the sentence \"With their valuable skills and experience, elderly people can continue to make significant contributions to society.” You can make comments, cite examples or use your personal observations to develop your essay. You should write at least 150 words but no more than 200 words mot including the sentence given).",
+   "prompt": "Directions: For this part. you are allowed 30 minutes to write an essay that begins with the sentence \"With their valuable skills and experience, elderly people can continue to make significant contributions to society.” You can make comments, cite examples or use your personal observations to develop your essay. You should write at least 150 words but no more than 200 words mot including the sentence given).",
    "sample": ""
   },
   "listening": {
@@ -7184,7 +7184,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "近年来，中国老龄人口持续增长。中国政府正采取各种措施，推进养老服务体系建设， 使老年人晚年生活健康幸福。全国兴建了各类养老服务机构。为了提升养老机构的服务质 量，政府颁布了一系列标准，加强对养老机构的监管。许多城市为方便老年人用餐，开设 了社区食堂，为他们提供价格实惠的饭菜。行动不便的老年人还能享受上门送餐服务。同 时，中国还在积极探索居家和社区养老等其他养老模式，以确保所有老年人老有所养。",
+   "prompt": "近年来，中国老龄人口持续增长。中国政府正采取各种措施，推进养老服务体系建设， 使老年人晚年生活健康幸福。全国兴建了各类养老服务机构。为了提升养老机构的服务质量，政府颁布了一系列标准，加强对养老机构的监管。许多城市为方便老年人用餐，开设了社区食堂，为他们提供价格实惠的饭菜。行动不便的老年人还能享受上门送餐服务。同时，中国还在积极探索居家和社区养老等其他养老模式，以确保所有老年人老有所养。",
    "reference": ""
   },
   "id": "2023-12-3",
@@ -7201,7 +7201,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence “Nowadays parents are increasingly aware that allowing kids more freedom to explore and learn on their own helps foster their independence and boost their confidence.” You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words not including the sentence given). Part Ⅱ",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “Nowadays parents are increasingly aware that allowing kids more freedom to explore and learn on their own helps foster their independence and boost their confidence.” You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words not including the sentence given). Part Ⅱ",
    "sample": ""
   },
   "listening": {
@@ -7901,7 +7901,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "随着经济与社会的发展，中国人口结构发生了显著变化，逐渐步入老龄化社会。中国老年人口将持 续增加，人口老龄化趋势将更加明显。为了应对人口老龄化带来的种种挑战，国家正积极采取措施，加 大对养老的支持。通过改革社会保障(social security)制度，政府不断增加社会保障经费，逐步扩大社 会保障覆盖范围，使更多老年人受益。政府还鼓励各种社会团体为老年人提供服务。在政府和社会团体 的共同努力下，老年人将生活得更加幸福。",
+   "prompt": "随着经济与社会的发展，中国人口结构发生了显著变化，逐渐步入老龄化社会。中国老年人口将持续增加，人口老龄化趋势将更加明显。为了应对人口老龄化带来的种种挑战，国家正积极采取措施，加大对养老的支持。通过改革社会保障(social security)制度，政府不断增加社会保障经费，逐步扩大社会保障覆盖范围，使更多老年人受益。政府还鼓励各种社会团体为老年人提供服务。在政府和社会团体的共同努力下，老年人将生活得更加幸福。",
    "reference": ""
   },
   "id": "2023-12-2",
@@ -7917,7 +7917,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"As is known to all, gaining a sound knowledge of the basics is of vital importance for students to master an academie subject.”You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least L50 words but no more than 200 words (not including the sentence given).",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"As is known to all, gaining a sound knowledge of the basics is of vital importance for students to master an academie subject.”You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least L50 words but no more than 200 words (not including the sentence given).",
    "sample": ""
   },
   "listening": {
@@ -8478,7 +8478,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One One of the great successes of the Republican Party in recent decades is the relentless propagation of a simple formula for economic growth: tax cuts. The formula doesn't work, but that has not affected its popularity. And while the cult of tax cuts has attracted many critics, it lacks for obvious rivals. Democratic politicians have tended to campaign on helping people left behind by economic growth. When Democrats do talk about encouraging economic growth, they often sound like Republicans. This is not just a political problem for Democrats; it is an economic problem for the United States. The nation needs a better story about the drivers of economic growth. The painful lessons of recent decades point to a promising candidate: higher wages. Raising the wages of American workers ought to be the priority of economic policymakers. We'd all be better off paying less attention to quarterly updates on the growth of the nation's gross domestic product (GDP) and focusing instead on the growth of workers' paychecks. Set aside, for the moment, the familiar argument for higher wages: fairmess. The argument here is that higher wages can fuel the engine of economic growth. ·2023年12月六级真题(第一套)· 6 Perhaps the most famous illustration of the benefits is the story of Henry Ford's decision in 1914 to pay S? a day to workers on his Model T assembly lines. He did it to increase production—he was paying a premium to maintain a reliable workforce. The unexpected benefit was that Ford's factory workers became Ford customers, too. The same logic still holds: Consumption drives the American economy, and workers who are paid more can spend more Mainstream economists insist that it is impossible to order up a sustainable increase in wages because compensation levels reflect the unerring judgment of market forces. The conventional wisdom held that productivity growth was the only route to higher wages. Through that lens, efforts to negotiate higher wages were counterproductive. Minimum-wage laws would raise unemployment because there was only so much money in the wage pool, and if some people got more, others would get none. It was in the context of this worldview that it became popular to argue that tax cuts would drive prosperity. Rich people would invest, productivity would increase, wages would rise. In the real world, things are more complicated. Wages are influenced by a tug of war between employers and workers, and employers have been winning. One clear piece of evidence is the widening gap between productivity growth and wage growth since roughly 1970.Productivity has more than doubled; wages have lagged far behind. A focus on wage growth would provide an antidote (矫正方法) to the attractive simplicity of the belief in the magical power of tax cuts.",
+    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One One of the great successes of the Republican Party in recent decades is the relentless propagation of a simple formula for economic growth: tax cuts. The formula doesn't work, but that has not affected its popularity. And while the cult of tax cuts has attracted many critics, it lacks for obvious rivals. Democratic politicians have tended to campaign on helping people left behind by economic growth. When Democrats do talk about encouraging economic growth, they often sound like Republicans. This is not just a political problem for Democrats; it is an economic problem for the United States. The nation needs a better story about the drivers of economic growth. The painful lessons of recent decades point to a promising candidate: higher wages. Raising the wages of American workers ought to be the priority of economic policymakers. We'd all be better off paying less attention to quarterly updates on the growth of the nation's gross domestic product (GDP) and focusing instead on the growth of workers' paychecks. Set aside, for the moment, the familiar argument for higher wages: fairmess. The argument here is that higher wages can fuel the engine of economic growth. Perhaps the most famous illustration of the benefits is the story of Henry Ford's decision in 1914 to pay S? a day to workers on his Model T assembly lines. He did it to increase production—he was paying a premium to maintain a reliable workforce. The unexpected benefit was that Ford's factory workers became Ford customers, too. The same logic still holds: Consumption drives the American economy, and workers who are paid more can spend more Mainstream economists insist that it is impossible to order up a sustainable increase in wages because compensation levels reflect the unerring judgment of market forces. The conventional wisdom held that productivity growth was the only route to higher wages. Through that lens, efforts to negotiate higher wages were counterproductive. Minimum-wage laws would raise unemployment because there was only so much money in the wage pool, and if some people got more, others would get none. It was in the context of this worldview that it became popular to argue that tax cuts would drive prosperity. Rich people would invest, productivity would increase, wages would rise. In the real world, things are more complicated. Wages are influenced by a tug of war between employers and workers, and employers have been winning. One clear piece of evidence is the widening gap between productivity growth and wage growth since roughly 1970.Productivity has more than doubled; wages have lagged far behind. A focus on wage growth would provide an antidote (矫正方法) to the attractive simplicity of the belief in the magical power of tax cuts.",
     "questions": [
      {
       "no": 46,
@@ -8543,7 +8543,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Journal editors decide what gets published and what doesn't, affecting the careers of other academics and 7 ·2023年12月六级真题(第一套)· influencing the direction that a field takes. You'd hope, then, that journals would do everything they can to establish a diverse editorial board, reflecting a variety of voices, experiences, and identities. Unfortunately a new study in Nature Neuroscience makes for disheartening reading. The team finds that the majority of editors in top psychology and neuroscience journals are male and based in the United States: a situation that may be amplifying existing gender inequalities in the ficld and influencing the kind of research that gets published. Men were found to account for 60of the editors of psychology journals. There were significantly more male than female editors at each level of seniority, and men made up the majority of editors in over three quarters of the jourmals. Crucially, the proportion of female editors was significantly lower than the overall proportion of women psychology researchers. The differences were even starker in the neuroscience journals: 70of editors were male, and men held the majority of editorial positions in 88of journals. In this case, the proportion of female editors was not significantly lower than the proportion of female researchers working in neuroscience—a finding that reveals enduring gender disparities in the field more broadly. Based on their results, the team concludes that \"the ideas, values and decision-making biases of men are overrepresented in the editorial positions of the most recognized academic journals in psychology and ncuroscicncc. Gender inequality in science is often attributed to the fact that senior academics are more likely to be male, because historically science was male-dominated: it's argued that as time goes on and more women rise to senior roles, the field will become more equal. Yet this study showed that even the junior roles in psychology journals tended to be held disproportionately by men, despite the fact that there are actually more female than male junior psychology faculty This implies that a lack of female academics is not the problem. Instead, there are structural reasons that women are disadvantaged in science. Women receive lower salaries and face greater childcare demands, for instance, which can result in fewer publications and grants—the kinds of things that journals look for when deciding who to appoint. Rather than simply blaming the inequality of editorial boards on tradition, we should be actively breaking down these existing barriers. A lack of diversity among journal editors also likely contributes to psychology's WEIRD problem. If journal editors are largely men from the United States, then they will probably place higher value on papers that are relevant to Western, male populations, whether consciously or not.",
+    "passage": "Journal editors decide what gets published and what doesn't, affecting the careers of other academics and influencing the direction that a field takes. You'd hope, then, that journals would do everything they can to establish a diverse editorial board, reflecting a variety of voices, experiences, and identities. Unfortunately a new study in Nature Neuroscience makes for disheartening reading. The team finds that the majority of editors in top psychology and neuroscience journals are male and based in the United States: a situation that may be amplifying existing gender inequalities in the ficld and influencing the kind of research that gets published. Men were found to account for 60of the editors of psychology journals. There were significantly more male than female editors at each level of seniority, and men made up the majority of editors in over three quarters of the jourmals. Crucially, the proportion of female editors was significantly lower than the overall proportion of women psychology researchers. The differences were even starker in the neuroscience journals: 70of editors were male, and men held the majority of editorial positions in 88of journals. In this case, the proportion of female editors was not significantly lower than the proportion of female researchers working in neuroscience—a finding that reveals enduring gender disparities in the field more broadly. Based on their results, the team concludes that \"the ideas, values and decision-making biases of men are overrepresented in the editorial positions of the most recognized academic journals in psychology and ncuroscicncc. Gender inequality in science is often attributed to the fact that senior academics are more likely to be male, because historically science was male-dominated: it's argued that as time goes on and more women rise to senior roles, the field will become more equal. Yet this study showed that even the junior roles in psychology journals tended to be held disproportionately by men, despite the fact that there are actually more female than male junior psychology faculty This implies that a lack of female academics is not the problem. Instead, there are structural reasons that women are disadvantaged in science. Women receive lower salaries and face greater childcare demands, for instance, which can result in fewer publications and grants—the kinds of things that journals look for when deciding who to appoint. Rather than simply blaming the inequality of editorial boards on tradition, we should be actively breaking down these existing barriers. A lack of diversity among journal editors also likely contributes to psychology's WEIRD problem. If journal editors are largely men from the United States, then they will probably place higher value on papers that are relevant to Western, male populations, whether consciously or not.",
     "questions": [
      {
       "no": 51,
@@ -8564,7 +8564,7 @@ window.CET6_PAPERS = [
        "The majority of top psychology and neuroscience journals reflect a variety of voices, experiences and identities.",
        "The editorial boards of most psychology and neuroscience journals do influence the direction their field takes.",
        "The editorial boards of the most important journals in psychology and neuroscience are male-dominated.",
-       "The majority of editors in top psychology and neuroscience journals have relevant backgrounds. ·2023年12月六级真题(第一套)· 8"
+       "The majority of editors in top psychology and neuroscience journals have relevant backgrounds."
       ],
       "answer": "C",
       "analysis": ""
@@ -8600,7 +8600,7 @@ window.CET6_PAPERS = [
        "Strike a balance between male and female editors.",
        "Increase women's employment in senior positions.",
        "Enlarge the body of female academics.",
-       "Implement overall structural reforms. Part IV Translation (30 minutes) Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2. 在中国，随着老龄化社会的到来，养老受到普遍关注。人们谈论最多的是应当采取什么样的养老 模式。多数人认为，养老模式需要多元化。可以通过政府引导和社会参与，建立更多更好的养老服务 机构，改进社区服务中心，鼓励居家自助养老，还可以推行家庭养老与社会养老相结合的模式。随着 政府和社会对养老服务事业投入的持续增加，养老设施将不断升级，服务质量逐步改进，老年人的生 活将会更加方便舒适、健康快乐。 9 ·2023年12月六级真题(第一套)·"
+       "Implement overall structural reforms. Part IV"
       ],
       "answer": "D",
       "analysis": ""
@@ -8609,7 +8609,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "在中国，随着老龄化社会的到来，养老受到普遍关注。人们谈论最多的是应当采取什么样的养老 模式。多数人认为，养老模式需要多元化。可以通过政府引导和社会参与，建立更多更好的养老服务 机构，改进社区服务中心，鼓励居家自助养老，还可以推行家庭养老与社会养老相结合的模式。随着 政府和社会对养老服务事业投入的持续增加，养老设施将不断升级，服务质量逐步改进，老年人的生 活将会更加方便舒适、健康快乐。",
+   "prompt": "在中国，随着老龄化社会的到来，养老受到普遍关注。人们谈论最多的是应当采取什么样的养老模式。多数人认为，养老模式需要多元化。可以通过政府引导和社会参与，建立更多更好的养老服务机构，改进社区服务中心，鼓励居家自助养老，还可以推行家庭养老与社会养老相结合的模式。随着政府和社会对养老服务事业投入的持续增加，养老设施将不断升级，服务质量逐步改进，老年人的生活将会更加方便舒适、健康快乐。",
    "reference": ""
   },
   "id": "2023-12-1",
@@ -8625,7 +8625,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"It is widely accepted that an important goal of education is to help students learn how to learn.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"It is widely accepted that an important goal of education is to help students learn how to learn.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -8729,7 +8729,7 @@ window.CET6_PAPERS = [
         "Build a prosperous nation.",
         "Make skilled professionals.",
         "Create ingenious artists.",
-        "Cultivate better citizens. Section B Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Cultivate better citizens. Section B Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center. Questions 9 to 11 are based on the passage you have just heard."
        ],
        "answer": "C",
        "analysis": ""
@@ -8757,7 +8757,7 @@ window.CET6_PAPERS = [
        "options": [
         "Seeing things in black and white.",
         "Engaging in regular contemplation.",
-        "Having a special understanding of creativity. 2023 年6 月英语六级真题第1 套 第1 页，共8 页",
+        "Having a special understanding of creativity. 2023 年6 月英语六级真题第1 套 第2 页，共8 页",
         "Knowing how to make their mental batteries work."
        ],
        "answer": "D",
@@ -8905,7 +8905,7 @@ window.CET6_PAPERS = [
         "Change the rules of the game in the market every year.",
         "Keep up with the latest technological developments.",
         "Learn from technological innovators to do business.",
-        "Make greater efforts to build up consumers’ confidence. 2023 年6 月英语六级真题第1 套 第2 页，共8 页 Questions 22 to 25 are based on the recording you have just heard,"
+        "Make greater efforts to build up consumers’ confidence. 2023 年6 月英语六级真题第1 套 第3 页，共8 页 Questions 22 to 25 are based on the recording you have just heard,"
        ],
        "answer": "D",
        "analysis": ""
@@ -9329,7 +9329,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "近年来,中国城市加快发展,城市人居环境得到显著改善。许多城市努力探索中国特色的城市高质 量发展之路,城市功能不断完善,治理水平明显提高。中国持续开展城市生态修复和功能修补,全面实 施城镇老旧小区改造,大力推进城市园林绿化,消除污染;同时大力推进城市基础设施体系化建设,开 展房屋建筑和市政设施普查以及安全隐患排查整治,努力为市民创造高品质的生活环境,让城市更美",
+   "prompt": "近年来,中国城市加快发展,城市人居环境得到显著改善。许多城市努力探索中国特色的城市高质量发展之路,城市功能不断完善,治理水平明显提高。中国持续开展城市生态修复和功能修补,全面实施城镇老旧小区改造,大力推进城市园林绿化,消除污染;同时大力推进城市基础设施体系化建设,开展房屋建筑和市政设施普查以及安全隐患排查整治,努力为市民创造高品质的生活环境,让城市更美",
    "reference": ""
   },
   "id": "2023-06-3",
@@ -9346,7 +9346,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence “When faced with differing opinions, we should try to reach agreement through friendly discussion and reasonable argument.” You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “When faced with differing opinions, we should try to reach agreement through friendly discussion and reasonable argument.” You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -10038,7 +10038,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "随着中国经济的快速发展和人们生活水平的稳步提高,城市居民对环境和生活品质的要求越来越 高。中国地方政府更加注重公共设施的建设和改进,以更好地满足人们的需求。通过兴建新的广场、 公园和公共绿地或对原有公共场地重新加以规划改造,许多城市为市民提供了更多休闲和社交的场所。 如今,政府出资购置的健身器械和铺设的健身步道在不少城市随处可见,既明显改善了市民户外活动 的条件,又使城市更加美丽。",
+   "prompt": "随着中国经济的快速发展和人们生活水平的稳步提高,城市居民对环境和生活品质的要求越来越高。中国地方政府更加注重公共设施的建设和改进,以更好地满足人们的需求。通过兴建新的广场、 公园和公共绿地或对原有公共场地重新加以规划改造,许多城市为市民提供了更多休闲和社交的场所。 如今,政府出资购置的健身器械和铺设的健身步道在不少城市随处可见,既明显改善了市民户外活动的条件,又使城市更加美丽。",
    "reference": ""
   },
   "id": "2023-06-2",
@@ -10054,7 +10054,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Today there is a growing awareness that mental well-being needs to be given as much attention as physical health.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Today there is a growing awareness that mental well-being needs to be given as much attention as physical health.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -10158,7 +10158,7 @@ window.CET6_PAPERS = [
         "Build a prosperous nation.",
         "Make skilled professionals.",
         "Create ingenious artists.",
-        "Cultivate better citizens. Section B Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Cultivate better citizens. Section B Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center. Questions 9 to 11 are based on the passage you have just heard."
        ],
        "answer": "C",
        "analysis": ""
@@ -10186,7 +10186,7 @@ window.CET6_PAPERS = [
        "options": [
         "Seeing things in black and white.",
         "Engaging in regular contemplation.",
-        "Having a special understanding of creativity. 2023 年6 月英语六级真题第1 套 第1 页，共8 页",
+        "Having a special understanding of creativity. 2023 年6 月英语六级真题第1 套 第2 页，共8 页",
         "Knowing how to make their mental batteries work."
        ],
        "answer": "D",
@@ -10334,7 +10334,7 @@ window.CET6_PAPERS = [
         "Change the rules of the game in the market every year.",
         "Keep up with the latest technological developments.",
         "Learn from technological innovators to do business.",
-        "Make greater efforts to build up consumers’ confidence. 2023 年6 月英语六级真题第1 套 第2 页，共8 页 Questions 22 to 25 are based on the recording you have just heard,"
+        "Make greater efforts to build up consumers’ confidence. 2023 年6 月英语六级真题第1 套 第3 页，共8 页 Questions 22 to 25 are based on the recording you have just heard,"
        ],
        "answer": "D",
        "analysis": ""
@@ -10623,7 +10623,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Technology is never a neutral tool for achieving human ends. Technological innovations reshape people as they use these innovations to control their environment. Artificial intelligence, for example, is altering humanity. While the term AI conjures up anxieties about killer robots or catastrophic levels of unemployment, there are other, deeper implications. As AI increasingly shapes the human experience, how does this change what it means to be human? Central to the problem is a person's capacity to make choices, particularly judgments that have moral implications. Aristotle argued that the capacity for making practical judgments depends on regularly making them—on habit and practice. We see the emergence of machines as substitute judges in a variety of everyday contexts as a potential threat to people learning how to effectively exercise judgment themselves. In the workplace, managers routinely make decisions about who to hire or fire and which loan to approve, to name a few. These are areas where algorithmic (算法的) prescription is replacing human judgment, and so people who might have had the chance to develop practical judgment in these areas no longer will. Recommendation engines, which are increasingly prevalent intermediaries in people's consumption of culture, may serve to constrain choice and minimize luck. By presenting consumers with algorithmically selected choices of what to watch, read, stream and visit next, companies are replacing human taste with machine taste. In one sense, this is helpful. After all, machines can survey a wider range of choices than any individual is likely to have the time or energy to do on their own. At the same time, though, this selection is optimizing for what people are likely to prefer based on what they've preferred in the past. We think there is some risk that people's options will be constrained by their past in a new and unanticipated way. As machine learning algorithms improve and as they train on more extensive data sets, larger parts of everyday life are likely to become utterly predictable. The predictions are going to get better and better, and they will ultimately make common experiences more efficient and pleasant. Algorithms could soon-if they don't already—have a better idea about which show you'd like to 2023 年6 月英语六级真题第1 套 第6 页，共8 页 watch next and which job candidate you should hire than you do. One day, humans may even find a way for machines to make these decisions without some of the biases that humans typically display. But to the extent that unpredictability is part of how people understand themselves and part of what people like about themselves, humanity is in the process of losing something significant. As they become more and more predictable, the creatures inhabiting the increasingly AI-mediated world will become less and less like us.",
+    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Technology is never a neutral tool for achieving human ends. Technological innovations reshape people as they use these innovations to control their environment. Artificial intelligence, for example, is altering humanity. While the term AI conjures up anxieties about killer robots or catastrophic levels of unemployment, there are other, deeper implications. As AI increasingly shapes the human experience, how does this change what it means to be human? Central to the problem is a person's capacity to make choices, particularly judgments that have moral implications. Aristotle argued that the capacity for making practical judgments depends on regularly making them—on habit and practice. We see the emergence of machines as substitute judges in a variety of everyday contexts as a potential threat to people learning how to effectively exercise judgment themselves. In the workplace, managers routinely make decisions about who to hire or fire and which loan to approve, to name a few. These are areas where algorithmic (算法的) prescription is replacing human judgment, and so people who might have had the chance to develop practical judgment in these areas no longer will. Recommendation engines, which are increasingly prevalent intermediaries in people's consumption of culture, may serve to constrain choice and minimize luck. By presenting consumers with algorithmically selected choices of what to watch, read, stream and visit next, companies are replacing human taste with machine taste. In one sense, this is helpful. After all, machines can survey a wider range of choices than any individual is likely to have the time or energy to do on their own. At the same time, though, this selection is optimizing for what people are likely to prefer based on what they've preferred in the past. We think there is some risk that people's options will be constrained by their past in a new and unanticipated way. As machine learning algorithms improve and as they train on more extensive data sets, larger parts of everyday life are likely to become utterly predictable. The predictions are going to get better and better, and they will ultimately make common experiences more efficient and pleasant. Algorithms could soon-if they don't already—have a better idea about which show you'd like to 2023 年6 月英语六级真题第1 套 第7 页，共8 页 watch next and which job candidate you should hire than you do. One day, humans may even find a way for machines to make these decisions without some of the biases that humans typically display. But to the extent that unpredictability is part of how people understand themselves and part of what people like about themselves, humanity is in the process of losing something significant. As they become more and more predictable, the creatures inhabiting the increasingly AI-mediated world will become less and less like us.",
     "questions": [
      {
       "no": 46,
@@ -10688,7 +10688,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Phonics, which involves sounding out words syllable （音节) by syllable, is the best way to teach children to read. But in many classrooms, this can be a dirty word. So much so that some teachers have had to sneak phonics teaching materials into the classroom. Most American children are taught to read in a way that study after study has found to be wrong. The consequences of this are striking. Less than half of all American adults were proficient readers in 2017. American fourth graders rank 15th on the Progress in International Literacy Study, an international exam. America is stuck in a debate about teaching children to read that has been going on for decades. Some advocate teaching symbol-sound relationships (the sound k can be spelled as c, k, ck, or ch), known as phonics. Others support an immersive approach (using pictures of a cat to learn the word cat), known as \"whole language\". Most teachers today, almost three out of four according to a survey by the Ed Week Research Centre in 2019, use a mix called \"balanced literacy\". This combination of methods is ineffective. \"You can't sprinkle in a little phonics,\" says Tenette Smith, executive director of elementary education and reading at Mississippi's education department. \"It has to be systematic and explicitly taught.\" Mississippi, often behind in social policy, has set an example here. In a state once notorious for its low 2023 年6 月英语六级真题第1 套 第7 页，共8 页 reading scores, the Mississippi state legislature passed new literacy standards in 2013. Since then Mississippi has seen remarkable gains. Its fourth graders have moved from 49th (out of 50 states) to 29th on the National Assessment of Educational Progress, a nationwide exam. In 2019 it was the only state to improve its scores. For the first time since measurement began, Mississippi's pupils are now average readers, a remarkable achievement in such a poor state. Mississippi's success is attributed to implementing reading methods supported by a body of research known as the science of reading. In 1997 Congress requested the National Institute of Child Health and Human Development and the Department of Education to convene a National Reading Panel to end the \"reading wars\" and synthesize the evidence. The panel found that phonics, along with explicit instruction in phonemic (音位的)awareness, fluency and comprehension, worked best. Yet over two decades on, \"balanced literacy\" is still being taught in classrooms. But advances in statistics and brain imaging have disproved the whole-language method. To the teacher who is a proficient reader, literacy seems like a natural process that requires educated guessing, rather than the deliberate process emphasized by phonics. Teachers can imagine that they learned to read through osmosis (潜移默化) when they were children. Without proper training, they bring this to classrooms.",
+    "passage": "Phonics, which involves sounding out words syllable （音节) by syllable, is the best way to teach children to read. But in many classrooms, this can be a dirty word. So much so that some teachers have had to sneak phonics teaching materials into the classroom. Most American children are taught to read in a way that study after study has found to be wrong. The consequences of this are striking. Less than half of all American adults were proficient readers in 2017. American fourth graders rank 15th on the Progress in International Literacy Study, an international exam. America is stuck in a debate about teaching children to read that has been going on for decades. Some advocate teaching symbol-sound relationships (the sound k can be spelled as c, k, ck, or ch), known as phonics. Others support an immersive approach (using pictures of a cat to learn the word cat), known as \"whole language\". Most teachers today, almost three out of four according to a survey by the Ed Week Research Centre in 2019, use a mix called \"balanced literacy\". This combination of methods is ineffective. \"You can't sprinkle in a little phonics,\" says Tenette Smith, executive director of elementary education and reading at Mississippi's education department. \"It has to be systematic and explicitly taught.\" Mississippi, often behind in social policy, has set an example here. In a state once notorious for its low 2023 年6 月英语六级真题第1 套 第8 页，共8 页 reading scores, the Mississippi state legislature passed new literacy standards in 2013. Since then Mississippi has seen remarkable gains. Its fourth graders have moved from 49th (out of 50 states) to 29th on the National Assessment of Educational Progress, a nationwide exam. In 2019 it was the only state to improve its scores. For the first time since measurement began, Mississippi's pupils are now average readers, a remarkable achievement in such a poor state. Mississippi's success is attributed to implementing reading methods supported by a body of research known as the science of reading. In 1997 Congress requested the National Institute of Child Health and Human Development and the Department of Education to convene a National Reading Panel to end the \"reading wars\" and synthesize the evidence. The panel found that phonics, along with explicit instruction in phonemic (音位的)awareness, fluency and comprehension, worked best. Yet over two decades on, \"balanced literacy\" is still being taught in classrooms. But advances in statistics and brain imaging have disproved the whole-language method. To the teacher who is a proficient reader, literacy seems like a natural process that requires educated guessing, rather than the deliberate process emphasized by phonics. Teachers can imagine that they learned to read through osmosis (潜移默化) when they were children. Without proper training, they bring this to classrooms.",
     "questions": [
      {
       "no": 51,
@@ -10745,7 +10745,7 @@ window.CET6_PAPERS = [
        "The teaching of symbol-sound relationships.",
        "Explicit instruction in phonemic awareness.",
        "Efforts to end the reading wars.",
-       "The immersive approach. Part IV Translation (30 minutes) Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2. 近年来,越来越多的中国文化产品走向全球市场,日益受到海外消费者的青睐。随着中国对外文化 贸易的快速发展,中国文化产品出口额已持续多年位居世界前列,形成了一批具有国际影响力的文化 企业、产品和品牌。数据显示,中国的出版物、影视作品、网络文学与动漫作品等在海外的销售量连 年攀升。中国政府出台了一系列政策鼓励和支持更多具有中国元素的优秀文化产品走出国门,扩大海 外市场份额,进一步提升中国文化的世界影响力。 2023 年6 月英语六级真题第1 套 第8 页，共8 页"
+       "The immersive approach."
       ],
       "answer": "D",
       "analysis": ""
@@ -10754,7 +10754,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "近年来,越来越多的中国文化产品走向全球市场,日益受到海外消费者的青睐。随着中国对外文化 贸易的快速发展,中国文化产品出口额已持续多年位居世界前列,形成了一批具有国际影响力的文化 企业、产品和品牌。数据显示,中国的出版物、影视作品、网络文学与动漫作品等在海外的销售量连 年攀升。中国政府出台了一系列政策鼓励和支持更多具有中国元素的优秀文化产品走出国门,扩大海 外市场份额,进一步提升中国文化的世界影响力。",
+   "prompt": "近年来,越来越多的中国文化产品走向全球市场,日益受到海外消费者的青睐。随着中国对外文化贸易的快速发展,中国文化产品出口额已持续多年位居世界前列,形成了一批具有国际影响力的文化企业、产品和品牌。数据显示,中国的出版物、影视作品、网络文学与动漫作品等在海外的销售量连年攀升。中国政府出台了一系列政策鼓励和支持更多具有中国元素的优秀文化产品走出国门,扩大海外市场份额,进一步提升中国文化的世界影响力。",
    "reference": ""
   },
   "id": "2023-06-1",
@@ -10770,7 +10770,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence “People are now increasingly aware of the danger of \"appearance anxiety' or being obsessed with one s looks.You can make comments, cite examples or use your personal experiences to develop your essay. You should 'write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “People are now increasingly aware of the danger of \"appearance anxiety' or being obsessed with one s looks.You can make comments, cite examples or use your personal experiences to develop your essay. You should 'write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -11470,7 +11470,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "（Zhang Qian）是中国第一个伟大的探险家。他不畏艰险，克服重重困难，两次出使西域， 开通了中国同西亚和欧洲的通商关系，将中国的丝和丝织品运往西亚和欧洲，开拓了历史上著名的“丝 绸之路”。同时，他又将西域的风土人情、地理文化以及特有物种等介绍到中原，极大地开阔了人们 正如历史学家所指出的那样，如果没有张骞出使西域，就不可能有丝绸之路的开辟，也就不会有 汉朝同西域或欧洲的文化交流。 ■ 2023年3 月六级真题（第三套）•",
+   "prompt": "（Zhang Qian）是中国第一个伟大的探险家。他不畏艰险，克服重重困难，两次出使西域， 开通了中国同西亚和欧洲的通商关系，将中国的丝和丝织品运往西亚和欧洲，开拓了历史上著名的“丝绸之路”。同时，他又将西域的风土人情、地理文化以及特有物种等介绍到中原，极大地开阔了人们正如历史学家所指出的那样，如果没有张骞出使西域，就不可能有丝绸之路的开辟，也就不会有汉朝同西域或欧洲的文化交流。 ■ 2023年3 月六级真题（第三套）•",
    "reference": ""
   },
   "id": "2023-03-1",
@@ -11486,7 +11486,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence “Today increasing importance is being attached to cultivating college studentteam s p ir it.Y o u can make statements, give reasons, or cite examples to develop your essay. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “Today increasing importance is being attached to cultivating college studentteam s p ir it.Y o u can make statements, give reasons, or cite examples to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -12194,7 +12194,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "云贵高原(the Yunnan-Guizhou Plateau)大部分位于云南、贵州省境内，总面积约5 0 万平方公里，平均 海拔2 000—4 000米，是中国第四大高原。云贵高原西高东低，河流众多，形成了许多又深又陡的嵯合 (canyon)o 峡谷中许多地方土壤肥沃，非常有利于多种农作物生长。 云贵高原独特的自然环境造就了生物和文化的多样性。它是中国森林和矿产资源类型十分丰富的地 区，也是古人类起源的重要地区。云贵高原是中国少数民族数量最多的地区，各民族都保留了自己丰富多 彩的文化传统。",
+   "prompt": "云贵高原(the Yunnan-Guizhou Plateau)大部分位于云南、贵州省境内，总面积约5 0 万平方公里，平均海拔2 000—4 000米，是中国第四大高原。云贵高原西高东低，河流众多，形成了许多又深又陡的嵯合 (canyon)o 峡谷中许多地方土壤肥沃，非常有利于多种农作物生长。 云贵高原独特的自然环境造就了生物和文化的多样性。它是中国森林和矿产资源类型十分丰富的地区，也是古人类起源的重要地区。云贵高原是中国少数民族数量最多的地区，各民族都保留了自己丰富多彩的文化传统。",
    "reference": ""
   },
   "id": "2022-12-3",
@@ -12210,7 +12210,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence u In an era o f information explosion, it is vitally important to develop the ability to think critically and make rational choices. M You can make statements, give reasons, or cite examples to develop your essay. You should write at least 150 words but no more than 200 words. Part H",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence u In an era o f information explosion, it is vitally important to develop the ability to think critically and make rational choices. M You can make statements, give reasons, or cite examples to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -12918,7 +12918,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "黄土高原(the Loess Plateau)是中国第三大高原，面积约6 0 万平方公里，平均海拔1 000—2 000米，绝 大部分覆盖着50—80 米厚的黄土，是世界上黄土分布最集中、覆盖厚度最大的区域。这是大自然创造的 一个奇迹,在世界上也是绝无仅有的。 黄土高原是中华民族的发祥地之一。早在5 500年前，人们就已经在黄土高原上开始农耕。随着农耕 业的持续发展，黄土高原人口不断增加，在秦汉时期就成为中国的政治和经济中心。如今，随着西部大开 发战略的实施，黄土高原地区的经济得到了迅速发展。",
+   "prompt": "黄土高原(the Loess Plateau)是中国第三大高原，面积约6 0 万平方公里，平均海拔1 000—2 000米，绝大部分覆盖着50—80 米厚的黄土，是世界上黄土分布最集中、覆盖厚度最大的区域。这是大自然创造的一个奇迹,在世界上也是绝无仅有的。 黄土高原是中华民族的发祥地之一。早在5 500年前，人们就已经在黄土高原上开始农耕。随着农耕业的持续发展，黄土高原人口不断增加，在秦汉时期就成为中国的政治和经济中心。如今，随着西部大开发战略的实施，黄土高原地区的经济得到了迅速发展。",
    "reference": ""
   },
   "id": "2022-12-2",
@@ -12939,7 +12939,7 @@ window.CET6_PAPERS = [
   "title": "2022年12月大学英语六级考试真题（一）",
   "audio": "assets/audio/2022-12-1.mp3",
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence “With the application of information technology in education, college students can now learn in more diverse and efficient ways. ” You can make statements, give reasons, or cite examples to develop your essay. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “With the application of information technology in education, college students can now learn in more diverse and efficient ways. ” You can make statements, give reasons, or cite examples to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": "The Use of Information Technology in Education With the application of information technology in education, college students can now learn in more diverse and efficient w a y s.Advances in technology have literally transformed the way in which students learn and study. In the first place, information technology has enabled the use of audio and video materials as teaching aids, which can enhance students5 understanding of the subject. Furthermore, the databases and libraries are available at an affordable price, allowing learners to access a wide range of educational resources.In addition to the diversified materials, online resources provide students with instant access to a variety of information about any subject. Gone are the days when students spent long days studying in the library for a research paper. Now, the availability of e-books and past examination papers is now just a few clicks away. These materials can all be used to supplement lessons taken in the classroom efficiently. As a result of the integration of information technology into education, learning process has been made more efficient, effective and diverse. Thus, college students should be proactive in adapting to the various learning styles and make use of them effectively. 引出话题：随着信息技术在教育中的应 用,大学生现在可以以更加多样和有效 的方式学习。 [21 进一步指出技术的进步确实改变了学生 们学习的方式。 分另IJ使用“In the first place, . . . ” u Furthermore, … ”和 u In addition t o .. .\" 具体阐述信息技术使学生学习方 式更多样、更高效。 用\"As a result o f . 总结全文,再次强 调信息技术对教育的影响，呼吁学生要 积极主动地适应这些变化。"
   },
   "listening": {
@@ -13645,7 +13645,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "青藏高原(the Qinghai-Tibet Plateau)位于中国西南部，面积约230万平方公里，平均海拔4 000米以 上,被称为“世界屋脊青藏高原自然资源丰富，风景秀丽，拥有多种珍稀野生动物。 青藏高原气温很低，形成了大面积高山冰川。这里是亚洲许多著名河流的源头，是中国和东南亚的主 要淡水供应源。青藏高原对全球生态系统至关重要。 由于气候变化的影响，青藏高原的冰川正在加速融化。中国一直在努力保护青藏高原的生态系统，草 地覆盖率不断增加，许多濒危物种得到更为有效的保护。",
+   "prompt": "青藏高原(the Qinghai-Tibet Plateau)位于中国西南部，面积约230万平方公里，平均海拔4 000米以上,被称为“世界屋脊青藏高原自然资源丰富，风景秀丽，拥有多种珍稀野生动物。 青藏高原气温很低，形成了大面积高山冰川。这里是亚洲许多著名河流的源头，是中国和东南亚的主要淡水供应源。青藏高原对全球生态系统至关重要。 由于气候变化的影响，青藏高原的冰川正在加速融化。中国一直在努力保护青藏高原的生态系统，草地覆盖率不断增加，许多濒危物种得到更为有效的保护。",
    "reference": "The Qinghai-Tibet Plateau is situated in the southwest of China, covering an area of about 2.3 million square kilometers, with an average altitude of over 4,000 meters. It is known as the \"Roof of the World\". The Qinghai-Tibet Plateau is abundant in natural resources, boasts beautiful scenery and has a variety of rare wild animals. The low temperature of the plateau has created a large area of alpine glaciers. It is the source of many famous rivers in Asia and is the main source of fresh water supply in China and Southeast Asia. The Qinghai-Tibet Plateau is vital to the global ecosystem. Glaciers on the Qinghai-Tibet Plateau are melting at an accelerated rate due to climate change. China has been committed to protecting the ecosystem of the Qinghai-Tibet Plateau, with increasing grassland coverage and more effective protection of many endangered species."
   },
   "answerCount": 55,
@@ -13654,7 +13654,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Nowadays more and more students are becoming increasingly aware of the importance of developing digital skills.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least且Q words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Nowadays more and more students are becoming increasingly aware of the importance of developing digital skills.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least且Q words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -14358,7 +14358,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "中央电视台总部大楼位于北京市朝阳区，总建筑面积约55万平方术。主楼由两座塔楼 因其独特的造型，成为这座城市的一个热门景点，每天都吸引众多特客前来参观。 大楼的创新结构是中外建筑师长期合作的成果， 不仅体现了环保意识， 而且大大节约了建 筑材料。中央电视台总部设有一条穿过大楼的专用通道， 向公众展示各个工作室以及中央 电视台的历史。在那里，参观者还可以看到故宫和北京其他地方的壮观景色。 2022年6月英语六级真题第3套第1页共1页",
+   "prompt": "中央电视台总部大楼位于北京市朝阳区，总建筑面积约55万平方术。主楼由两座塔楼因其独特的造型，成为这座城市的一个热门景点，每天都吸引众多特客前来参观。 大楼的创新结构是中外建筑师长期合作的成果， 不仅体现了环保意识， 而且大大节约了建筑材料。中央电视台总部设有一条穿过大楼的专用通道， 向公众展示各个工作室以及中央电视台的历史。在那里，参观者还可以看到故宫和北京其他地方的壮观景色。 2022年6月英语六级真题第3套第1页共1页",
    "reference": ""
   },
   "id": "2022-09-1",
@@ -14371,11 +14371,11 @@ window.CET6_PAPERS = [
   "answerCount": 52,
   "totalCount": 55,
   "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：听力第10、11题选项。可对照原卷练习。"
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第10、11题。可对照原卷练习。"
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence “Nowadays more and more people keep learning new skills to adapt to a fast-changing world.\" You can make comments, cite examples, or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “Nowadays more and more people keep learning new skills to adapt to a fast-changing world.\" You can make comments, cite examples, or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -15067,7 +15067,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "南京长江大桥是长江上首座由中国设计、采用国产材料建造的铁路、公路两用桥，上层 的4 车道公路桥长4589米，下层的双轨道铁路桥长6772米。铁路桥连接原来的天津一浦口 和上海一南京两条铁路线，使火车过江从过去一个半小时缩短为现在的2 分钟。大桥是南北 交通的重要枢纽，也是南京的著名景点之一。 南京长江大桥的建成标志着中国桥梁建设的一个飞跃，大大方便了长江两岸的物资交流 和人员来往，对促进经济发展和改善人民生活起到了巨大作用。 2022年6 月英语六级真题第2 套 第8 页共8 页",
+   "prompt": "南京长江大桥是长江上首座由中国设计、采用国产材料建造的铁路、公路两用桥，上层的4 车道公路桥长4589米，下层的双轨道铁路桥长6772米。铁路桥连接原来的天津一浦口和上海一南京两条铁路线，使火车过江从过去一个半小时缩短为现在的2 分钟。大桥是南北交通的重要枢纽，也是南京的著名景点之一。 南京长江大桥的建成标志着中国桥梁建设的一个飞跃，大大方便了长江两岸的物资交流和人员来往，对促进经济发展和改善人民生活起到了巨大作用。 2022年6 月英语六级真题第2 套第8 页共8 页",
    "reference": ""
   },
   "id": "2022-06-2",
@@ -15084,7 +15084,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay that begins with the sentence “Nowadays more and more people choose to live an environmentally friendly lifestyle.99 You can make comments, cite examples, or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “Nowadays more and more people choose to live an environmentally friendly lifestyle.99 You can make comments, cite examples, or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -15776,7 +15776,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "卢沟桥位于天安门广场西南15公里处，横跨永定河，是北京现存最古老的多拱石桥。 卢沟桥最初建成于1192年，1698年重建，由281根柱子支撑。每根柱子上都有一头石狮。 这些石狮的头、背、腹部或爪子上都藏着更多的狮子。这些石狮生动逼真、千姿百态，是 卢沟桥石刻艺术的精品。桥上的石狮不计其数，因而北京地区流传着“卢沟桥上的石狮子— 卢沟桥不仅以其美学特征闻名于世，还被公认为石桥建筑史上的一座丰碑。 2022年6 月英语六级真题第1 套第1 0 页共1 0 页b y :新一文化",
+   "prompt": "卢沟桥位于天安门广场西南15公里处，横跨永定河，是北京现存最古老的多拱石桥。 卢沟桥最初建成于1192年，1698年重建，由281根柱子支撑。每根柱子上都有一头石狮。 这些石狮的头、背、腹部或爪子上都藏着更多的狮子。这些石狮生动逼真、千姿百态，是卢沟桥石刻艺术的精品。桥上的石狮不计其数，因而北京地区流传着“卢沟桥上的石狮子— 卢沟桥不仅以其美学特征闻名于世，还被公认为石桥建筑史上的一座丰碑。 2022年6 月英语六级真题第1 套第1 0 页共1 0 页b y :新一文化",
    "reference": ""
   },
   "id": "2022-06-1",
@@ -15792,7 +15792,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay based on the short passage given below. In your essay, you are to comment on the phenomenon described in the passage and suggest measures to address the issue. You should write at least 150 words but no more than 200 words. Some parents in China are overprotective of their children. They plan everything for their children, make all the decisions for them, and do not allow them to explore on their own in case they make mistakes or get hurt.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay based on the short passage given below. In your essay, you are to comment on the phenomenon described in the passage and suggest measures to address the issue. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -15881,7 +15881,7 @@ window.CET6_PAPERS = [
        "no": 7,
        "stem": "",
        "options": [
-        "She visited soldiers’ wives and mothers. 1",
+        "She visited soldiers’ wives and mothers.",
         "She conducted surveys of many soldiers.",
         "she met a large number of soldiers in person.",
         "She looked into the personal lives of soldiers."
@@ -15990,7 +15990,7 @@ window.CET6_PAPERS = [
         "Contagious.",
         "Temporary.",
         "Unpredictable.",
-        "Measurable. 2 Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Measurable. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
        ],
        "answer": "A",
        "analysis": ""
@@ -16122,7 +16122,7 @@ window.CET6_PAPERS = [
        "no": 25,
        "stem": "",
        "options": [
-        "Ability to shoulder new responsibilities. 3",
+        "Ability to shoulder new responsibilities.",
         "Experience of performing multiple roles.",
         "Readiness to work to flexible schedules.",
         "Skills to communicate with colleagues. Part III"
@@ -16488,7 +16488,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "井冈山地处湖南江西两省交界处，因其辉煌的革命历史被誉为“中国革命红 色摇篮”。1927 年10 月，毛泽东、朱德等老一辈革命家率领中国工农红军来到 这里，开展了艰苦卓绝的斗争，创建了第一个农村革命根据地，点燃了中国革命 的星星之火，开辟了“农村包围(besiege)城市，武装夺取政权”这一具有中国特色 的革命道路，中国革命从这里迈向胜利。井冈山现有100 多处革命旧址，成为一 个“没有围墙的革命历史博物馆”，是爱国主义和革命传统教育的重要基地。",
+   "prompt": "井冈山地处湖南江西两省交界处，因其辉煌的革命历史被誉为“中国革命红色摇篮”。1927 年10 月，毛泽东、朱德等老一辈革命家率领中国工农红军来到这里，开展了艰苦卓绝的斗争，创建了第一个农村革命根据地，点燃了中国革命的星星之火，开辟了“农村包围(besiege)城市，武装夺取政权”这一具有中国特色的革命道路，中国革命从这里迈向胜利。井冈山现有100 多处革命旧址，成为一个“没有围墙的革命历史博物馆”，是爱国主义和革命传统教育的重要基地。",
    "reference": ""
   },
   "id": "2021-12-2",
@@ -16504,7 +16504,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay related to the short passage given below. In your essay, you are to comment on the phenomenon described in the passage and suggest measures to address the issue. You should write at least 150 words but no more than 200 words. Nowadays star chasing is prevalent among many teenagers. They take pop stars as their idols, imitating their way of talking, following their style of dressing, and seeking every chance to meet them in person at great expenses.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay related to the short passage given below. In your essay, you are to comment on the phenomenon described in the passage and suggest measures to address the issue. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -17212,7 +17212,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "中国共产党第一次全国代表大会会址位于上海兴业路76 号，是一栋典型的 上海式住宅，建于1920 年秋。1921 年7 月23 日，中国共产党第一次全国代表 大会在此召开，大会通过了中国共产党的第一个纲领和第一个决议，选举产生了 中央领导机构，宣告了中国共产党的诞生。1952 年9 月，中共一大会址修复， 建立纪念馆并对外开放。纪念馆除了介绍参加一大的代表之外，还介绍党的历史 发展进程，现已成为了解党史、缅怀革命先烈的爱国主义教育基地。",
+   "prompt": "中国共产党第一次全国代表大会会址位于上海兴业路76 号，是一栋典型的上海式住宅，建于1920 年秋。1921 年7 月23 日，中国共产党第一次全国代表大会在此召开，大会通过了中国共产党的第一个纲领和第一个决议，选举产生了中央领导机构，宣告了中国共产党的诞生。1952 年9 月，中共一大会址修复， 建立纪念馆并对外开放。纪念馆除了介绍参加一大的代表之外，还介绍党的历史发展进程，现已成为了解党史、缅怀革命先烈的爱国主义教育基地。",
    "reference": ""
   },
   "id": "2021-12-1",
@@ -17225,11 +17225,11 @@ window.CET6_PAPERS = [
   "answerCount": 41,
   "totalCount": 55,
   "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：听力第23题选项。可对照原卷练习。"
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第23题。可对照原卷练习。"
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay based on the chart below. You should start your essay with a briXf description of the chart and comment on China's achievements in poverty alleviation. You should write at least 150 words but no more than 200 words. Part ][ Rural population in poverty poverty headcount ratio (% of rural population) (Million people) 100 .---9999:9:99:9:9:99-.12 15 50 25 Sources: China's National Bureau of Statistics, China's State Council Leading Group Office of Poverty Alleviation and Development",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay based on the chart below. You should start your essay with a briXf description of the chart and comment on China's achievements in poverty alleviation. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -17926,7 +17926,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "",
+   "prompt": "云南是位于中国西南的一个省份，平均海拔1500米。云南历史悠久，风景秀丽，气候宜人。云南生态环境优越，生物多种多样，被誉为野生动植物的天堂。云南还有多种矿藏和充足的水资源，为全省经济的可持续发展提供了有利条件。云南居住着25个少数民族，他们大多有自己的语言、习俗和宗教。云南独特的自然景色和丰富的民族文化使其成为中国最受欢迎的旅游目的地之一，每年都吸引着大批国内外游客前往观光旅游。",
    "reference": ""
   },
   "id": "2021-06-3",
@@ -17935,7 +17935,7 @@ window.CET6_PAPERS = [
   "title": "2021年6月大学英语六级真题（第3套）",
   "audio": "assets/audio/2021-06-3.mp3",
   "source": "2021.06六级真题第3套.pdf",
-  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。",
+  "note": "听力与第1套相同",
   "answerNote": "缺答案7题[6, 28, 36, 39, 41, 47, 50]",
   "answerCount": 48,
   "totalCount": 55,
@@ -17943,7 +17943,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay based on the chart below. You should start your essay with a brief description of the chart and comment on China's achievements in higher education. You should write at least 150 words but no more than 200 words. Gross enrolment ratio in higher education in China (1990 - 2019) 60.0% • • •••• • • •••••• • ••••••• • • • • • • • • • • • • • • ••••••••• • • •• • • • • •• • • • • • •• • • • • • • • •••• • • •• • • • • • .... • • •••••• • • • • • • • • • • • • • ••. r?. l.6% 48. 1 45. 7% 0% ···----·-- ·········----············-------···-······-------···-······------····· 37.5%40:00-/o··· 42.7% 30014.5% 26. 95% 30. 0% • ••· • • •·· ······ · · ---· · · • · · · ·· · -· ·• --·-·· ··-· -· · · · ------·-\"N:2%16:S% ·· · - • · 22% 23%23.3 19% 21 o/c ! 15% 17% 0 - 15. 0% •••••• 13 3% ··········ii········· · · · 6. 86o/c 00/o ,__.___ 1990 1995 2000 200120022003 2004 2005 2006 2007 2008 2009 2010 201120122013 2014 2015 2016 2017 2018 2019 Source: Ministry of Education Part ][",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay based on the chart below. You should start your essay with a brief description of the chart and comment on China's achievements in higher education. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -18504,7 +18504,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section . Each passage is fallowed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One We often think of drawing as something that takes inborn talent, but this kind of thinking stems from our misclassification of drawing as, primarily, an art form rather than a tool for learning. Researchers, teachers, and artists are starting to see how drawing can positively impact a wide variety of skills and disciplines. Most of us have spent some time drawing before, but at some point, most of us stop drawing. There are people who don't, obviously, and thank god for that: a world without designers and artists would be a very shabby one indeed. Some argue that so many adults have abandoned drawing because we've miscategorized it and given it a very narrow definition. In his book, Stick Figures: Drawing as a Human Practice, Professor D. B. Dowd argues that we have misfiled the significance of drawing because we see it as a professional skill instead of a personal capacity. We mistakenly think of \"good\" drawings as those which work as recreations of the real world, as realistic illusions. Rather, drawing should be recategorized as a symbolic tool. Human beings have been drawing for 73,OOO years. It's part of what it means to be human. We don't have the strength of chimpanzees (:ic.fiq) because we've given up animal strength to manipulate subtle instruments, like hammers, spears, and-later-pens and pencils. The human hand is an extremely dense network of nerve endings. In many ways, human beings are built to draw. Some researchers argue that doodling ( 6 ) activates the brain's so-called default circuitessentially, the areas of the brain responsible for maintaining a baseline level of activity in the absence of other stimuli. Because of this, some believe that doodling during a boring lecture can help students pay attention. In one study, participants were asked to listen to a list of names while either doodling or sitting still. Those who doodled remembered 29 percent more of the names than those who did not. There's also evidence that drawing talent is based on how accurately someone perceives the world. The human visual system tends to misjudge size, shape, color, and angles but artists perceive these 20211P 6 J3 29 * qualities more accurately than non-artists. Cultivating drawing talent can become an essential tool to improve people's observational skills in fields where the visual is important. Rather than ·think of drawing as a talent that some creative people are gifted in, we should consider it as a tool for seeing and understanding the world better-one that just so happens to double as an art form. Both absent-minded doodling and copying from life have been shown to positively affect your memory and visual perception, so complain loudly the next time your school board slashes the art department's budget.",
+    "passage": "Section C Directions: There are 2 passages in this section . Each passage is fallowed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One We often think of drawing as something that takes inborn talent, but this kind of thinking stems from our misclassification of drawing as, primarily, an art form rather than a tool for learning. Researchers, teachers, and artists are starting to see how drawing can positively impact a wide variety of skills and disciplines. Most of us have spent some time drawing before, but at some point, most of us stop drawing. There are people who don't, obviously, and thank god for that: a world without designers and artists would be a very shabby one indeed. Some argue that so many adults have abandoned drawing because we've miscategorized it and given it a very narrow definition. In his book, Stick Figures: Drawing as a Human Practice, Professor D. B. Dowd argues that we have misfiled the significance of drawing because we see it as a professional skill instead of a personal capacity. We mistakenly think of \"good\" drawings as those which work as recreations of the real world, as realistic illusions. Rather, drawing should be recategorized as a symbolic tool. Human beings have been drawing for 73 ,OOO years. It's part of what it means to be human. We don't have the strength of chimpanzees (:ic.fiq) because we've given up animal strength to manipulate subtle instruments, like hammers, spears, and-later-pens and pencils. The human hand is an extremely dense network of nerve endings. In many ways, human beings are built to draw. Some researchers argue that doodling ( 6 ) activates the brain's so-called default circuitessentially, the areas of the brain responsible for maintaining a baseline level of activity in the absence of other stimuli. Because of this, some believe that doodling during a boring lecture can help students pay attention. In one study, participants were asked to listen to a list of names while either doodling or sitting still. Those who doodled remembered 29 percent more of the names than those who did not. There's also evidence that drawing talent is based on how accurately someone perceives the world. The human visual system tends to misjudge size, shape, color, and angles but artists perceive these *\u0002 20211P 6 J3 qualities more accurately than non-artists. Cultivating drawing talent can become an essential tool to improve people's observational skills in fields where the visual is important. Rather than ·think of drawing as a talent that some creative people are gifted in, we should consider it as a tool for seeing and understanding the world better-one that just so happens to double as an art form. Both absent-minded doodling and copying from life have been shown to positively affect your memory and visual perception, so complain loudly the next time your school board slashes the art department's budget.",
     "questions": [
      {
       "no": 46,
@@ -18561,7 +18561,7 @@ window.CET6_PAPERS = [
        "Sensitivity to cognitive stimulation.",
        "Subtlety of representation.",
        "Accuracy in categorization.",
-       "Precision in visual perception. Passage Two Questions 51 to SS are based on the following passage. The car has reshaped our cities. It seems to offer autonomy for everyone. There is something almost delightful in the detachment from reality of advertisements showing mass-produced cars marketed as symbols of individuality and of freedom when most of their lives will be spent making short journeys on choked roads. For all the fuss made about top speeds, cornering ability and acceleration, the most useful gadgets on a modern car are those which work when you're going very slowly: parking sensors, sound systems, and navigation apps which will show a way around upcoming traffic jams. This seems to be one of the few areas where the benefit of sharing personal information comes straight back to the sharer: because these apps know where almost all the users are, and how fast they are moving almost all the time, they can spot traffic congestion cm ) very quickly and suggest ways round it. The problem comes when everyone is using a navigation app which tells them to avoid everyone else using the same gadget. Traffic jams often appear where no one has enough information to avoid them. When a lucky few have access to the knowledge, they will benefit greatly. But when everyone has perfect information, traffic jams simply spread onto the side roads that seem to offer a way round them. This new congestion teaches us two things. The first is that the promises of technology will never be realised as fully as we hope; they will be limited by their unforeseen and unintended consequ,ences. Sitting in a more comfortable car in a different traffic jam is pleasant but hardly the liberation that once seemed to be promised. The second is that self-organisation will not get us where we want to go. The efforts of *#Jl 2021 6 ff 30 millions of drivers to get ahead do not miraculously produce a situation in which everyone does better than before, but one in which almost everyone does rather worse. Central control and collective organisation can produce smoother and fairer outcomes, though even that much is never guaranteed. Similar limits can be foreseen for the much greater advances promised by self-driving cars. Last week, one operated by the taxi company Uber struck ñnd killed a woman pushing her bicycle across a wide road in Arizona. This was the first recorded death involving a car which was supposed to be fully autonomous. Experts have said that it suggests a \"catastrophic failure\" of technology. Increasingly, even Silicon Valley has to acknowledge the costs of the intoxicating (òA ó D$ IW) hurry that characterises its culture. What traffic teaches us is that reckless and uncontrolled change is as likely to harm us as it is to benefit us, and that thoughtful regulation is necessary for a better future."
+       "Precision in visual perception. Passage Two Questions 51 to SS are based on the following passage. The car has reshaped our cities. It seems to offer autonomy for everyone. There is something almost delightful in the detachment from reality of advertisements showing mass-produced cars marketed as symbols of individuality and of freedom when most of their lives will be spent making short journeys on choked roads. For all the fuss made about top speeds, cornering ability and acceleration, the most useful gadgets on a modern car are those which work when you're going very slowly: parking sensors, sound systems, and navigation apps which will show a way around upcoming traffic jams. This seems to be one of the few areas where the benefit of sharing personal information comes straight back to the sharer: because these apps know where almost all the users are, and how fast they are moving almost all the time, they can spot traffic congestion cm\u0004) very quickly and suggest ways round it. The problem comes when everyone is using a navigation app which tells them to avoid everyone else using the same gadget. Traffic jams often appear where no one has enough information to avoid them. When a lucky few have access to the knowledge, they will benefit greatly. But when everyone has perfect information, traffic jams simply spread onto the side roads that seem to offer a way round them. This new congestion teaches us two things. The first is that the promises of technology will never be realised as fully as we hope; they will be limited by their unforeseen and unintended consequ,ences. Sitting in a more comfortable car in a different traffic jam is pleasant but hardly the liberation that once seemed to be promised. The second is that self-organisation will not get us where we want to go. The efforts of *#Jl 2021 6 ff millions of drivers to get ahead do not miraculously produce a situation in which everyone does better than before, but one in which almost everyone does rather worse. Central control and collective organisation can produce smoother and fairer outcomes, though even that much is never guaranteed. Similar limits can be foreseen for the much greater advances promised by self-driving cars. Last week, one operated by the taxi company Uber struck ñnd killed a woman pushing her bicycle across a wide road in Arizona. This was the first recorded death involving a car which was supposed to be fully autonomous. Experts have said that it suggests a \"catastrophic failure\" of technology. Increasingly, even Silicon Valley has to acknowledge the costs of the intoxicating (òA ó D$ IW) hurry that characterises its culture. What traffic teaches us is that reckless and uncontrolled change is as likely to harm us as it is to benefit us, and that thoughtful regulation is necessary for a better future."
       ],
       "answer": "D",
       "analysis": ""
@@ -18569,7 +18569,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Passage Two Questions 51 to SS are based on the following passage. The car has reshaped our cities. It seems to offer autonomy for everyone. There is something almost delightful in the detachment from reality of advertisements showing mass-produced cars marketed as symbols of individuality and of freedom when most of their lives will be spent making short journeys on choked roads. For all the fuss made about top speeds, cornering ability and acceleration, the most useful gadgets on a modern car are those which work when you're going very slowly: parking sensors, sound systems, and navigation apps which will show a way around upcoming traffic jams. This seems to be one of the few areas where the benefit of sharing personal information comes straight back to the sharer: because these apps know where almost all the users are, and how fast they are moving almost all the time, they can spot traffic congestion cm ) very quickly and suggest ways round it. The problem comes when everyone is using a navigation app which tells them to avoid everyone else using the same gadget. Traffic jams often appear where no one has enough information to avoid them. When a lucky few have access to the knowledge, they will benefit greatly. But when everyone has perfect information, traffic jams simply spread onto the side roads that seem to offer a way round them. This new congestion teaches us two things. The first is that the promises of technology will never be realised as fully as we hope; they will be limited by their unforeseen and unintended consequ,ences. Sitting in a more comfortable car in a different traffic jam is pleasant but hardly the liberation that once seemed to be promised. The second is that self-organisation will not get us where we want to go. The efforts of *#Jl 2021 6 ff 30 millions of drivers to get ahead do not miraculously produce a situation in which everyone does better than before, but one in which almost everyone does rather worse. Central control and collective organisation can produce smoother and fairer outcomes, though even that much is never guaranteed. Similar limits can be foreseen for the much greater advances promised by self-driving cars. Last week, one operated by the taxi company Uber struck ñnd killed a woman pushing her bicycle across a wide road in Arizona. This was the first recorded death involving a car which was supposed to be fully autonomous. Experts have said that it suggests a \"catastrophic failure\" of technology. Increasingly, even Silicon Valley has to acknowledge the costs of the intoxicating (òA ó D$ IW) hurry that characterises its culture. What traffic teaches us is that reckless and uncontrolled change is as likely to harm us as it is to benefit us, and that thoughtful regulation is necessary for a better future.",
+    "passage": "Passage Two Questions 51 to SS are based on the following passage. The car has reshaped our cities. It seems to offer autonomy for everyone. There is something almost delightful in the detachment from reality of advertisements showing mass-produced cars marketed as symbols of individuality and of freedom when most of their lives will be spent making short journeys on choked roads. For all the fuss made about top speeds, cornering ability and acceleration, the most useful gadgets on a modern car are those which work when you're going very slowly: parking sensors, sound systems, and navigation apps which will show a way around upcoming traffic jams. This seems to be one of the few areas where the benefit of sharing personal information comes straight back to the sharer: because these apps know where almost all the users are, and how fast they are moving almost all the time, they can spot traffic congestion cm\u0004) very quickly and suggest ways round it. The problem comes when everyone is using a navigation app which tells them to avoid everyone else using the same gadget. Traffic jams often appear where no one has enough information to avoid them. When a lucky few have access to the knowledge, they will benefit greatly. But when everyone has perfect information, traffic jams simply spread onto the side roads that seem to offer a way round them. This new congestion teaches us two things. The first is that the promises of technology will never be realised as fully as we hope; they will be limited by their unforeseen and unintended consequ,ences. Sitting in a more comfortable car in a different traffic jam is pleasant but hardly the liberation that once seemed to be promised. The second is that self-organisation will not get us where we want to go. The efforts of *#Jl 2021 6 ff millions of drivers to get ahead do not miraculously produce a situation in which everyone does better than before, but one in which almost everyone does rather worse. Central control and collective organisation can produce smoother and fairer outcomes, though even that much is never guaranteed. Similar limits can be foreseen for the much greater advances promised by self-driving cars. Last week, one operated by the taxi company Uber struck ñnd killed a woman pushing her bicycle across a wide road in Arizona. This was the first recorded death involving a car which was supposed to be fully autonomous. Experts have said that it suggests a \"catastrophic failure\" of technology. Increasingly, even Silicon Valley has to acknowledge the costs of the intoxicating (òA ó D$ IW) hurry that characterises its culture. What traffic teaches us is that reckless and uncontrolled change is as likely to harm us as it is to benefit us, and that thoughtful regulation is necessary for a better future.",
     "questions": [
      {
       "no": 51,
@@ -18626,7 +18626,7 @@ window.CET6_PAPERS = [
        "The consequences of technological innovation need not be exaggerated.",
        "There is always a price to pay to develop techn'ology for a better world.",
        "Technological innovation should be properly regulated.",
-       "The culture of Silicon Valley ought not to be emulated. Part N Translation ( 30 minutes) Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2. 9=111 W ôt $ !W-1- / 15! , 3¥-.J$J rliJ tl 3 OOO Q.{ _t , jc W ,r :tm lR jg jtlj LU G jtlj mt o ff #iJ / 1i 4; .::P õ * 11:Jij(!WöJJ<mJffr/iJWl O ffr/iJWlit=ltjg\"9=1 IWW!!rs\" ,Jdit÷ø:ifl!IWMHlft:ll,ùZ-,-tfl.JHlúWliûü #:ýIWJc'.g ff r/iJ LU J\" *1: liJB 'it!?.* !lwJ it 'þ ¥83 fll Jcÿ '=C Ā:I:$. ' / p.j tlf $ ā m iW Ă #f ifă ¥83 fll Jc f/,\\ '=C I _illdf igJ r 1i ¥tl T itnL ff r/iJ Jt Q.{ J.J< JHJ! .$ ffif lli'J 4; 9=111.::: * M mE it . ]tfPJ G IH!t tr 1W itĄ it!?. , if 9=111 IW JJ< * '*' * ąĆ 9l 2t1';ili:ćfl!ffl :*ffi. 2021 &f 6 JJ 31"
+       "The culture of Silicon Valley ought not to be emulated. Part N"
       ],
       "answer": "C",
       "analysis": ""
@@ -18635,7 +18635,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "",
+   "prompt": "青海是中国西北部的一个省份，平均海拔3000米以上，大部分地区为高山和高原。青海省得名于全国最大的咸水湖青海湖。青海湖被誉为“中国最美的湖泊”，是最受欢迎的旅游景点之一，也是摄影师和艺术家的天堂。青海山川壮丽，地大物博，石油和天然气储量丰富，省内许多城市的经济在石油和天然气工业带动下得到了长足发展。青海尤以水资源丰富而闻名，是中国三大河流长江、黄河和澜沧江的发源地，在中国的水生态中发挥着重要作用。",
    "reference": ""
   },
   "id": "2021-06-2",
@@ -18647,12 +18647,11 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案6题[26, 27, 28, 36, 42, 51]",
   "answerCount": 49,
   "totalCount": 55,
-  "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。"
+  "gradeable": true
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay based on the graph below. You should start your essay with a brief description of the graph and comment on China's achievements in urbanization. You should write at least 150 words but no more than200 words. Degree of urbanization in China from 1980 to 2019 70% 60% .J 50% 'a 140% J 30% 10% 1980 1985 1990 1995 2000 2005 2010 2011 2012 2013 2014 2015 2016 2017 2018 2019 Part n:",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay based on the graph below. You should start your essay with a brief description of the graph and comment on China's achievements in urbanization. You should write at least 150 words but no more than200 words.",
    "sample": ""
   },
   "listening": {
@@ -19349,7 +19348,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "",
+   "prompt": "海南是仅次于台湾的中国第二大岛，是位于中国最南端的省份。海南岛风景秀丽，气候宜人，阳光充足，生物多样，温泉密布，海水清澈，大部分海滩几乎全年都是游泳和日光浴的理想场所，因而被誉为中国的四季花园和度假胜地，每年都吸引了大批中外游客。海南1988年建省以来，旅游业、服务业、高新技术产业飞速发展，是中国唯一的省级经济特区。在中央政府和全国人民的大力支持下，海南将建成中国最大的自由贸易试验区。",
    "reference": ""
   },
   "id": "2021-06-1",
@@ -19362,11 +19361,11 @@ window.CET6_PAPERS = [
   "answerCount": 48,
   "totalCount": 55,
   "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干、第3篇阅读文章。可对照原卷练习。"
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第3篇阅读文章、第47、54题。可对照原卷练习。"
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on why students should be encouraged to develop creativity. You should write at least 150 words but no more than 200 words. Part ][",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on why students should be encouraged to develop creativity. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -20074,7 +20073,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "",
+   "prompt": "青藏铁路是世界上最高最长的高原铁路，全长1956公里，其中有960公里在海拔4000多米之上，是连接西藏和中国其他地区的第一条铁路。由于铁路穿越世界上最脆弱的生态系统，在建设期间和建成后都采取了生态保护措施，以确保其成为一条“绿色铁路”。青藏铁路大大缩短了去往西藏的旅行时间。更重要的是，它极大地促进了西藏的经济发展，改善了当地居民的生活。铁路开通后，愈来愈多的人选择乘火车前往西藏，这样还有机会欣赏沿线的美景。",
    "reference": ""
   },
   "id": "2020-12-3",
@@ -20083,7 +20082,7 @@ window.CET6_PAPERS = [
   "title": "2020年12月大学英语六级真题（第3套）",
   "audio": "assets/audio/2020-12-3.mp3",
   "source": "2020年12月英语六级真题第3套.pdf",
-  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。",
+  "note": "听力与第1套相同",
   "answerNote": "缺答案13题[3, 8, 11, 14, 15, 18, 21, 25, 28, 29]",
   "answerCount": 42,
   "totalCount": 55,
@@ -20091,7 +20090,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on why students should be encouraged to develop effective communication skills. You should write at least 150 words but no more than 200 words. Part H",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on why students should be encouraged to develop effective communication skills. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -20783,7 +20782,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "",
+   "prompt": "港珠澳大桥（Hong Kong-Zhuhai-Macao Bridge）全长55公里，是我国一项不同寻常的工程壮举。大桥将三个城市连接起来，是世界上最长的跨海桥梁和隧道系统。大桥将三个城市之间的旅行时间从3小时缩短到30分钟。这座跨度巨大的钢筋混凝土大桥充分证明中国有能力建造创纪录的巨型建筑。它将助推区域一体化，促进经济增长。大桥是中国发展自己的大湾区总体规划的关键。中国希望将大湾区建成在技术创新和经济繁荣上能与旧金山、纽约和东京的湾区相媲美的地区。",
    "reference": ""
   },
   "id": "2020-12-2",
@@ -20795,12 +20794,11 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案8题[8, 10, 14, 18, 25, 29, 30, 53]",
   "answerCount": 47,
   "totalCount": 55,
-  "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。"
+  "gradeable": true
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on why students should be encouraged to develop the ability to meet challenges. You should write at least 150 words but no more than 200 words. Part H",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on why students should be encouraged to develop the ability to meet challenges. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -21508,7 +21506,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "",
+   "prompt": "北京大兴国际机场位于天安门广场以南46公里处，于2019年9月30日投入使用。该巨型工程于2014年开工建设，高峰时工地上有4万多工人。航站楼设计紧凑，可以允许最大数量的飞机直接停靠在最靠近航站楼中心的位置，这给乘客提供了极大的方便。航站楼共有82个登机口，但乘客通过安检后，只需不到8分钟就能抵达任何一个登机口。机场的设计可确保每小时300架次起降。机场年客运量2040年将达到1亿人次，有望成为世界上最繁忙的机场。",
    "reference": ""
   },
   "id": "2020-12-1",
@@ -21520,12 +21518,11 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案14题[3, 8, 11, 14, 15, 18, 21, 25]",
   "answerCount": 41,
   "totalCount": 55,
-  "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。"
+  "gradeable": true
  },
  {
   "writing": {
-   "prompt": "For this part,you are alowed 30 minutes to write an essay on the saging Wealth of the mindistheonlytruewealth.Youshouldwriteatleast150wordsbutnomorethan 200 words. Part ⅡI",
+   "prompt": "Directions: For this part,you are alowed 30 minutes to write an essay on the saging Wealth of the mindistheonlytruewealth.Youshouldwriteatleast150wordsbutnomorethan 200 words. Part ⅡI",
    "sample": ""
   },
   "listening": {
@@ -21626,9 +21623,9 @@ window.CET6_PAPERS = [
        "no": 8,
        "stem": "",
        "options": [
-        "They call for scientific methods to interpret.C) They reflect their complicated emotions.",
+        "They call for scientific methods to interpret.",
         "They mirror their long-cherished wishes.",
-        "",
+        "They reflect their complicated emotions.",
         "They are often related to irrational feelings. 2020.9/1（第1套） SectionB singlelinethroughthecentre."
        ],
        "answer": "",
@@ -21737,10 +21734,10 @@ window.CET6_PAPERS = [
        "no": 16,
        "stem": "",
        "options": [
-        "They tend to be silenced into submission.C) They willfeel proud of being pioneers.",
-        "They find it hard to defend themselves.D)They will feel somewhat encouraged.",
-        "",
-        ""
+        "They tend to be silenced into submission.",
+        "They find it hard to defend themselves.",
+        "They willfeel proud of being pioneers.",
+        "They will feel somewhat encouraged."
        ],
        "answer": "",
        "analysis": ""
@@ -21762,9 +21759,9 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "They tried to effect social change by force.",
-        "They disrupted the nation's social stability.D) They did more harm than good to humanity. Questions19to21arebasedon therecordingyouhavejustheard.",
+        "They disrupted the nation's social stability.",
         "They served as a driving force for progress.",
-        ""
+        "They did more harm than good to humanity. Questions19to21arebasedon therecordingyouhavejustheard."
        ],
        "answer": "",
        "analysis": ""
@@ -21857,8 +21854,8 @@ window.CET6_PAPERS = [
        "options": [
         "The stabilization of the dollar value.",
         "The issuing of government securities.",
-        "",
-        "A steady appreciation of the U.S. dollar. Part IⅢI"
+        "A gold standard for American currency.",
+        "A steady appreciation of the U.S. dollar."
        ],
        "answer": "",
        "analysis": ""
@@ -22213,7 +22210,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "《水浒传》（WaterMargin)是中国文学四大经典小说之一。这部小说基于历史人物宋江及其伙伴反抗 封建帝王的故事，数百年来一直深受中国读者的喜爱。 毫不夸张地说，,几乎每个中国人都熟悉小说中的一些主要人物。这部小说中的精彩故事在茶馆、戏剧 舞台、广播电视、电影屏幕和无数家庭中反复讲述。事实上，这部小说的影响已经远远超出了国界。越来 越多的外国读者也感到这部小说里的故事生动感人、趣味益然。",
+   "prompt": "《水浒传》（Water Margin）是中国文学四大经典小说之一。这部小说基于历史人物宋江及其伙伴反抗封建帝王的故事，数百年来一直深受中国读者的喜爱。\n毫不夸张地说，几乎每个中国人都熟悉小说中的一些主要人物。这部小说中的精彩故事在茶馆、戏剧舞台、广播电视、电影屏幕和无数家庭中反复讲述。事实上，这部小说的影响已经远远超出了国界。越来越多的外国读者也感到这部小说里的故事生动感人、趣味盎然。",
    "reference": ""
   },
   "id": "2020-09-2",
@@ -22222,7 +22219,7 @@ window.CET6_PAPERS = [
   "title": "2020年9月大学英语六级真题（第2套）",
   "audio": "assets/audio/2020-09-2.mp3",
   "source": "2020-9-六级真题2.pdf",
-  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：听力第8、10、11、12、16、18、25题选项。可对照原卷练习。",
+  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：第10、11、50题、听力第12题选项。可对照原卷练习。",
   "answerNote": "缺答案51题[1, 3, 4, 5, 6, 7, 8, 9, 10, 11]",
   "answerCount": 3,
   "totalCount": 55,
@@ -22230,7 +22227,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part,you are allowed 30 minutes to write an essay on the saying What isworth doingisworthdoing well.You should write at least150 words but no more than200 words. Part ⅡI",
+   "prompt": "Directions: For this part,you are allowed 30 minutes to write an essay on the saying What isworth doingisworthdoing well.You should write at least150 words but no more than200 words.",
    "sample": ""
   },
   "listening": {
@@ -22331,9 +22328,9 @@ window.CET6_PAPERS = [
        "no": 8,
        "stem": "",
        "options": [
-        "They call for scientific methods to interpret.C) They reflect their complicated emotions.",
+        "They call for scientific methods to interpret.",
         "They mirror their long-cherished wishes.",
-        "",
+        "They reflect their complicated emotions.",
         "They are often related to irrational feelings. 2020.9/1（第1套） SectionB singlelinethroughthecentre."
        ],
        "answer": "",
@@ -22442,10 +22439,10 @@ window.CET6_PAPERS = [
        "no": 16,
        "stem": "",
        "options": [
-        "They tend to be silenced into submission.C) They willfeel proud of being pioneers.",
-        "They find it hard to defend themselves.D)They will feel somewhat encouraged.",
-        "",
-        ""
+        "They tend to be silenced into submission.",
+        "They find it hard to defend themselves.",
+        "They willfeel proud of being pioneers.",
+        "They will feel somewhat encouraged."
        ],
        "answer": "",
        "analysis": ""
@@ -22467,9 +22464,9 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "They tried to effect social change by force.",
-        "They disrupted the nation's social stability.D) They did more harm than good to humanity. Questions19to21arebasedon therecordingyouhavejustheard.",
+        "They disrupted the nation's social stability.",
         "They served as a driving force for progress.",
-        ""
+        "They did more harm than good to humanity. Questions19to21arebasedon therecordingyouhavejustheard."
        ],
        "answer": "",
        "analysis": ""
@@ -22562,8 +22559,8 @@ window.CET6_PAPERS = [
        "options": [
         "The stabilization of the dollar value.",
         "The issuing of government securities.",
-        "",
-        "A steady appreciation of the U.S. dollar. Part IⅢI"
+        "A gold standard for American currency.",
+        "A steady appreciation of the U.S. dollar."
        ],
        "answer": "",
        "analysis": ""
@@ -22843,9 +22840,9 @@ window.CET6_PAPERS = [
       "stem": "Why does the author stress the relationship between poor health and inequality?",
       "options": [
        "To demonstrate the dilemma of people living in deprived areas.",
-       "",
+       "To bring to light the root cause of widespread obesity in Britain.",
        "To highlight the area deserving the most attention from the public.",
-       "To justify govermment intervention in solving the obesity problem,"
+       "To justify government intervention in solving the obesity problem."
       ],
       "answer": "",
       "analysis": ""
@@ -22910,7 +22907,7 @@ window.CET6_PAPERS = [
        "It can compare with the British government's effort in the Indian Ocean.",
        "Itwillresultin theestablishmentof theworld'slargestmarinereserve.",
        "Itwillensure thesustainabilityof thefishingindustry around the coast.",
-       ""
+       "It is a tremendous joint effort to protect the range of marine habitats."
       ],
       "answer": "",
       "analysis": ""
@@ -22931,7 +22928,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "《西游记》（JourmeytotheWest)也许是中国文学四大经典小说中最具影响力的一部，当然也是在国 外最广为人知的一部小说。这部小说描绘了著名僧侣玄类在三个随从的陪同下穿越中国西部地区前往印 度取经（Buddhistscripture)的艰难历程。虽然故事的主题基于佛教，但这部小说采用了大量中国民间故 事和神话的素材，创造了各种栩栩如生的人物和动物形象。其中最著名的是孙悟空，他与各种各样妖魔作 斗争的故事几乎为每个中国孩子所熟知。",
+   "prompt": "《西游记》（Journey to the West）也许是中国文学四大经典小说中最具影响力的一部，当然也是在国外最广为人知的一部小说。这部小说描绘了著名僧侣玄奘在三个随从的陪同下穿越中国西部地区前往印度取经（Buddhist scripture）的艰难历程。虽然故事的主题基于佛教，但这部小说采用了大量中国民间故事和神话的素材，创造了各种栩栩如生的人物和动物形象。其中最著名的是孙悟空，他与各种各样妖魔作斗争的故事几乎为每个中国孩子所熟知。",
    "reference": ""
   },
   "id": "2020-09-1",
@@ -22944,11 +22941,11 @@ window.CET6_PAPERS = [
   "answerCount": 0,
   "totalCount": 55,
   "gradeable": false,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：听力第8、10、11、12、16、18、25题选项。可对照原卷练习。"
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第10、11题、听力第12题选项。可对照原卷练习。"
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on the saying The best preparation for tomorrow is doing your best today. You should write at least 150 words but no more than 200 words. Part Ⅱ",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the saying The best preparation for tomorrow is doing your best today. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -23648,7 +23645,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "《三国演义》(The Romance of the Three Kingdoms)是中国一部著名的历史小 说，写于十四世纪。这部文学作品以三国时期的历史为背景，描写了从公元二世 纪下半叶到公元三世纪下半叶的魏、蜀、吴三国之间的战争。小说中刻画了近千 个人物和无数的历史事件。这些人物和事件虽然大都基于真实的历史，但都不同 程度地浪漫化和戏剧化了。《三国演义》是一部公认的文学杰作。自面世以来， 这部小说不断吸引着一代又一代的读者，并且对中国文化产生着广泛而持久的影 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "《三国演义》(The Romance of the Three Kingdoms)是中国一部著名的历史小说，写于十四世纪。这部文学作品以三国时期的历史为背景，描写了从公元二世纪下半叶到公元三世纪下半叶的魏、蜀、吴三国之间的战争。小说中刻画了近千个人物和无数的历史事件。这些人物和事件虽然大都基于真实的历史，但都不同程度地浪漫化和戏剧化了。《三国演义》是一部公认的文学杰作。自面世以来， 这部小说不断吸引着一代又一代的读者，并且对中国文化产生着广泛而持久的影\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2020-07-1",
@@ -23664,7 +23661,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on the importance of having a sense of community responsibility. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the importance of having a sense of community responsibility. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -24364,7 +24361,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "梅花位居中国十大名花之首，源于中国南方，已有三千多年的栽培历史和种植历史。隆冬时节，五颜六色的 梅花不畏严寒，迎着风雪傲然绽放。在中国传统文化中，梅花象征着坚强、纯洁、高雅，激励人们不畏艰 难、砥砺前行。自古以来，许多诗人和画家从梅花中获取灵感，创作了无数不朽的作品。普通大众也都喜爱 梅花，春节期间常用于家庭装饰。南京市已将梅花定为市花，每年举办梅花节，成千上万的人冒着严寒到梅 花山踏雪赏梅。",
+   "prompt": "梅花位居中国十大名花之首，源于中国南方，已有三千多年的栽培历史和种植历史。隆冬时节，五颜六色的梅花不畏严寒，迎着风雪傲然绽放。在中国传统文化中，梅花象征着坚强、纯洁、高雅，激励人们不畏艰难、砥砺前行。自古以来，许多诗人和画家从梅花中获取灵感，创作了无数不朽的作品。普通大众也都喜爱梅花，春节期间常用于家庭装饰。南京市已将梅花定为市花，每年举办梅花节，成千上万的人冒着严寒到梅花山踏雪赏梅。",
    "reference": ""
   },
   "id": "2019-12-3",
@@ -24380,7 +24377,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on the importance of having a sense of family responsibility. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the importance of having a sense of family responsibility. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -25088,7 +25085,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "牡丹花色艳丽，形象高雅，象征着和平与繁荣，因而在中国被称为“花中之王”。中国许多地方都培育和种植 牡丹。千百年来，创造了许多诗歌和绘画赞美牡丹。唐代时期，牡丹在皇家园林普遍种植并被誉为国花，因 而特别风行。十世纪时，洛阳古城成为牡丹栽培中心，而且这一地位一直保持到今天。现在，成千上万的国 内游客蜂拥到洛阳参加一年一度的牡丹节，欣赏洛阳牡丹独特之美，同时探索九朝古都的历史。",
+   "prompt": "牡丹花色艳丽，形象高雅，象征着和平与繁荣，因而在中国被称为“花中之王”。中国许多地方都培育和种植牡丹。千百年来，创造了许多诗歌和绘画赞美牡丹。唐代时期，牡丹在皇家园林普遍种植并被誉为国花，因而特别风行。十世纪时，洛阳古城成为牡丹栽培中心，而且这一地位一直保持到今天。现在，成千上万的国内游客蜂拥到洛阳参加一年一度的牡丹节，欣赏洛阳牡丹独特之美，同时探索九朝古都的历史。",
    "reference": ""
   },
   "id": "2019-12-2",
@@ -25104,7 +25101,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on the importance of having a sense of social responsibility. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the importance of having a sense of social responsibility. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -25792,7 +25789,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "荷花（lotus flower）是中国的名花之一，深受人们喜爱。中国许多地方的湖泊和池塘都适宜荷花生长。荷花 色彩鲜艳，夏日清晨绽放，夜晚闭合。花期长达两三个月，吸引来自各地的游客前往观赏。荷花具有多种功 能，既能绿化水面，又能美化庭园，还可净化水质、减少污染、改善环境。荷花迎骄阳而不惧，出污泥而不 染，象征纯洁、高雅，常常用来比喻人的高尚品德，历来是诗人画家创作的重要题材。荷花盛开的地方也是 许多摄影爱好者经常光顾之地。",
+   "prompt": "荷花（lotus flower）是中国的名花之一，深受人们喜爱。中国许多地方的湖泊和池塘都适宜荷花生长。荷花色彩鲜艳，夏日清晨绽放，夜晚闭合。花期长达两三个月，吸引来自各地的游客前往观赏。荷花具有多种功能，既能绿化水面，又能美化庭园，还可净化水质、减少污染、改善环境。荷花迎骄阳而不惧，出污泥而不染，象征纯洁、高雅，常常用来比喻人的高尚品德，历来是诗人画家创作的重要题材。荷花盛开的地方也是许多摄影爱好者经常光顾之地。",
    "reference": ""
   },
   "id": "2019-12-1",
@@ -25807,7 +25804,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on the importance of motivation and methods in learning. You can cite examples to illustrate your views. You should write at least 150 words but no more than 200 words. Part Ⅱ",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the importance of motivation and methods in learning. You can cite examples to illustrate your views. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -26507,7 +26504,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "汉语现在是世界上用作本族语人数最多的语言。汉语与西方语言的一个重要 区别在于它是以方块字(character)而不是以字母构成的。目前仍在使用的书写 系统中，汉语是最古老的。在中国，来自不同地区的人可能听不懂对方的方言， 但由于汉子有统一的书写形式，他们交流起来几乎没有任何困难。汉语历史上对 团结中华民族发挥了重要作用。今天，随着中国经济的快速增长和全球影响力的 增强，越来越多其他国家的人也开始学习汉语。",
+   "prompt": "汉语现在是世界上用作本族语人数最多的语言。汉语与西方语言的一个重要区别在于它是以方块字(character)而不是以字母构成的。目前仍在使用的书写系统中，汉语是最古老的。在中国，来自不同地区的人可能听不懂对方的方言， 但由于汉子有统一的书写形式，他们交流起来几乎没有任何困难。汉语历史上对团结中华民族发挥了重要作用。今天，随着中国经济的快速增长和全球影响力的增强，越来越多其他国家的人也开始学习汉语。",
    "reference": ""
   },
   "id": "2019-06-3",
@@ -26524,7 +26521,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on the importance of mutual understanding and respect in interpersonal relationships. You can cite examples to illustrate your views. You should write at least 150 words but no more than 200 words. Part Ⅱ",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the importance of mutual understanding and respect in interpersonal relationships. You can cite examples to illustrate your views. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -27232,7 +27229,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "中国幅员辽阔，人口众多，很多地方人们都说自己的方言。方言在发音上差 别很大，词汇和语法差别较小。有些方言，特别是北方和南方的方言，差异很 大，以致于说不同方言的人常常很难听懂彼此的讲话。方言被认为是当地文化的 一个组成部分，但近年来能说方言的人数不断减少。为了鼓励人们更多说本地语 言，一些地方政府已经采取措施，如在学校开设方言课，在广播和电视上播放方 言节目，以期保存本地的文化遗产。",
+   "prompt": "中国幅员辽阔，人口众多，很多地方人们都说自己的方言。方言在发音上差别很大，词汇和语法差别较小。有些方言，特别是北方和南方的方言，差异很大，以致于说不同方言的人常常很难听懂彼此的讲话。方言被认为是当地文化的一个组成部分，但近年来能说方言的人数不断减少。为了鼓励人们更多说本地语言，一些地方政府已经采取措施，如在学校开设方言课，在广播和电视上播放方言节目，以期保存本地的文化遗产。",
    "reference": ""
   },
   "id": "2019-06-2",
@@ -27248,7 +27245,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on the importance of team spirit and communication in the workplace. You can cite examples to illustrate your views.You should write at least 150 words but no more than 200 words. Part Ⅱ",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the importance of team spirit and communication in the workplace. You can cite examples to illustrate your views.You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -27956,7 +27953,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "成语（Chinese idioms）是汉语中的一种独特的表达方式，大多由四个汉字组 成。它们高度简练且形式固定，但通常能形象地表达深刻的含义。成语大多数来 源于中国古代的文学作品，通常与某些神话、传说或者历史事件有关。如果不知 道某个成语的出处，就很难理解其确切含义。因为，学习成语有助于人们更好地 理解中国传统文化。成语在日常会话和文学创作中广泛使用。恰当使用成语可以 使一个人的语言更具表现力，交流更有效。",
+   "prompt": "成语（Chinese idioms）是汉语中的一种独特的表达方式，大多由四个汉字组成。它们高度简练且形式固定，但通常能形象地表达深刻的含义。成语大多数来源于中国古代的文学作品，通常与某些神话、传说或者历史事件有关。如果不知道某个成语的出处，就很难理解其确切含义。因为，学习成语有助于人们更好地理解中国传统文化。成语在日常会话和文学创作中广泛使用。恰当使用成语可以使一个人的语言更具表现力，交流更有效。",
    "reference": ""
   },
   "id": "2019-06-1",
@@ -27972,7 +27969,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on how to balance work and leisure. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on how to balance work and leisure. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -28672,7 +28669,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "近年来，中国政府进一步加大体育馆建设投资，以更好地满足人们快速增长的健身需求。除了 新建体育馆外，许多城市换采取了改造旧工厂和商业建筑等措施，来增加当地体育馆的数量。在政府 资金的支持下，越来越多的体育馆向公众免费开放，或者只收取少量费用。许多体育馆通过应用现代 信息技术大大提高了服务质量。人民可以方便地在线预订场地和付费。可以预见，随着运动设施的不 断改善，愈来愈多的人将会去体育馆健身。",
+   "prompt": "近年来，中国政府进一步加大体育馆建设投资，以更好地满足人们快速增长的健身需求。除了新建体育馆外，许多城市换采取了改造旧工厂和商业建筑等措施，来增加当地体育馆的数量。在政府资金的支持下，越来越多的体育馆向公众免费开放，或者只收取少量费用。许多体育馆通过应用现代信息技术大大提高了服务质量。人民可以方便地在线预订场地和付费。可以预见，随着运动设施的不断改善，愈来愈多的人将会去体育馆健身。",
    "reference": ""
   },
   "id": "2018-12-3",
@@ -28689,7 +28686,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on how to balance job responsibilities and personal interests. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on how to balance job responsibilities and personal interests. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -29397,7 +29394,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "",
+   "prompt": "中国越来越重视公共图书馆，并鼓励人们充分加以利用。新近公布的统计数字表明，中国的公共图书馆数量在逐年增长。许多图书馆通过翻新和扩建，为读者创造了更为安静、舒适的环境。大型公共图书馆不仅提供种类繁多的参考资料，而且定期举办讲座、展览等活动。近年来，也出现了许多数字图书馆，从而节省了存放图书所需的空间。一些图书馆还推出了自助服务系统，使读者借书还书更加方便，进一步满足了读者的需求。",
    "reference": ""
   },
   "id": "2018-12-2",
@@ -29409,12 +29406,11 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案23题[4, 11, 12, 14, 17, 26, 27, 28]",
   "answerCount": 32,
   "totalCount": 55,
-  "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：翻译题干。可对照原卷练习。"
+  "gradeable": true
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on how to balance work and leisure. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on how to balance work and leisure. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -30118,7 +30114,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "近年来，中国越来越多的博物馆免费向公众开放。博物馆展览次数和参观人数都明显增长。在一些广受欢迎的 博物馆门前，排长队已很常见。这些博物馆必须采取措施限制参观人数。如今，展览形式越来越多样。一些大型博 物馆利用多媒体和虚拟现实等先进技术，使展览更具吸引力。不少博物馆还举办在线展览，人们可在网上观赏珍稀 展品。然而，现场观看展品的体验对大多数参观者还是更具吸引力。",
+   "prompt": "近年来，中国越来越多的博物馆免费向公众开放。博物馆展览次数和参观人数都明显增长。在一些广受欢迎的博物馆门前，排长队已很常见。这些博物馆必须采取措施限制参观人数。如今，展览形式越来越多样。一些大型博物馆利用多媒体和虚拟现实等先进技术，使展览更具吸引力。不少博物馆还举办在线展览，人们可在网上观赏珍稀展品。然而，现场观看展品的体验对大多数参观者还是更具吸引力。",
    "reference": ""
   },
   "id": "2018-12-1",
@@ -30134,7 +30130,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay commenting on the importance of building trust between business and consumers.You can cite examples to illustrate your views. You should write at least 150 words but no more than 200words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on the importance of building trust between business and consumers.You can cite examples to illustrate your views. You should write at least 150 words but no more than 200words.",
    "sample": ""
   },
   "listening": {
@@ -30838,7 +30834,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "自行车曾经是中国城乡最主要的交通工具，中国一度被称为“自行车王国”。如今，随着城市交 通拥堵和空气污染日益严重，骑自行车又开始起来。近来，中国企业家将移动互联网技术与传统自行 车结合在一起，发明了一种称为共享单车（shared bikes）的商业模式。共享单车的出现使骑车出行 更加方便，人们仅需一部手机就可以随时使用共享单车。为了鼓励人们骑车出行，很多城市修建了自 行车道。现在，越来越多的中国人也喜欢通过骑车健身。",
+   "prompt": "自行车曾经是中国城乡最主要的交通工具，中国一度被称为“自行车王国”。如今，随着城市交通拥堵和空气污染日益严重，骑自行车又开始起来。近来，中国企业家将移动互联网技术与传统自行车结合在一起，发明了一种称为共享单车（shared bikes）的商业模式。共享单车的出现使骑车出行更加方便，人们仅需一部手机就可以随时使用共享单车。为了鼓励人们骑车出行，很多城市修建了自行车道。现在，越来越多的中国人也喜欢通过骑车健身。",
    "reference": ""
   },
   "id": "2018-06-3",
@@ -30855,7 +30851,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay commenting on the importance of building trust between teachers and students. You can cite examples to illustrate your views. You should write at least 150 words but no more than 200words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on the importance of building trust between teachers and students. You can cite examples to illustrate your views. You should write at least 150 words but no more than 200words.",
    "sample": ""
   },
   "listening": {
@@ -31547,7 +31543,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "中国目前拥有世界上最大最快的高速铁路网。高铁列车的运行速度还将继续提升，更多的城市将 修建高铁站。高铁大大缩短了人们出行的时间。相对飞机而言，高铁列车的突出优势在于准时，因为 基本不受天气或交通管制的影响。高铁极大地改变了中国人的生活方式。如今，它已经成了很多人商 务旅行的首选交通工具。越来越多的人也在假日乘高铁外出旅游。还有不少年轻人选择在一个城市工 作而在邻近城市居住，每天乘高铁上下班。",
+   "prompt": "中国目前拥有世界上最大最快的高速铁路网。高铁列车的运行速度还将继续提升，更多的城市将修建高铁站。高铁大大缩短了人们出行的时间。相对飞机而言，高铁列车的突出优势在于准时，因为基本不受天气或交通管制的影响。高铁极大地改变了中国人的生活方式。如今，它已经成了很多人商务旅行的首选交通工具。越来越多的人也在假日乘高铁外出旅游。还有不少年轻人选择在一个城市工作而在邻近城市居住，每天乘高铁上下班。",
    "reference": ""
   },
   "id": "2018-06-2",
@@ -31563,7 +31559,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay on the importance of building trust between employers and employers. You can cite examples to illustrate your views. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the importance of building trust between employers and employers. You can cite examples to illustrate your views. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -32259,7 +32255,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "过去，拥有一辆私家车对大部分中国人而言是件奢侈的事。如今，私家车在中国随处可见。汽车成了人们生活 中不可或缺的一部分，他们不仅开车上下班，还经常驾车出游。有些城市的汽车增长速度过快，以至于交通拥堵和 停车位不足的问题日益严峻，这些城市的市政府不得不出台新规，限制上路汽车的数量。由于空气污染日益严重， 现在越来越多的人选择购买新能源汽车，中国政府也采取了一些措施，支持新能源汽车的发展。",
+   "prompt": "过去，拥有一辆私家车对大部分中国人而言是件奢侈的事。如今，私家车在中国随处可见。汽车成了人们生活中不可或缺的一部分，他们不仅开车上下班，还经常驾车出游。有些城市的汽车增长速度过快，以至于交通拥堵和停车位不足的问题日益严峻，这些城市的市政府不得不出台新规，限制上路汽车的数量。由于空气污染日益严重， 现在越来越多的人选择购买新能源汽车，中国政府也采取了一些措施，支持新能源汽车的发展。",
    "reference": ""
   },
   "id": "2018-06-1",
@@ -32275,7 +32271,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay commenting on the saying \"Help others, and you will be helped when you are in need \" You can cite examples to illustrate your views. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on the saying \"Help others, and you will be helped when you are in need \" You can cite examples to illustrate your views. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -32983,7 +32979,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "洞庭湖位于湖南省东北部，面积很大，但湖水很浅。洞庭湖是长江的蓄洪 池，湖的大校很大程度上取决于季节变化。湖北和湖南两省因其与湖的相对位 置而得名，湖北意为“湖的北边”，而湖南则为“湖的南边”。洞庭湖作为龙舟赛 的发源地，在中国文化中享有盛名。据说龙舟赛始于洞庭湖东岸。为的是搜寻 楚国爱国诗人屈原的遗体。龙舟赛与洞庭湖及周边的美景，每年都吸引着成千 上万来自全国和世界各地的游客。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "洞庭湖位于湖南省东北部，面积很大，但湖水很浅。洞庭湖是长江的蓄洪池，湖的大校很大程度上取决于季节变化。湖北和湖南两省因其与湖的相对位置而得名，湖北意为“湖的北边”，而湖南则为“湖的南边”。洞庭湖作为龙舟赛的发源地，在中国文化中享有盛名。据说龙舟赛始于洞庭湖东岸。为的是搜寻楚国爱国诗人屈原的遗体。龙舟赛与洞庭湖及周边的美景，每年都吸引着成千上万来自全国和世界各地的游客。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2017-12-3",
@@ -33000,7 +32996,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay commenting on the saying \"Seek to understand others, and you will be understood \" You can cite examples to illustrate your views. You should write at least 150 words but no more than 200.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on the saying \"Seek to understand others, and you will be understood \" You can cite examples to illustrate your views. You should write at least 150 words but no more than 200.",
    "sample": ""
   },
   "listening": {
@@ -33708,7 +33704,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "青海湖位于海拔3,205 米、青海省省会西宁以西约100 公里处,是中国最大 的咸水湖,面积4,317 平方公里,最深处25.5 米,有23 条河注入湖中,其中大部分是 季节性的。百分之八十的湖水源于五条主要河流。青海湖位于跨越亚洲的几条 候鸟迁徙路线的交叉处。许多鸟类把青海湖作为迁徙过程中的暂息地。湖的西 侧是著名的“鸟岛”,吸引着来自世界各地的观鸟者。每年夏天，游客们也来这里 观看国际自行车比赛。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "青海湖位于海拔3,205 米、青海省省会西宁以西约100 公里处,是中国最大的咸水湖,面积4,317 平方公里,最深处25.5 米,有23 条河注入湖中,其中大部分是季节性的。百分之八十的湖水源于五条主要河流。青海湖位于跨越亚洲的几条候鸟迁徙路线的交叉处。许多鸟类把青海湖作为迁徙过程中的暂息地。湖的西侧是著名的“鸟岛”,吸引着来自世界各地的观鸟者。每年夏天，游客们也来这里观看国际自行车比赛。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2017-12-2",
@@ -33724,7 +33720,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write an essay commenting on the saying “Respect others, and you will be respected.” You can cite examples to illustrate your views. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay commenting on the saying “Respect others, and you will be respected.” You can cite examples to illustrate your views. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -34432,7 +34428,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "太湖是中国东部的一个淡水湖,占地面积2250平方公里,是中国第三大淡水湖, 仅次于鄱阳和洞庭。太湖约有90个岛屿,大小从几平方米到几平方公里不等。太 湖以其独特的“太湖石”而闻名,太湖石常用于装饰中国传统园林。太湖也以高产 的捕鱼业闻名。自上世纪70年代后期以来,捕捞鱼蟹对沿湖的居民来说极为重要, 并对周边地区的经济作出了重大贡献。太湖地区是中国陶瓷( ceramics )业基地 之一,其中宜兴的陶瓷厂家生产举世闻名的宜兴紫砂壶( clay teapot )。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "太湖是中国东部的一个淡水湖,占地面积2250平方公里,是中国第三大淡水湖, 仅次于鄱阳和洞庭。太湖约有90个岛屿,大小从几平方米到几平方公里不等。太湖以其独特的“太湖石”而闻名,太湖石常用于装饰中国传统园林。太湖也以高产的捕鱼业闻名。自上世纪70年代后期以来,捕捞鱼蟹对沿湖的居民来说极为重要, 并对周边地区的经济作出了重大贡献。太湖地区是中国陶瓷( ceramics )业基地之一,其中宜兴的陶瓷厂家生产举世闻名的宜兴紫砂壶( clay teapot )。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2017-12-1",
@@ -34447,7 +34443,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "Suppose you are asked to give advice on whether to attend college at home or abroad, write an essay to state your opinion. You are required to write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: Suppose you are asked to give advice on whether to attend college at home or abroad, write an essay to state your opinion. You are required to write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -35156,7 +35152,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "唐朝始于618 年，终于907 年，是中国历史上最灿烂的时期。经过近三 百年的发展，唐代中国成为世界上最繁荣的强国，其首都长安是当时世界上 最大的都市。这一时期，经济发达、商业繁荣、社会秩序稳定，甚至边境也 对外开放。随着城市化和财富的增加，艺术和文学也繁荣起来。李白和杜甫 是以作品简洁自然而著称的诗人。他们的诗歌打动了学者和普通人的心。即 使在今天，他们的许多诗歌仍广为儿童及成人阅读背诵。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "唐朝始于618 年，终于907 年，是中国历史上最灿烂的时期。经过近三百年的发展，唐代中国成为世界上最繁荣的强国，其首都长安是当时世界上最大的都市。这一时期，经济发达、商业繁荣、社会秩序稳定，甚至边境也对外开放。随着城市化和财富的增加，艺术和文学也繁荣起来。李白和杜甫是以作品简洁自然而著称的诗人。他们的诗歌打动了学者和普通人的心。即使在今天，他们的许多诗歌仍广为儿童及成人阅读背诵。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2017-06-3",
@@ -35173,7 +35169,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "Suppose you are asked to give advice on whether to major in science or humanities at college ，write an essay to state your opinion. You are required to write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: Suppose you are asked to give advice on whether to major in science or humanities at college ，write an essay to state your opinion. You are required to write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -35881,7 +35877,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "宋朝始于960 年，一直延续到1279 年。这一时期，中国经济大幅增长， 成为世界上最先进的经济体，科学、技术、哲学和数学蓬勃发展。宋代中国 是世界历史上首先发行纸币的国家, 宋朝还最早使用火药并发明了适室 （movable-type)印刷。人口增长迅速，越来越多的人住进城市，那里有热闹 的娱乐场所, 社会生活多种多样, 人们聚集在一起观看和交易珍贵艺术品。 宋朝的政府体制在当时也是先进的, 政府官员均通过竞争性考试选拔作用。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "宋朝始于960 年，一直延续到1279 年。这一时期，中国经济大幅增长， 成为世界上最先进的经济体，科学、技术、哲学和数学蓬勃发展。宋代中国是世界历史上首先发行纸币的国家, 宋朝还最早使用火药并发明了适室 （movable-type)印刷。人口增长迅速，越来越多的人住进城市，那里有热闹的娱乐场所, 社会生活多种多样, 人们聚集在一起观看和交易珍贵艺术品。 宋朝的政府体制在当时也是先进的, 政府官员均通过竞争性考试选拔作用。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2017-06-2",
@@ -35897,7 +35893,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "Suppose you are asked to give advice on whether to attend a vocational college or a university, write an essay to state your opinion. You are required to write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: Suppose you are asked to give advice on whether to attend a vocational college or a university, write an essay to state your opinion. You are required to write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -36605,7 +36601,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "明朝统治中国276 年，被人们描绘成人类历史上治理有序、社会稳定的 最伟大的时代之一。这一时期，手工业的发展促进了市场经济和城市化。 大量商品，包括酒和丝绸，都在市场销售。同时，还进口许多外国商品，如 时钟和烟草。北京、南京、扬州、苏州这样的大商业中心相继形成。也是在 明代，由郑和率领的船队曾到印度洋进行了七次规模探险航行。还值得一提 的是，中国文学的四大经典名著中有三部写于明代。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "明朝统治中国276 年，被人们描绘成人类历史上治理有序、社会稳定的最伟大的时代之一。这一时期，手工业的发展促进了市场经济和城市化。 大量商品，包括酒和丝绸，都在市场销售。同时，还进口许多外国商品，如时钟和烟草。北京、南京、扬州、苏州这样的大商业中心相继形成。也是在明代，由郑和率领的船队曾到印度洋进行了七次规模探险航行。还值得一提的是，中国文学的四大经典名著中有三部写于明代。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2017-06-1",
@@ -36620,7 +36616,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write a short essay on invention. Your essay should include the importance of invention and measures to be taken to encourage invention. You are required to write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write a short essay on invention. Your essay should include the importance of invention and measures to be taken to encourage invention. You are required to write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -37320,7 +37316,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "农业是中国的一个重要产业，从业者超过3 亿。中国农业产量全球第一，主 要生产水稻、小麦和豆类。虽然中国的农业用地仅占世界的百分之十，但为世界 百分之二十的人提供了粮食。中国7700 年开始种植水稻。早在使用机械和化肥 之前，勤劳和富有创造性的中国农民就已经采用各种各样的方法来增加农作物产 量。中国农业最新的发展是推进有机农业。有机农业可以同时服务于多种目的， 包括食品安全，大众健康和可持续发展。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "农业是中国的一个重要产业，从业者超过3 亿。中国农业产量全球第一，主要生产水稻、小麦和豆类。虽然中国的农业用地仅占世界的百分之十，但为世界百分之二十的人提供了粮食。中国7700 年开始种植水稻。早在使用机械和化肥之前，勤劳和富有创造性的中国农民就已经采用各种各样的方法来增加农作物产量。中国农业最新的发展是推进有机农业。有机农业可以同时服务于多种目的， 包括食品安全，大众健康和可持续发展。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2016-12-3",
@@ -38044,7 +38040,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "随着中国经济的蓬勃发展，学汉语的人数迅速增加，使汉语成了世界上人们 最爱学的语言之一。近年来，中国大学在国际上的排名也有了明显的提高。由于 中国教育的巨大进步，中国成为最受海外学生欢迎的留学目的地之一就不足为奇 了。2015 年，近四十万国际学生蜂拥来到中国学习。他们学习的科目不再限于 中国语言和文化，而包括科学与工程。在全球教育市场上，美国和英国仍占主导 地位，但中国正在迅速赶上。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "随着中国经济的蓬勃发展，学汉语的人数迅速增加，使汉语成了世界上人们最爱学的语言之一。近年来，中国大学在国际上的排名也有了明显的提高。由于中国教育的巨大进步，中国成为最受海外学生欢迎的留学目的地之一就不足为奇了。2015 年，近四十万国际学生蜂拥来到中国学习。他们学习的科目不再限于中国语言和文化，而包括科学与工程。在全球教育市场上，美国和英国仍占主导地位，但中国正在迅速赶上。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2016-12-2",
@@ -38060,7 +38056,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part you are allowed 30 minutes to write a short essay on innovation. Your essay should include the importance of innovation and measures to be taken to encourage innovation. You are required to write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part you are allowed 30 minutes to write a short essay on innovation. Your essay should include the importance of innovation and measures to be taken to encourage innovation. You are required to write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -38756,7 +38752,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "随着生活水平的提高，度假在中国人生活中的作用越来越重要。过去，中国 人的时间主要花在谋生上，很少有机会外出旅行。然而，近年来中国旅游业发展 迅速。经济的繁荣和富裕中产阶级的岀现，引发了一个前所未有的旅游热潮。中 国人不仅在国内旅游，岀国旅游也越来越普遍。2016 年国庆节假日期间，旅游 消费总计超过4000 亿元。据世界贸易组织估计，2020 年中国将成为世界上最大 的旅游国，在未来几年里将成为处境旅游支出增长最快的国家。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "随着生活水平的提高，度假在中国人生活中的作用越来越重要。过去，中国人的时间主要花在谋生上，很少有机会外出旅行。然而，近年来中国旅游业发展迅速。经济的繁荣和富裕中产阶级的岀现，引发了一个前所未有的旅游热潮。中国人不仅在国内旅游，岀国旅游也越来越普遍。2016 年国庆节假日期间，旅游消费总计超过4000 亿元。据世界贸易组织估计，2020 年中国将成为世界上最大的旅游国，在未来几年里将成为处境旅游支出增长最快的国家。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2016-12-1",
@@ -38771,7 +38767,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write a short essay on the use of robots. Try to imagine what will happen when more and more robots take the place of human beings in industry as -well as people's daily lives. You are required to write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write a short essay on the use of robots. Try to imagine what will happen when more and more robots take the place of human beings in industry as -well as people's daily lives. You are required to write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -39467,7 +39463,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "旗袍(qipao ) 是一种雅致的中国服饰，源于中国的满族 Nationality ) 。在清代，旗袍是王室女性穿着的宽松长袍。上世纪20 年代，受西 方服饰影响，旗袍发生了一些变化。袖口(cuffs)变窄，袍身变短。这些变化使女 性美得以充分展现。 如今，旗袍经常出现在世界级的时装秀上。中国女性出席重要社交聚会时， 旗袍往往是她们的首选。很多中国新娘也会选择旗袍作为结婚礼服。一些有影响 的入士甚至建议将旗袍作为中国女性的民族服饰。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "旗袍(qipao ) 是一种雅致的中国服饰，源于中国的满族 Nationality ) 。在清代，旗袍是王室女性穿着的宽松长袍。上世纪20 年代，受西方服饰影响，旗袍发生了一些变化。袖口(cuffs)变窄，袍身变短。这些变化使女性美得以充分展现。 如今，旗袍经常出现在世界级的时装秀上。中国女性出席重要社交聚会时， 旗袍往往是她们的首选。很多中国新娘也会选择旗袍作为结婚礼服。一些有影响的入士甚至建议将旗袍作为中国女性的民族服饰。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2016-06-3",
@@ -39483,7 +39479,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write a short essay on e-learning. Try to imagine what will happen when more and more people study online instead of attending school. You are required to write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write a short essay on e-learning. Try to imagine what will happen when more and more people study online instead of attending school. You are required to write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -40191,7 +40187,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "深圳是中国广东省一座新开发的城市。在改革开放之前，深圳不过息一个渔 村，仅有三万多人。20 世纪80 年代，中国政府创建了深圳经济特区，作为实施 社会主义市场经济的试验田。如今，深圳的人口已超过1 000 万，整个城市发生 了巨大的变化。 到2014 年，深圳的人均( per-capita )GDP 已达25000 美元，相当于世界上一 些发达国家的水平。就综合经济实力而言，深圳居于中国顶尖城市之列。由于其 独特的地位，深圳也是国内外企业家创业的理想之地。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "深圳是中国广东省一座新开发的城市。在改革开放之前，深圳不过息一个渔村，仅有三万多人。20 世纪80 年代，中国政府创建了深圳经济特区，作为实施社会主义市场经济的试验田。如今，深圳的人口已超过1 000 万，整个城市发生了巨大的变化。 到2014 年，深圳的人均( per-capita )GDP 已达25000 美元，相当于世界上一些发达国家的水平。就综合经济实力而言，深圳居于中国顶尖城市之列。由于其独特的地位，深圳也是国内外企业家创业的理想之地。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2016-06-2",
@@ -40207,7 +40203,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "For this part, you are allowed 30 minutes to write a short essay on living in the virtual world. Try to imagine what will happen when people spend more and more time in the virtual world instead of interacting in the real world. You are required to write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write a short essay on living in the virtual world. Try to imagine what will happen when people spend more and more time in the virtual world instead of interacting in the real world. You are required to write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -40915,7 +40911,7 @@ window.CET6_PAPERS = [
    }
   ],
   "translation": {
-   "prompt": "中国的创新正在以前所未有的速度蓬勃发展。为了在科学技术上尽快赶超世 界发达国家，中国近年来大幅度增加了研究开发资金。中国的大学和研究所正在 积极开展创新研究，这些研究覆盖了从大数据到生物化学、从新能源到机器人等 各类高科技领域。它们还与各地的科技园合作，使创新成果商业化。与此同时， 无论在产品还是商业模式上，中国企业家也在努力争做创新的先锋，以适应国内 外消费市场不断变化和增长的需求。 【参考答案】 【参考范文】 【翻译参考译文】",
+   "prompt": "中国的创新正在以前所未有的速度蓬勃发展。为了在科学技术上尽快赶超世界发达国家，中国近年来大幅度增加了研究开发资金。中国的大学和研究所正在积极开展创新研究，这些研究覆盖了从大数据到生物化学、从新能源到机器人等各类高科技领域。它们还与各地的科技园合作，使创新成果商业化。与此同时， 无论在产品还是商业模式上，中国企业家也在努力争做创新的先锋，以适应国内外消费市场不断变化和增长的需求。\n【参考答案】 【参考范文】 【翻译参考译文】",
    "reference": ""
   },
   "id": "2016-06-1",
