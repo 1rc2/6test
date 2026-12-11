@@ -107,7 +107,7 @@ window.CET6_PAPERS = [
         "Consumers craving for professional service.",
         "Well-off dealers seeking a profitable markup."
        ],
-       "answer": "C",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -783,7 +783,7 @@ window.CET6_PAPERS = [
         "Obtain a doctoral degree in internal medicine.",
         "Have a profound impact on people around her."
        ],
-       "answer": "A",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -795,7 +795,7 @@ window.CET6_PAPERS = [
         "They have tried to create a positive learning environment.",
         "They have pursued the family's dreams together with her."
        ],
-       "answer": "B",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -954,7 +954,7 @@ window.CET6_PAPERS = [
         "Appreciate the foundational value of the existing data.",
         "Carry out systematic field studies to gather new data. 试题册・2024年12月六级真题(一)2 Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "D",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -6071,12 +6071,12 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "K",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     },
     {
@@ -6091,7 +6091,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "N",
      "analysis": ""
     },
     {
@@ -6101,22 +6101,22 @@ window.CET6_PAPERS = [
     },
     {
      "no": 32,
-     "answer": "D",
+     "answer": "I",
      "analysis": ""
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "F",
      "analysis": ""
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "C",
      "analysis": ""
     }
    ]
@@ -6221,7 +6221,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "The formalities of high-art theatres can intimidate some people attending a performance.",
-     "answer": ""
+     "answer": "N"
     }
    ]
   },
@@ -6303,7 +6303,7 @@ window.CET6_PAPERS = [
        "It was a breakthrough made with persistent efforts.",
        "It may initiate a radical reform in plastic industry."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -6327,7 +6327,7 @@ window.CET6_PAPERS = [
        "altered its basic molecular composition",
        "found its evolutionary process sped up"
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -6339,7 +6339,7 @@ window.CET6_PAPERS = [
        "It has aroused persistent interest among the general public.",
        "Manufacturers are beginning to explore ways of doing it."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -6368,8 +6368,8 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2022-12-3.mp3",
   "source": "2022.12六级真题第3套【可复制可搜索，打印首选】.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案36题[1, 2, 3, 4, 5, 6, 7, 8]",
-  "answerCount": 19,
+  "answerNote": "缺答案26题[1, 2, 3, 4, 5, 6, 7, 8]",
+  "answerCount": 29,
   "totalCount": 55,
   "gradeable": true
  },
@@ -6522,7 +6522,7 @@ window.CET6_PAPERS = [
         "",
         ""
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -6784,12 +6784,12 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "B",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "D",
      "analysis": ""
     },
     {
@@ -6799,7 +6799,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 29,
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     },
     {
@@ -6819,12 +6819,12 @@ window.CET6_PAPERS = [
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "G",
      "analysis": ""
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "M",
      "analysis": ""
     },
     {
@@ -6904,12 +6904,12 @@ window.CET6_PAPERS = [
     {
      "no": 39,
      "statement": "The fear of living organisms is becoming more worrisome.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 40,
      "statement": "Preventing the increase in children's fear of living creatures is also important for conserving biodiversity.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 41,
@@ -6951,7 +6951,7 @@ window.CET6_PAPERS = [
        "They claim it will eliminate economic distress among college students.",
        "They think the cost of education is the responsibility of the government."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -6987,7 +6987,7 @@ window.CET6_PAPERS = [
        "The tuition they charge is not justified by the quality of their service.",
        "The tuition they charge has surged outrageously during the pandemic."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -6999,7 +6999,7 @@ window.CET6_PAPERS = [
        "Blue-collar workers will have to bear the cost of educating would-be high-eamers.",
        "A growing number of students will be able to earn degrees in medicine and law. Passage Two"
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -7052,7 +7052,7 @@ window.CET6_PAPERS = [
        "It hampers their development of language skills.",
        "It helps them acquire independent learning skills."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -7080,8 +7080,8 @@ window.CET6_PAPERS = [
   "title": "2022年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2022-12-2.mp3",
   "source": "2022.12六级真题第2套【可复制可搜索，打印首选】.pdf",
-  "answerNote": "缺答案17题[11, 26, 27, 29, 30, 31, 33, 34]",
-  "answerCount": 38,
+  "answerNote": "缺答案5题[30, 31, 41, 48, 51]",
+  "answerCount": 50,
   "totalCount": 55,
   "gradeable": true
  },
@@ -7877,7 +7877,7 @@ window.CET6_PAPERS = [
         "",
         ""
        ],
-       "answer": "D",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -7889,7 +7889,7 @@ window.CET6_PAPERS = [
         "",
         ""
        ],
-       "answer": "C",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -7942,7 +7942,7 @@ window.CET6_PAPERS = [
         "The similarity between known drugs.",
         "The growing threat of bacteria to health."
        ],
-       "answer": "B",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -7971,7 +7971,7 @@ window.CET6_PAPERS = [
         "",
         ""
        ],
-       "answer": "A",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -8024,7 +8024,7 @@ window.CET6_PAPERS = [
         "They have to deal with social workers9 strikes.",
         "They don't care how much patients have to pay."
        ],
-       "answer": "D",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -8048,7 +8048,7 @@ window.CET6_PAPERS = [
         "Passive.",
         "Responsive. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "A",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -8065,7 +8065,7 @@ window.CET6_PAPERS = [
         "Its members stay in touch even after it breaks up.",
         "It grows more and more mature professionally."
        ],
-       "answer": "B",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -8106,7 +8106,7 @@ window.CET6_PAPERS = [
         "Living off a small proportion of one's income.",
         "Saving as much as one can possibly manage."
        ],
-       "answer": "A",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -8142,7 +8142,7 @@ window.CET6_PAPERS = [
         "They do not care what they have acquired.",
         "They do not pressure themselves to get rich. 2022年6 月英语六级真题第1 套第3 页共1 0 页b y :新一文化 Part III"
        ],
-       "answer": "B",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -9636,12 +9636,12 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "C",
+     "answer": "E",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "H",
      "analysis": ""
     },
     {
@@ -9661,12 +9661,12 @@ window.CET6_PAPERS = [
     },
     {
      "no": 31,
-     "answer": "",
+     "answer": "K",
      "analysis": ""
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     },
     {
@@ -9681,7 +9681,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "B",
      "analysis": ""
     }
    ]
@@ -9781,7 +9781,7 @@ window.CET6_PAPERS = [
     {
      "no": 44,
      "statement": "To the traditional subjects of math and physics should be added a new discipline which combines computer science with statistics and other components.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 45,
@@ -9815,7 +9815,7 @@ window.CET6_PAPERS = [
        "They do not want to lose their followers.",
        "They are eager to boost their popularity."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -9892,7 +9892,7 @@ window.CET6_PAPERS = [
        "Chimps alter their culture to quickly adapt to the changed environment.",
        "It might already be too late to prevent animal cultures from extinction."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -9933,8 +9933,8 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2020-12-3.mp3",
   "source": "2020年12月英语六级真题第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案38题[1, 2, 3, 4, 5, 6, 7, 8]",
-  "answerCount": 17,
+  "answerNote": "缺答案31题[1, 2, 3, 4, 5, 6, 7, 8]",
+  "answerCount": 24,
   "totalCount": 55,
   "gradeable": true
  },
@@ -9957,7 +9957,7 @@ window.CET6_PAPERS = [
         "She has failed to reach the manager again.",
         "Her house has not been repaired in time."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -9969,7 +9969,7 @@ window.CET6_PAPERS = [
         "Their entire house was destroyed by the flood.",
         "The roof of their cottage collapsed in the flood."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -10010,7 +10010,7 @@ window.CET6_PAPERS = [
         "They disagree about the future of Al technology.",
         "They work in different fields of Al technology."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -10022,7 +10022,7 @@ window.CET6_PAPERS = [
         "More demanding and requiring special training.",
         "Less time-consuming and focusing on creation."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -10034,7 +10034,7 @@ window.CET6_PAPERS = [
         "Digital life could replace human civilization.",
         "There could be jobs nobody wants to do."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -10063,7 +10063,7 @@ window.CET6_PAPERS = [
         "",
         ""
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -10075,7 +10075,7 @@ window.CET6_PAPERS = [
         "",
         ""
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -10104,7 +10104,7 @@ window.CET6_PAPERS = [
         "She often checked herself in a mirror.",
         "She was unhappy with fashion trends."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -10116,7 +10116,7 @@ window.CET6_PAPERS = [
         "To meet the expectations of fashion-conscious clients.",
         "To save the trouble of choosing a unique outfit every day."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -10210,7 +10210,7 @@ window.CET6_PAPERS = [
         "",
         ""
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -10239,7 +10239,7 @@ window.CET6_PAPERS = [
         "Insights into the features of good music.",
         "Deterioration in the quality of new music."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -10251,7 +10251,7 @@ window.CET6_PAPERS = [
         "They find all music sounds the same.",
         "They no longer listen to new music."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -10374,17 +10374,17 @@ window.CET6_PAPERS = [
     },
     {
      "no": 31,
-     "answer": "",
+     "answer": "M",
      "analysis": ""
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "B",
      "analysis": ""
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     },
     {
@@ -10516,7 +10516,7 @@ window.CET6_PAPERS = [
        "The ever-growing commercial value of long-cherished artistic works.",
        "The real difficulty in getting a glimpse at a masterpiece amid a crowd."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -10528,7 +10528,7 @@ window.CET6_PAPERS = [
        "The longer people contemplate a picture, the more likely they will enjoy it.",
        "The more time one spends before a painting, the more valuable one finds it."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -10552,7 +10552,7 @@ window.CET6_PAPERS = [
        "Art works about the environment appeal most to young children.",
        "Some forms of art can accommodate huge crowds of visitors."
       ],
-      "answer": "A",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -10605,7 +10605,7 @@ window.CET6_PAPERS = [
        "Modern agriculture has increased food diversity.",
        "Farming consumes most of our natural resources."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -10645,10 +10645,10 @@ window.CET6_PAPERS = [
   "title": "2020年12月大学英语六级真题（第1套）",
   "audio": "assets/audio/2020-12-1.mp3",
   "source": "2020年12月英语六级真题第1套.pdf",
-  "answerNote": "缺答案44题[1, 2, 3, 4, 5, 6, 7, 8]",
-  "answerCount": 11,
+  "answerNote": "缺答案26题[3, 4, 8, 11, 14, 15, 16, 17]",
+  "answerCount": 29,
   "totalCount": 55,
-  "gradeable": false
+  "gradeable": true
  },
  {
   "writing": {
@@ -17786,7 +17786,7 @@ window.CET6_PENDING = [
   "date": "2020年12月",
   "set": 2,
   "id": "2020-12-2",
-  "why": "选项不全5题[1, 3, 7, 14, 49]；选词词库15/空11；翻译题干0字；缺答案40题[1, 2, 3, 4, 5, 6, 7, 8]"
+  "why": "选项不全5题[1, 3, 7, 14, 49]；选词词库15/空11；翻译题干0字；缺答案22题[2, 4, 5, 6, 7, 8, 10, 11]"
  },
  {
   "date": "2020年9月",
@@ -17816,19 +17816,19 @@ window.CET6_PENDING = [
   "date": "2021年6月",
   "set": 1,
   "id": "2021-06-1",
-  "why": "选项不全3题[13, 14, 55]；选词词库12/空0；匹配段0/题10；阅读2篇/8题；翻译题干0字；缺答案55题[1, 2, 3, 4, 5, 6, 7, 8]"
+  "why": "选项不全3题[13, 14, 55]；选词词库12/空0；匹配段0/题10；阅读2篇/8题；翻译题干0字；缺答案21题[1, 2, 4, 6, 9, 19, 23, 26]"
  },
  {
   "date": "2021年6月",
   "set": 2,
   "id": "2021-06-2",
-  "why": "选词词库12/空16；匹配段0/题10；作文题干0字；翻译题干0字；缺答案55题[1, 2, 3, 4, 5, 6, 7, 8]"
+  "why": "选词词库12/空16；匹配段0/题10；作文题干0字；翻译题干0字；缺答案20题[5, 6, 14, 15, 16, 19, 24, 26]"
  },
  {
   "date": "2021年6月",
   "set": 3,
   "id": "2021-06-3",
-  "why": "选项不全2题[13, 14]；匹配段0/题9；翻译题干0字；缺答案55题[1, 2, 3, 4, 5, 6, 7, 8]"
+  "why": "选项不全2题[13, 14]；匹配段0/题9；翻译题干0字；缺答案40题[1, 2, 3, 4, 5, 6, 7, 8]"
  },
  {
   "date": "2022年6月",
@@ -17846,7 +17846,7 @@ window.CET6_PENDING = [
   "date": "2022年9月",
   "set": 1,
   "id": "2022-09-1",
-  "why": "听力23题；选项不全4题[12, 13, 14, 17]；选词词库14/空0；匹配段0/题10；缺答案13题[1, 7, 14, 23, 24, 26, 28, 30]"
+  "why": "听力23题；选项不全4题[12, 13, 14, 17]；选词词库14/空0；匹配段0/题10；缺答案2题[23, 24]"
  },
  {
   "date": "2023年6月",
