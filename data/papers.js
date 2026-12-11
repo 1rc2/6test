@@ -2319,7 +2319,7 @@ window.CET6_PAPERS = [
        "no": 11,
        "stem": "",
        "options": [
-        "Innovate technologies to ensure the safety of users5 accounts.",
+        "Innovate technologies to ensure the safety of users' accounts.",
         "Provide incentives for the application of creative passwords.",
         "Explore the possibility of using simpler secret codes.",
         "Take steps to encourage users to log in more often."
@@ -2442,7 +2442,7 @@ window.CET6_PAPERS = [
        "no": 20,
        "stem": "",
        "options": [
-        "It attracts food companies5 growing attention.",
+        "It attracts food companies' growing attention.",
         "It adversely impacts one's eating experience.",
         "It invariably determines how food sells.",
         "It changes the way people taste food."
@@ -2510,7 +2510,7 @@ window.CET6_PAPERS = [
         "They might have more access to external sources of happiness.",
         "They might focus on an individual sense of satisfaction or meaning.",
         "They might be less easily affected by a community's overall feeling.",
-        "They might be less adversely impacted by failure to achieve a purpose. Part M"
+        "They might be less adversely impacted by failure to achieve a purpose."
        ],
        "answer": "C",
        "analysis": ""
@@ -2829,7 +2829,7 @@ window.CET6_PAPERS = [
       "no": 52,
       "stem": "What does initial research suggest regarding Westwood's innovative teaching model?",
       "options": [
-       "It could help raise teachers5 pay.",
+       "It could help raise teachers' pay.",
        "It could turn out to be a success.",
        "It could cut down overall costs.",
        "It could end up like a gamble."
@@ -2868,7 +2868,7 @@ window.CET6_PAPERS = [
        "What to do with teachers working alone.",
        "What to include in teaching schedules.",
        "How to recruit volunteers for a team.",
-       "How to assess each teacher's performance. Part N"
+       "How to assess each teacher's performance."
       ],
       "answer": "D",
       "analysis": ""
@@ -3227,7 +3227,7 @@ window.CET6_PAPERS = [
         "Inaccuracy and alterability.",
         "Susceptibility to polar interpretations.",
         "Being personal and individualistic.",
-        "Being dependent on relevant scenarios. Part H"
+        "Being dependent on relevant scenarios."
        ],
        "answer": "A",
        "analysis": ""
@@ -3589,7 +3589,7 @@ window.CET6_PAPERS = [
        "The appreciation of their beauty is not subject to objective standards.",
        "The universal principle of beauty prevents a wide array of embodiments.",
        "The way their creators apply the principle of beauty may not be pleasing to everybody.",
-       "Their creators interpret the universal principle of beauty each in their preferred way. Part N"
+       "Their creators interpret the universal principle of beauty each in their preferred way."
       ],
       "answer": "C",
       "analysis": ""
@@ -3756,7 +3756,7 @@ window.CET6_PAPERS = [
        "no": 11,
        "stem": "",
        "options": [
-        "Innovate technologies to ensure the safety of users5 accounts.",
+        "Innovate technologies to ensure the safety of users' accounts.",
         "Provide incentives for the application of creative passwords.",
         "Explore the possibility of using simpler secret codes.",
         "Take steps to encourage users to log in more often."
@@ -3879,7 +3879,7 @@ window.CET6_PAPERS = [
        "no": 20,
        "stem": "",
        "options": [
-        "It attracts food companies5 growing attention.",
+        "It attracts food companies' growing attention.",
         "It adversely impacts one's eating experience.",
         "It invariably determines how food sells.",
         "It changes the way people taste food."
@@ -3947,7 +3947,7 @@ window.CET6_PAPERS = [
         "They might have more access to external sources of happiness.",
         "They might focus on an individual sense of satisfaction or meaning.",
         "They might be less easily affected by a community's overall feeling.",
-        "They might be less adversely impacted by failure to achieve a purpose. Part M"
+        "They might be less adversely impacted by failure to achieve a purpose."
        ],
        "answer": "C",
        "analysis": ""
@@ -4313,7 +4313,7 @@ window.CET6_PAPERS = [
        "Cosmetic surgery should be made more accessible to the masses.",
        "Psychological intervention should be introduced to alleviate it.",
        "Their time spent on social media should be strictly controlled.",
-       "Its root cause should be meticulously examined and analyzed. Part N"
+       "Its root cause should be meticulously examined and analyzed."
       ],
       "answer": "B",
       "analysis": ""
@@ -5364,7 +5364,7 @@ window.CET6_PAPERS = [
        "no": 23,
        "stem": "",
        "options": [
-        "NASA did experiments insealed containers resembling the super-insulated offices of1970s.",
+        "NASA did experiments insealed containers resembling the super-insulated offices of 1970s.",
         "It was based on experiments under conditions unlike those in most homes or offices.",
         "NASA conducted tests in outer space whose environment is different from ours",
         "It drew its conclusion without any contrastive data from other experiments."
@@ -10852,9 +10852,9 @@ window.CET6_PAPERS = [
        "no": 6,
        "stem": "",
        "options": [
-        "They reject employees9 reasonable arguments for work efficiency.",
+        "They reject employees' reasonable arguments for work efficiency.",
         "They make unhelpful decisions for solving problems.",
-        "They favor some employees9 suggestions over others5. 6 7 8",
+        "They favor some employees' suggestions over others'. 6 7 8",
         "They use manipulative language to mask their irrational choices."
        ],
        "answer": "B",
@@ -10877,7 +10877,7 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "Making rational and productive decisions.",
-        "Focusing on employees9 career growth.",
+        "Focusing on employees' career growth.",
         "Preserving their power and prestige.",
         "Smoothing relationships in the workplace."
        ],
@@ -10907,7 +10907,7 @@ window.CET6_PAPERS = [
        "options": [
         "They try to be positive role models to children.",
         "They work in spare time to teach children sports.",
-        "They take part in kids5 extra-curricular activities.",
+        "They take part in kids' extra-curricular activities.",
         "They serve as spokespersons fbr luxury goods."
        ],
        "answer": "A",
@@ -11108,7 +11108,7 @@ window.CET6_PAPERS = [
         "Refraining from promoting similar products.",
         "Avoiding too much advertising early on.",
         "Creating an exotic corporate culture.",
-        "Attracting sufficient investment. Part UI"
+        "Attracting sufficient investment."
        ],
        "answer": "B",
        "analysis": ""
@@ -11430,7 +11430,7 @@ window.CET6_PAPERS = [
        "Our understanding of the bird world was biased.",
        "Our communication with birds was far from adequate.",
        "Our knowledge about bird psychology needs updating.",
-       "Our conception of birds5 intelligence was wrong."
+       "Our conception of birds' intelligence was wrong."
       ],
       "answer": "D",
       "analysis": ""
@@ -11785,10 +11785,10 @@ window.CET6_PAPERS = [
        "no": 22,
        "stem": "",
        "options": [
-        "Increasing cleaners5 workload.",
+        "Increasing cleaners' workload.",
         "Blocking the fountains, works.",
         "Breaking a time-honored ritual.",
-        "Polluting the fountains5 water."
+        "Polluting the fountains' water."
        ],
        "answer": "C",
        "analysis": ""
@@ -11799,7 +11799,7 @@ window.CET6_PAPERS = [
        "options": [
         "They are occasionally retrieved by curious tourists.",
         "They are regularly donated to charity organizations.",
-        "They are mostly used for the fountains5 maintenance.",
+        "They are mostly used for the fountains' maintenance.",
         "They are usually used as wages for fountain cleaners."
        ],
        "answer": "D",
@@ -11822,9 +11822,9 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "He was arrested for stealing money from four fountain cleaners.",
-        "He was sentenced to 34 years5 imprisonment.",
+        "He was sentenced to 34 years' imprisonment.",
         "He collected rare coins from around the world.",
-        "He stole a lot of money from a fountain with a magnetic stick. Part H"
+        "He stole a lot of money from a fountain with a magnetic stick."
        ],
        "answer": "D",
        "analysis": ""
@@ -12190,7 +12190,7 @@ window.CET6_PAPERS = [
        "Developing technologies to address greenhouse gas emissions.",
        "Considering the extra cost involved in producing the enzyme.",
        "Assessing its possible negative impact on the environment.",
-       "Studying the full life cycle of the enzyme as the first step. Part N"
+       "Studying the full life cycle of the enzyme as the first step."
       ],
       "answer": "C",
       "analysis": ""
@@ -12548,7 +12548,7 @@ window.CET6_PAPERS = [
         "Make friends with his students.",
         "Show his students how to do their best.",
         "Help his students get through the growing pains.",
-        "Share his personal experience with his students. Part H"
+        "Share his personal experience with his students."
        ],
        "answer": "C",
        "analysis": ""
@@ -12744,7 +12744,7 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 36,
-     "statement": "A new study found parents5 aversion to certain animals would pass on to their children.",
+     "statement": "A new study found parents' aversion to certain animals would pass on to their children.",
      "answer": "F"
     },
     {
@@ -12796,7 +12796,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Pass 噂 One Some people in the US have asserted that forgiving student loan debt is one way to stimulate the economy and give assistance to those in need. One government proposition is to eliminate $ 10,000 of debt for 4 economically distressed? students. Some in US Congress have gone so far as to suggest forgiving up to $ 50,000 in debt per student borrower, but does forgiving student debt necessarily correlate to helping the economically disadvantaged? The answer is no. This policy is just giving money away to universities and the most affluent students in attendance. Federal Reserve data reveals that the highest-income 40 percent of households owe approximately 60 percent of outstanding student debt, while the lowest 40 percent owe just under 20 percent. This could be due to a combination of factors： students from high-income households are more likely to go to expensive colleges, less likely to receive financial aid, and more likely to have high incomes post-graduation. Plus, the majority of student debt is held by graduate degree earners, who earn approximately 25 percent more than their undergraduate counterparts. Clearly, giving free reign to banks to forgive student debt is a step in the wrong direction. Other proposals for broader, long-term student loan plans have some fundamental problems. One idea is to cancel student debt only for undergraduate degrees and for students making less than $ 125,000. This attempts to address the fact that Congress5 previously mentioned student loan forgiveness plan largely helps out the wealthy, but is an adverse incentive for universities to keep raising tuition and for students to choose to major in low-earning degree programs. Colleges have no reason to make their programs more affordable if they believe students will just take out more debt. And, students will feel more comfortable making the irresponsible decision to go tens of thousands of dollars in debt to major in impractical or idealistic subjects if they know their loans will be forgiven. This is especially concerning given the pandemic (大流行病)has rendered a college education practically worthless. Students are paying tens of thousands of dollars per year to live at home and be lectured on the Internet. Do we really want to tell colleges that they can get away with providing belowaverage service for an outrageous cost? In the case of any of these student debt plans, working-class Americans who chose not to or could not afford to go to college will be subsidizing the education of the professional class. Plumbers and retail workers will be paying for the degrees of doctors and lawyers. The US government's effort to help those in debt is commendable but is this really the solution that will help the poor financially recover?",
+    "passage": "Some people in the US have asserted that forgiving student loan debt is one way to stimulate the economy and give assistance to those in need. One government proposition is to eliminate $ 10,000 of debt for 4 economically distressed? students. Some in US Congress have gone so far as to suggest forgiving up to $ 50,000 in debt per student borrower, but does forgiving student debt necessarily correlate to helping the economically disadvantaged? The answer is no. This policy is just giving money away to universities and the most affluent students in attendance. Federal Reserve data reveals that the highest-income 40 percent of households owe approximately 60 percent of outstanding student debt, while the lowest 40 percent owe just under 20 percent. This could be due to a combination of factors： students from high-income households are more likely to go to expensive colleges, less likely to receive financial aid, and more likely to have high incomes post-graduation. Plus, the majority of student debt is held by graduate degree earners, who earn approximately 25 percent more than their undergraduate counterparts. Clearly, giving free reign to banks to forgive student debt is a step in the wrong direction. Other proposals for broader, long-term student loan plans have some fundamental problems. One idea is to cancel student debt only for undergraduate degrees and for students making less than $ 125,000. This attempts to address the fact that Congress5 previously mentioned student loan forgiveness plan largely helps out the wealthy, but is an adverse incentive for universities to keep raising tuition and for students to choose to major in low-earning degree programs. Colleges have no reason to make their programs more affordable if they believe students will just take out more debt. And, students will feel more comfortable making the irresponsible decision to go tens of thousands of dollars in debt to major in impractical or idealistic subjects if they know their loans will be forgiven. This is especially concerning given the pandemic (大流行病)has rendered a college education practically worthless. Students are paying tens of thousands of dollars per year to live at home and be lectured on the Internet. Do we really want to tell colleges that they can get away with providing belowaverage service for an outrageous cost? In the case of any of these student debt plans, working-class Americans who chose not to or could not afford to go to college will be subsidizing the education of the professional class. Plumbers and retail workers will be paying for the degrees of doctors and lawyers. The US government's effort to help those in debt is commendable but is this really the solution that will help the poor financially recover?",
     "questions": [
      {
       "no": 46,
@@ -12869,7 +12869,7 @@ window.CET6_PAPERS = [
       "options": [
        "It has met more and more resistance from parents.",
        "It has proved helpful to children's healthy growth.",
-       "It confuses parents with regard to kids5 education.",
+       "It confuses parents with regard to kids' education.",
        "It has been discarded in line with recent research."
       ],
       "answer": "D",
@@ -12918,7 +12918,7 @@ window.CET6_PAPERS = [
        "They can understand pretty well what they see on the screen.",
        "They can learn on their own without much parental guidance.",
        "They can make use of educational videos to develop digital literacy.",
-       "They can relate what they learn on the screen to real life situations. Part N"
+       "They can relate what they learn on the screen to real life situations."
       ],
       "answer": "D",
       "analysis": ""
@@ -13242,10 +13242,10 @@ window.CET6_PAPERS = [
        "no": 22,
        "stem": "What problem might be caused by the growing piles of coins in fountains?",
        "options": [
-        "Increasing cleaners5 workload.",
+        "Increasing cleaners' workload.",
         "Blocking the fountains, works.",
         "Breaking a time-honored ritual.",
-        "Polluting the fountains5 water."
+        "Polluting the fountains' water."
        ],
        "answer": "B",
        "analysis": "细节推断题。讲座开头提到，将零钱扔进 喷泉是一种历史悠久的仪式:把一便士扔进水里， 你的愿望可能会实现。但这些钱都得去往别处。 根据句（22）可知，否则的话，越来越多的便士、美 分和欧元可能会堵塞喷泉装置。因此答案为B） 023. What docs the speaker say about the coins collected from New York City's park fountains? C）【精析】细节辨认题。句（23）中明确提到,在纽约 市，从公园里的喷泉中收集的硬币通常用于喷泉 的维护。因此答案为C）。"
@@ -13256,7 +13256,7 @@ window.CET6_PAPERS = [
        "options": [
         "They are occasionally retrieved by curious tourists.",
         "They are regularly donated to charity organizations.",
-        "They are mostly used for the fountains5 maintenance.",
+        "They are mostly used for the fountains' maintenance.",
         "They are usually used as wages for fountain cleaners."
        ],
        "answer": "C",
@@ -13279,7 +13279,7 @@ window.CET6_PAPERS = [
        "stem": "What does the speaker say about Thomas Morgan?",
        "options": [
         "He was arrested for stealing money from four fountain cleaners.",
-        "He was sentenced to 34 years5 imprisonment.",
+        "He was sentenced to 34 years' imprisonment.",
         "He collected rare coins from around the world.",
         "He stole a lot of money from a fountain with a magnetic stick."
        ],
@@ -13972,7 +13972,7 @@ window.CET6_PAPERS = [
         "It has to do with the type and volume of the background noise",
         "It has to do with short-term memory for listening comprehension.",
         "It depends on the overlap in processing different kinds of information.",
-        "It depends on the participants5 ability to concentrate on the task at hand."
+        "It depends on the participants' ability to concentrate on the task at hand."
        ],
        "answer": "C",
        "analysis": ""
@@ -14597,7 +14597,7 @@ window.CET6_PAPERS = [
        "options": [
         "They don't treat patients with due respect.",
         "They witness a lot of doctor-patient conflicts.",
-        "They have to deal with social workers9 strikes.",
+        "They have to deal with social workers' strikes.",
         "They don't care how much patients have to pay."
        ],
        "answer": "C",
@@ -14976,7 +14976,7 @@ window.CET6_PAPERS = [
       "options": [
        "Music produced with AI technology lacks humanness.",
        "Music created with AI technology is easily emulated.",
-       "It will depreciate humans9 role in music composition.",
+       "It will depreciate humans' role in music composition.",
        "It will deplete young musicians, creative inspiration."
       ],
       "answer": "A",
@@ -15018,7 +15018,7 @@ window.CET6_PAPERS = [
        "It will help them to keep abreast of the latest scientific developments.",
        "It is a necessary means to improve their understanding of scientific issues.",
        "It will get them more involved in academic debates on environmental problems.",
-       "It is an effective way to augment scientists9 influence beyond the academic circle."
+       "It is an effective way to augment scientists' influence beyond the academic circle."
       ],
       "answer": "B",
       "analysis": ""
@@ -15306,7 +15306,7 @@ window.CET6_PAPERS = [
        "options": [
         "They don't treat patients with due respect.",
         "They witness a lot of doctor-patient conflicts.",
-        "They have to deal with social workers9 strikes.",
+        "They have to deal with social workers' strikes.",
         "They don't care how much patients have to pay."
        ],
        "answer": "C",
@@ -15685,7 +15685,7 @@ window.CET6_PAPERS = [
       "options": [
        "They would have stripped many students of life's chances.",
        "They would have deducted graduate student loan interest.",
-       "They would have added to many students5 financial burden.",
+       "They would have added to many students' financial burden.",
        "They would have increased the number of tuition waivers."
       ],
       "answer": "C",
@@ -15697,7 +15697,7 @@ window.CET6_PAPERS = [
       "options": [
        "Their graduates lack the rigor required for doing statistical analysis.",
        "Their students prove to be inadequately prepared for their future careers.",
-       "Their focus on research is conducive to developing students9 critical thinking.",
+       "Their focus on research is conducive to developing students' critical thinking.",
        "Their liberal arts education enables graduates to excel in whatever field they are in."
       ],
       "answer": "D",
@@ -15736,7 +15736,7 @@ window.CET6_PAPERS = [
       "no": 52,
       "stem": "What is the appeal to common sense according to the author?",
       "options": [
-       "It is the basis for the internalisation of individuals9 ideologies.",
+       "It is the basis for the internalisation of individuals' ideologies.",
        "It is a series of conceptions formulated from complex reasoning.",
        "It is collective wisdom that helps people interact with new ideas.",
        "It is something subjective based on what one perceives to be right."
@@ -17569,7 +17569,7 @@ window.CET6_PAPERS = [
         "Foster better driving behavior.",
         "Abolish all outdated traffic rules.",
         "Provide better training for drivers.",
-        "Impose heavier penalties on speeding. Part JI["
+        "Impose heavier penalties on speeding."
        ],
        "answer": "A",
        "analysis": ""
@@ -17867,7 +17867,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Emulating your conversation partner's actions is a common human behavior classified as \"mirroring\" and has been known and studied by psychologists for years. We all tend to subconsciously copy gestures of people we like. But why do we act like this? As a rule, mirroring means that conversationalists enjoy their communication and that there's a certain level of agreement between them. The topic of discussion is equally interesting for both and they know their interests meet. Repeating someone's behavior is typical of talented communicators, not always because the person is sympathetic, but because there is a goal to be achieved. This way new idols have been brought to the stage: politicians, celebrities, and other big names. Popular culture makes people want to look popular, and act and speak like popular people. Nowadays celebrities steal lyrics from each other and struggle with copyright violation accusations or straightforwardly claim themselves to be the authors, even though all the work was done by other people . • Among celebrities, it's trendy nowadays to use their own speech writers as politicians do. The socalled \"ghostwriting\" can take various forms: books, articles, autobiographies, and even social media posts. Who is a true copycat (:t&) and who gets copycatted? Sometimes, it is a hard nut to crack without an expert's help. But new authorship defending methods based on identifying individual writing patterns are already here. Their aim is to protect intellectual property. Using scientific methods, some of them can *\u0002 2021 6 J1 define authorship with 85 % accuracy. Writing is not an easy craft to master. If you want to write like a professional without plagiarism (tf; Â) , there are a few lessons to learn and the first one is: \"Copy from one, it's plagiarism; copy from two, it's research.\" The correct interpretation of this statement is not about copying, but rather about creating your own style. When you study an author's writing style, don't stop on a single one, but explore numerous styles instead. Examine types of sentences they use, pay attention to their metaphors, and focus on stories you feel you could write a pretty cool sequel (ÌID to. Imitation is rather paradoxical. As an integral part of learning, it brings about positive changes, making people develop and grow. However, it may do a lot of harm. Copying someone's thoughts, ideas or inventions is completely unacceptable. It infringes on intellectual property rights of others. Still, many things we do are about copying others one way.or another. So if you want to compliment someone on the work they have done and imitate it, just make sure you do it the right way to avoid committing plagiarism.",
+    "passage": "Emulating your conversation partner's actions is a common human behavior classified as \"mirroring\" and has been known and studied by psychologists for years. We all tend to subconsciously copy gestures of people we like. But why do we act like this? As a rule, mirroring means that conversationalists enjoy their communication and that there's a certain level of agreement between them. The topic of discussion is equally interesting for both and they know their interests meet. Repeating someone's behavior is typical of talented communicators, not always because the person is sympathetic, but because there is a goal to be achieved. This way new idols have been brought to the stage: politicians, celebrities, and other big names. Popular culture makes people want to look popular, and act and speak like popular people. Nowadays celebrities steal lyrics from each other and struggle with copyright violation accusations or straightforwardly claim themselves to be the authors, even though all the work was done by other people . • Among celebrities, it's trendy nowadays to use their own speech writers as politicians do. The socalled \"ghostwriting\" can take various forms: books, articles, autobiographies, and even social media posts. Who is a true copycat (:t&) and who gets copycatted? Sometimes, it is a hard nut to crack without an expert's help. But new authorship defending methods based on identifying individual writing patterns are already here. Their aim is to protect intellectual property. Using scientific methods, some of them can *\u0002 2021 6 J1 define authorship with 85 % accuracy. Writing is not an easy craft to master. If you want to write like a professional without plagiarism , there are a few lessons to learn and the first one is: \"Copy from one, it's plagiarism; copy from two, it's research.\" The correct interpretation of this statement is not about copying, but rather about creating your own style. When you study an author's writing style, don't stop on a single one, but explore numerous styles instead. Examine types of sentences they use, pay attention to their metaphors, and focus on stories you feel you could write a pretty cool sequel (ÌID to. Imitation is rather paradoxical. As an integral part of learning, it brings about positive changes, making people develop and grow. However, it may do a lot of harm. Copying someone's thoughts, ideas or inventions is completely unacceptable. It infringes on intellectual property rights of others. Still, many things we do are about copying others one way.or another. So if you want to compliment someone on the work they have done and imitate it, just make sure you do it the right way to avoid committing plagiarism.",
     "questions": [
      {
       "no": 51,
@@ -17910,7 +17910,7 @@ window.CET6_PAPERS = [
       "stem": "Why is the saying \"copy from two, it's research\" a lesson to learn?",
       "options": [
        "It facilitates the creation of one's own writing style.",
-       "lt helps tÃ:t prottxt _ont!'S intellectµal pr9perty rights.",
+       "It helps to protect one's intellectual property rights.",
        "It fosters correct interpretation of professional writing ..",
        "It enables one to write intriguing sequels to famous stories."
       ],
@@ -17924,7 +17924,7 @@ window.CET6_PAPERS = [
        "It is liable to different interpretations.",
        "It is by and large a necessary evil.",
        "Jt can give rise to endless disputes.",
-       "It may do harm as well as good. Part N"
+       "It may do harm as well as good."
       ],
       "answer": "D",
       "analysis": ""
@@ -18607,7 +18607,7 @@ window.CET6_PAPERS = [
       "stem": "What does the author say about the use of navigation apps?",
       "options": [
        "It is likely to create traffic jamsin other places.",
-       "It helps a great deal in eas,ing traffic coµgestion.",
+       "It helps a great deal in easing traffic congestion.",
        "It sharply reduces the incidence of traffic accidents.",
        "It benefits those who are learning to drive."
       ],
@@ -18633,7 +18633,7 @@ window.CET6_PAPERS = [
        "The consequences of technological innovation need not be exaggerated.",
        "There is always a price to pay to develop techn'ology for a better world.",
        "Technological innovation should be properly regulated.",
-       "The culture of Silicon Valley ought not to be emulated. Part N"
+       "The culture of Silicon Valley ought not to be emulated."
       ],
       "answer": "C",
       "analysis": ""
@@ -18991,7 +18991,7 @@ window.CET6_PAPERS = [
         "Foster better driving behavior.",
         "Abolish all outdated traffic rules.",
         "Provide better training for drivers.",
-        "Impose heavier penalties on speeding. Part JI["
+        "Impose heavier penalties on speeding."
        ],
        "answer": "A",
        "analysis": ""
@@ -19341,7 +19341,7 @@ window.CET6_PAPERS = [
        "Supportive.",
        "Skeptical.",
        "Divided.",
-       "Unclear. Part N Translation ( 30 minutes)"
+       "Unclear."
       ],
       "answer": "C",
       "analysis": ""
@@ -20424,7 +20424,7 @@ window.CET6_PAPERS = [
         "Getting acquainted with the human resources personnel.",
         "Finding out why the company provides the job opening.",
         "Figuring out what benefits the company is able to offer them.",
-        "Tailoring their expectations to the company’s long-term goal. Part H"
+        "Tailoring their expectations to the company’s long-term goal."
        ],
        "answer": "",
        "analysis": ""
@@ -20774,7 +20774,7 @@ window.CET6_PAPERS = [
        "Analysing the so-called responsibility/fault fallacy.",
        "Avoiding hazardous traps in everyday social life.",
        "Assuming responsibility to free oneself.",
-       "Awaiting something magical to happen. Part F"
+       "Awaiting something magical to happen."
       ],
       "answer": "C",
       "analysis": ""
@@ -21341,7 +21341,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 37,
-     "statement": "Agriculture differs from the medical science of the human body in that its environment is not a contained one. A&2020*pl2£",
+     "statement": "Agriculture differs from the medical science of the human body in that its environment is not a contained one.",
      "answer": "L"
     },
     {
@@ -21510,7 +21510,7 @@ window.CET6_PAPERS = [
        "Give top priority to things like nutrition and food security.",
        "Endeavor to ensure the sustainable development of agriculture.",
        "Fulfill its mission by closely cooperating with the industries.",
-       "Study the long-term impact of climate change on food production. Part 17"
+       "Study the long-term impact of climate change on food production."
       ],
       "answer": "",
       "analysis": ""
@@ -38974,7 +38974,7 @@ window.CET6_PAPERS = [
        "no": 10,
        "stem": "",
        "options": [
-        "They will feel less pressure to raise employees5 wages.",
+        "They will feel less pressure to raise employees' wages.",
         "They will feel free to choose the most suitable employees.",
         "They will feel inclined to expand their business operations.",
         "They will feel more confident in competing with their rivals."
@@ -39427,7 +39427,7 @@ window.CET6_PAPERS = [
       "no": 47,
       "stem": "What does the author say about consumers facing an explosion of green claims?",
       "options": [
-       "They can easily see through the businesses5 tricks.",
+       "They can easily see through the businesses' tricks.",
        "They have to spend lots of time choosing products.",
        "They have doubt about current green certification.",
        "They are not clear which products are truly green."
@@ -39529,7 +39529,7 @@ window.CET6_PAPERS = [
       "stem": "Why does the author say the Chicago union's demand is an insult to students?",
       "options": [
        "It protects incompetent teachers at the expense of students.",
-       "It underestimates students5 ability to tell good teachers from poor ones.",
+       "It underestimates students' ability to tell good teachers from poor ones.",
        "It makes students feel that they are discriminated against in many ways.",
        "It totally ignores students' initiative in the learning process."
       ],
@@ -39698,7 +39698,7 @@ window.CET6_PAPERS = [
        "no": 11,
        "stem": "",
        "options": [
-        "Change their sleep patterns to adapt to their newborn babies5.",
+        "Change their sleep patterns to adapt to their newborn babies'.",
         "Sleep in the same room but not in the same bed as their babies.",
         "Sleep in the same house but not in the same room as their babies.",
         "Take precautions to reduce the risk of sudden infant death syndrome."
@@ -40246,7 +40246,7 @@ window.CET6_PAPERS = [
      },
      {
       "no": 54,
-      "stem": "What was the Beecher sisters5 idea of a kitchen?",
+      "stem": "What was the Beecher sisters' idea of a kitchen?",
       "options": [
        "A place where women could work more efficiently.",
        "A place where high technology could be applied.",
@@ -40418,7 +40418,7 @@ window.CET6_PAPERS = [
        "no": 10,
        "stem": "",
        "options": [
-        "They will feel less pressure to raise employees5 wages.",
+        "They will feel less pressure to raise employees' wages.",
         "They will feel free to choose the most suitable employees.",
         "They will feel inclined to expand their business operations.",
         "They will feel more confident in competing with their rivals."
