@@ -25930,38 +25930,38 @@ window.CET6_PAPERS = [
      "questions": [
       {
        "no": 5,
-       "stem": "",
+       "stem": "What does the man say about college students as compared with high schoolers?",
        "options": [
         "They have to spend more time studying.",
         "They have to participate in club activities.",
         "They have to be more responsible for what they do.",
         "They have to choose a specific academic discipline."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
        "no": 6,
-       "stem": "",
+       "stem": "What are college students expected to do according to the man?",
        "options": [
         "Get ready for a career.",
         "Make a lot of friends.",
         "Set a long-term goal.",
         "Behave like adults."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
        "no": 7,
-       "stem": "",
+       "stem": "What kind of friends does the man suggest the woman make as a college student?",
        "options": [
         "Those who share her academic interests.",
         "Those who respect her student commitments.",
         "Those who can help her when she is in need.",
         "Those who go to the same clubs as she does."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -25995,26 +25995,26 @@ window.CET6_PAPERS = [
       },
       {
        "no": 10,
-       "stem": "",
+       "stem": "What does the speaker say about Killy's experiments?",
        "options": [
         "They contributed to the popularity of skiing worldwide.",
         "They resulted in a brand-new style of skiing techniques.",
         "They promoted the scientific use of skiing poles.",
         "They made explosive news in the sports world."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
        "no": 11,
-       "stem": "",
+       "stem": "What is said to be Killy's biggest honor in his skiing career?",
        "options": [
         "He was recognized as a genius in the world of sports.",
         "He competed in all major skiing events in the world.",
         "He won three gold medals in one Winter Olympics.",
         "He broke three world skiing records in three years. Questions 12 to 15 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -26077,38 +26077,38 @@ window.CET6_PAPERS = [
      "questions": [
       {
        "no": 16,
-       "stem": "",
+       "stem": "What does the speaker say about beginners and expert pianists?",
        "options": [
         "They differ in their appreciation of music.",
         "They focus their attention on different things.",
         "They finger the piano keys in different ways.",
         "They choose different pieces of music to play."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
        "no": 17,
-       "stem": "",
+       "stem": "What do smart basketball players do according to the speaker?",
        "options": [
         "They manage to cooperate well with their teammates.",
         "They use effective tactics to defeat their competitors.",
         "They try hard to meet the spectators’ expectations.",
         "They attach great importance to high performance."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
        "no": 18,
-       "stem": "",
+       "stem": "What do we learn about the new study published in an online video?",
        "options": [
         "It marks a breakthrough in behavioral science.",
         "It adopts a conventional approach to research.",
         "It supports a piece of conventional wisdom.",
         "It gives rise to controversy among experts. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -26118,38 +26118,38 @@ window.CET6_PAPERS = [
      "questions": [
       {
        "no": 19,
-       "stem": "",
+       "stem": "What overwhelms the speaker when she buys her summer outfits each year?",
        "options": [
         "People’s envy of slim models.",
         "People’s craze for good health.",
         "The increasing range of fancy products.",
         "The great variety of slimming products."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
        "no": 20,
-       "stem": "",
+       "stem": "What does the speaker think of girls wrapping their legs up with slimming tape?",
        "options": [
         "They appear vigorous.",
         "They appear strange.",
         "They look charming.",
         "They look unhealthy."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
        "no": 21,
-       "stem": "",
+       "stem": "What does the speaker think affects people's interpretation of beauty?",
        "options": [
         "Culture and upbringing.",
         "Wealth and social status.",
         "Peer pressure.",
         "Media influence. Questions 22 to 25 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -26385,52 +26385,52 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Given the easier accessibility to space, it is time to think about how to prevent misuse of satellites.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 37,
      "statement": "A group of mini-satellites can work together to accomplish more complex tasks.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 38,
      "statement": "The greater accessibility of mini-satellites increases the risks of their irresponsible use.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 39,
      "statement": "Even school pupils can have their CubeSats put in orbit owing to the lowered launching cost.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 40,
      "statement": "AMSAT is careful about sharing information with outsiders to prevent hijacking of their satellites.",
-     "answer": ""
+     "answer": "K"
     },
     {
      "no": 41,
      "statement": "NASA offers to launch CubeSats free of charge for educational and research purposes.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 42,
      "statement": "Even with constraints, it is possible for some creative developers to take the CubeSat technology in directions that result in harmful outcomes.",
-     "answer": ""
+     "answer": "L"
     },
     {
      "no": 43,
      "statement": "While making significant contributions to space science, CubeSats may pose hazards to other space vehicles.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 44,
      "statement": "Mini-satellites enable operators to study Earth from LEO and space around it.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 45,
      "statement": "AMSAT operates on the principle of having all its technical data accessible to its members, preventing the abuse of amateur satellites.",
-     "answer": ""
+     "answer": "J"
     }
    ]
   },
@@ -26578,7 +26578,7 @@ window.CET6_PAPERS = [
   "source": "2019年6月六级（第三套）真题.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案21题[5, 6, 7, 10, 11, 16, 17, 18, 19, 20]",
-  "answerCount": 34,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -26741,14 +26741,14 @@ window.CET6_PAPERS = [
      "questions": [
       {
        "no": 12,
-       "stem": "",
+       "stem": "Where is the speaker standing?",
        "options": [
         "Beside a beautifully painted wall in Arles.",
         "Beside the gate of an ancient Roman city.",
         "At the site of an ancient Roman mansion.",
         "At the entrance to a reception hall in Rome."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -26818,14 +26818,14 @@ window.CET6_PAPERS = [
       },
       {
        "no": 18,
-       "stem": "",
+       "stem": "What do we learn about the field of mathematics?",
        "options": [
         "It requires mathematicians to work independently.",
         "It is faced with many unprecedented challenges.",
         "It lags behind other disciplines in collaboration.",
         "It calls for more research funding to catch up. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -27110,52 +27110,52 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Some companies believe that products’ prolonged lifespan benefits both the environment and customers.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 37,
      "statement": "A survey shows shoppers today are getting more concerned about energy conservation and environmental protection when deciding what to buy.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 38,
      "statement": "Companies can build customer loyalty by creating a positive culture of environmental awareness.",
-     "answer": ""
+     "answer": "M"
     },
     {
      "no": 39,
      "statement": "When companies launch environmental programs, they will have their brand reputation enhanced.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 40,
      "statement": "One multinational company offers discounts to customers who bring in old footwear to be used as fuel.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 41,
      "statement": "Recycling used products can help manufacturers reduce production costs.",
-     "answer": ""
+     "answer": "N"
     },
     {
      "no": 42,
      "statement": "Electronic products contain valuable metals that could be recovered.",
-     "answer": ""
+     "answer": "H"
     },
     {
      "no": 43,
      "statement": "It seems commonly believed that companies are not motivated to prolong their products’ lifespan.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 44,
      "statement": "It is advisable for companies to partner with each other in product recycling.",
-     "answer": ""
+     "answer": "J"
     },
     {
      "no": 45,
      "statement": "Some businesses have begun to realize it may not be effective to let consumers take full responsibility for recycling.",
-     "answer": ""
+     "answer": "D"
     }
    ]
   },
@@ -27302,7 +27302,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2019-06-2.mp3",
   "source": "2019年6月六级（第二套）真题.pdf",
   "answerNote": "缺答案12题[12, 18, 36, 37, 38, 39, 40, 41]",
-  "answerCount": 43,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -27371,38 +27371,38 @@ window.CET6_PAPERS = [
      "questions": [
       {
        "no": 5,
-       "stem": "",
+       "stem": "What does the man say about college students as compared with high schoolers?",
        "options": [
         "They have to spend more time studying.",
         "They have to participate in club activities.",
         "They have to be more responsible for what they do.",
         "They have to choose a specific academic discipline."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
        "no": 6,
-       "stem": "",
+       "stem": "What are college students expected to do according to the man?",
        "options": [
         "Get ready for a career.",
         "Make a lot of friends.",
         "Set a long-term goal.",
         "Behave like adults."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
        "no": 7,
-       "stem": "",
+       "stem": "What kind of friends does the man suggest the woman make as a college student?",
        "options": [
         "Those who share her academic interests.",
         "Those who respect her student commitments.",
         "Those who can help her when she is in need.",
         "Those who go to the same clubs as she does."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -27436,26 +27436,26 @@ window.CET6_PAPERS = [
       },
       {
        "no": 10,
-       "stem": "",
+       "stem": "What does the speaker say about Killy's experiments?",
        "options": [
         "They contributed to the popularity of skiing worldwide.",
         "They resulted in a brand-new style of skiing techniques.",
         "They promoted the scientific use of skiing poles.",
         "They made explosive news in the sports world."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
        "no": 11,
-       "stem": "",
+       "stem": "What is said to be Killy's biggest honor in his skiing career?",
        "options": [
         "He was recognized as a genius in the world of sports.",
         "He competed in all major skiing events in the world.",
         "He won three gold medals in one Winter Olympics.",
         "He broke three world skiing records in three years. Questions 12 to 15 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -27518,38 +27518,38 @@ window.CET6_PAPERS = [
      "questions": [
       {
        "no": 16,
-       "stem": "",
+       "stem": "What does the speaker say about beginners and expert pianists?",
        "options": [
         "They differ in their appreciation of music.",
         "They focus their attention on different things.",
         "They finger the piano keys in different ways.",
         "They choose different pieces of music to play."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
        "no": 17,
-       "stem": "",
+       "stem": "What do smart basketball players do according to the speaker?",
        "options": [
         "They manage to cooperate well with their teammates.",
         "They use effective tactics to defeat their competitors.",
         "They try hard to meet the spectators’ expectations.",
         "They attach great importance to high performance."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
        "no": 18,
-       "stem": "",
+       "stem": "What do we learn about the new study published in an online video?",
        "options": [
         "It marks a breakthrough in behavioral science.",
         "It adopts a conventional approach to research.",
         "It supports a piece of conventional wisdom.",
         "It gives rise to controversy among experts. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -27559,38 +27559,38 @@ window.CET6_PAPERS = [
      "questions": [
       {
        "no": 19,
-       "stem": "",
+       "stem": "What overwhelms the speaker when she buys her summer outfits each year?",
        "options": [
         "People’s envy of slim models.",
         "People’s craze for good health.",
         "The increasing range of fancy products.",
         "The great variety of slimming products."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
        "no": 20,
-       "stem": "",
+       "stem": "What does the speaker think of girls wrapping their legs up with slimming tape?",
        "options": [
         "They appear vigorous.",
         "They appear strange.",
         "They look charming.",
         "They look unhealthy."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
        "no": 21,
-       "stem": "",
+       "stem": "What does the speaker think affects people's interpretation of beauty?",
        "options": [
         "Culture and upbringing.",
         "Wealth and social status.",
         "Peer pressure.",
         "Media influence. Questions 22 to 25 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -27834,22 +27834,22 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Although online retailing has existed for some twenty years, nearly half of the internet retailers still fail to receive satisfactory feedback from consumers, according to a recent survey．",
-     "answer": ""
+     "answer": "M"
     },
     {
      "no": 37,
      "statement": "Innovative retailers integrate internet technologies with conventional retailing to create new retail models．",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 38,
      "statement": "Despite what the Census data suggest, the value of physical retail’s stocks has been dropping．",
-     "answer": "I"
+     "answer": "D"
     },
     {
      "no": 39,
      "statement": "Innovative—driven changes in the retail industry didn’t take place as quickly as widely anticipated．",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 40,
@@ -27874,12 +27874,12 @@ window.CET6_PAPERS = [
     {
      "no": 44,
      "statement": "With the rise of online commerce, physical retail stores are likely to suffer the same fate as i the yellow pages.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 45,
      "statement": "The wide use of smartphones has made it more complex for traditional retailers to reinvent their business.",
-     "answer": ""
+     "answer": "K"
     }
    ]
   },
@@ -28026,7 +28026,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2019-06-1.mp3",
   "source": "2019年6月六级（第一套）真题.pdf",
   "answerNote": "缺答案16题[5, 6, 7, 10, 11, 16, 17, 18]",
-  "answerCount": 39,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
