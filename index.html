@@ -454,14 +454,15 @@ function renderHome(){
       const pct = Math.round(answered / 55 * 100);
       const status = saved && saved.submitted ? "已完成" : (answered ? "进行中" : "未开始");
       const have = p.answerCount == null ? 55 : p.answerCount;
-      const ansTag = have >= 55 ? "答案齐全" : ("答案 " + have + "/55");
+      const gradeable = p.gradeable !== false;
+      const ansTag = !gradeable ? "答案待补" : (have >= 55 ? "答案齐全" : ("答案 " + have + "/55"));
       const card = document.createElement("div");
       card.className = "paper-card";
       card.innerHTML =
         '<div class="row1"><span class="t">第'+p.set+'套</span>'+
-        '<span class="badge">'+status+'</span></div>'+
+        '<span class="badge">'+(gradeable?status:"仅题面")+'</span></div>'+
         '<div class="progress"><i style="width:'+pct+'%"></i></div>'+
-        '<div class="meta"><span class="ans-tag'+(have>=55?" ok":"")+'">'+ansTag+'</span>'+
+        '<div class="meta"><span class="ans-tag'+((gradeable&&have>=55)?" ok":"")+'">'+ansTag+'</span>'+
         '<span>'+answered+'/55</span></div>';
       card.onclick = ()=>openPaper(p.id, appMode);
       list.appendChild(card);
@@ -496,7 +497,7 @@ function renderAll(){
   const inExam = activeMode==="exam" && !state.submitted;
   if(inExam) startExamTimer(); else stopExamTimer();
   const submitBtn = document.getElementById("submitBtn");
-  submitBtn.classList.toggle("hidden", state.submitted);
+  submitBtn.classList.toggle("hidden", state.submitted || current.gradeable === false);
   submitBtn.textContent = activeMode==="exam" ? "提前交卷" : "交卷判分";
   document.getElementById("resetBtn").classList.toggle("hidden", !state.submitted);
 }
@@ -566,7 +567,8 @@ function renderBody(){
   html += renderCareful(p);
   if(!hideSubjective) html += renderTranslation(p);
   if(state.submitted) html = renderReport() + html;
-  if(p.answerNote) html = '<div class="notice">本卷部分题目参考答案暂缺（'+esc(p.answerNote)+'），这些题不计入判分，可对照原卷自评。</div>' + html;
+  if(p.gradeable === false) html = '<div class="notice">本卷参考答案尚未补齐（原卷解析为扫描件），现在可以正常做题与看解析位置，但<b>暂不支持判分</b>。</div>' + html;
+  if(p.answerNote && p.gradeable !== false) html = '<div class="notice">本卷部分题目参考答案暂缺（'+esc(p.answerNote)+'），这些题不计入判分，可对照原卷自评。</div>' + html;
   if(p.note) html = '<div class="notice">'+esc(p.note)+'</div>' + html;
   body.innerHTML = html;
   [...body.querySelectorAll(".reading-col")].forEach((c,i)=>{
