@@ -14711,7 +14711,7 @@ window.CET6_PAPERS = [
         "They think they themselves are to blame.",
         "They persist rather than get discouraged."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -14807,7 +14807,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "F",
      "analysis": ""
     },
     {
@@ -14837,7 +14837,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     },
     {
@@ -14903,7 +14903,7 @@ window.CET6_PAPERS = [
     {
      "no": 37,
      "statement": "It took scientists a long time to realise that the function of forests goes far beyond providing humans with timber.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 38,
@@ -14913,7 +14913,7 @@ window.CET6_PAPERS = [
     {
      "no": 39,
      "statement": "Environmental science became academic disciplines only some sixty years ago.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 40,
@@ -14923,7 +14923,7 @@ window.CET6_PAPERS = [
     {
      "no": 41,
      "statement": "Human perception of forests has undergone a tremendous change in the past years.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 42,
@@ -14933,7 +14933,7 @@ window.CET6_PAPERS = [
     {
      "no": 43,
      "statement": "People began to consider preserving natural resources when they feared they would have nothing to use in the future.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 44,
@@ -14943,7 +14943,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "How to respond effectively to climate change has become the focus of international diplomacy.",
-     "answer": ""
+     "answer": "E"
     }
    ]
   },
@@ -15025,7 +15025,7 @@ window.CET6_PAPERS = [
        "It will get them more involved in academic debates on environmental problems.",
        "It is an effective way to augment scientists9 influence beyond the academic circle."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -15061,7 +15061,7 @@ window.CET6_PAPERS = [
        "A learned scholar is not necessarily a qualified science communicator.",
        "A nonscientific audience cannot duly understand principles of science."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -15091,7 +15091,7 @@ window.CET6_PAPERS = [
   "source": "2022.06六级真题第2套【可复制可搜索，打印首选】.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案10题[24, 28, 34, 37, 39, 41, 43, 45, 51, 54]",
-  "answerCount": 45,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -15420,7 +15420,7 @@ window.CET6_PAPERS = [
         "They think they themselves are to blame.",
         "They persist rather than get discouraged."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -15506,7 +15506,7 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     },
     {
@@ -15541,7 +15541,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "D",
      "analysis": ""
     },
     {
@@ -15612,7 +15612,7 @@ window.CET6_PAPERS = [
     {
      "no": 37,
      "statement": "Unlike other parts of Bangladesh, the number of women who die from giving birth remains high on the river islands.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 38,
@@ -15622,7 +15622,7 @@ window.CET6_PAPERS = [
     {
      "no": 39,
      "statement": "TD is a virtual medical service financially supported by one of the nation's nonprofit organizations.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 40,
@@ -15637,7 +15637,7 @@ window.CET6_PAPERS = [
     {
      "no": 42,
      "statement": "TD doctors make weekly visits to the remote islands to provide services at a temporary medical center.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 43,
@@ -15647,7 +15647,7 @@ window.CET6_PAPERS = [
     {
      "no": 44,
      "statement": "The residents of the river islands have to keep moving their homes because of floods and land erosions.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 45,
@@ -15799,7 +15799,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2022-06-1.mp3",
   "source": "2022.06六级真题第1套【可复制可搜索，打印首选】.pdf",
   "answerNote": "缺答案7题[24, 26, 33, 37, 39, 42, 44]",
-  "answerCount": 48,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
