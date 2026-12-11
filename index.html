@@ -148,6 +148,18 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
   border-radius:6px;background:#f2f6ff;color:var(--blue);font-size:12px;font-weight:700;
   align-items:center;justify-content:center;padding:0 6px;vertical-align:baseline;margin:0 2px}
 .blank-slot.empty{border-style:dashed;border-color:var(--sub);background:transparent;color:var(--sub)}
+.blank-slot:not(.empty){cursor:pointer}
+.bank-sticky{position:sticky;top:-16px;z-index:3;background:#fcfdff;
+  padding:16px 0 8px;margin:-16px 0 10px;border-bottom:1px solid var(--line)}
+.bank-sticky h3{margin:0 0 6px}
+.bank-sticky .bank-grid{margin:0;grid-template-columns:repeat(auto-fill,minmax(104px,1fr));gap:3px 8px}
+.bank-sticky .bank-word{border:none;background:transparent;padding:2px 5px;font-size:12.5px;border-radius:6px}
+.bank-sticky .bank-word.used{background:#e6eeff;box-shadow:inset 0 0 0 1px var(--blue)}
+.picked-word{color:var(--blue);font-size:13px;font-style:italic}
+.q.flash{box-shadow:0 0 0 2px var(--blue);border-color:var(--blue)}
+.reading-col .letter-picker.tight{flex-wrap:nowrap;gap:4px}
+.reading-col .letter-picker.tight button{flex:1 1 0;min-width:0;padding:7px 0;font-size:12.5px}
+@media (max-width:899px){.bank-sticky{position:static;margin:0 0 10px;padding:0;border-bottom:none}}
 .letter-picker{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
 .letter-picker button{min-width:38px;padding:6px 0;border:1px solid var(--line);border-radius:8px;
   background:#fff;font-size:13px;cursor:pointer;color:var(--sub)}
@@ -586,15 +598,18 @@ function renderBanked(p){
   const b = p.banked;
   // 词库
   const usedLetters = Object.values(state.answers).filter(v=>/^[A-O]$/.test(v));
+  const wordOf = {};
+  b.bank.forEach(w=>{ wordOf[w.letter] = w.word; });
   let bank = '<div class="bank-grid">'+b.bank.map(w=>
     '<div class="bank-word '+(usedLetters.includes(w.letter)?"used":"")+'"><span class="l">'+w.letter+
     '</span><span>'+esc(w.word)+'</span></div>').join("")+'</div>';
-  // 文章：{{no}} 替换为空格
+  // 文章：{{no}} 替换为空格，点击空格跳到右侧对应题目
   const passage = b.passage.split(/(\{\{\d+\}\})/).map(seg=>{
     const m = seg.match(/\{\{(\d+)\}\}/);
     if(!m) return esc(seg);
     const no = parseInt(m[1]); const v = state.answers[no];
-    return '<span class="blank-slot '+(v?"":"empty")+'">'+(v||no)+'</span>';
+    const jump = state.submitted ? "" : ' onclick="jumpBlank('+no+')" title="跳到第 '+no+' 题"';
+    return '<span class="blank-slot '+(v?"":"empty")+'"'+jump+'>'+(v||no)+'</span>';
   }).join("");
   // 每题字母选择
   let qs = "";
@@ -611,11 +626,35 @@ function renderBanked(p){
     }).join("");
     const tag = state.submitted ? resultTag(q.no, q.answer) : "";
     const ana = state.submitted ? '<div class="ana">'+esc(q.analysis)+'</div>' : "";
-    qs += '<div class="q"><div class="qhead">'+tag+'<span class="num">'+q.no+'</span></div>'+
-      '<div class="letter-picker">'+btns+'</div>'+ana+'</div>';
+    let hint = "";
+    if(state.submitted){
+      hint = '<span class="picked-word">'+esc(wordOf[q.answer]||"")+'</span>';
+    }else if(picked){
+      hint = '<span class="picked-word">'+esc(wordOf[picked]||"")+'</span>';
+    }
+    qs += '<div class="q" id="bq-'+q.no+'"><div class="qhead">'+tag+'<span class="num">'+q.no+'</span>'+hint+'</div>'+
+      '<div class="letter-picker tight">'+btns+'</div>'+ana+'</div>';
   });
   return '<div class="part" id="banked"><h2>Part III Section A 选词填空 <span class="en">Banked Cloze</span></h2>'+
-    bank+'<h3>文章</h3><div class="passage">'+passage+'</div><h3>作答</h3>'+qs+'</div>';
+    '<div class="reading-split">'+
+    '<div class="reading-col left">'+
+      '<div class="bank-sticky"><h3>词库 · 15 词选 10</h3>'+bank+'</div>'+
+      '<h3>文章</h3><div class="passage">'+passage+'</div>'+
+    '</div>'+
+    '<div class="reading-col right"><h3>作答（'+b.questions.length+' 题）</h3>'+qs+'</div>'+
+    '</div></div>';
+}
+
+/* 点文章中的空格，滚动到右栏对应题目 */
+function jumpBlank(no){
+  const col = document.querySelector("#banked .reading-col.right");
+  const el = document.getElementById("bq-"+no);
+  if(!col || !el) return;
+  const top = col.scrollTop + el.getBoundingClientRect().top - col.getBoundingClientRect().top - 10;
+  col.scrollTo({top: top, behavior:"smooth"});
+  document.querySelectorAll(".q.flash").forEach(x=>x.classList.remove("flash"));
+  el.classList.add("flash");
+  setTimeout(()=>el.classList.remove("flash"), 1000);
 }
 
 /* ---------- 长篇匹配 ---------- */
