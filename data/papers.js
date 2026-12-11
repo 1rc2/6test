@@ -1171,7 +1171,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 32,
-     "answer": "G",
+     "answer": "C",
      "analysis": ""
     },
     {
@@ -3353,7 +3353,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 35,
-     "answer": "D",
+     "answer": "I",
      "analysis": ""
     }
    ]
@@ -4038,7 +4038,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 28,
-     "answer": "L",
+     "answer": "A",
      "analysis": ""
     },
     {
@@ -4068,12 +4068,12 @@ window.CET6_PAPERS = [
     },
     {
      "no": 34,
-     "answer": "D",
+     "answer": "N",
      "analysis": ""
     },
     {
      "no": 35,
-     "answer": "E",
+     "answer": "M",
      "analysis": ""
     }
    ]
