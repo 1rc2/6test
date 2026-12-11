@@ -650,7 +650,7 @@ function renderMCQ(q){
     opts += '<div class="'+cls+'" '+click+'><span class="k">'+k+'</span><span>'+esc(o)+'</span></div>';
   });
   let head = state.submitted ? resultTag(q.no, q.answer) + ' ' : '';
-  let ana = state.submitted ? '<div class="ana"><b>答案 '+(q.answer||"待校对")+'</b>'+(q.analysis?' · '+esc(q.analysis):'')+'</div>' : "";
+  let ana = state.submitted ? '<div class="ana"><b>'+(q.answer?('答案 '+q.answer):'暂无参考答案（本题不计入正确率）')+'</b>'+(q.analysis?' · '+esc(q.analysis):'')+'</div>' : "";
   const missing = (q.options||[]).filter(o=>!String(o||"").trim()).length;
   const miss = missing ? '<div class="qmiss">本题原卷选项缺失 '+missing+' 项（扫描件识别不全），可对照原卷作答</div>' : '';
   return '<div class="q"><div class="qhead"><span class="num">'+q.no+'.</span><span>'+
@@ -787,7 +787,7 @@ function allObjective(){
 }
 function resultTag(no, answer){
   const v = state.answers[no];
-  if(!answer) return '<span class="tag skip">待校对</span>';
+  if(!answer) return '<span class="tag skip">暂无答案</span>';
   if(!v) return '<span class="tag skip">未答</span>';
   return v===answer ? '<span class="tag ok">✓ 正确</span>'
                     : '<span class="tag no">✗ 错误</span>';
