@@ -37,6 +37,14 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
 .progress{margin-top:12px;height:8px;background:#edf0f6;border-radius:6px;overflow:hidden}
 .progress i{display:block;height:100%;background:var(--blue);border-radius:6px;transition:width .3s}
 .paper-card .meta{margin-top:8px;font-size:13px;color:var(--sub);display:flex;justify-content:space-between}
+.date-head{margin:20px 2px 10px;font-size:14px;font-weight:700;color:var(--sub);
+  border-left:3px solid var(--blue);padding-left:8px}
+.ans-tag{color:#c2410c;background:#fff3e8;border-radius:6px;padding:1px 6px;font-size:12px}
+.ans-tag.ok{color:#0b7a4b;background:#e9f9f1}
+.paper-card.pending{opacity:.6;cursor:default;background:#fafbfc}
+.paper-card.pending:hover{border-color:var(--line);box-shadow:none;transform:none}
+.notice{background:#fff8e6;border:1px solid #ffe0a3;color:#8a5a00;border-radius:10px;
+  padding:10px 12px;font-size:13px;margin:0 0 16px}
 
 /* 模式切换 */
 .mode-switch{display:flex;gap:10px;margin:6px 0 18px;flex-wrap:wrap}
@@ -427,22 +435,53 @@ function confirmExamModal(){
 function renderHome(){
   const list = document.getElementById("paperList");
   list.innerHTML = "";
-  window.CET6_PAPERS.forEach(p=>{
-    let saved = null;
-    try{saved = JSON.parse(localStorage.getItem("cet6_"+p.id));}catch(e){}
-    const answered = saved ? Object.keys(saved.answers||{}).length : 0;
-    const pct = Math.round(answered / 55 * 100);
-    const status = saved && saved.submitted ? "已完成" : (answered ? "进行中" : "未开始");
-    const card = document.createElement("div");
-    card.className = "paper-card";
-    card.innerHTML =
-      '<div class="row1"><span class="t">'+p.date+' 第'+p.set+'套</span>'+
-      '<span class="badge">'+status+'</span></div>'+
-      '<div class="progress"><i style="width:'+pct+'%"></i></div>'+
-      '<div class="meta"><span>客观题 55 道 · 含写作翻译</span><span>'+answered+'/55</span></div>';
-    card.onclick = ()=>openPaper(p.id, appMode);
-    list.appendChild(card);
+  // 按考试日期分组，组内按套号排序
+  const groups = {};
+  window.CET6_PAPERS.forEach(p=>{(groups[p.date] = groups[p.date]||[]).push(p);});
+  const dates = Object.keys(groups).sort((a,b)=>{
+    const k = s=>{const m=s.match(/(\d{4})年(\d{1,2})月/); return m? (+m[1])*100 + (+m[2]) : 0;};
+    return k(b)-k(a);
   });
+  dates.forEach(date=>{
+    const head = document.createElement("div");
+    head.className = "date-head";
+    head.textContent = date + " · " + groups[date].length + " 套";
+    list.appendChild(head);
+    groups[date].sort((a,b)=>a.set-b.set).forEach(p=>{
+      let saved = null;
+      try{saved = JSON.parse(localStorage.getItem("cet6_"+p.id));}catch(e){}
+      const answered = saved ? Object.keys(saved.answers||{}).length : 0;
+      const pct = Math.round(answered / 55 * 100);
+      const status = saved && saved.submitted ? "已完成" : (answered ? "进行中" : "未开始");
+      const have = p.answerCount == null ? 55 : p.answerCount;
+      const ansTag = have >= 55 ? "答案齐全" : ("答案 " + have + "/55");
+      const card = document.createElement("div");
+      card.className = "paper-card";
+      card.innerHTML =
+        '<div class="row1"><span class="t">第'+p.set+'套</span>'+
+        '<span class="badge">'+status+'</span></div>'+
+        '<div class="progress"><i style="width:'+pct+'%"></i></div>'+
+        '<div class="meta"><span class="ans-tag'+(have>=55?" ok":"")+'">'+ansTag+'</span>'+
+        '<span>'+answered+'/55</span></div>';
+      card.onclick = ()=>openPaper(p.id, appMode);
+      list.appendChild(card);
+    });
+  });
+  const pend = (window.CET6_PENDING || []).filter(x=>x.why);
+  if(pend.length){
+    const head = document.createElement("div");
+    head.className = "date-head";
+    head.textContent = "待补齐（" + pend.length + " 套）";
+    list.appendChild(head);
+    pend.sort((a,b)=>a.date < b.date ? 1 : -1).forEach(x=>{
+      const card = document.createElement("div");
+      card.className = "paper-card pending";
+      card.innerHTML = '<div class="row1"><span class="t">'+esc(x.date)+' 第'+x.set+'套</span>'+
+        '<span class="badge">解析中</span></div>'+
+        '<div class="meta"><span>'+esc(x.why.slice(0,40))+'</span></div>';
+      list.appendChild(card);
+    });
+  }
 }
 
 /* ================= 做题页渲染 ================= */
@@ -527,6 +566,8 @@ function renderBody(){
   html += renderCareful(p);
   if(!hideSubjective) html += renderTranslation(p);
   if(state.submitted) html = renderReport() + html;
+  if(p.answerNote) html = '<div class="notice">本卷部分题目参考答案暂缺（'+esc(p.answerNote)+'），这些题不计入判分，可对照原卷自评。</div>' + html;
+  if(p.note) html = '<div class="notice">'+esc(p.note)+'</div>' + html;
   body.innerHTML = html;
   [...body.querySelectorAll(".reading-col")].forEach((c,i)=>{
     if(prevScroll[i] != null) c.scrollTop = prevScroll[i];
@@ -541,7 +582,7 @@ function renderWriting(p){
   const txt = state.texts.writing || "";
   const words = txt.trim() ? txt.trim().split(/\s+/).length : 0;
   return '<div class="part" id="writing"><h2>Part I 写作 <span class="en">Writing · 30分钟</span></h2>'+
-    '<div class="prompt">'+esc(w.prompt)+'</div>'+
+    '<div class="prompt">'+esc(w.prompt || "（本题题干未能从原 PDF 提取，请对照原卷作答）")+'</div>'+
     (state.submitted ? "" : '<div style="margin-top:12px"><textarea placeholder="在此输入你的作文……" '+
       'oninput="setText(\'writing\', this.value)">'+esc(txt)+'</textarea>'+
       '<div class="word-count">'+words+' 词（要求150–200词）</div></div>')+
@@ -553,6 +594,10 @@ function renderWriting(p){
 function bindAudio(){
   const au = document.querySelector("audio#audioPlayer");
   if(!au) return;
+  au.onerror = ()=>{
+    const note = document.querySelector(".audio-note");
+    if(note) note.textContent = "未找到本卷音频文件（assets/audio/ 下缺少对应 mp3），可自行放入后刷新。";
+  };
   document.querySelectorAll(".speed-btns button").forEach(b=>{
     b.onclick = ()=>{
       document.querySelectorAll(".speed-btns button").forEach(x=>x.classList.remove("on"));
@@ -581,14 +626,14 @@ function renderMCQ(q){
     let cls = "opt";
     if(state.submitted){
       cls += " disabled";
-      if(q.answer === k) cls += " correct";
+      if(q.answer && q.answer === k) cls += " correct";
       else if(picked === k) cls += " wrong";
     }else if(picked === k) cls += " picked";
     const click = state.submitted ? "" : 'onclick="setAnswer('+q.no+',\''+k+'\')"';
     opts += '<div class="'+cls+'" '+click+'><span class="k">'+k+'</span><span>'+esc(o)+'</span></div>';
   });
   let head = state.submitted ? resultTag(q.no, q.answer) + ' ' : '';
-  let ana = state.submitted ? '<div class="ana"><b>答案 '+q.answer+'</b> · '+esc(q.analysis)+'</div>' : "";
+  let ana = state.submitted ? '<div class="ana"><b>答案 '+(q.answer||"待校对")+'</b>'+(q.analysis?' · '+esc(q.analysis):'')+'</div>' : "";
   return '<div class="q"><div class="qhead"><span class="num">'+q.no+'.</span><span>'+
     (q.stem?esc(q.stem):"（听音频作答）")+'</span></div><div class="opts">'+opts+'</div>'+ana+'</div>';
 }
@@ -704,7 +749,7 @@ function renderTranslation(p){
   const t = p.translation;
   const txt = state.texts.translation || "";
   return '<div class="part" id="translation"><h2>Part IV 翻译 <span class="en">Translation · 30分钟</span></h2>'+
-    '<div class="prompt">'+esc(t.prompt)+'</div>'+
+    '<div class="prompt">'+esc(t.prompt || "（本题题干未能从原 PDF 提取，请对照原卷作答）")+'</div>'+
     (state.submitted ? "" : '<div style="margin-top:12px"><textarea placeholder="在此输入你的英文译文……" '+
       'oninput="setText(\'translation\', this.value)">'+esc(txt)+'</textarea></div>')+
     '<details class="fold" '+(state.submitted?"open":"")+'><summary>参考译文</summary>'+
@@ -723,6 +768,7 @@ function allObjective(){
 }
 function resultTag(no, answer){
   const v = state.answers[no];
+  if(!answer) return '<span class="tag skip">待校对</span>';
   if(!v) return '<span class="tag skip">未答</span>';
   return v===answer ? '<span class="tag ok">✓ 正确</span>'
                     : '<span class="tag no">✗ 错误</span>';
@@ -748,9 +794,10 @@ function resetPaper(){
 }
 function renderReport(){
   const items = allObjective();
+  const scored = items.filter(q=>!!q.answer);
   let right = 0, wrong = 0, skip = 0;
   const byPart = {};
-  items.forEach(q=>{
+  scored.forEach(q=>{
     const v = state.answers[q.no];
     byPart[q.part] = byPart[q.part] || {right:0,total:0};
     byPart[q.part].total++;
@@ -758,12 +805,14 @@ function renderReport(){
     else if(v===q.answer){right++;byPart[q.part].right++;}
     else wrong++;
   });
-  const pct = Math.round(right/items.length*100);
+  const pct = scored.length ? Math.round(right/scored.length*100) : 0;
   const stats = Object.keys(byPart).map(k=>
     '<span>'+k+' <b>'+byPart[k].right+'/'+byPart[k].total+'</b></span>').join("");
-  const note = activeMode==="exam" && state.examKind==="objective"
-    ? "说明：本次为仅客观题模拟，分数只含听力、选词、匹配、仔细阅读（共 55 题）的百分制正确率；710 分制经等值换算，无法由单套练习精确折算。"
-    : "说明：四六级考试报道总分为 710 分且经等值换算，无法由单套练习精确折算，这里以百分制正确率反映掌握情况；写作与翻译为主观题，本报告不计分，请对照参考范文/译文另外自评。";
+  const miss = items.length - scored.length;
+  const note = (activeMode==="exam" && state.examKind==="objective"
+    ? "说明：本次为仅客观题模拟，分数只含听力、选词、匹配、仔细阅读的百分制正确率；710 分制经等值换算，无法由单套练习精确折算。"
+    : "说明：四六级考试报道总分为 710 分且经等值换算，无法由单套练习精确折算，这里以百分制正确率反映掌握情况；写作与翻译为主观题，本报告不计分，请对照参考范文/译文另外自评。")
+    + (miss ? " 本卷有 "+miss+" 道题暂缺参考答案，未计入正确率。" : "");
   return '<div class="report-head"><div class="score">'+pct+'<small> 分（百分制正确率）</small></div>'+
     '<div class="stats"><span>✓ 正确 <b>'+right+'</b></span><span>✗ 错误 <b>'+wrong+'</b></span>'+
     '<span>未答 <b>'+skip+'</b></span></div><div class="stats">'+stats+'</div></div>'+
