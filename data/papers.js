@@ -10980,7 +10980,7 @@ window.CET6_PAPERS = [
         "She said she would think about it.",
         "She welcomed it with open arms. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked"
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -10997,7 +10997,7 @@ window.CET6_PAPERS = [
         "It can influence people's personalities.",
         "It is closely related to people's emotions."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -11009,7 +11009,7 @@ window.CET6_PAPERS = [
         "They increase people's life expectancy.",
         "They may alter people's genes gradually."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -11038,7 +11038,7 @@ window.CET6_PAPERS = [
         "Chronic loneliness does harm to senior citizens in particular.",
         "The number of older Americans living alone is on the rise. • 2023年3 月六级真题（第一套）• 2"
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -11079,7 +11079,7 @@ window.CET6_PAPERS = [
         "She invested in several private companies.",
         "She made regular trips to Asian countries."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -11091,7 +11091,7 @@ window.CET6_PAPERS = [
         "Buy a ranch.",
         "Start a blog."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -11103,7 +11103,7 @@ window.CET6_PAPERS = [
         "Try to find a full-time job in the travel business.",
         "Work hard to attract attention from publishers."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -11115,7 +11115,7 @@ window.CET6_PAPERS = [
         "Creating an exotic corporate culture.",
         "Attracting sufficient investment. Part UI"
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -11298,52 +11298,52 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "San Francisco city government offered tax benefits to attract tech companies to establish operations in a less developed area.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 37,
      "statement": "The fast rise in the prices of land and houses increases the economic inequality among people.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 38,
      "statement": "San Francisco has been found to have the biggest income gap in California between the rich and the poor.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 39,
      "statement": "The higher rate of employment, combined with limited housing supply, did not make it any easier to buy a bouse.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 40,
      "statement": "When people compare their own living standard with others', it has a greater impact on their sense of contentment.",
-     "answer": ""
+     "answer": "H"
     },
     {
      "no": 41,
      "statement": "Improved transport networks connecting the city to distant outlying areas will also help solve the housing crisis.",
-     "answer": ""
+     "answer": "K"
     },
     {
      "no": 42,
      "statement": "Average incomes in the Bay Area make it virtually impossible for most tenant families to buy a home.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 43,
      "statement": "Innovative solutions to social and economic problems should be introduced before it is too late.",
-     "answer": ""
+     "answer": "M"
     },
     {
      "no": 44,
      "statement": "Residents of the San Francisco Bay Area strongly resent the tech industry because of the economic inequality it has contributed to.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 45,
      "statement": "One way to deal with the housing crisis is fbr the government to simplify approval procedures for housing projects.",
-     "answer": ""
+     "answer": "J"
     }
    ]
   },
@@ -11396,7 +11396,7 @@ window.CET6_PAPERS = [
        "Eating patterns and weight gain go hand in hand.",
        "Dietary diversity promotes healthy body weight."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -11425,7 +11425,7 @@ window.CET6_PAPERS = [
        "Being a major source of animal intelligence.",
        "Being the cornerstone of the creative world."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -11437,7 +11437,7 @@ window.CET6_PAPERS = [
        "Our knowledge about bird psychology needs updating.",
        "Our conception of birds5 intelligence was wrong."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -11449,7 +11449,7 @@ window.CET6_PAPERS = [
        "They preferred colored objects to colorless ones.",
        "They reacted quickly to moving objects."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -11473,7 +11473,7 @@ window.CET6_PAPERS = [
        "It is attracting more public attention.",
        "Remarkable progress is being made."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -11490,7 +11490,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2023-03-1.mp3",
   "source": "2023年03月六级真题全3套【可复制可划线查词】.pdf",
   "answerNote": "缺答案23题[15, 16, 17, 19, 22, 23, 24, 25]",
-  "answerCount": 32,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
