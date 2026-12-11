@@ -6345,7 +6345,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "The story of the Tree That Owns Itself appeared in the local paper several times,with slight alterations in wording.",
-     "answer": ""
+     "answer": "O"
     }
    ]
   },
@@ -6492,7 +6492,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2024-06-1.mp3",
   "source": "2024年6月第1套英语六级真题【】.pdf",
   "answerNote": "缺答案1题[45]",
-  "answerCount": 54,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -8958,7 +8958,7 @@ window.CET6_PAPERS = [
         "They are more trustworthy and reliable.",
         "They increase people's job satisfaction."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -9079,7 +9079,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
@@ -9177,7 +9177,7 @@ window.CET6_PAPERS = [
     {
      "no": 40,
      "statement": "Rather than going small, most American universities are trying to go big.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 41,
@@ -9197,7 +9197,7 @@ window.CET6_PAPERS = [
     {
      "no": 44,
      "statement": "After her retirement, the author has decided to set up a tiny college in her hometown.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 45,
@@ -9267,7 +9267,7 @@ window.CET6_PAPERS = [
        "They have to strike a balance between taste and nutrition.",
        "They are hooked on manufacturing convenience foods. Passage Two"
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -9320,7 +9320,7 @@ window.CET6_PAPERS = [
        "It results from people distrusting their own wisdom.",
        "It derives from the desire to acquire knowledge step by step."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -9350,7 +9350,7 @@ window.CET6_PAPERS = [
   "source": "2023.06英语六级真题第3套.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案6题[24, 33, 40, 44, 50, 54]",
-  "answerCount": 49,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -9810,7 +9810,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "B",
      "analysis": ""
     }
    ]
@@ -9871,7 +9871,7 @@ window.CET6_PAPERS = [
     {
      "no": 37,
      "statement": "Jessica Pryor has learned that some graduate students work such long hours in the lab that they have little time for entertainment or socializing.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 38,
@@ -10058,7 +10058,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2023-06-2.mp3",
   "source": "2023.06英语六级真题第2套.pdf",
   "answerNote": "缺答案2题[35, 37]",
-  "answerCount": 53,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -10387,7 +10387,7 @@ window.CET6_PAPERS = [
         "They are more trustworthy and reliable.",
         "They increase people's job satisfaction."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -10483,7 +10483,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "O",
      "analysis": ""
     },
     {
@@ -10592,7 +10592,7 @@ window.CET6_PAPERS = [
     {
      "no": 38,
      "statement": "The participants in a recent study repeatedly underestimated the positive effect on those who received thank-you notes.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 39,
@@ -10774,7 +10774,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2023-06-1.mp3",
   "source": "2023.06英语六级真题第1套.pdf",
   "answerNote": "缺答案3题[24, 28, 38]",
-  "answerCount": 52,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -12649,7 +12649,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "I",
      "analysis": ""
     },
     {
@@ -12740,6 +12740,10 @@ window.CET6_PAPERS = [
     {
      "letter": "O",
      "text": "Building this understanding in an ever-more fearful and disconnected world may be the biggest challenge. Peter Kahn, the senior author of Lev's paper and the director of the Human Interaction with Nature Lab, made several suggestions for bridging this gap in this 2011 book, Technological Nature. They echo the recommendation about getting children into nature, but also include telling stories of how things used to be, imagining what things might be like in the future, and developing a common language about nature, “a way of speaking about wild and domestic interaction patterns, and the meaningful, deep and often joyful feelings that they generate.w P) No matter what techniques we use, this growing field of research illustrates that saving nature requires encouraging people to experience it more often and more deeply. That calls for additional research一 Lev and her coauthors have published a toolkit that other municipalities can follow to study the value of their own wild spaces—and clear communication of the results. \"If we can continue to show people the benefits of these wild spaces,“ Lev says, “maybe people will begin to see more value in keeping these areas undeveloped- for the sake of our mutual benefit.”"
+    },
+    {
+     "letter": "P",
+     "text": "No matter what techniques we use, this growing field of research illustrates that saving nature requires encouraging people to experience it more often and more deeply. That calls for additional research—Lev and her coauthors have published a toolkit that other municipalities can follow to study the value of their own wild spaces—and clear communication of the results. “If we can continue to show people the benefits of these wild spaces,” Lev says, “maybe people will begin to see more value in keeping these areas undeveloped—for the sake of our mutual benefit.”"
     }
    ],
    "questions": [
@@ -12771,7 +12775,7 @@ window.CET6_PAPERS = [
     {
      "no": 41,
      "statement": "Research shows that more and deeper experience people have with nature will help save it.",
-     "answer": ""
+     "answer": "P"
     },
     {
      "no": 42,
@@ -12873,7 +12877,7 @@ window.CET6_PAPERS = [
        "It confuses parents with regard to kids5 education.",
        "It has been discarded in line with recent research."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -12938,7 +12942,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2022-12-2.mp3",
   "source": "2022.12六级真题第2套【可复制可搜索，打印首选】.pdf",
   "answerNote": "缺答案3题[30, 41, 51]",
-  "answerCount": 52,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -13799,7 +13803,7 @@ window.CET6_PAPERS = [
         "Involve children in making purchasing decisions.",
         "Help children understand advertising's intent."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -13811,7 +13815,7 @@ window.CET6_PAPERS = [
         "Their admiration for celebrities.",
         "Their lack of social experience."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -13975,7 +13979,7 @@ window.CET6_PAPERS = [
         "It depends on the overlap in processing different kinds of information.",
         "It depends on the participants5 ability to concentrate on the task at hand."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -14378,7 +14382,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2022-09-1.mp3",
   "source": "2022年09月六级真题全3套【可复制可划线查词】.pdf",
   "answerNote": "缺答案1题[23]",
-  "answerCount": 52,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -23327,7 +23331,7 @@ window.CET6_PAPERS = [
         "Stay healthy by engaging in joyful activities.",
         "View things from their children\" s perspective."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -23702,7 +23706,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2020-07-1.mp3",
   "source": "2020年7月大学英语六级考试真题试卷.pdf",
   "answerNote": "缺答案1题[25]",
-  "answerCount": 54,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -32165,7 +32169,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "Some experts are suggesting that we turn peer influence to good use in education.",
-     "answer": ""
+     "answer": "D"
     }
    ]
   },
@@ -32312,7 +32316,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-06-1.mp3",
   "source": "第1套.pdf",
   "answerNote": "缺答案22题[1, 2, 3, 4, 5, 6, 7, 8]",
-  "answerCount": 54,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -32838,6 +32842,10 @@ window.CET6_PAPERS = [
     {
      "letter": "O",
      "text": "One relatively simple fix, Mr. Zdziarski said, would be for Apple to modify future versions of the iPhone to require a user to enter a passcode before the phone will accept the sort of modified operating system that the F.B.I. wants Apple to create. That way, Apple could not unilaterally introduce a code that weakens the iPhone — a user would have to consent to it. [P] “Nothing is 100 percent hacker-proof,” Mr. Zdziarski said, but he pointed out that the judge’s order in this case required Apple to provide “reasonable security assistance” to unlock Mr. Farook’s phone. If Apple alters the security model of future iPhones so that even its own engineers’ “reasonable assistance” will not be able to crack a given device when compelled by the government, a precedent set in this case might lose its lasting force. In other words, even if the F.B.I. wins this case, in the long run, it loses."
+    },
+    {
+     "letter": "P",
+     "text": "“Nothing is 100 percent hacker-proof,” Mr. Zdziarski said, but he pointed out that the judge’s order in this case required Apple to provide “reasonable security assistance” to unlock Mr. Farook’s phone. If Apple alters the security model of future iPhones so that even its own engineers’ “reasonable assistance” will not be able to crack a given device when compelled by the government, a precedent set in this case might lose its lasting force. In other words, even if the F.B.I. wins this case, in the long run, it loses."
     }
    ],
    "questions": [
@@ -32879,17 +32887,17 @@ window.CET6_PAPERS = [
     {
      "no": 43,
      "statement": "According to one digital expert, no iPhone can be entirely free from hacking.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 44,
      "statement": "Timothy Cook’s long web post has helped enhance Apple’s image.",
-     "answer": ""
+     "answer": "P"
     },
     {
      "no": 45,
      "statement": "Apple’s CEO has decided to appeal the federal court’s order to unlock a user’s iPhone.",
-     "answer": ""
+     "answer": "D"
     }
    ]
   },
@@ -33037,7 +33045,7 @@ window.CET6_PAPERS = [
   "source": "卷三 2017年12月英语六级真题及答案.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案3题[43, 44, 45]",
-  "answerCount": 52,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -33563,6 +33571,10 @@ window.CET6_PAPERS = [
     {
      "letter": "O",
      "text": "Communication also helps for those who worry about jeopardizing a collaboration, he says, Concerns about open science should be discussed at the outset of a study. “Whenever you start a project with someone, you have to establish a clear understanding of expectations for who owns the data, at what point they go public and who can do what with them,” he says. [P] In the end, sharing data, software and materials with colleagues can help an early -career researcher to gain recognition--a crucial component of success. \"The thing you are searching for reputation\" says Titus Brown, a genomics( 基因组学) researcher at the University of California, Davis. \"To get grants and jobs you have to be relevant and achieve some level of public recognition. Anything you do that advances your presence- especially in a larger sphere, outside the communities you know- is a net win.\""
+    },
+    {
+     "letter": "P",
+     "text": "In the end, sharing data, software and materials with colleagues can help an early-career researcher to gain recognition—a crucial component of success. “The thing you are searching for is reputation,” says Titus Brown, a genomics researcher at the University of California, Davis. “To get grants and jobs you have to be relevant and achieve some level of public recognition. Anything you do that advances your presence—especially in a larger sphere, outside the communities you know—is a net win.”"
     }
    ],
    "questions": [
@@ -33589,7 +33601,7 @@ window.CET6_PAPERS = [
     {
      "no": 40,
      "statement": "Sharing data offers early-career researchers the chance to build a certain level of reputation.",
-     "answer": ""
+     "answer": "P"
     },
     {
      "no": 41,
@@ -33761,7 +33773,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2017-12-2.mp3",
   "source": "卷二 2017年12月英语六级真题及答案.pdf",
   "answerNote": "缺答案1题[40]",
-  "answerCount": 54,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -35061,7 +35073,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "",
-     "answer": "",
+     "answer": "H",
      "analysis": ""
     }
    ]
@@ -35210,7 +35222,7 @@ window.CET6_PAPERS = [
   "source": "卷三 2017年6月英语六级真题及答案.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案1题[45]",
-  "answerCount": 54,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -35736,6 +35748,14 @@ window.CET6_PAPERS = [
     {
      "letter": "O",
      "text": "Children were not always raised so differently. The achievement gap between children from high- and low-income families is 30-40% larger among children born in 2001 than those born 25 years earlier, according to Mr. Reardon’s research. People used to live near people of different income levels; neighborhoods are now more segregated by income. More than a quarter of children live in singleparent households — a historic high, according to Pew — and these children are three times as likely to live in poverty as those who live with married parents. Meanwhile, growing income inequality has coincided with the increasing importance of a college degree for earning a middle-class wage. [P] Yet there are recent signs that the gap could be starting to shrink. In the past decade, even as income inequality has grown, some of the socioeconomic differences in parenting, like reading to children and going to libraries, have narrowed. [Q] Public policies aimed at young children have helped, including public preschool programs and reading initiatives. Addressing differences in the earliest years, it seems, could reduce inequality in the next, generation."
+    },
+    {
+     "letter": "P",
+     "text": "Yet there are recent signs that the gap could be starting to shrink. In the past decade, even as income inequality has grown, some of the socioeconomic differences in parenting, like reading to children and going to libraries, have narrowed."
+    },
+    {
+     "letter": "Q",
+     "text": "Public policies aimed at young children have helped, including public preschool programs and reading initiatives. Addressing differences in the earliest years, it seems, could reduce inequality in the next generation."
     }
    ],
    "questions": [
@@ -35787,7 +35807,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "Some socioeconomic differences in child rearing have shrunk in the past ten years.",
-     "answer": ""
+     "answer": "P"
     }
    ]
   },
@@ -35934,7 +35954,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2017-06-2.mp3",
   "source": "卷二 2017年6月英语六级真题及答案.pdf",
   "answerNote": "缺答案1题[45]",
-  "answerCount": 54,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -37899,6 +37919,14 @@ window.CET6_PAPERS = [
     {
      "letter": "O",
      "text": "However, Brazil's stretch of misfortune has created opportunities for China, with a Chinese company winning the $ 100 million contract in 2015 to rebuild the Brazilian station. [P] Amid all the changes, Antarctica maintains its allure. South Korea opened its second Antarctic research base in 2014, describing it as a way to test robots developed by Korean researchers for use in extreme conditions. With Russia's help, Belarus is preparing to build its first Antarctic base. Colombia said this year that it planned to join other South American nations with bases in Antarctica. [Q] \"The old days o£ the Antarctic being dominated by the interests and wishes of white men from European, Australasian and North American states are over,\" Said Klaus Dodds, a politics scholar at the University of London who specialises in Antarctica. \"The reality is that Antarctica is geopolitically contested."
+    },
+    {
+     "letter": "P",
+     "text": "Amid all the changes, Antarctica maintains its allure. South Korea opened its second Antarctic research base in 2014, describing it as a way to test robots developed by Korean researchers for use in extreme conditions. With Russia’s help, Belarus is preparing to build its first Antarctic base. Colombia said this year that it planned to join other South American nations with bases in Antarctica."
+    },
+    {
+     "letter": "Q",
+     "text": "“The old days of the Antarctic being dominated by the interests and wishes of white men from European, Australasian and North American states are over,” said Klaus Dodds, a politics scholar at the University of London who specialises in Antarctica. “The reality is that Antarctica is geopolitically contested.”"
     }
    ],
    "questions": [
@@ -37945,12 +37973,12 @@ window.CET6_PAPERS = [
     {
      "no": 44,
      "statement": "With competition from many countries, Antarctica is no longer dominated by the traditional white nations.",
-     "answer": ""
+     "answer": "Q"
     },
     {
      "no": 45,
      "statement": "American scientists complain about lack of sufficient money and equipment for their expansion in Antarctica.",
-     "answer": ""
+     "answer": "L"
     }
    ]
   },
@@ -38097,7 +38125,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2016-12-2.mp3",
   "source": "卷二 2016年12月英语六级真题及答案.pdf",
   "answerNote": "缺答案2题[44, 45]",
-  "answerCount": 53,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -40092,12 +40120,12 @@ window.CET6_PAPERS = [
     {
      "no": 44,
      "statement": "Contrary to analysts' doubts, the author believes drug prices may be lowered through negotiation.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 45,
      "statement": "Fair competition might create a strong incentive for insurers to charge less.",
-     "answer": ""
+     "answer": "K"
     }
    ]
   },
@@ -40244,7 +40272,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2016-06-2.mp3",
   "source": "卷二 2016年6月英语六级真题及答案.pdf",
   "answerNote": "缺答案2题[44, 45]",
-  "answerCount": 53,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
