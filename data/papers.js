@@ -7774,7 +7774,7 @@ window.CET6_PAPERS = [
     {
      "no": 45,
      "statement": "Archacologists want to see artifacts help humans understand their past instead of being sold to private collectors at an outrageous price.",
-     "answer": ""
+     "answer": "C"
     }
    ]
   },
@@ -7815,7 +7815,7 @@ window.CET6_PAPERS = [
        "School children would be drawn farther away from the real world.",
        "Most families in the UK do not have stable broadband connections."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -7921,7 +7921,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2023-12-2.mp3",
   "source": "2023.12六级真题第2套.pdf",
   "answerNote": "缺答案19题[7, 13, 17, 36, 37, 38, 39, 40]",
-  "answerCount": 36,
+  "answerCount": 38,
   "totalCount": 55,
   "gradeable": true
  },
@@ -8144,7 +8144,7 @@ window.CET6_PAPERS = [
         "Where humans' great cognitive capacity originates.",
         "When being creative becomes a biological mandate."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -8250,7 +8250,7 @@ window.CET6_PAPERS = [
         "Forty percent of them earn less than E25,000 a year.",
         "The majority of them have fairly well-paying jobs."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -8511,7 +8511,7 @@ window.CET6_PAPERS = [
        "Increasing the compensation for labor.",
        "Introducing even more extensive tax cuts."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -8535,7 +8535,7 @@ window.CET6_PAPERS = [
        "The priority of economic policymakers.",
        "The unerring judgment of market forces."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -8547,7 +8547,7 @@ window.CET6_PAPERS = [
        "People have witnessed a tug of war between Republicans and Democrats over tax cuts.",
        "People have seen the link disappearing between productivity and workers' well-being. Passage Two"
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      }
     ]
@@ -8600,7 +8600,7 @@ window.CET6_PAPERS = [
        "Male researchers have enough representation in the editorial boards to ensure their publications.",
        "Female editors have to struggle to get women's research articles published in academic journals."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -8629,7 +8629,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2023-12-1.mp3",
   "source": "2023.12六级真题第1套.pdf",
   "answerNote": "缺答案24题[4, 7, 10, 11, 13, 14, 16, 24]",
-  "answerCount": 31,
+  "answerCount": 37,
   "totalCount": 55,
   "gradeable": true
  },
