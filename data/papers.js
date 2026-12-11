@@ -52,7 +52,7 @@ window.CET6_PAPERS = [
         "Whether the content has been backed up.",
         "Whether they can find someone else.",
         "Whether all data stored on the hard drive has got lost.",
-        "Whether they need towipe the system directories clean. Questions5to8arebasedon theconversationyouhave justheard."
+        "Whether they need towipe the system directories clean."
        ],
        "answer": "A",
        "analysis": ""
@@ -105,7 +105,7 @@ window.CET6_PAPERS = [
         "The ability to make arguments in a unique way.",
         "The skill of preventing conflicts between parties concerned. 6.1",
         "The skill of foreseeing any potential stakes in their work.",
-        "The ability to express themselves clearly and forcefully. SectionB Directions:In this section,you will hear two passages.At the end of each passage,you willhear three or four questions.Both the passage and thequestions will be spoken only once.After you hear a question,you must choose the best answer from the four choices marked A)，B），"
+        "The ability to express themselves clearly and forcefully."
        ],
        "answer": "D",
        "analysis": ""
@@ -144,7 +144,7 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "They show preserved, and sometimes enhanced, creativity.",
-        "They frequently suffer from disorderly crowded memories. Questions 12 to15 arebased on the passageyou have just heard.",
+        "They frequently suffer from disorderly crowded memories.",
         "They can rely on their accumulated wisdom in an emergency.",
         "They may well be served by forgetting their prior knowledge."
        ],
@@ -199,7 +199,7 @@ window.CET6_PAPERS = [
         "Finding meaning in work.",
         "Prioritizing life over work.",
         "Improvingrelationships in the community.",
-        "Realizing one's social valuein theworkplace. SectionC Directions:Inthis section，you willhear threerecordingsoflectures ortalksfollowedby three orfour questions.Therecordingswillbe played only once.After youhear a question,youmust choose thebest answerfrom thefour choices markedA)，B)，C)and D).Then mark the correspondingletteronAnswerSheet1withasinglelinethrough.thecentre. Questions16to18arebased on therecordingyouhave just heard."
+        "Realizing one's social valuein theworkplace."
        ],
        "answer": "B",
        "analysis": ""
@@ -240,7 +240,7 @@ window.CET6_PAPERS = [
         "Perform difficult tasks successfully just by observinghow adults acted.",
         "Make generalizable inferences about persistence from a fewexamples.",
         "Adapt themselves to different social contexts.",
-        "Workhard tointeractwith experimenters. Questions19 to21arebasedontherecordingyouhavejustheard."
+        "Workhard tointeractwith experimenters."
        ],
        "answer": "B",
        "analysis": ""
@@ -281,7 +281,7 @@ window.CET6_PAPERS = [
         "Finish the prior task 30 minutes earlier.",
         "Keep ourselves from hitting a bump.",
         "Leave time inbetween activities.",
-        "Try to avoid possible hold-ups. 6·3 Questions 22 to 25 are based on the recordingyou have just heard."
+        "Try to avoid possible hold-ups. 6·3"
        ],
        "answer": "C",
        "analysis": ""
@@ -344,7 +344,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A .Youmaynot use any of the words in'the bankmore than.once. No beast on Earth is tougher than the tiny tardigrade（缓步类动物）.It can {{26}} being frozen at -272° Celsius,being exposed to the vacuum of outer space and even being {{27}} with 500 times the dose of X-rays that would kill a human.In other words, the creature can.endure conditions that don't even exist onEarth.Andresearchers are.looking to the microscopic animals to learn how to prepare humans and crops to handle the {{28}} of space travel. The tardigrade's indestructibility stemsfrom.its {{29}} toits environment—whichmay seem surprising，sinceitlivesin_ {{30}} comfortable places，like the cool，wet patches ofmoss（青苔） that dot a garden wall. But it turns out that a tardigrade's damp,mossy home can dry out many times eachyear. Drying is pretty {{31}} for most living things.It does damage to cells in·some of .the same ways that freezing,vacuum and radiation do.Tardigrades,however,have {{32}} special strategies for dealingwith thesekinds of damage. As a tardigrade dries out, its cells produce several strange proteins that are unlike anything found in other animals. In water, the proteins are shapeless.But as water disappears, the proteins self-assemble intolongfibers thatfill the cell's {{33}} :Thefibers support the cell'smembranes （细胞膜）andproteins，preventing themfrombreakingor {{34}} Emulating tardigrades could one day help humans colonize outer space.Food crops could be engineered to produce tardigradeproteins,allowing these organisms togrowmoreefficiently-on spacecraftwherelevelsofradiationareelevatedcomparedwithonEarth. So if humans ever succeed in reaching the stars, they.may accomplish this {{35}} ,in part,by standing on the shoulders of the tiny eight-legged endurance specialists in your backyard. 6·1",
+   "passage": "No beast on Earth is tougher than the tiny tardigrade（缓步类动物）.It can {{26}} being frozen at -272° Celsius,being exposed to the vacuum of outer space and even being {{27}} with 500 times the dose of X-rays that would kill a human.In other words, the creature can.endure conditions that don't even exist onEarth.Andresearchers are.looking to the microscopic animals to learn how to prepare humans and crops to handle the {{28}} of space travel. The tardigrade's indestructibility stemsfrom.its {{29}} toits environment—whichmay seem surprising，sinceitlivesin_ {{30}} comfortable places，like the cool，wet patches ofmoss（青苔） that dot a garden wall. But it turns out that a tardigrade's damp,mossy home can dry out many times eachyear. Drying is pretty {{31}} for most living things.It does damage to cells in·some of .the same ways that freezing,vacuum and radiation do.Tardigrades,however,have {{32}} special strategies for dealingwith thesekinds of damage. As a tardigrade dries out, its cells produce several strange proteins that are unlike anything found in other animals. In water, the proteins are shapeless.But as water disappears, the proteins self-assemble intolongfibers thatfill the cell's {{33}} :Thefibers support the cell'smembranes （细胞膜）andproteins，preventing themfrombreakingor {{34}} Emulating tardigrades could one day help humans colonize outer space.Food crops could be engineered to produce tardigradeproteins,allowing these organisms togrowmoreefficiently-on spacecraftwherelevelsofradiationareelevatedcomparedwithonEarth. So if humans ever succeed in reaching the stars, they.may accomplish this {{35}} ,in part,by standing on the shoulders of the tiny eight-legged endurance specialists in your backyard.",
    "bank": [
     {
      "letter": "A",
@@ -572,14 +572,14 @@ window.CET6_PAPERS = [
     },
     {
      "no": 45,
-     "statement": "Changes in America's farming technology and management in the past decades have increased SectionC unfinished statements.Foreach of them there arefourchoicesmarkedA)，B)，C）and D).Youshoulddecideonthebestchoiceandmark thecorrespondingletter-onAnswer Sheet2withasinglelinethroughthe'centre.",
+     "statement": "Changes in America's farming technology and management in the past decades have increased efficiency and reduced greenhouse gas emissions in meat production.",
      "answer": "J"
     }
    ]
   },
   "careful": [
    {
-    "passage": "Passage One Why are we so worried about our careers? Partly it's to do with money,but there's a psychological aspect to our fears as well. We worry because we suspect —-not wrongly —that the world is full of a frightening sort of person ready to judge us ruthlessly and swiftly: a person we can call a snob. conclusion about how much of their attention we deserve.In the past,that might be your ancestry and royal connections. Nowadays,the snob cares about one thing only: what you do for a living. This explains why the first question wewillbe asked in any new social context:is‘What do you do?’and according to how we answer, snobs will either welcome us with broad smiles, or. 6.5 leaveusin the cold. And that is why we are fired up by such a desperate urge to achieve and impress. Sometimes our behaviour is mistaken for greed and vanity,but it is more than this.A lot of our interest in fancy cars, jobs and houses has'nothing to do with materialism.It has to do with a hunger for the respect and esteem that is only available in our societies through the acquisition of material goods.It isn't the goods themselves we seek,it is the love we stand to gain through our possession of them.The next time we see someone driving aFerrari,we shouldn't condemn them fortheirgreed,we shouldpity themfor theintensity of theirneedforlovefromtheworld. At therootofsnobberyis alackofimaginationandconfidence abouthowtodecidewhointhe world isvaluable.Thesnobs arebrutallymisguidedandslavishintheirbeliefsabouthow the superior individuals can be identified.For snobs,it is-the already acclaimed and already successful who are the only ones worthy ofrespect.There is no.room in their timid regimentedminds to imagine that someonemightbe clever,kind orgood—andyet somehowhavebeen overlooked entirely by society, their qualities lying hidden·beneath an unfamiliar veil,and having as yet discoverednoobviousoutlet. The true answer tosnobberyisnottosaythat thereisnosuch thingasabetter orworse person,but to insist that better or worse exist in constantly unexpected places and carry none of the outward signs of distinction.And because we are such poor judges of the worth of others，our ultimate duty remains to be kind,good,curious and imaginative about pretty much everyone who ever crosses ourpath. A）Fear of being judged in a snobbish manner. B） The prospect of facing fault-finding managers. C）The ruthless way employees are often treated. D）Fright at the difficulty in hunting for a job.",
+    "passage": "Why are we so worried about our careers? Partly it's to do with money,but there's a psychological aspect to our fears as well. We worry because we suspect —-not wrongly —that the world is full of a frightening sort of person ready to judge us ruthlessly and swiftly: a person we can call a snob. conclusion about how much of their attention we deserve.In the past,that might be your ancestry and royal connections. Nowadays,the snob cares about one thing only: what you do for a living. This explains why the first question wewillbe asked in any new social context:is‘What do you do?’and according to how we answer, snobs will either welcome us with broad smiles, or. 6.5 leaveusin the cold. And that is why we are fired up by such a desperate urge to achieve and impress. Sometimes our behaviour is mistaken for greed and vanity,but it is more than this.A lot of our interest in fancy cars, jobs and houses has'nothing to do with materialism.It has to do with a hunger for the respect and esteem that is only available in our societies through the acquisition of material goods.It isn't the goods themselves we seek,it is the love we stand to gain through our possession of them.The next time we see someone driving aFerrari,we shouldn't condemn them fortheirgreed,we shouldpity themfor theintensity of theirneedforlovefromtheworld. At therootofsnobberyis alackofimaginationandconfidence abouthowtodecidewhointhe world isvaluable.Thesnobs arebrutallymisguidedandslavishintheirbeliefsabouthow the superior individuals can be identified.For snobs,it is-the already acclaimed and already successful who are the only ones worthy ofrespect.There is no.room in their timid regimentedminds to imagine that someonemightbe clever,kind orgood—andyet somehowhavebeen overlooked entirely by society, their qualities lying hidden·beneath an unfamiliar veil,and having as yet discoverednoobviousoutlet. The true answer tosnobberyisnottosaythat thereisnosuch thingasabetter orworse person,but to insist that better or worse exist in constantly unexpected places and carry none of the outward signs of distinction.And because we are such poor judges of the worth of others，our ultimate duty remains to be kind,good,curious and imaginative about pretty much everyone who ever crosses ourpath. A）Fear of being judged in a snobbish manner. B） The prospect of facing fault-finding managers. C）The ruthless way employees are often treated. D）Fright at the difficulty in hunting for a job.",
     "questions": [
      {
       "no": 46,
@@ -693,12 +693,7 @@ window.CET6_PAPERS = [
       ],
       "answer": "D",
       "analysis": ""
-     }
-    ]
-   },
-   {
-    "passage": "",
-    "questions": [
+     },
      {
       "no": 55,
       "stem": "What prevents women from achieving parity with men in the final analysis?",
@@ -724,7 +719,7 @@ window.CET6_PAPERS = [
   "title": "2025年6月大学英语六级真题（第3套）",
   "audio": "assets/audio/2025-06-3.mp3",
   "source": "2025.06英语六级真题第3套.pdf",
-  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：第3篇阅读文章。可对照原卷练习。",
+  "note": "听力与第1套相同",
   "answerNote": "缺答案10题[36, 37, 38, 39, 40, 41, 42, 43, 44, 55]",
   "answerCount": 55,
   "totalCount": 55,
@@ -783,7 +778,7 @@ window.CET6_PAPERS = [
         "Compare the candidates side by side again.",
         "Ask the board to cast the deciding vote.",
         "Find a way to break the tie next time.",
-        "Let John make the final decision. Questions 5to8arebased on the conversationyou havejustheard."
+        "Let John make the final decision."
        ],
        "answer": "D",
        "analysis": ""
@@ -836,7 +831,7 @@ window.CET6_PAPERS = [
         "Obtaining thewoman's signature.",
         "Seeing the woman's new creations.",
         "Incorporating indigenous aspects into his work.",
-        "Sharing more ideas with the woman next time. SectionB Directions:In this section,you willhear two passages.Atthe endof each passage，you willhear three hear a question,you must choose the best answer from the four choices marked A),B），"
+        "Sharing more ideas with the woman next time."
        ],
        "answer": "B",
        "analysis": ""
@@ -877,7 +872,7 @@ window.CET6_PAPERS = [
         "Tame them through repeated training.",
         "Treat them with sensitivity and respect.",
         "Make them responsive to our commands.",
-        "Watch their behavior and try to improve it. Questions12 to15 arebased onthepassageyou have justheard."
+        "Watch their behavior and try to improve it."
        ],
        "answer": "B",
        "analysis": ""
@@ -930,7 +925,7 @@ window.CET6_PAPERS = [
         "They will be extra-chilly.",
         "They will be hard to defrost.",
         "They will be contaminated.",
-        "They will-be ruined. Questions16 to18arebased on the recordingyouhave justheard."
+        "They will-be ruined."
        ],
        "answer": "D",
        "analysis": ""
@@ -971,7 +966,7 @@ window.CET6_PAPERS = [
         "By bringing together experts old and young.",
         "By counting on advanced modern technology.",
         "By making full use of her expertise.",
-        "By combining multiple perspectives. Questions 19 to 21 are based on the recording you have just heard."
+        "By combining multiple perspectives."
        ],
        "answer": "D",
        "analysis": ""
@@ -1075,7 +1070,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A .You may not use any of the words in the bank more than once. The slow progress of women in elective office is frustrating for some political observers and because thenumber ofwomen involved in legislative decisions has significant {{26}} for all the policies that governments {{27}} _.Female legislators are more likely than men to introduce, speak about and work to pass policies that disproportionately affect women and girls,such as paid family leave, pay {{28}} and gender-based violence. Havingmore womenin Congress also fosters a greater sense of connectionbetweenfemale voters and government.In addition,it {{29}} women's sense·that government cares about their 6.4 While women areunderrepresented in governments around the.globe，itis a particularly {{30}} problem in theUnitedStates.Currently,theU.S.ranks73rd in theworldwhen it comes to femalerepresentationingovernment. But thereasonwomenare so {{31}} underrepresentedinU.S.governmentisnotbecause they face resistance from voters or struggle to raise money.On the contrary,decades of research shows that female candidates raise as muchmoney and.win as often as male politicians with similar {{32}} . Rather,the slow progress of women in politics is a tale of two political parties. In the next Congress,there will be 107 female Democratic lawmakers and 42 female RepublicanlawmakersintheSenate andHouse combined. In order for women to gainhalf of the seats in Congress,more women need to run， {{33}} on Republican tickets.Thiswillrequire theRepublicanParty. asawhole to {{34}} recruiting women — and not just for one election cycle, but in a {{35}} way.",
+   "passage": "The slow progress of women in elective office is frustrating for some political observers and because thenumber ofwomen involved in legislative decisions has significant {{26}} for all the policies that governments {{27}} _.Female legislators are more likely than men to introduce, speak about and work to pass policies that disproportionately affect women and girls,such as paid family leave, pay {{28}} and gender-based violence. Havingmore womenin Congress also fosters a greater sense of connectionbetweenfemale voters and government.In addition,it {{29}} women's sense·that government cares about their 6.4 While women areunderrepresented in governments around the.globe，itis a particularly {{30}} problem in theUnitedStates.Currently,theU.S.ranks73rd in theworldwhen it comes to femalerepresentationingovernment. But thereasonwomenare so {{31}} underrepresentedinU.S.governmentisnotbecause they face resistance from voters or struggle to raise money.On the contrary,decades of research shows that female candidates raise as muchmoney and.win as often as male politicians with similar {{32}} . Rather,the slow progress of women in politics is a tale of two political parties. In the next Congress,there will be 107 female Democratic lawmakers and 42 female RepublicanlawmakersintheSenate andHouse combined. In order for women to gainhalf of the seats in Congress,more women need to run， {{33}} on Republican tickets.Thiswillrequire theRepublicanParty. asawhole to {{34}} recruiting women — and not just for one election cycle, but in a {{35}} way.",
    "bank": [
     {
      "letter": "A",
@@ -1199,7 +1194,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "B",
-     "text": "SoI can relate to author Anneli Rufus,who wrote in Party of One:The Loners”Manifesto: “When parents on TV shows punished their kids by ordering them togo to their rooms,I was confused.I loved my room.Being there behind a locked door was.a treat.To me a punishment was being ordered to play games with my.cousin Louis.\" 6·5"
+     "text": "SoI can relate to author Anneli Rufus,who wrote in Party of One:The Loners”Manifesto: “When parents on TV shows punished their kids by ordering them togo to their rooms,I was confused.I loved my room.Being there behind a locked door was.a treat.To me a punishment was being ordered to play games with my.cousin Louis.\""
     },
     {
      "letter": "C",
@@ -1313,7 +1308,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "SectionC Directions:There are 2passagesin this section.Each passageisfollowedby some questionsor unfinished statements.For eachof them there are four choices marked A)，B);C）and D).You should decide on thebest choice andmark the correspondingleter onAnswer Sheet2withasinglelinethroughthecentre. PassageOne Questions46to50arebasedonthefollowingpassage. Simulators are most often utilized within industries such as nuclear power, aviation and surgery where failure results in disastrous consequences.Tomaximize the value from a simulation learning experience，participants should immediately and directly apply their learning to‘a specific interventionwithintheirorganization. requires a workforce that not only doesn’t resist change,but embraces it. To achieve success,“an organization must build a transformation program that will allow change to be rapidly pulled across its departments and throughout its layers. Regardless of the level of senior management commitment,unless key thought leaders at all levels embrace the change,the initiative will wither and die.To create thiskind.of widespreadpassion,learning leaders must expose the workforce to what could be,which will enable them to rethink their mental models, enablethemtobreakfreefrom theirdeep-rootedparadigmsandembracetheopportunitytolearn. experience alternative'realities which can prompt them torethink their currentbeliefs. Behavioral change is not easy for most adults.Lectures, training programs and workshops can explain the intellectual elements of transformation,but they are seldom effective at getting to the behavioral aspects that lie.at the heart of a significant change initiative.Further,under normal working conditions, managers rarely see the full effect of their employee development efforts. As such,an interventionlike a simulation can provide the stimulus for change. An effective simulation canbebetter thanexperience asalearningtoolbecauseit accelerates time,compresses space，and unlike reality，is specifically designed to maximize participant learning. Simulations provide an immersive learning experience where skills,processes and knowledge all can be highlighted in away reality cannot.The ability to explore,experiment and repeatedly apply new knowledge in unlimited,risk-free models is what makes simulation one of the most productive forms of learning. Well-designed simulations can enable individuals and groups to develop a deep level of understanding about how their decisions and intuitive responses to business stimuli affect their fellow 6·9 participants and the organization as awhole.To reap thebenefits,however,simulationsmustfeel like reality.At the end of the successful simulation, participants must declare“this is us.”If they don't, they will view the experience as a game,which can be difficult to apply on the job,or worse,irrelevant to everyday work tasks.To maximize benefits from simulation,participants shouldimmediately apply the learningfrom the experience toforge a smooth link betweenlearning and doing.",
+    "passage": "Simulators are most often utilized within industries such as nuclear power, aviation and surgery where failure results in disastrous consequences.Tomaximize the value from a simulation learning experience，participants should immediately and directly apply their learning to‘a specific interventionwithintheirorganization. requires a workforce that not only doesn’t resist change,but embraces it. To achieve success,“an organization must build a transformation program that will allow change to be rapidly pulled across its departments and throughout its layers. Regardless of the level of senior management commitment,unless key thought leaders at all levels embrace the change,the initiative will wither and die.To create thiskind.of widespreadpassion,learning leaders must expose the workforce to what could be,which will enable them to rethink their mental models, enablethemtobreakfreefrom theirdeep-rootedparadigmsandembracetheopportunitytolearn. experience alternative'realities which can prompt them torethink their currentbeliefs. Behavioral change is not easy for most adults.Lectures, training programs and workshops can explain the intellectual elements of transformation,but they are seldom effective at getting to the behavioral aspects that lie.at the heart of a significant change initiative.Further,under normal working conditions, managers rarely see the full effect of their employee development efforts. As such,an interventionlike a simulation can provide the stimulus for change. An effective simulation canbebetter thanexperience asalearningtoolbecauseit accelerates time,compresses space，and unlike reality，is specifically designed to maximize participant learning. Simulations provide an immersive learning experience where skills,processes and knowledge all can be highlighted in away reality cannot.The ability to explore,experiment and repeatedly apply new knowledge in unlimited,risk-free models is what makes simulation one of the most productive forms of learning. Well-designed simulations can enable individuals and groups to develop a deep level of understanding about how their decisions and intuitive responses to business stimuli affect their fellow participants and the organization as awhole.To reap thebenefits,however,simulationsmustfeel like reality.At the end of the successful simulation, participants must declare“this is us.”If they don't, they will view the experience as a game,which can be difficult to apply on the job,or worse,irrelevant to everyday work tasks.To maximize benefits from simulation,participants shouldimmediately apply the learningfrom the experience toforge a smooth link betweenlearning and doing.",
     "questions": [
      {
       "no": 46,
@@ -1378,7 +1373,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "GDPgrowth is not a good indicator of how well a country is performing, and should not be the 6·10 primary goal of governments.Unlimited growth is not sustainable, and economic thinking is moving toward.the idea thatweshould aim·for sustainabilityinour economic models.But whilea Theidea that governments should focus on happiness has its critics.There.are concerns about Don't different people experience different levels of happiness?Even on the broadest interpretation of‘happiness’as prosperity or‘life satisfaction'，people want different things. Of course, governments cannot impose life satisfaction on citizens.But our happiness relies on collaborativeefforts asasociety.Agovernment'sobligationliesincreatingconditions thatpromote prosperity.And there is good reason to suppose that such conditions exist,are globally applicable, and are discoverable through research. In a recently published article,philosopher Julian Baggini suggests we should focus on‘real wealth’for citizens,which does not depend on GDP growth.Access is key:people do not need to own,butrather access things thatenable them tolive well.Technological advances andchanges in social behavior enable us tomake moreefficientuse of theassets that we alreadyhave.And focusing on access to the resources people need to live better lives could help reduce inequality. As far as it goes, this has much in common with proposals' tabled by‘happiness’ advocates. But it sets thebar far toolowfor what governments can'and should be doing for their citizens. For example，it'snot clear howa‘real wealth’economy would remedy the epidemic of mental detrimental to wellbeing than poverty.Over and above avastly improved provision of therapeutic mental healthcare, there are preventative measures for improving mental health that governments could and should adopt.The WHOrecommends establishing institutions that facilitate community wellbeing.It says a lot,however,that theWHO feels the need to appeal to the economic benefits of improving mental health to persuade governments that.the cost of taking proposed measures is justified.Aslong as the economy is their priority，governments need gono.further thanensuring citizens'continuedproductivity. demandthat theyviewcitizens asendsinthemselves.",
+    "passage": "GDPgrowth is not a good indicator of how well a country is performing, and should not be the primary goal of governments.Unlimited growth is not sustainable, and economic thinking is moving toward.the idea thatweshould aim·for sustainabilityinour economic models.But whilea Theidea that governments should focus on happiness has its critics.There.are concerns about Don't different people experience different levels of happiness?Even on the broadest interpretation of‘happiness’as prosperity or‘life satisfaction'，people want different things. Of course, governments cannot impose life satisfaction on citizens.But our happiness relies on collaborativeefforts asasociety.Agovernment'sobligationliesincreatingconditions thatpromote prosperity.And there is good reason to suppose that such conditions exist,are globally applicable, and are discoverable through research. In a recently published article,philosopher Julian Baggini suggests we should focus on‘real wealth’for citizens,which does not depend on GDP growth.Access is key:people do not need to own,butrather access things thatenable them tolive well.Technological advances andchanges in social behavior enable us tomake moreefficientuse of theassets that we alreadyhave.And focusing on access to the resources people need to live better lives could help reduce inequality. As far as it goes, this has much in common with proposals' tabled by‘happiness’ advocates. But it sets thebar far toolowfor what governments can'and should be doing for their citizens. For example，it'snot clear howa‘real wealth’economy would remedy the epidemic of mental detrimental to wellbeing than poverty.Over and above avastly improved provision of therapeutic mental healthcare, there are preventative measures for improving mental health that governments could and should adopt.The WHOrecommends establishing institutions that facilitate community wellbeing.It says a lot,however,that theWHO feels the need to appeal to the economic benefits of improving mental health to persuade governments that.the cost of taking proposed measures is justified.Aslong as the economy is their priority，governments need gono.further thanensuring citizens'continuedproductivity. demandthat theyviewcitizens asendsinthemselves.",
     "questions": [
      {
       "no": 51,
@@ -1511,7 +1506,7 @@ window.CET6_PAPERS = [
         "Whether the content has been backed up.",
         "Whether they can find someone else.",
         "Whether all data stored on the hard drive has got lost.",
-        "Whether they need towipe the system directories clean. Questions5to8arebasedon theconversationyouhave justheard."
+        "Whether they need towipe the system directories clean."
        ],
        "answer": "A",
        "analysis": ""
@@ -1564,7 +1559,7 @@ window.CET6_PAPERS = [
         "The ability to make arguments in a unique way.",
         "The skill of preventing conflicts between parties concerned. 6.1",
         "The skill of foreseeing any potential stakes in their work.",
-        "The ability to express themselves clearly and forcefully. SectionB Directions:In this section,you will hear two passages.At the end of each passage,you willhear three or four questions.Both the passage and thequestions will be spoken only once.After you hear a question,you must choose the best answer from the four choices marked A)，B），"
+        "The ability to express themselves clearly and forcefully."
        ],
        "answer": "D",
        "analysis": ""
@@ -1603,7 +1598,7 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "They show preserved, and sometimes enhanced, creativity.",
-        "They frequently suffer from disorderly crowded memories. Questions 12 to15 arebased on the passageyou have just heard.",
+        "They frequently suffer from disorderly crowded memories.",
         "They can rely on their accumulated wisdom in an emergency.",
         "They may well be served by forgetting their prior knowledge."
        ],
@@ -1658,7 +1653,7 @@ window.CET6_PAPERS = [
         "Finding meaning in work.",
         "Prioritizing life over work.",
         "Improvingrelationships in the community.",
-        "Realizing one's social valuein theworkplace. SectionC Directions:Inthis section，you willhear threerecordingsoflectures ortalksfollowedby three orfour questions.Therecordingswillbe played only once.After youhear a question,youmust choose thebest answerfrom thefour choices markedA)，B)，C)and D).Then mark the correspondingletteronAnswerSheet1withasinglelinethrough.thecentre. Questions16to18arebased on therecordingyouhave just heard."
+        "Realizing one's social valuein theworkplace."
        ],
        "answer": "B",
        "analysis": ""
@@ -1699,7 +1694,7 @@ window.CET6_PAPERS = [
         "Perform difficult tasks successfully just by observinghow adults acted.",
         "Make generalizable inferences about persistence from a fewexamples.",
         "Adapt themselves to different social contexts.",
-        "Workhard tointeractwith experimenters. Questions19 to21arebasedontherecordingyouhavejustheard."
+        "Workhard tointeractwith experimenters."
        ],
        "answer": "B",
        "analysis": ""
@@ -1740,7 +1735,7 @@ window.CET6_PAPERS = [
         "Finish the prior task 30 minutes earlier.",
         "Keep ourselves from hitting a bump.",
         "Leave time inbetween activities.",
-        "Try to avoid possible hold-ups. 6·3 Questions 22 to 25 are based on the recordingyou have just heard."
+        "Try to avoid possible hold-ups. 6·3"
        ],
        "answer": "C",
        "analysis": ""
@@ -1803,7 +1798,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) SectionA .You may not use any of the words in the bank more than once. In her second year,Charlene Duong learned of the use of poisonous,synthetic pesticides on her college campus. Shocked but not surprised,she knew she had to do something. Along with a couple of classmates,:Charlene did a quick web search and discovered a'small but growing movement led by the organization, Herbicide-Free Campus (HFC）, to rid college campuses of artificialherbicides（灭草剂）.Theywere {{26}} _· Like many, Charlene experiences climate anxiety ——a _ {{27}} fear of a climate catastrophe ——and was,at the time, looking for an_ {{28}} .When she discovered the HFC movement, she said she felt healthier, safer, cleaner_ {{29}} for all.\" Toxic herbicide usein university land care is not unique.Most institutions of higher education rely on synthetic pesticides and fertilizers to achieve {{30}} goals.Having a “beautiful\".campus means green and perfectly maintained lawns alongwith flower beds and paved sidewalks.But these {{31}} _managed campuses can come at a cost: increased cancer risk, {{32}} _waterways, poisoned 6.4 wildlifeandlifelesssoil. Pesticide use on college campuses also.contributes to-our global climate crisis..The use of chemicals to get rid of insects or unwanted plant life can increase indirect_ {{33}} ，as they can include petroleum-based ingredients.Pesticide use also decreases the life in soil, {{34}} _the ability of soils to absorbcarbon or retainwater and thus reducing campuses’abilitytorecover quickly from climate-related extremeweather eventslike droughts andfloods. Instead of using toxic chemicals,students working withHFC help out with {{35}} the campus grounds. “This work remindsme to bein the present moment as I play my rolein reducing herbicide use and keeping my campus'safe and healthy,” says Charlene.",
+   "passage": "In her second year,Charlene Duong learned of the use of poisonous,synthetic pesticides on her college campus. Shocked but not surprised,she knew she had to do something. Along with a couple of classmates,:Charlene did a quick web search and discovered a'small but growing movement led by the organization, Herbicide-Free Campus (HFC）, to rid college campuses of artificialherbicides（灭草剂）.Theywere {{26}} _· Like many, Charlene experiences climate anxiety ——a _ {{27}} fear of a climate catastrophe ——and was,at the time, looking for an_ {{28}} .When she discovered the HFC movement, she said she felt healthier, safer, cleaner_ {{29}} for all.\" Toxic herbicide usein university land care is not unique.Most institutions of higher education rely on synthetic pesticides and fertilizers to achieve {{30}} goals.Having a “beautiful\".campus means green and perfectly maintained lawns alongwith flower beds and paved sidewalks.But these {{31}} _managed campuses can come at a cost: increased cancer risk, {{32}} _waterways, poisoned 6.4 wildlifeandlifelesssoil. Pesticide use on college campuses also.contributes to-our global climate crisis..The use of chemicals to get rid of insects or unwanted plant life can increase indirect_ {{33}} ，as they can include petroleum-based ingredients.Pesticide use also decreases the life in soil, {{34}} _the ability of soils to absorbcarbon or retainwater and thus reducing campuses’abilitytorecover quickly from climate-related extremeweather eventslike droughts andfloods. Instead of using toxic chemicals,students working withHFC help out with {{35}} the campus grounds. “This work remindsme to bein the present moment as I play my rolein reducing herbicide use and keeping my campus'safe and healthy,” says Charlene.",
    "bank": [
     {
      "letter": "A",
@@ -2035,7 +2030,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Passage One Questions 46to50 arebased on thefollowingpassage. Nationally,one in six children miss 15or more daysof schoolin ayear.Education officials have deplored all this missedinstruction. Thesechronically absent students suffer academicallybecauseof all theclassroominstruction they miss out on. In 2015,·the U.S.secretary of.education responded to this crisis,urging communities tosupporteverystudentto attendeveryday andbe successful.in school.Hisopenletter stated that missing10%of'school days inayearfor any reason——excused or unexcused—is a primary cause of low academic achievement. Worrying about whether children attend school makes sense.After all,if students don't show up, teachers can't teach them. ButwhatifAmerica's attendancecrisisis aboutmuchmore than studentsmissingclass?What if,instead,it is a reflection of family and community crises these students face —such as being ejectedfromthefamilyapartment，fearingfor their safetyin theirneighborhoodor suffering an illness? Associalscientistsweinvestigatedhowexcusedandunexcusedabsencesrelate tochildren's academic achievement. Wefindthat absences excusedbyaparent dolittletoharm children'slearning.Infact, children withnounexcused absences—but15 to18excused-absences—have testscores equal to theirpeers.whohaveno absences. Meanwhile，theaverage.childwith evenjust'oneunexcusedabsence does muchworse academicallythanpeerswithnone. We believe unexcused absence is a strong signal of the many challenges children and families face,including economic and medical hardships.Unexcused absences canbe a.powerful signal of how those out-of-school challenges affect children's academic progress. Our evidence suggests unexcused absences are problematic,but for a different reason than people often think.Absence fromi school,.and especially unexcused absence, matters mainly as a signal of many crises children and theirfamilies maybefacing.It matters less as a cause of lower student achievement due tomissedinstruction. Howwe choose tothinkof schoolabsencesmattersfor educationalpolicy.School attendance policies typically hold schools and families.accountable for the days.children miss,regardless of whether they were excused or unexcused absences. These policies assume that missing school for any reason harms children academically because they are missing classroom instruction.They alsoassume that schools will be able to effectively intervenebyreducingstudent absences.Wefind neither tobe thecase. Asaresult,these attendance policies endup disproportionatelypunishingfamilies dealing with out-of-school crises in their lives and pressuring schools who serve them to get students to school more often. Weinstead suggest using unexcused absence from school as a signal to channel resources to the 6.9 children andfamilieswhoneed themmost. A）It is of vital importance to respond promptly to the school absence crisis. B)The academic performance of chronically absent students is deplorable. C)Lowacademicachievement is mainly attributed to school absences. D）The effect of school absences on American education is worrisome.",
+    "passage": "Nationally,one in six children miss 15or more daysof schoolin ayear.Education officials have deplored all this missedinstruction. Thesechronically absent students suffer academicallybecauseof all theclassroominstruction they miss out on. In 2015,·the U.S.secretary of.education responded to this crisis,urging communities tosupporteverystudentto attendeveryday andbe successful.in school.Hisopenletter stated that missing10%of'school days inayearfor any reason——excused or unexcused—is a primary cause of low academic achievement. Worrying about whether children attend school makes sense.After all,if students don't show up, teachers can't teach them. ButwhatifAmerica's attendancecrisisis aboutmuchmore than studentsmissingclass?What if,instead,it is a reflection of family and community crises these students face —such as being ejectedfromthefamilyapartment，fearingfor their safetyin theirneighborhoodor suffering an illness? Associalscientistsweinvestigatedhowexcusedandunexcusedabsencesrelate tochildren's academic achievement. Wefindthat absences excusedbyaparent dolittletoharm children'slearning.Infact, children withnounexcused absences—but15 to18excused-absences—have testscores equal to theirpeers.whohaveno absences. Meanwhile，theaverage.childwith evenjust'oneunexcusedabsence does muchworse academicallythanpeerswithnone. We believe unexcused absence is a strong signal of the many challenges children and families face,including economic and medical hardships.Unexcused absences canbe a.powerful signal of how those out-of-school challenges affect children's academic progress. Our evidence suggests unexcused absences are problematic,but for a different reason than people often think.Absence fromi school,.and especially unexcused absence, matters mainly as a signal of many crises children and theirfamilies maybefacing.It matters less as a cause of lower student achievement due tomissedinstruction. Howwe choose tothinkof schoolabsencesmattersfor educationalpolicy.School attendance policies typically hold schools and families.accountable for the days.children miss,regardless of whether they were excused or unexcused absences. These policies assume that missing school for any reason harms children academically because they are missing classroom instruction.They alsoassume that schools will be able to effectively intervenebyreducingstudent absences.Wefind neither tobe thecase. Asaresult,these attendance policies endup disproportionatelypunishingfamilies dealing with out-of-school crises in their lives and pressuring schools who serve them to get students to school more often. Weinstead suggest using unexcused absence from school as a signal to channel resources to the 6.9 children andfamilieswhoneed themmost. A）It is of vital importance to respond promptly to the school absence crisis. B)The academic performance of chronically absent students is deplorable. C)Lowacademicachievement is mainly attributed to school absences. D）The effect of school absences on American education is worrisome.",
     "questions": [
      {
       "no": 46,
@@ -2092,7 +2087,7 @@ window.CET6_PAPERS = [
        "Identifying their underlying causes.",
        "Reframing school attendance policies.",
        "Directing resources to helping needy children.",
-       "Pressuring schools to reduce unexcused ones. Passage Two"
+       "Pressuring schools to reduce unexcused ones."
       ],
       "answer": "C",
       "analysis": ""
@@ -2100,7 +2095,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "After earning a bachelor's degree,Iwas determined.to dowhat I love.I headed straight to graduate school to investigate the social problems that fascinated me. For almost a decade,I told everyone Iencountered that they should do the same.“Follow your 6·10 It wasn't until I began to research this widely accepted career advice that Iunderstood how problematic it really was. Asasociologist,Iinterviewedcollegestudents andprofessionalworkers tolearnwhatitreally meant to pursue their dreams,.which I will refer tohere as the passion principle.Iwas stunned by Surveys showtheAmerican publichaslongheld thepassionprincipleinhighregard asacareer decision-making priority.And its popularity is even stronger amiong those facing job instability. Advocates of the passion principlefound it compelling because theybelieved that following one'spassion canprovide workerswithboth themotivation necessaryto work hard and aplace to find fulfillment. Yet,what I found is that following one's passion does not necessarilylead to fulfillment,but is pursuit of one'spassionhelpsperpetuate social inequalities due to.thefact thatnot everyonehas the same economicresourcestoallowthemtopursue theirpassionwithease. While the passion principle is broadly popular,not everyone has.the necessary resources toturn theirpassioninto a stable，good-payingjob.Passion-seekersfrom wealthyfamilies are better able to wait until a job they are passionate about comes alongwithoutworryingabout student loans in the meantime.Theyarealsobettersituated totakeunpaidinternships.togettheirfootinthedoorwhile theirparentspay theirrent.And they often have access to parents’social networks tohelp them find jobs.Surveysrevealed thatworking-class and first-generation college graduates,regardless of their career field,are more likely than their wealthier peers to end up in low-paying unskilled jobs.when they pursue their passion. everyone,without leveling the playing field,help perpetuate socioeconomic inequalities among career aspirants. It's not just well-off passion-seekers whobenefit from the passion principle.Employers of passionate workers do,too.Potentialemployers showed greaterinterest in passionate applicants in part because they believed the applicantswouldwork hard at their jobswithout expecting an increaseinpay.Theyevensacrificeagoodsalary，jobstabilityandleisure time to workinajob they love.",
+    "passage": "After earning a bachelor's degree,Iwas determined.to dowhat I love.I headed straight to graduate school to investigate the social problems that fascinated me. For almost a decade,I told everyone Iencountered that they should do the same.“Follow your It wasn't until I began to research this widely accepted career advice that Iunderstood how problematic it really was. Asasociologist,Iinterviewedcollegestudents andprofessionalworkers tolearnwhatitreally meant to pursue their dreams,.which I will refer tohere as the passion principle.Iwas stunned by Surveys showtheAmerican publichaslongheld thepassionprincipleinhighregard asacareer decision-making priority.And its popularity is even stronger amiong those facing job instability. Advocates of the passion principlefound it compelling because theybelieved that following one'spassion canprovide workerswithboth themotivation necessaryto work hard and aplace to find fulfillment. Yet,what I found is that following one's passion does not necessarilylead to fulfillment,but is pursuit of one'spassionhelpsperpetuate social inequalities due to.thefact thatnot everyonehas the same economicresourcestoallowthemtopursue theirpassionwithease. While the passion principle is broadly popular,not everyone has.the necessary resources toturn theirpassioninto a stable，good-payingjob.Passion-seekersfrom wealthyfamilies are better able to wait until a job they are passionate about comes alongwithoutworryingabout student loans in the meantime.Theyarealsobettersituated totakeunpaidinternships.togettheirfootinthedoorwhile theirparentspay theirrent.And they often have access to parents’social networks tohelp them find jobs.Surveysrevealed thatworking-class and first-generation college graduates,regardless of their career field,are more likely than their wealthier peers to end up in low-paying unskilled jobs.when they pursue their passion. everyone,without leveling the playing field,help perpetuate socioeconomic inequalities among career aspirants. It's not just well-off passion-seekers whobenefit from the passion principle.Employers of passionate workers do,too.Potentialemployers showed greaterinterest in passionate applicants in part because they believed the applicantswouldwork hard at their jobswithout expecting an increaseinpay.Theyevensacrificeagoodsalary，jobstabilityandleisure time to workinajob they love.",
     "questions": [
      {
       "no": 51,
@@ -2233,7 +2228,7 @@ window.CET6_PAPERS = [
         "To avoid offending the recipients.",
         "To show her unique writing style.",
         "To save time.",
-        "To be frank. Questions 5 to 8 are based on the conversation you have just heard."
+        "To be frank."
        ],
        "answer": "C",
        "analysis": ""
@@ -2286,7 +2281,7 @@ window.CET6_PAPERS = [
         "Problematic.",
         "Competitive.",
         "Inconsistent.",
-        "Trustworthy. 试题册-2024年12月六级真题(一)1 Section B Directions ：In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question，you must choose the best answer from the four choices marked"
+        "Trustworthy."
        ],
        "answer": "C",
        "analysis": ""
@@ -2327,7 +2322,7 @@ window.CET6_PAPERS = [
         "Innovate technologies to ensure the safety of users5 accounts.",
         "Provide incentives for the application of creative passwords.",
         "Explore the possibility of using simpler secret codes.",
-        "Take steps to encourage users to log in more often. Questions 12 to 15 are based on the passage you have just heard."
+        "Take steps to encourage users to log in more often."
        ],
        "answer": "B",
        "analysis": ""
@@ -2380,7 +2375,7 @@ window.CET6_PAPERS = [
         "They will not be able to take the place of human personal trainers.",
         "They will not be able to comprehend some of the profiles users put in.",
         "They cannot lead to optimal results with their mathematical approach.",
-        "They cannot match humans in arranging meticulous workout schedules. Section C Directions：In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A ) , B ), C) and D ). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "They cannot match humans in arranging meticulous workout schedules."
        ],
        "answer": "B",
        "analysis": ""
@@ -2421,7 +2416,7 @@ window.CET6_PAPERS = [
         "Make independent descriptions of cultures around the world.",
         "Strive to understand the basic differences between peoples.",
         "Appreciate the foundational value of the existing data.",
-        "Carry out systematic field studies to gather new data. 试题册・2024年12月六级真题(一)2 Questions 19 to 21 are based on the recording you have just heard."
+        "Carry out systematic field studies to gather new data."
        ],
        "answer": "A",
        "analysis": ""
@@ -2462,7 +2457,7 @@ window.CET6_PAPERS = [
         "Enhance the taste.",
         "Make predictions.",
         "Identify distinct flavors.",
-        "Enrich the eating experience. Questions 22 to 25 are based on the recording you have just heard."
+        "Enrich the eating experience."
        ],
        "answer": "B",
        "analysis": ""
@@ -2525,7 +2520,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. About 23% of the global population lives in absolute poverty. In developing countries there is a low life expectancy, a high infant {{26}} rate, high levels of unemployment and illiteracy, nutritional levels below acceptable standards and widespread disease with very little or poor quality medical assistance. Others live {{27}} wealthy and luxurious lives and so the wealth is distributed in a very {{28}} manner. These are the central problems to questions of charity though charity also includes many other areas such as assisting the elderly. We all {{29}} when very rich people pledge to give away most of their billions, but they are usually left with millions to pass on, still much more than most people would expect to earn in their lifetime. Even comparatively {{30}} salaries in the west are very high when compared globally. Someone on £ 20,000 could easily afford to give away £2,000 per year and still have plenty to live on plus some luxuries. Most people agree that giving to charity is morally {{31}} but charitable behaviour tends to be regarded as above and beyond the call of duty. Some argue, however, that charitable behaviour is morally required. This means that to fail to behave charitably would be wrong. The majority of arguments in this vein refer to giving aid to poorer nations but they may also refer to giving time within one's {{32}} community. Arguments tend to place different requirements on people in different income brackets and {{33}} entirely people who are merely making ends meet. Some argue that people should all contribute a certain percentage of their earnings. I will {{34}} together all those arguments that place a moral requirement on people to give to charity, despite the fact that there is wide disagreement as to the {{35}} of that moral requirement. 试题册-2024年12月六级真题（三）17 A) applaud . I) moderate B) casualty J) mortality C) exclude K) overt D) extent L) praiseworthy E) group M) probe F) hierarchical N) sceptically G) immediate O) unequal",
+   "passage": "You may not use any of the words in the bank more than once. About 23% of the global population lives in absolute poverty. In developing countries there is a low life expectancy, a high infant {{26}} rate, high levels of unemployment and illiteracy, nutritional levels below acceptable standards and widespread disease with very little or poor quality medical assistance. Others live {{27}} wealthy and luxurious lives and so the wealth is distributed in a very {{28}} manner. These are the central problems to questions of charity though charity also includes many other areas such as assisting the elderly. We all {{29}} when very rich people pledge to give away most of their billions, but they are usually left with millions to pass on, still much more than most people would expect to earn in their lifetime. Even comparatively {{30}} salaries in the west are very high when compared globally. Someone on £ 20,000 could easily afford to give away £2,000 per year and still have plenty to live on plus some luxuries. Most people agree that giving to charity is morally {{31}} but charitable behaviour tends to be regarded as above and beyond the call of duty. Some argue, however, that charitable behaviour is morally required. This means that to fail to behave charitably would be wrong. The majority of arguments in this vein refer to giving aid to poorer nations but they may also refer to giving time within one's {{32}} community. Arguments tend to place different requirements on people in different income brackets and {{33}} entirely people who are merely making ends meet. Some argue that people should all contribute a certain percentage of their earnings. I will {{34}} together all those arguments that place a moral requirement on people to give to charity, despite the fact that there is wide disagreement as to the {{35}} of that moral requirement. A) applaud . I) moderate B) casualty J) mortality C) exclude K) overt D) extent L) praiseworthy E) group M) probe F) hierarchical N) sceptically G) immediate O) unequal",
    "bank": [
     {
      "letter": "A",
@@ -2669,7 +2664,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "G",
-     "text": "At the advent of the modern world, the division of labor spread further and further throughout society. Each person became more and more dependent on others for their basic needs. And yet, robbed of the engagement with our neighbors and with our local communities that our ancestors were 试题册・2024年12月六级真题(三)18 forced into by circumstance, we feel ourselves to be more and more independent of one another. As we become more and more dependent on others, we become less and less conscious of our dependence on others. This is the paradox of trade in the modern world."
+     "text": "At the advent of the modern world, the division of labor spread further and further throughout society. Each person became more and more dependent on others for their basic needs. And yet, robbed of the engagement with our neighbors and with our local communities that our ancestors were forced into by circumstance, we feel ourselves to be more and more independent of one another. As we become more and more dependent on others, we become less and less conscious of our dependence on others. This is the paradox of trade in the modern world."
     },
     {
      "letter": "H",
@@ -2693,7 +2688,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "M",
-     "text": "If free-traders are going to win policy arguments in the future, they'll have to find a way of forging bonds of affection between American consumers and foreign producers. Only by de-anonymizing the men and women who supply us with the goods and services we enjoy from overseas and by creating a sense of solidarity and relationship across borders that transcends economic interest can free trade win the day. Otherwise, the inborn biological upper hand that protectionists have in the form of nationalist solidarity is bound to win the day at the ballot box. 试题册-2024年12月六级真题(三)19"
+     "text": "If free-traders are going to win policy arguments in the future, they'll have to find a way of forging bonds of affection between American consumers and foreign producers. Only by de-anonymizing the men and women who supply us with the goods and services we enjoy from overseas and by creating a sense of solidarity and relationship across borders that transcends economic interest can free trade win the day. Otherwise, the inborn biological upper hand that protectionists have in the form of nationalist solidarity is bound to win the day at the ballot box."
     }
    ],
    "questions": [
@@ -2751,7 +2746,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions ： There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A ）, B ）, C） and D ）. You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One There are hundreds of personality quizzes online that assert they can ascertain whether the right or left half of your brain is dominant. Left-brained people are supposedly logical and excel at language and math while right-brained people are more imaginative, emotionally intelligent and skilled with spatial reasoning. There's just one problem： That's not how brains work. Popular science enthusiasts sort of took this idea and ran with it, and it's become woven in popular culture now, and it's not going away. Despite this enduring belief, there's no such thing as being u right-brainedor “left-brained”. Whether you're someone who tends more towards creativity or logic has nothing to do with one hemisphere of your brain being dominant over the other. But the actual science of how the two halves of our brains work together is sometimes stranger than fiction. The human brain is divided into two hemispheres, the left and right. In all vertebrate （脊椎的）animals, the right hemisphere controls the left side of the body and vice versa. And scientists have long known, thanks to the behaviors of patients who suffered brain injuries, that different areas of the brain do different things. But many scientists struggled with this idea, because the very suggestion that the left and right halves of the brain operate differently disrupted the idea that nature tends toward perfect symmetry. Work by neuroscientists （神经科学家）has revealed the importance of different hemispheres of the brain for different activities. However, their research quickly saw some misinterpretations in the general public： Some presumed creative people must be right-brained and logical people left-brained. It is proven that not only is personality unrelated to the different halves of the brain, but people aren't really right- or left-brained to begin with. The idea that we have left-dominant people and right-dominant people, and that this is related to personality, is categorically false. That's never been supported in the neuroscience community. Neuroscientists don't believe that and never have. What scientists learned is that there are really important differences between the left hemisphere and the 试题册・2024年12月六级真题（三）20 right hemisphere. It's just that they have nothing to do with personality or whether cognitive strategy is more logical or free spirited or creative. While researchers have shown the limitations of how the hemispheres of our brains influence our lives, it's not difficult to understand the appeal of such ideas. People are endlessly fascinated by themselves and their friends, and the subtle differences in how people think about the world are really meaningful to them. When you come up with an online quiz that tells us something about ourselves, we're drawn to that. It's irresistible. But you have to take it with an enormous grain of salt.",
+    "passage": "There are hundreds of personality quizzes online that assert they can ascertain whether the right or left half of your brain is dominant. Left-brained people are supposedly logical and excel at language and math while right-brained people are more imaginative, emotionally intelligent and skilled with spatial reasoning. There's just one problem： That's not how brains work. Popular science enthusiasts sort of took this idea and ran with it, and it's become woven in popular culture now, and it's not going away. Despite this enduring belief, there's no such thing as being u right-brainedor “left-brained”. Whether you're someone who tends more towards creativity or logic has nothing to do with one hemisphere of your brain being dominant over the other. But the actual science of how the two halves of our brains work together is sometimes stranger than fiction. The human brain is divided into two hemispheres, the left and right. In all vertebrate （脊椎的）animals, the right hemisphere controls the left side of the body and vice versa. And scientists have long known, thanks to the behaviors of patients who suffered brain injuries, that different areas of the brain do different things. But many scientists struggled with this idea, because the very suggestion that the left and right halves of the brain operate differently disrupted the idea that nature tends toward perfect symmetry. Work by neuroscientists （神经科学家）has revealed the importance of different hemispheres of the brain for different activities. However, their research quickly saw some misinterpretations in the general public： Some presumed creative people must be right-brained and logical people left-brained. It is proven that not only is personality unrelated to the different halves of the brain, but people aren't really right- or left-brained to begin with. The idea that we have left-dominant people and right-dominant people, and that this is related to personality, is categorically false. That's never been supported in the neuroscience community. Neuroscientists don't believe that and never have. What scientists learned is that there are really important differences between the left hemisphere and the right hemisphere. It's just that they have nothing to do with personality or whether cognitive strategy is more logical or free spirited or creative. While researchers have shown the limitations of how the hemispheres of our brains influence our lives, it's not difficult to understand the appeal of such ideas. People are endlessly fascinated by themselves and their friends, and the subtle differences in how people think about the world are really meaningful to them. When you come up with an online quiz that tells us something about ourselves, we're drawn to that. It's irresistible. But you have to take it with an enormous grain of salt.",
     "questions": [
      {
       "no": 46,
@@ -2808,7 +2803,7 @@ window.CET6_PAPERS = [
        "Challenge its authority.",
        "Scrutinize its originality.",
        "Evaluate its popularity.",
-       "Question its reliability. Passage Two"
+       "Question its reliability."
       ],
       "answer": "D",
       "analysis": ""
@@ -2816,7 +2811,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "One hundred thirty-five students, four teachers, one giant classroom： This is what 9th grade looks like at Westwood High School, in Mesa, Arizona's largest school system. There, an innovative teaching model has taken hold, and is spreading to other schools in the district and beyond. Five years ago, faced with high teacher turnover and declining student enrollment, Westwood's leaders decided to try something different. Working with professors at Arizona State University's teachers college, they piloted a classroom model known as team teaching, which allows teachers to dissolve the walls that separate their classes across physical or grade divides. The teachers share large groups of students一sometimes 100 or more一and rotate between group instruction, one-on-one interventions, small study groups, or whatever the teachers as a team agree is a priority that day. What looks at times like chaos is in fact a carefully orchestrated plan： Each morning, the Westwood teams meet to hammer out a personalized program for every student the team will focus on that day. By giving teachers more opportunity to collaborate, Mesa's administrators hoped to fill staffing gaps and boost teacher morale and retention. Initial research suggests the gamble could pay off. \"Teachers are doing fantastic things, but it's very rare a teacher walks into another room to see what's happeningsaid Andi Fourlis, superintendent of Mesa Public Schools, \"Our profession is so slow to advance 试题册・2024年12月六级真题(三)21 because we are working in isolation. M Of course, overhauling teaching approaches can't fix all the frustrations teachers have, such as low pay, but early results from Mesa show team teaching may be helping to reverse low morale. In a survey of hundreds of the district's teachers, researchers found those who worked on teams reported greater job satisfaction, more frequent collaborations with colleagues, and more positive interactions with students. Another benefit of teams, teachers say, is that they can help each other improve their instruction. During one planning session, English teacher Jeff Hall shared a performance appraisal with a science teacher ： Her recent lecture on something she called “the central dogma of biologyn had bewildered him and their other teammates. “If the science is too confusing for me, can you imagine the frustration you feel as kids?” Hall said. But the science teacher, he said, wouldn't have known about the confusion on her own. The model is not for everyone. Some teachers approached about volunteering for a team have said they prefer to work alone. Team teaching can also be a scheduling nightmare, especially at schools like West wood where only some staff work in teams. There are also thorny questions like how to evaluate four teachers on the performance of 135 students. But for the time being, it seems to be working.",
+    "passage": "One hundred thirty-five students, four teachers, one giant classroom： This is what 9th grade looks like at Westwood High School, in Mesa, Arizona's largest school system. There, an innovative teaching model has taken hold, and is spreading to other schools in the district and beyond. Five years ago, faced with high teacher turnover and declining student enrollment, Westwood's leaders decided to try something different. Working with professors at Arizona State University's teachers college, they piloted a classroom model known as team teaching, which allows teachers to dissolve the walls that separate their classes across physical or grade divides. The teachers share large groups of students一sometimes 100 or more一and rotate between group instruction, one-on-one interventions, small study groups, or whatever the teachers as a team agree is a priority that day. What looks at times like chaos is in fact a carefully orchestrated plan： Each morning, the Westwood teams meet to hammer out a personalized program for every student the team will focus on that day. By giving teachers more opportunity to collaborate, Mesa's administrators hoped to fill staffing gaps and boost teacher morale and retention. Initial research suggests the gamble could pay off. \"Teachers are doing fantastic things, but it's very rare a teacher walks into another room to see what's happeningsaid Andi Fourlis, superintendent of Mesa Public Schools, \"Our profession is so slow to advance because we are working in isolation. M Of course, overhauling teaching approaches can't fix all the frustrations teachers have, such as low pay, but early results from Mesa show team teaching may be helping to reverse low morale. In a survey of hundreds of the district's teachers, researchers found those who worked on teams reported greater job satisfaction, more frequent collaborations with colleagues, and more positive interactions with students. Another benefit of teams, teachers say, is that they can help each other improve their instruction. During one planning session, English teacher Jeff Hall shared a performance appraisal with a science teacher ： Her recent lecture on something she called “the central dogma of biologyn had bewildered him and their other teammates. “If the science is too confusing for me, can you imagine the frustration you feel as kids?” Hall said. But the science teacher, he said, wouldn't have known about the confusion on her own. The model is not for everyone. Some teachers approached about volunteering for a team have said they prefer to work alone. Team teaching can also be a scheduling nightmare, especially at schools like West wood where only some staff work in teams. There are also thorny questions like how to evaluate four teachers on the performance of 135 students. But for the time being, it seems to be working.",
     "questions": [
      {
       "no": 51,
@@ -2950,7 +2945,7 @@ window.CET6_PAPERS = [
         "Money.",
         "Time.",
         "Determination.",
-        "Optimism. Questions 5 to 8 are based on the conversation you have just heard."
+        "Optimism."
        ],
        "answer": "B",
        "analysis": ""
@@ -3003,7 +2998,7 @@ window.CET6_PAPERS = [
         "Car owners of all walks of life.",
         "High-end customers in big cities.",
         "Consumers craving for professional service.",
-        "Well-off dealers seeking a profitable markup. 试题册-2024年12月六级真题（二）9 Section B Directions ：In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A ), B ), C ) and D ). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Well-off dealers seeking a profitable markup."
        ],
        "answer": "B",
        "analysis": ""
@@ -3044,7 +3039,7 @@ window.CET6_PAPERS = [
         "It can hinder kids from getting on with their peers.",
         "It can cut into kids' time on exploratory activities.",
         "It can arouse kidsJ interest in how people interact in real life.",
-        "It can widen the gap between kids from different economic statuses. Questions 12 to 15 are based on the passage you have just heard."
+        "It can widen the gap between kids from different economic statuses."
        ],
        "answer": "B",
        "analysis": ""
@@ -3097,7 +3092,7 @@ window.CET6_PAPERS = [
         "Drifting through life aimlessly.",
         "Giving up the chance to fulfill yourself.",
         "Abandoning all that life has to offer.",
-        "Spoiling your character and integrity. Section C Directions：In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Spoiling your character and integrity."
        ],
        "answer": "C",
        "analysis": ""
@@ -3138,7 +3133,7 @@ window.CET6_PAPERS = [
         "By taking varied vitamin supplements.",
         "By consuming a rich variety of foods.",
         "By eating both oranges and frozen berries.",
-        "By getting components packaged in tablets Questions 19 to 21 are based on the recording you have just heard."
+        "By getting components packaged in tablets"
        ],
        "answer": "A",
        "analysis": ""
@@ -3153,7 +3148,7 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "Many people across advanced economies think the world is going from bad to worse.",
-        "The news focuses on reporting catastrophes that occur across the world. 试题册・2024年12月六级真题（二）10",
+        "The news focuses on reporting catastrophes that occur across the world.",
         "A significant part of the world is experiencing another great recession.",
         "Many people have no idea of those living under miserable conditions."
        ],
@@ -3179,7 +3174,7 @@ window.CET6_PAPERS = [
         "Their fortunes may take a downturn.",
         "They can be classified as middle class.",
         "Their living standards have been deteriorating.",
-        "They are experiencing a radical transformation. Questions 22 to 25 are based on the recording you have just heard."
+        "They are experiencing a radical transformation."
        ],
        "answer": "B",
        "analysis": ""
@@ -3242,7 +3237,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Ever been talking about something important with someone you care about and found the discussion frustrating instead of fruitful? Negative energy can then cast a {{26}} over your efforts to build a shared understanding. In fact collaborative problem-solving conversations require skills. Strong listening skills are essential. Sprinkling in positivity via appreciation, {{27}} smiles, and warm comments helps. So does the essential ability to keep your emotional tone in the calm zone. If the tone of a dialogue heats up and anger erupts, the dialogue {{28}} from collaborative to adversarial, and progress is Hkely to come to an immediate {{29}} . In addition, effective dialogue generally has another important characteristic： symmetry. Symmetry in dialogue refers to the balance of how much each partner talks. Are you each getting equal airtime? When one participant does most of the talking, this asymmetry or lack of balance tends to become annoying to one or both of you. The silent partner {{30}} tires of only listening, while the talker can feel {{31}} . Usually, both would prefer more equal give and take. Different rates of speech and levels of voice volume can {{32}} symmetry as well. The faster or louder partner can easily begin taking up more airtime. The slower-talking or softer-voiced one can have trouble getting the floor. 试题册・2024年12月六级真题(二)11 Conversations also lose balance when one partner's opinions count more than the other's. One person ,s input may carry more sway because their style of expression is more {{33}} . One viewpoint may tend to get lost because it is expressed more {{34}} . If either partner fairly consistently {{35}} or evaporates, modifying the pattern will be helpful. The dialogue will feel more productive, and at the same time, the relationship overall is likely to feel more positive.",
+   "passage": "You may not use any of the words in the bank more than once. Ever been talking about something important with someone you care about and found the discussion frustrating instead of fruitful? Negative energy can then cast a {{26}} over your efforts to build a shared understanding. In fact collaborative problem-solving conversations require skills. Strong listening skills are essential. Sprinkling in positivity via appreciation, {{27}} smiles, and warm comments helps. So does the essential ability to keep your emotional tone in the calm zone. If the tone of a dialogue heats up and anger erupts, the dialogue {{28}} from collaborative to adversarial, and progress is Hkely to come to an immediate {{29}} . In addition, effective dialogue generally has another important characteristic： symmetry. Symmetry in dialogue refers to the balance of how much each partner talks. Are you each getting equal airtime? When one participant does most of the talking, this asymmetry or lack of balance tends to become annoying to one or both of you. The silent partner {{30}} tires of only listening, while the talker can feel {{31}} . Usually, both would prefer more equal give and take. Different rates of speech and levels of voice volume can {{32}} symmetry as well. The faster or louder partner can easily begin taking up more airtime. The slower-talking or softer-voiced one can have trouble getting the floor. Conversations also lose balance when one partner's opinions count more than the other's. One person ,s input may carry more sway because their style of expression is more {{33}} . One viewpoint may tend to get lost because it is expressed more {{34}} . If either partner fairly consistently {{35}} or evaporates, modifying the pattern will be helpful. The dialogue will feel more productive, and at the same time, the relationship overall is likely to feel more positive.",
    "bank": [
     {
      "letter": "A",
@@ -3378,7 +3373,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "E",
-     "text": "The moon orbits Earth, and it's tidally locked—that means it always shows us the same face, instead of spinning around like our planet does. That's why you can always see the man on the moon (or the moon rabbit, depending on your cultural preferences) even as it spins around us. But while the moon is big and bright in the sky when it's full, that's only because it's reflecting light from the sun. But the moon is always moving, so it's getting hit with sunlight at different angles. It's invisible to us during the new moon, because our satellite is parked right between us and the sun； the so-called dark side of the moon is lit up like Las Vegas, but the side we can see is in shadow. A full moon happens when the earth is right between the sun and the moon, so sunlight hits the part we can see. And all the other 试题册・2024年12月六级真题(二)12 phases are just the transition from one of those extremes to the other."
+     "text": "The moon orbits Earth, and it's tidally locked—that means it always shows us the same face, instead of spinning around like our planet does. That's why you can always see the man on the moon (or the moon rabbit, depending on your cultural preferences) even as it spins around us. But while the moon is big and bright in the sky when it's full, that's only because it's reflecting light from the sun. But the moon is always moving, so it's getting hit with sunlight at different angles. It's invisible to us during the new moon, because our satellite is parked right between us and the sun； the so-called dark side of the moon is lit up like Las Vegas, but the side we can see is in shadow. A full moon happens when the earth is right between the sun and the moon, so sunlight hits the part we can see. And all the other phases are just the transition from one of those extremes to the other."
     },
     {
      "letter": "F",
@@ -3410,7 +3405,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "M",
-     "text": "Sometimes you'll see a headline that promises a moon with so many qualifiers it makes your head spin. A super blue blood worm moon, perhaps? Or a super blood wolf moon? Lots of websites will tell you that 4<wolf moon,, is the traditional name of the first full moon of the year in w Native American,, cultures, which is kind of a weird thing to claim given that there are 573 registered Tribal Nations in the US alone today, not to mention historically. The idea that hungry, howling wolves were such a universal constant in January that all of North America with its different cultures, geographies^ and languages spontaneously came up with the same nickname is illogical. 试题册・2024年12月六级真题( 二) 13"
+     "text": "Sometimes you'll see a headline that promises a moon with so many qualifiers it makes your head spin. A super blue blood worm moon, perhaps? Or a super blood wolf moon? Lots of websites will tell you that 4<wolf moon,, is the traditional name of the first full moon of the year in w Native American,, cultures, which is kind of a weird thing to claim given that there are 573 registered Tribal Nations in the US alone today, not to mention historically. The idea that hungry, howling wolves were such a universal constant in January that all of North America with its different cultures, geographies^ and languages spontaneously came up with the same nickname is illogical."
     },
     {
      "letter": "N",
@@ -3472,7 +3467,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions： There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked 4 ) , B ) , C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One With population increases and global urbanisation ever accelerating, much attention is focused on the sustainability of our cities and scarce attention is paid to the countryside. Rural life is associated with closely-knit communities, sense of belonging, and a simple, tranquil life. Yet whilst some or all of these elements exist in the countryside, so do conservatism and a lack of employment opportunities. And it is mostly due to the latter that rural communities are suffering. Attracted by the improved economics of urban areas, country-dwellers across the world are moving out, contributing to the excessive crowdedness of densely populated cities, and leaving the countryside in desolation. So how can the countryside ensure its survival among these changes； or should it at all? Due to both the distance between residences and facilities and often intermittent public transport, those living in the countryside are heavier automobile users. Rural dwellers also use more energy maintaining their mostly detached buildings. We may be piled up like boxes in the city, but this brings energy efficiency that the countryside cannot match. Rural energy requirements result in higher carbon emissions per person than in the city, so it is actually irresponsible to endorse such a lifestyle choice. Protecting the countryside is a hot topic. Those who have made their fortunes in the city often buy second homes in the countryside, visiting intermittently for a sample of a supposedly simple life. The side-effect of this is that house prices are pushed up due to increased demand, leaving them unaffordable for local people. A solution has yet to be found for this challenge, for market forces are further forcing residents out of the countryside. For those who believe in rural preservation, this is deplorable. Whilst an idealised view of the countryside is common, the reality is that rural life has continuously evolved. Industrialisation brought an increase in divisions of labour, changing social links between rural people. The internet has introduced once foreign cultures into the countryside. Improved travel connections and affordability have made the world more accessible, creating a 44global villageConsidering these changes, 试题册・2024年12月六级真题(二)14 surely an evolving countryside is inevitable. Perhaps the countryside should also prepare itself for massive population increases in the future. With cities across the world growing rapidly, how will the current urban generation respond to the inevitable social changes of mass urbanisation? Will the longing for a simpler life become stronger, fueling a rural renaissance? As the world continues to urbanise, the voices calling for rural preservation may well grow louder. But change is inevitable. We know that the world is going to see new cities emerging from the dust and current cities growing into megacities, but the future of the countryside is less clear.",
+    "passage": "With population increases and global urbanisation ever accelerating, much attention is focused on the sustainability of our cities and scarce attention is paid to the countryside. Rural life is associated with closely-knit communities, sense of belonging, and a simple, tranquil life. Yet whilst some or all of these elements exist in the countryside, so do conservatism and a lack of employment opportunities. And it is mostly due to the latter that rural communities are suffering. Attracted by the improved economics of urban areas, country-dwellers across the world are moving out, contributing to the excessive crowdedness of densely populated cities, and leaving the countryside in desolation. So how can the countryside ensure its survival among these changes； or should it at all? Due to both the distance between residences and facilities and often intermittent public transport, those living in the countryside are heavier automobile users. Rural dwellers also use more energy maintaining their mostly detached buildings. We may be piled up like boxes in the city, but this brings energy efficiency that the countryside cannot match. Rural energy requirements result in higher carbon emissions per person than in the city, so it is actually irresponsible to endorse such a lifestyle choice. Protecting the countryside is a hot topic. Those who have made their fortunes in the city often buy second homes in the countryside, visiting intermittently for a sample of a supposedly simple life. The side-effect of this is that house prices are pushed up due to increased demand, leaving them unaffordable for local people. A solution has yet to be found for this challenge, for market forces are further forcing residents out of the countryside. For those who believe in rural preservation, this is deplorable. Whilst an idealised view of the countryside is common, the reality is that rural life has continuously evolved. Industrialisation brought an increase in divisions of labour, changing social links between rural people. The internet has introduced once foreign cultures into the countryside. Improved travel connections and affordability have made the world more accessible, creating a 44global villageConsidering these changes, surely an evolving countryside is inevitable. Perhaps the countryside should also prepare itself for massive population increases in the future. With cities across the world growing rapidly, how will the current urban generation respond to the inevitable social changes of mass urbanisation? Will the longing for a simpler life become stronger, fueling a rural renaissance? As the world continues to urbanise, the voices calling for rural preservation may well grow louder. But change is inevitable. We know that the world is going to see new cities emerging from the dust and current cities growing into megacities, but the future of the countryside is less clear.",
     "questions": [
      {
       "no": 46,
@@ -3529,7 +3524,7 @@ window.CET6_PAPERS = [
        "It is going to be harder for the locals.",
        "It is going to resemble that of cities.",
        "It is less Hkely to stay static.",
-       "It is less easy to envisage. Passage Two"
+       "It is less easy to envisage."
       ],
       "answer": "D",
       "analysis": ""
@@ -3537,7 +3532,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Statements, like u beauty is in the eye of the beholder (观看者)\"are rarely questioned. They've become so embedded in our consciousness that people think it's absurd to think otherwise. It might be useful, however, to at least push back on this assumption because people evaluate environment, situations, and people aesthetically. We may find that we still believe it is correct, but we may also find that there is a lot more to the situation than you suppose. A recent study exploring aesthetic taste was published in Cognition. The results from this study show that people agree very much in their aesthetic evaluation of natural objects, but they disagree more about artifacts, or human-made objects. The study found that shared taste was most common for faces and natural landscapes, but least common among works of architecture and art. The hypothesis is the commonly pleasing features, like proportion or symmetry, are at work. Preferences for natural scenes might be learned through life experiences. Factors like habitability, safety, and openness might be preferred as people develop. Some of the details of landscapes change, but the basics are more common, e. g ., water, open spaces, and signs of care. Art and architecture, unlike natural spaces, do not have the same level of exposure. So, people do not have the same level of shared taste. It's possible that the lower amount of agreement in the shared taste of artifacts has to do more with elements of style, rather than ^behavioral consequences, ,. All of the consequences seem reasonable (or at least possible), but I think there might be an interesting 试题册・2024年12月六级真题(二)15 philosophical conclusion that they did not draw. It seems that there is an objective ground to our aesthetic preferences or evaluations. I am not saying this would mean beauty is completely objective, just that there could possibly be general objective principles at work, i. e. , beauty is not simply in the eye of the beholder. Nature exhibits some of the universal aesthetic features, such as radiance, in a common way throughout the world. It's not exactly the same everywhere, but it is common. For example, a sunset is similar enough in different places to warrant almost universal appeal. Possible universal principles of beauty—such as proportion, fittingness, radiance, and others—are general categories, which allow for a wide array of embodiments. When people get involved in making artifacts in architecture or art, they apply these very general concepts in unique ways. But the way they applied the principle may not have universal appeal. This is why it's important to experience diverse cultures and their artifacts because it opens us up to different ways of approaching or constructing beauty. And it is always good to question our assumptions.",
+    "passage": "Statements, like u beauty is in the eye of the beholder (观看者)\"are rarely questioned. They've become so embedded in our consciousness that people think it's absurd to think otherwise. It might be useful, however, to at least push back on this assumption because people evaluate environment, situations, and people aesthetically. We may find that we still believe it is correct, but we may also find that there is a lot more to the situation than you suppose. A recent study exploring aesthetic taste was published in Cognition. The results from this study show that people agree very much in their aesthetic evaluation of natural objects, but they disagree more about artifacts, or human-made objects. The study found that shared taste was most common for faces and natural landscapes, but least common among works of architecture and art. The hypothesis is the commonly pleasing features, like proportion or symmetry, are at work. Preferences for natural scenes might be learned through life experiences. Factors like habitability, safety, and openness might be preferred as people develop. Some of the details of landscapes change, but the basics are more common, e. g ., water, open spaces, and signs of care. Art and architecture, unlike natural spaces, do not have the same level of exposure. So, people do not have the same level of shared taste. It's possible that the lower amount of agreement in the shared taste of artifacts has to do more with elements of style, rather than ^behavioral consequences, ,. All of the consequences seem reasonable (or at least possible), but I think there might be an interesting philosophical conclusion that they did not draw. It seems that there is an objective ground to our aesthetic preferences or evaluations. I am not saying this would mean beauty is completely objective, just that there could possibly be general objective principles at work, i. e. , beauty is not simply in the eye of the beholder. Nature exhibits some of the universal aesthetic features, such as radiance, in a common way throughout the world. It's not exactly the same everywhere, but it is common. For example, a sunset is similar enough in different places to warrant almost universal appeal. Possible universal principles of beauty—such as proportion, fittingness, radiance, and others—are general categories, which allow for a wide array of embodiments. When people get involved in making artifacts in architecture or art, they apply these very general concepts in unique ways. But the way they applied the principle may not have universal appeal. This is why it's important to experience diverse cultures and their artifacts because it opens us up to different ways of approaching or constructing beauty. And it is always good to question our assumptions.",
     "questions": [
      {
       "no": 51,
@@ -3670,7 +3665,7 @@ window.CET6_PAPERS = [
         "To avoid offending the recipients.",
         "To show her unique writing style.",
         "To save time.",
-        "To be frank. Questions 5 to 8 are based on the conversation you have just heard."
+        "To be frank."
        ],
        "answer": "C",
        "analysis": ""
@@ -3723,7 +3718,7 @@ window.CET6_PAPERS = [
         "Problematic.",
         "Competitive.",
         "Inconsistent.",
-        "Trustworthy. 试题册-2024年12月六级真题(一)1 Section B Directions ：In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question，you must choose the best answer from the four choices marked"
+        "Trustworthy."
        ],
        "answer": "C",
        "analysis": ""
@@ -3764,7 +3759,7 @@ window.CET6_PAPERS = [
         "Innovate technologies to ensure the safety of users5 accounts.",
         "Provide incentives for the application of creative passwords.",
         "Explore the possibility of using simpler secret codes.",
-        "Take steps to encourage users to log in more often. Questions 12 to 15 are based on the passage you have just heard."
+        "Take steps to encourage users to log in more often."
        ],
        "answer": "B",
        "analysis": ""
@@ -3817,7 +3812,7 @@ window.CET6_PAPERS = [
         "They will not be able to take the place of human personal trainers.",
         "They will not be able to comprehend some of the profiles users put in.",
         "They cannot lead to optimal results with their mathematical approach.",
-        "They cannot match humans in arranging meticulous workout schedules. Section C Directions：In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A ) , B ), C) and D ). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "They cannot match humans in arranging meticulous workout schedules."
        ],
        "answer": "B",
        "analysis": ""
@@ -3858,7 +3853,7 @@ window.CET6_PAPERS = [
         "Make independent descriptions of cultures around the world.",
         "Strive to understand the basic differences between peoples.",
         "Appreciate the foundational value of the existing data.",
-        "Carry out systematic field studies to gather new data. 试题册・2024年12月六级真题(一)2 Questions 19 to 21 are based on the recording you have just heard."
+        "Carry out systematic field studies to gather new data."
        ],
        "answer": "A",
        "analysis": ""
@@ -3899,7 +3894,7 @@ window.CET6_PAPERS = [
         "Enhance the taste.",
         "Make predictions.",
         "Identify distinct flavors.",
-        "Enrich the eating experience. Questions 22 to 25 are based on the recording you have just heard."
+        "Enrich the eating experience."
        ],
        "answer": "B",
        "analysis": ""
@@ -3962,7 +3957,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. With the rapid progress in the economy, it is natural that people's ideology is bound for change. Being {{26}} is no longer a virtue to some people, and they are not alone in holding this view. Each might have different viewpoints on how to lead one's lifestyle： some prefer simplicity, some love luxuries, some spend {{27}} , some accumulate as much as they can like a country mouse. As I was born poor and in the countryside, the simple rural life seldom loses its {{28}} to me, but as my station changes, I have an opportunity to {{29}} with the newly rich, an experience which has revolutionized my view of lifestyle. It is evil or sinful to spend little and to save much, an idea only recently being revealed to me. Actually the whole world is in a {{30}} to borrow and to spend, with the USA leading the trend. The USA is still the richest and most powerful country in the world, but the {{31}} is that they borrow money from us. Though a {{32}} of economics, at least I know that investing with borrowed money will turn the borrower into the {{33}} rather than the decent and kind lender. An apparent case is real estate. Those who are {{34}} and have got loans from the bank become relatively rich by selling their purchased home at a price several folds higher. Even education is not immune from this theory. Many of those poor parents who have the vision to send their children to college have benefited from this investment, even though 试题册-2024年12月六级真题(一)3 they have to {{35}} a living. It is reasonable to conclude that spending is praiseworthy, supposing it is not beyond your means.",
+   "passage": "You may not use any of the words in the bank more than once. With the rapid progress in the economy, it is natural that people's ideology is bound for change. Being {{26}} is no longer a virtue to some people, and they are not alone in holding this view. Each might have different viewpoints on how to lead one's lifestyle： some prefer simplicity, some love luxuries, some spend {{27}} , some accumulate as much as they can like a country mouse. As I was born poor and in the countryside, the simple rural life seldom loses its {{28}} to me, but as my station changes, I have an opportunity to {{29}} with the newly rich, an experience which has revolutionized my view of lifestyle. It is evil or sinful to spend little and to save much, an idea only recently being revealed to me. Actually the whole world is in a {{30}} to borrow and to spend, with the USA leading the trend. The USA is still the richest and most powerful country in the world, but the {{31}} is that they borrow money from us. Though a {{32}} of economics, at least I know that investing with borrowed money will turn the borrower into the {{33}} rather than the decent and kind lender. An apparent case is real estate. Those who are {{34}} and have got loans from the bank become relatively rich by selling their purchased home at a price several folds higher. Even education is not immune from this theory. Many of those poor parents who have the vision to send their children to college have benefited from this investment, even though they have to {{35}} a living. It is reasonable to conclude that spending is praiseworthy, supposing it is not beyond your means.",
    "bank": [
     {
      "letter": "A",
@@ -4102,7 +4097,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "F",
-     "text": "Food security experts agree. \"There is no food insecurity in the world, there is food ignorance,“ says Cecilia Tortajada, a senior research fellow at the Institute of Water Policy at the National University of Singapore. 44Whenever we have native crops we tend to disregard them as if they were not valuable but they are,“ she adds. 试题册-2024年12月六级真题（一）4"
+     "text": "Food security experts agree. \"There is no food insecurity in the world, there is food ignorance,“ says Cecilia Tortajada, a senior research fellow at the Institute of Water Policy at the National University of Singapore. 44Whenever we have native crops we tend to disregard them as if they were not valuable but they are,“ she adds."
     },
     {
      "letter": "G",
@@ -4134,7 +4129,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "N",
-     "text": "A key obstacle to promoting fading local crops in Malaysia, for example, is “ the obsession with imported products\"，says Jenifer Kuah, co-founder of a restaurant that champions locally-sourced food in an affluent suburb of Kuala Lumpur. Customers at Sitka, regarded as a pioneer in the country's 试题册-2024年12月六级真题(一)5 small farm-to-table dining scene, still seek foreign ingredients as a ustatus symbol\"，she says."
+     "text": "A key obstacle to promoting fading local crops in Malaysia, for example, is “ the obsession with imported products\"，says Jenifer Kuah, co-founder of a restaurant that champions locally-sourced food in an affluent suburb of Kuala Lumpur. Customers at Sitka, regarded as a pioneer in the country's small farm-to-table dining scene, still seek foreign ingredients as a ustatus symbol\"，she says."
     },
     {
      "letter": "O",
@@ -4196,7 +4191,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions ： There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A ), B ), C) and D ). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Imagine you're an alien sent to Earth to document the behaviour of the mammals inhabiting the planet. You stumble into a movie theatre that's showing the latest Hollywood horror film. Several dozen humans are gathered together in a dark, undecorated room. They're all staring at a rectangular area on which patterns of light change rapidly. They are clearly in a state of high arousal. Their heart rate is elevated, they occasionally glance around nervously, and they sometimes jump collectively in their seats, and emit high-pitched warning calls. Eventually, the lights come up and the rectangular screen goes black. The humans stand up and leave the room, chatting and laughing, and showing signs of pleasure. Why do these humans voluntarily expose themselves to what appears to be a deeply unpleasant experience? And why do they react so strongly to those patterns of light on a screen? I am fascinated with the paradox of horror一the strange fact that many people seek out scary entertainment. I think the answer to the puzzle lies in human nature. My research suggests that we humans evolved to find pleasure in situations that allow us to experience negative emotions in a safe context. You can see these elements of horror in children's games. Take hide-andseek for example, which is a simulation of a predator-prey interaction. The kid hides and the adult pretends to be a predator, searching for the child while howling like a dangerous beast. 试题册-2024年12月六级真题(一)6 This simulation gives the child crucial information about how to avoid becoming prey, and children tend to find that kind of activity deeply satisfying, presumably because it gives them a safe experience of a potentially catastrophic scenario. They find it pleasurable, and pleasure is evolution's way of motivating us toward adaptive behaviour. Horror is pleasurable to many people because it lets us play with negative emotions and develop coping strategies. We learn what it feels like to be truly afraid, and we learn how to handle negative emotion. How, then, does horror work? My research suggests that horror works by exploiting an ancient set of biological defence mechanisms—an evolved fear system, which we share with other animals. But humans are uniquely imaginative, and we use our evolved imagination to travel into virtual worlds that are full of danger. There are good reasons for watching a horror film, even if you're not a loyal horror fan. If you make it through the film in one piece, you511 probably experience a strong sense of mastery, a sense that you were able to make it through an appalling experience. Anyway, watching a horror film makes you better at handling your own fear, and who knows when that will become critically relevant?",
+    "passage": "Imagine you're an alien sent to Earth to document the behaviour of the mammals inhabiting the planet. You stumble into a movie theatre that's showing the latest Hollywood horror film. Several dozen humans are gathered together in a dark, undecorated room. They're all staring at a rectangular area on which patterns of light change rapidly. They are clearly in a state of high arousal. Their heart rate is elevated, they occasionally glance around nervously, and they sometimes jump collectively in their seats, and emit high-pitched warning calls. Eventually, the lights come up and the rectangular screen goes black. The humans stand up and leave the room, chatting and laughing, and showing signs of pleasure. Why do these humans voluntarily expose themselves to what appears to be a deeply unpleasant experience? And why do they react so strongly to those patterns of light on a screen? I am fascinated with the paradox of horror一the strange fact that many people seek out scary entertainment. I think the answer to the puzzle lies in human nature. My research suggests that we humans evolved to find pleasure in situations that allow us to experience negative emotions in a safe context. You can see these elements of horror in children's games. Take hide-andseek for example, which is a simulation of a predator-prey interaction. The kid hides and the adult pretends to be a predator, searching for the child while howling like a dangerous beast. This simulation gives the child crucial information about how to avoid becoming prey, and children tend to find that kind of activity deeply satisfying, presumably because it gives them a safe experience of a potentially catastrophic scenario. They find it pleasurable, and pleasure is evolution's way of motivating us toward adaptive behaviour. Horror is pleasurable to many people because it lets us play with negative emotions and develop coping strategies. We learn what it feels like to be truly afraid, and we learn how to handle negative emotion. How, then, does horror work? My research suggests that horror works by exploiting an ancient set of biological defence mechanisms—an evolved fear system, which we share with other animals. But humans are uniquely imaginative, and we use our evolved imagination to travel into virtual worlds that are full of danger. There are good reasons for watching a horror film, even if you're not a loyal horror fan. If you make it through the film in one piece, you511 probably experience a strong sense of mastery, a sense that you were able to make it through an appalling experience. Anyway, watching a horror film makes you better at handling your own fear, and who knows when that will become critically relevant?",
     "questions": [
      {
       "no": 46,
@@ -4253,7 +4248,7 @@ window.CET6_PAPERS = [
        "A strong sense of clear relevance.",
        "A profound sense of good fortune.",
        "A profound sense of intense relief.",
-       "A strong sense of being in control. Passage Two"
+       "A strong sense of being in control."
       ],
       "answer": "D",
       "analysis": ""
@@ -4261,7 +4256,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "An awakening has been taking place in the physical world against the beauty model that has been dictated to us for years. But in the digital arena, social media determines what is considered beautiful. The two opposing struggles are taking place in parallel. In the physical world, the struggle goes against the underlying pressure exerted on women to conform to an unrealistic beauty ideal. As part of the struggle, various media outlets have presented women whose bodies don't correspond to the so-called ideal. All those women who had previously been excluded from the covers of magazines, television series and the public agenda, have become “legitimate”. At the same time, a group of influencers have begun to upload to social media photos of themselves without makeup, and even photos in which they highlight supposed flaws. Technology has reshaped our beauty ideal and is doing a great job communicating that message to the masses. One of the bizarre legacies of the past decade is the popularity of the “cyborg look\"，which illustrates what Americans will look like in 2050. The cyborg look spread rapidly. Today, however, the Instagram face has become the new beauty ideal. The internalization of accepted beauty norms is much more effective when there is active involvement in 试题册-2024年12月六级真题(一)7 the learning process. The active involvement of users is reflected in the gamified (游戏化的)interaction offered by the social media platforms—the ability to like, write a comment, compare, share. Once the desired beauty ideal has been internalized, users are given tools or features to change their appearance to suit the accepted beauty ideal such as editing the image, choosing the ideal filter, the right background. A survey conducted in the United States revealed that more than 50% filter the images before posting them. And you will not be surprised to hear that the majority of them are women. One of the significant consequences of obsessive filtering is the emerging tendency to treat oneself as an object to be observed and valued, in the same way another person observes and judges from the side. The effect of the filters is already far beyond amiable amusement. The filters and the entire game played on the networks affect the mental health of the users. According to a study, apps like Instagram, Snapchat and FaceTune allow users to achieve a level of perfection that was previously only observed in beauty magazines. Even though humanity has always cherished beauty, in the last decade our obsession with looks has reached an unprecedented peak. The time spent on social media creates an urge to achieve an impossible beauty ideal so powerful that the only thing that can fix it is not cosmetic intervention, but mental health care.",
+    "passage": "An awakening has been taking place in the physical world against the beauty model that has been dictated to us for years. But in the digital arena, social media determines what is considered beautiful. The two opposing struggles are taking place in parallel. In the physical world, the struggle goes against the underlying pressure exerted on women to conform to an unrealistic beauty ideal. As part of the struggle, various media outlets have presented women whose bodies don't correspond to the so-called ideal. All those women who had previously been excluded from the covers of magazines, television series and the public agenda, have become “legitimate”. At the same time, a group of influencers have begun to upload to social media photos of themselves without makeup, and even photos in which they highlight supposed flaws. Technology has reshaped our beauty ideal and is doing a great job communicating that message to the masses. One of the bizarre legacies of the past decade is the popularity of the “cyborg look\"，which illustrates what Americans will look like in 2050. The cyborg look spread rapidly. Today, however, the Instagram face has become the new beauty ideal. The internalization of accepted beauty norms is much more effective when there is active involvement in the learning process. The active involvement of users is reflected in the gamified (游戏化的)interaction offered by the social media platforms—the ability to like, write a comment, compare, share. Once the desired beauty ideal has been internalized, users are given tools or features to change their appearance to suit the accepted beauty ideal such as editing the image, choosing the ideal filter, the right background. A survey conducted in the United States revealed that more than 50% filter the images before posting them. And you will not be surprised to hear that the majority of them are women. One of the significant consequences of obsessive filtering is the emerging tendency to treat oneself as an object to be observed and valued, in the same way another person observes and judges from the side. The effect of the filters is already far beyond amiable amusement. The filters and the entire game played on the networks affect the mental health of the users. According to a study, apps like Instagram, Snapchat and FaceTune allow users to achieve a level of perfection that was previously only observed in beauty magazines. Even though humanity has always cherished beauty, in the last decade our obsession with looks has reached an unprecedented peak. The time spent on social media creates an urge to achieve an impossible beauty ideal so powerful that the only thing that can fix it is not cosmetic intervention, but mental health care.",
     "questions": [
      {
       "no": 51,
@@ -4394,7 +4389,7 @@ window.CET6_PAPERS = [
         "It is a potential market for food and beverage.",
         "It is very attractive for real estate developers.",
         "It is a negligible market for his company.",
-        "It is very different from other markets. Questions 5 to 8 are based on the conversation you havejust heard."
+        "It is very different from other markets."
        ],
        "answer": "C",
        "analysis": ""
@@ -4447,7 +4442,7 @@ window.CET6_PAPERS = [
         "Use professional equipment.",
         "Climb to the nearby heights",
         "Fix their eyes due north",
-        "Make use ofphone apps Section B Directions: In this section,you will hear twopassages.At the end of each passage,you will hear three or four questions.Both thepassage and the questions will be spoken only once.After you hear a question,you must choose the best answer from the four choices marked A),B),C)and D).Then mark the corresponding letter on Answer Sheet I with a single line through the centre Questions 9 to 11 are based on the passage you have just heard."
+        "Make use ofphone apps"
        ],
        "answer": "D",
        "analysis": ""
@@ -4488,7 +4483,7 @@ window.CET6_PAPERS = [
         "Increased consumers'expenses.",
         "Greater risk of chronic diseases.",
         "People's misunderstanding of nutrition.",
-        "Children's dislike for unprocessed foods Questions 12 to 15 are based on the passage you have just heard."
+        "Children's dislike for unprocessed foods"
        ],
        "answer": "B",
        "analysis": ""
@@ -4541,7 +4536,7 @@ window.CET6_PAPERS = [
         "It is key to a company's survival.",
         "It shapes and focuses problems.",
         "It is essential to meeting challenges",
-        "It thrives best when constrained. Section C Directions:In this section,you will hear three recordingsoflectures or talks followed by three or four questions. The recordings will be played only once.After you hear a question,you must choose the best answer from the four choices marked A),B),C)and D).Then mark the corresponding letter onAnswer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you havejust heard."
+        "It thrives best when constrained."
        ],
        "answer": "D",
        "analysis": ""
@@ -4582,7 +4577,7 @@ window.CET6_PAPERS = [
         "The fox.",
         "The owl.",
         "The shark",
-        "The turtle. Questions 19 to 21 are based on the recording you have just heard."
+        "The turtle."
        ],
        "answer": "B",
        "analysis": ""
@@ -4623,7 +4618,7 @@ window.CET6_PAPERS = [
         "It dwarfs all other efforts to conserve,protect and restore biodiversity on earth",
         "It is costly to get started and requires thejoint efforts of thousands of scientists",
         "It can help to bringback the large numbers of plants and animals that have gone extinct",
-        "It is the most exciting,most relevant,mosttimely and most internationally inspirational Questions 22 to 25 are based on the recording you havejust heard."
+        "It is the most exciting,most relevant,mosttimely and most internationally inspirational"
        ],
        "answer": "D",
        "analysis": ""
@@ -4686,7 +4681,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre.You may not use anyof the words in the bank more than once A rainbow is a multi-colored,arc-shaped phenomenon that can appear in the sky.The colors of a rainbow are produced by the reflection and {{26}} _of light through water droplets( 小滴)present in the atmosphere.An observer may {{27}} _a rainbow to be located either near or far away,but this phenomenon is not actually located at any specific spot.Instead,the appearance of a rainbow depends entirely upon the position of the observer in {{28}} to the direction of light.In essence,a rainbow is an {{29}} illusion. Rainbows present a {{30}} made up of seven colors in a specific order.In fact,school children in many English-speaking countries are taught to remember the name“Roy G.Biv”as an aid for remembering the colors of a rainbow and their order.“Roy G.Biv” {{31}} for:red,orange,yellow,green,blue,indigo,and violet.The outer edge of the rainbow arc is red,while the inner edge is violet. A rainbow is formed when light (generally sunlight)passes through water droplets {{32}} in the atmosphere. The light waves change direction as they pass through the water droplets,resulting in two processes:reflction and refraction ( 折射) .When light reflects off a water droplet,it simply {{33}} _back in the opposite direction from where it {{34}} .When light refracts,it takes a different direction.Some individuals refer to refracted light as “bent light waves.”A rainbow is formed because white light enters the water droplet,where it bends in several different directions.When these bent light waves reach the other side of thewater droplet,they reflect back out of thedroplet instead of {{35}} passing through the water.Since the white light is separated inside of the water,the refracted light appears as separate colors to the human eye.",
+   "passage": "You may not use anyof the words in the bank more than once A rainbow is a multi-colored,arc-shaped phenomenon that can appear in the sky.The colors of a rainbow are produced by the reflection and {{26}} _of light through water droplets( 小滴)present in the atmosphere.An observer may {{27}} _a rainbow to be located either near or far away,but this phenomenon is not actually located at any specific spot.Instead,the appearance of a rainbow depends entirely upon the position of the observer in {{28}} to the direction of light.In essence,a rainbow is an {{29}} illusion. Rainbows present a {{30}} made up of seven colors in a specific order.In fact,school children in many English-speaking countries are taught to remember the name“Roy G.Biv”as an aid for remembering the colors of a rainbow and their order.“Roy G.Biv” {{31}} for:red,orange,yellow,green,blue,indigo,and violet.The outer edge of the rainbow arc is red,while the inner edge is violet. A rainbow is formed when light (generally sunlight)passes through water droplets {{32}} in the atmosphere. The light waves change direction as they pass through the water droplets,resulting in two processes:reflction and refraction ( 折射) .When light reflects off a water droplet,it simply {{33}} _back in the opposite direction from where it {{34}} .When light refracts,it takes a different direction.Some individuals refer to refracted light as “bent light waves.”A rainbow is formed because white light enters the water droplet,where it bends in several different directions.When these bent light waves reach the other side of thewater droplet,they reflect back out of thedroplet instead of {{35}} passing through the water.Since the white light is separated inside of the water,the refracted light appears as separate colors to the human eye.",
    "bank": [
     {
      "letter": "A",
@@ -4916,7 +4911,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section.Each passage is followed by some questions or unfinished statements.For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with asingle line through the centre. Passage One Sarcasm andjazzhave something surprisingly in common:You know them when you hear them.Sarcasm is mostly understood through tone of voice,which is used to portray the opposite of the literal words.For example, when someone says,“Well,that's exactly what I need right now,”their tone can tell you it's not what they need at all. Most frequently,sarcasm highlights an irritation or is,quite simply,mean If you want to be happier and improve your relationships,cut out sarcasm.Why?Because sarcasm is actually hostility disguised as humor. Despite smiling outwardly,many people who receive sarcastic comments feel put down and often think the sarcastic person is rude,or contemptible.Indeed,it's not surprising that the origin of the word sarcasm derives from the Greek word“sarkazein”which literally means “to tear or strip the flesh off.”Hence,it's no wonder that sarcasm is often preceded by the word“cutting”and that it hurts. What's more,since actions strongly determine thoughts and feelings,when a person consistently acts sarcastically it may only serve to heighten their underlying hostility and insecurity.After all,when you come right down to it,sarcasm can be used as a subtle form of bullying—and most bullies are angry,insecure,or cowardly. Alternatively,when a person stops voicing negative comments,especially sarcastic ones,they may soon start to feel happier and more self-confident.Also,other people in their life benefit even more because they no longer have to hear the emotionally hurtful language of sarcasm. Now,I'm not saying all sarcasm is bad.Itmay just be betterused sparingly—like a potent spice in cooking. Too much of the spice,and the dish will be overwhelmed by it.Similarly,an occasional dash of sarcastic wit can spice up a chat and add an element ofhumor to it.But a big or steady serving of sarcasm will overwhelm the emotional flavor of any conversation and can taste very bitter to its recipient. So,tone down the sarcasm and work on clever wit instead,which is usually without any hostility and thus more appreciated by those you're communicating with.In essence,sarcasm is easy while true,harmless wit takes talent. Thus,the main difference between wit and sarcasm is that,as already stated,sarcasm is often hostility disguised as humor.It can be intended to hurt and is often bitter and biting.Witty statements are usually in response to someone's unhelpful remarks or behaviors,and the intent is to untangle and clarify the issue by emphasizing its absurdities.Sarcastic statements are expressed in a cutting manner;witty remarks are delivered with undisguised and harmless humor.",
+    "passage": "Sarcasm andjazzhave something surprisingly in common:You know them when you hear them.Sarcasm is mostly understood through tone of voice,which is used to portray the opposite of the literal words.For example, when someone says,“Well,that's exactly what I need right now,”their tone can tell you it's not what they need at all. Most frequently,sarcasm highlights an irritation or is,quite simply,mean If you want to be happier and improve your relationships,cut out sarcasm.Why?Because sarcasm is actually hostility disguised as humor. Despite smiling outwardly,many people who receive sarcastic comments feel put down and often think the sarcastic person is rude,or contemptible.Indeed,it's not surprising that the origin of the word sarcasm derives from the Greek word“sarkazein”which literally means “to tear or strip the flesh off.”Hence,it's no wonder that sarcasm is often preceded by the word“cutting”and that it hurts. What's more,since actions strongly determine thoughts and feelings,when a person consistently acts sarcastically it may only serve to heighten their underlying hostility and insecurity.After all,when you come right down to it,sarcasm can be used as a subtle form of bullying—and most bullies are angry,insecure,or cowardly. Alternatively,when a person stops voicing negative comments,especially sarcastic ones,they may soon start to feel happier and more self-confident.Also,other people in their life benefit even more because they no longer have to hear the emotionally hurtful language of sarcasm. Now,I'm not saying all sarcasm is bad.Itmay just be betterused sparingly—like a potent spice in cooking. Too much of the spice,and the dish will be overwhelmed by it.Similarly,an occasional dash of sarcastic wit can spice up a chat and add an element ofhumor to it.But a big or steady serving of sarcasm will overwhelm the emotional flavor of any conversation and can taste very bitter to its recipient. So,tone down the sarcasm and work on clever wit instead,which is usually without any hostility and thus more appreciated by those you're communicating with.In essence,sarcasm is easy while true,harmless wit takes talent. Thus,the main difference between wit and sarcasm is that,as already stated,sarcasm is often hostility disguised as humor.It can be intended to hurt and is often bitter and biting.Witty statements are usually in response to someone's unhelpful remarks or behaviors,and the intent is to untangle and clarify the issue by emphasizing its absurdities.Sarcastic statements are expressed in a cutting manner;witty remarks are delivered with undisguised and harmless humor.",
     "questions": [
      {
       "no": 46,
@@ -4973,7 +4968,7 @@ window.CET6_PAPERS = [
        "Their clarity.",
        "Their appreciation",
        "Their emphasis.",
-       "Their intention. Passage Two"
+       "Their intention."
       ],
       "answer": "D",
       "analysis": ""
@@ -5114,7 +5109,7 @@ window.CET6_PAPERS = [
         "One-tenth of it is sugar",
         "It looks healthy and attractive.",
         "One's fancy may be tickled by it.",
-        "It contains an assortment ofnutrients. Questions 5 to 8 are based on the conversation you have just heard."
+        "It contains an assortment ofnutrients."
        ],
        "answer": "A",
        "analysis": ""
@@ -5167,7 +5162,7 @@ window.CET6_PAPERS = [
         "They have helped boost the local economy.",
         "They have made the residents unusually proud.",
         "They have contributed considerably to its popularity.",
-        "They have brought happiness to everyone in the village. Section B Directions: In this section,you will hear two passages.At the end ofeach passage,you will hearthree or four questions.Both the passage and the questions will be spoken only once.Afier you hear a question,you must choose the best answer from the four choices markedA),B),C)and D).Then mark the corresponding letter on Answer Sheet I with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "They have brought happiness to everyone in the village."
        ],
        "answer": "A",
        "analysis": ""
@@ -5208,7 +5203,7 @@ window.CET6_PAPERS = [
         "Replace humans in exploratory tasks",
         "Perform tasks in tightly confined spaces.",
         "Explore the structure of clogged arteries.",
-        "Assist surgeons in highly complex surgery Questions 12 to 15 are based on the passage you have just heard."
+        "Assist surgeons in highly complex surgery"
        ],
        "answer": "B",
        "analysis": ""
@@ -5261,7 +5256,7 @@ window.CET6_PAPERS = [
         "It is in fact quite possible to nurture a passion for sleep.",
         "Babies can severelydisrupt their parents'sleep patterns",
         "Being forced to rise early differs from being an early bird.",
-        "New parents are forced to jump out of bed at the crack of dawn Section C Directions: In this section,you will hear three recordings oflectures or talksfollowed by three orfour questions. The recordings will be played only once.After you hear a question,you must choose the best answer from the four choices marked A),B),C)and D).Then mark the corresponding letter onAnswer Sheet I with a single line through the centre Questions 16 to 18 are based on the recording you have just heard."
+        "New parents are forced to jump out of bed at the crack of dawn"
        ],
        "answer": "C",
        "analysis": ""
@@ -5302,7 +5297,7 @@ window.CET6_PAPERS = [
         "They apparently have little to do with moderate beliefs",
         "They don't reflect the changes of view on physical punishment",
         "They may not apply to changes to extreme or deeply held beliefs.",
-        "They are unlikely to alter people's position without more evidence Questions 19 to 21 are based on the recording you havejust heard."
+        "They are unlikely to alter people's position without more evidence"
        ],
        "answer": "C",
        "analysis": ""
@@ -5343,7 +5338,7 @@ window.CET6_PAPERS = [
         "The meaning of motherhood has changed considerably.",
         "More and more mothers go shopping to treat themselves.",
         "More mothers have adult children celebrating the holiday.",
-        "The number of American mothers has been growing steadily Questions 22 to 25 are based on the recording you have just heard."
+        "The number of American mothers has been growing steadily"
        ],
        "answer": "C",
        "analysis": ""
@@ -5406,7 +5401,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "ReadingComprehension (40minutes) Section A with a single line through the centre.You maynot use any ofthe words in the bank more than once. The Sun Is Also a Star is a truly lovely story of love,romance,fate,and destiny. Natasha is a Jamaican-born immigrant living {{26}} in America,not by choice exactly.Her parents brought her over and created the situation she {{27}} to be out of. Daniel is an American born of Korean immigrants.He believes in true love,fate,and all that other nonsense thatNatasha {{28}} through scientific reasoning. Daniel and Natasha meet by {{29}} _on the streets of New York on the day that she is to be {{30}} .She doesn't tll him that but does allow him to keep her company while he tries to get her to fall in love with him over the course of the day. Natasha is me.I found her so similar to myself.She's scientifically-minded,practical,somewhat cynical, and always {{31}} _.Her obsession with the universe through a scientific lens is infectious and I {{32}} Daniel seeing that too Daniel is charming and passionate and has a way with words that even {{33}} Natasha's tough outer shell By the end of the book I fell in love with both of them I used to find romance stories to always be cheap or laughable.I think now I can see the value in escaping into a story of pure optimism.I got {{34}} in The Sun Is Also a Star and finishedit cover to cover in a weekend.I couldn't wait to get to what I hoped would be a happy ending. It's nice every once in a while to give in to magic.It doesn't have to be a hard fantasy novel with actual spells,it can be the magic found between two people who just have that special something.That {{35}} that causes them to react and spark when they're near each other",
+   "passage": "You maynot use any ofthe words in the bank more than once. The Sun Is Also a Star is a truly lovely story of love,romance,fate,and destiny. Natasha is a Jamaican-born immigrant living {{26}} in America,not by choice exactly.Her parents brought her over and created the situation she {{27}} to be out of. Daniel is an American born of Korean immigrants.He believes in true love,fate,and all that other nonsense thatNatasha {{28}} through scientific reasoning. Daniel and Natasha meet by {{29}} _on the streets of New York on the day that she is to be {{30}} .She doesn't tll him that but does allow him to keep her company while he tries to get her to fall in love with him over the course of the day. Natasha is me.I found her so similar to myself.She's scientifically-minded,practical,somewhat cynical, and always {{31}} _.Her obsession with the universe through a scientific lens is infectious and I {{32}} Daniel seeing that too Daniel is charming and passionate and has a way with words that even {{33}} Natasha's tough outer shell By the end of the book I fell in love with both of them I used to find romance stories to always be cheap or laughable.I think now I can see the value in escaping into a story of pure optimism.I got {{34}} in The Sun Is Also a Star and finishedit cover to cover in a weekend.I couldn't wait to get to what I hoped would be a happy ending. It's nice every once in a while to give in to magic.It doesn't have to be a hard fantasy novel with actual spells,it can be the magic found between two people who just have that special something.That {{35}} that causes them to react and spark when they're near each other",
    "bank": [
     {
      "letter": "A",
@@ -5606,7 +5601,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 42,
-     "statement": "Perfectionists focus too much on their big target and neglect celebrating the small gains they make in the process. 编者注：“长阅读”题型Directions规定：Youmaychoosea paragraphmorethanonce,即同一个段落可能不止针对一 道题，故会出现本套题第39题和第45题同选K段的情况，请读者知悉。",
+     "statement": "Perfectionists focus too much on their big target and neglect celebrating the small gains they make in the process.",
      "answer": "J"
     },
     {
@@ -5621,14 +5616,14 @@ window.CET6_PAPERS = [
     },
     {
      "no": 45,
-     "statement": "Without a happy mood,it seems that our wisdom to adopt a different behavior vanishes Section C Directions: There are 2 passages in this section.Each passage is followed by some questions or unfinished statements.For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and markthe corresponding letter on AnswerSheet 2 with a single line through the centre.",
+     "statement": "Without a happy mood, it seems that our wisdom to adopt a different behavior vanishes.",
      "answer": "K"
     }
    ]
   },
   "careful": [
    {
-    "passage": "Passage One The“American Dream”promises that in the Land of Opportunity,any individual can climb the economic ladder and prosper through hard work and ambition alone.And yet,young Americans today are struggling to earn more thantheir parents did at the same age,and upward mobility in the US actuallycompares unfavourably tothat of other industrialised nations. So why does the idea of the American Dream persist?A new study in the American Journal of Political Science identifies one factor that has been overlooked:the influence of reality TV. Realityshows have come to dominate US television over the past 20 years,notes Eunji Kimfrom Vanderbilt University.And the overwhelming majority of these have a“rags-to-riches”storyline:they feature ordinary Americans whowork hard to achieve great economic success.And while these programmes are regularly among the most-watched shows,news broadcasts—which paint amore realistic view of the economic hardship faced by millions of Americans—get a much smaller proportion of the viewership Rags-to-riches stories are wbiquitous(无处不在的)on TV—but does watching these programmes actually convince people that economic mobility is easily attainable?To find out,Kim's team had participants watch a 5-minute clip from a reality show with a rags-to-riches storyline.Control participants watched a clip from a reality show that didn't have a rags-to-riches story.After watching the shows,participants rated how much they agreed with four statements relating to the American Dream The results showed that those who'd watched a rags-to-riches clip did indeed have a significantly greater belief in theAmerican Dream.Interestingly,when participants were separated by party affliation,this effect was significant among Republicans but not Democrats,suggesting that the kind of messages implicit in these TV shows may play into people's existing socioeconomic beliefs. Kim also conducted a survey of 3,000 US residents.They also rated the extent to which they believed success in life is related to various internal factors (such as ambition)and external factors (such as family wealth).Finally,they read a list of TV programmes and indicated which they regularly watched. Participants whowere heavy viewers of rags-to-riches programmes or frequent viewers had a stronger belief in the American Dream than those who never watched such shows. Kim concludes that “rags-to-riches entertainment media are an important cultural force that promotes and perpetuates beliefs in upward mobility”.And here's the problem:if people mistakenly believe that hard work is all that is needed for individuals to make a better life for themselves,they may be less supportive of policies that could actually combat inequality. “In this era of choice,entertainment media are what captures hearts and minds,”Kim writes.“Its political consequences are anythingbut trivial”.",
+    "passage": "The“American Dream”promises that in the Land of Opportunity,any individual can climb the economic ladder and prosper through hard work and ambition alone.And yet,young Americans today are struggling to earn more thantheir parents did at the same age,and upward mobility in the US actuallycompares unfavourably tothat of other industrialised nations. So why does the idea of the American Dream persist?A new study in the American Journal of Political Science identifies one factor that has been overlooked:the influence of reality TV. Realityshows have come to dominate US television over the past 20 years,notes Eunji Kimfrom Vanderbilt University.And the overwhelming majority of these have a“rags-to-riches”storyline:they feature ordinary Americans whowork hard to achieve great economic success.And while these programmes are regularly among the most-watched shows,news broadcasts—which paint amore realistic view of the economic hardship faced by millions of Americans—get a much smaller proportion of the viewership Rags-to-riches stories are wbiquitous(无处不在的)on TV—but does watching these programmes actually convince people that economic mobility is easily attainable?To find out,Kim's team had participants watch a 5-minute clip from a reality show with a rags-to-riches storyline.Control participants watched a clip from a reality show that didn't have a rags-to-riches story.After watching the shows,participants rated how much they agreed with four statements relating to the American Dream The results showed that those who'd watched a rags-to-riches clip did indeed have a significantly greater belief in theAmerican Dream.Interestingly,when participants were separated by party affliation,this effect was significant among Republicans but not Democrats,suggesting that the kind of messages implicit in these TV shows may play into people's existing socioeconomic beliefs. Kim also conducted a survey of 3,000 US residents.They also rated the extent to which they believed success in life is related to various internal factors (such as ambition)and external factors (such as family wealth).Finally,they read a list of TV programmes and indicated which they regularly watched. Participants whowere heavy viewers of rags-to-riches programmes or frequent viewers had a stronger belief in the American Dream than those who never watched such shows. Kim concludes that “rags-to-riches entertainment media are an important cultural force that promotes and perpetuates beliefs in upward mobility”.And here's the problem:if people mistakenly believe that hard work is all that is needed for individuals to make a better life for themselves,they may be less supportive of policies that could actually combat inequality. “In this era of choice,entertainment media are what captures hearts and minds,”Kim writes.“Its political consequences are anythingbut trivial”.",
     "questions": [
      {
       "no": 46,
@@ -5685,7 +5680,7 @@ window.CET6_PAPERS = [
        "They are likely to blame the government for their plight.",
        "They regard political consequences as anything but trivial.",
        "They respect individuals striving to climb the social ladder",
-       "They are less likely to approve of policies to fight inequality. Passage Two"
+       "They are less likely to approve of policies to fight inequality."
       ],
       "answer": "D",
       "analysis": ""
@@ -5825,7 +5820,7 @@ window.CET6_PAPERS = [
         "It is a potential market for food and beverage.",
         "It is very attractive for real estate developers.",
         "It is a negligible market for his company.",
-        "It is very different from other markets. Questions 5 to 8 are based on the conversation you havejust heard."
+        "It is very different from other markets."
        ],
        "answer": "C",
        "analysis": ""
@@ -5878,7 +5873,7 @@ window.CET6_PAPERS = [
         "Use professional equipment.",
         "Climb to the nearby heights",
         "Fix their eyes due north",
-        "Make use ofphone apps Section B Directions: In this section,you will hear twopassages.At the end of each passage,you will hear three or four questions.Both thepassage and the questions will be spoken only once.After you hear a question,you must choose the best answer from the four choices marked A),B),C)and D).Then mark the corresponding letter on Answer Sheet I with a single line through the centre Questions 9 to 11 are based on the passage you have just heard."
+        "Make use ofphone apps"
        ],
        "answer": "D",
        "analysis": ""
@@ -5919,7 +5914,7 @@ window.CET6_PAPERS = [
         "Increased consumers'expenses.",
         "Greater risk of chronic diseases.",
         "People's misunderstanding of nutrition.",
-        "Children's dislike for unprocessed foods Questions 12 to 15 are based on the passage you have just heard."
+        "Children's dislike for unprocessed foods"
        ],
        "answer": "B",
        "analysis": ""
@@ -5972,7 +5967,7 @@ window.CET6_PAPERS = [
         "It is key to a company's survival.",
         "It shapes and focuses problems.",
         "It is essential to meeting challenges",
-        "It thrives best when constrained. Section C Directions:In this section,you will hear three recordingsoflectures or talks followed by three or four questions. The recordings will be played only once.After you hear a question,you must choose the best answer from the four choices marked A),B),C)and D).Then mark the corresponding letter onAnswer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you havejust heard."
+        "It thrives best when constrained."
        ],
        "answer": "D",
        "analysis": ""
@@ -6013,7 +6008,7 @@ window.CET6_PAPERS = [
         "The fox.",
         "The owl.",
         "The shark",
-        "The turtle. Questions 19 to 21 are based on the recording you have just heard."
+        "The turtle."
        ],
        "answer": "B",
        "analysis": ""
@@ -6054,7 +6049,7 @@ window.CET6_PAPERS = [
         "It dwarfs all other efforts to conserve,protect and restore biodiversity on earth",
         "It is costly to get started and requires thejoint efforts of thousands of scientists",
         "It can help to bringback the large numbers of plants and animals that have gone extinct",
-        "It is the most exciting,most relevant,mosttimely and most internationally inspirational Questions 22 to 25 are based on the recording you havejust heard."
+        "It is the most exciting,most relevant,mosttimely and most internationally inspirational"
        ],
        "answer": "D",
        "analysis": ""
@@ -6117,7 +6112,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre.You may not use any ofthewords in the bank more than once. It's quite remarkable how different genres of music can spark unique feelings,emotions,and memories. Studies have shown that music can reduce stress and anxiety before surgeries and we are all attracted toward our own unique life soundtrack. If you're looking to {{26}} stress,you might want to give classical music a try. The sounds of classical music produce a calming effect letting {{27}} pleasure-inducing dopamine(多巴 胺)in the brain that helps control attention,learning and emotional responses.It can also turn down the body's stress response,resulting in an overall happier mood.It turns out a pleasant mood can lead to {{28}} in a person's thinking. Although there are many great {{29}} of classical music like Bach,Beethoven and Handel,none of these artists'music seems to have the same health effects as Mozart's does.According to researchers,listening to Mozart can increase brain wave activity and improve {{30}} function.Another study found that the distinctive features of Mozart's music trigger parts of the brain that are responsible for high-level mental functions.Even maternity {{31}} use Mozart to help newborn babies adapt to life outside of the mother's belly. It has been found that listening to classical music {{32}} _reduces a person's blood pressure.Researchers believe that the calming sounds of classical music may help your heart {{33}} from stress.Classical music can also be a great tool to help people who have trouble sleeping.One study found that students who had trouble sleeping slept better while they were listening to classical music. Whether classical music is something that you listen to on a regular basis or not,it wouldn't {{34}} totake time out of your day to listen to music that you find {{35}} .You will be surprised at how good it makes you feel and the potentially positive change in your health",
+   "passage": "You may not use any ofthewords in the bank more than once. It's quite remarkable how different genres of music can spark unique feelings,emotions,and memories. Studies have shown that music can reduce stress and anxiety before surgeries and we are all attracted toward our own unique life soundtrack. If you're looking to {{26}} stress,you might want to give classical music a try. The sounds of classical music produce a calming effect letting {{27}} pleasure-inducing dopamine(多巴 胺)in the brain that helps control attention,learning and emotional responses.It can also turn down the body's stress response,resulting in an overall happier mood.It turns out a pleasant mood can lead to {{28}} in a person's thinking. Although there are many great {{29}} of classical music like Bach,Beethoven and Handel,none of these artists'music seems to have the same health effects as Mozart's does.According to researchers,listening to Mozart can increase brain wave activity and improve {{30}} function.Another study found that the distinctive features of Mozart's music trigger parts of the brain that are responsible for high-level mental functions.Even maternity {{31}} use Mozart to help newborn babies adapt to life outside of the mother's belly. It has been found that listening to classical music {{32}} _reduces a person's blood pressure.Researchers believe that the calming sounds of classical music may help your heart {{33}} from stress.Classical music can also be a great tool to help people who have trouble sleeping.One study found that students who had trouble sleeping slept better while they were listening to classical music. Whether classical music is something that you listen to on a regular basis or not,it wouldn't {{34}} totake time out of your day to listen to music that you find {{35}} .You will be surprised at how good it makes you feel and the potentially positive change in your health",
    "bank": [
     {
      "letter": "A",
@@ -6351,7 +6346,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section.Each passage is followed by some questions or unfinished statements.For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the corresponding letter on AnswerSheet 2 with a single linethrough the centre. Passage One It is irrefutable that employees know the difference between right and wrong.So why don't more employees intervene when they see someone exhibiting at-risk behavior in the workplace? There are a number of factors that influence whether people intervene.First,they need to be able to see a risky situation beginning to unfold.Second,the company's culture needs to make them feel safe to speak up.And third,they need to have the communication skills to say something effectively. This is not strictly a workplace problem;it's a growing problem off the job too.Every day people witness things on the street and choose to stand idly by.This is known as the bystander effect—the more people who witness an event,the less likely anyone in that group is to help the victim.The psychology behind this is called diffusion of responsibility.Basically,the larger the crowd,the more people assume that someone else will take care of it—meaning no one effectively intervenes or acts in a moment of need. This crowd mentality is strong enough for people to evade their known responsibilities.But it's not only frontline workers who don't make safety interventions in the workplace.There are also instances where supervisors do not intervene either. When a group of employees sees unsafe behavior not being addressed at a leadership level it creates the precedent that this is how these situations should be addressed,thus defining the safety culture for everyone. Despite the fact that workers are encouraged to intervene when they observe unsafe operations,this happens less than half of the time.Fear is the ultimate factor in not intervening.There is a fear of penalty,a fear that they'll have to do more work if they intervene.Unsuccessful attempts in the past are another strong contributing factor to why people don't intervene—they tend to prefer to defer that action to someone else for all future situations. On many worksites,competent workers must be appointed.Part of theirjob is to intervene when workers perform a taskwithoutthe proper equipment or if the conditions are unsafe.Competentworkers are alsorequired to stop work from continuing when there's a danger. Supervisors also play a critical role.Even if a competent person isn't required,supervisors need a broad set of skills to not only identify and alleviate workplace hazards but also build a safety climate within theirteam that supports intervening and open communication among them. Beyond competent workers and supervisors,it's important to educate everyone within the organization that they are obliged to intervene if they witness a possible unsafe act,whether you're adesignated competent person, a supervisoror a frontline worker",
+    "passage": "It is irrefutable that employees know the difference between right and wrong.So why don't more employees intervene when they see someone exhibiting at-risk behavior in the workplace? There are a number of factors that influence whether people intervene.First,they need to be able to see a risky situation beginning to unfold.Second,the company's culture needs to make them feel safe to speak up.And third,they need to have the communication skills to say something effectively. This is not strictly a workplace problem;it's a growing problem off the job too.Every day people witness things on the street and choose to stand idly by.This is known as the bystander effect—the more people who witness an event,the less likely anyone in that group is to help the victim.The psychology behind this is called diffusion of responsibility.Basically,the larger the crowd,the more people assume that someone else will take care of it—meaning no one effectively intervenes or acts in a moment of need. This crowd mentality is strong enough for people to evade their known responsibilities.But it's not only frontline workers who don't make safety interventions in the workplace.There are also instances where supervisors do not intervene either. When a group of employees sees unsafe behavior not being addressed at a leadership level it creates the precedent that this is how these situations should be addressed,thus defining the safety culture for everyone. Despite the fact that workers are encouraged to intervene when they observe unsafe operations,this happens less than half of the time.Fear is the ultimate factor in not intervening.There is a fear of penalty,a fear that they'll have to do more work if they intervene.Unsuccessful attempts in the past are another strong contributing factor to why people don't intervene—they tend to prefer to defer that action to someone else for all future situations. On many worksites,competent workers must be appointed.Part of theirjob is to intervene when workers perform a taskwithoutthe proper equipment or if the conditions are unsafe.Competentworkers are alsorequired to stop work from continuing when there's a danger. Supervisors also play a critical role.Even if a competent person isn't required,supervisors need a broad set of skills to not only identify and alleviate workplace hazards but also build a safety climate within theirteam that supports intervening and open communication among them. Beyond competent workers and supervisors,it's important to educate everyone within the organization that they are obliged to intervene if they witness a possible unsafe act,whether you're adesignated competent person, a supervisoror a frontline worker",
     "questions": [
      {
       "no": 46,
@@ -6408,7 +6403,7 @@ window.CET6_PAPERS = [
        "Workers be trained to operate their equipment properly",
        "Workers exhibiting at-risk behavior be strictly disciplined.",
        "Supervisors create a safety environment for timely intervention.",
-       "Supervisors conduct effective communication with frontline workers. Passage Two"
+       "Supervisors conduct effective communication with frontline workers."
       ],
       "answer": "C",
       "analysis": ""
@@ -6549,7 +6544,7 @@ window.CET6_PAPERS = [
         "It calls for responsible management.",
         "It proves to be quite profitable.",
         "It is remarkably promising.",
-        "It is full of competition. Questions 5 to 8 are based on the conversation you have just heard."
+        "It is full of competition."
        ],
        "answer": "D",
        "analysis": ""
@@ -6602,7 +6597,7 @@ window.CET6_PAPERS = [
         "Study issues of public health.",
         "Alleviate the obesity problem.",
         "Raise sufficient public funding.",
-        "Train young basketball players. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A),B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Train young basketball players."
        ],
        "answer": "B",
        "analysis": ""
@@ -6643,7 +6638,7 @@ window.CET6_PAPERS = [
         "They are usually ignorant of complex human relations.",
         "They successfully imitate the manners of celebrities.",
         "They often get rewarded instead of being punished.",
-        "They are generally looked down upon in society. Questions 12 to 15 are based on the passage you have just heard."
+        "They are generally looked down upon in society."
        ],
        "answer": "C",
        "analysis": ""
@@ -6696,7 +6691,7 @@ window.CET6_PAPERS = [
         "Leave the group as soon as possible.",
         "Anticipate setbacks well in advance.",
         "Decide on new priorities speedily.",
-        "Stick to original goals confidently. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre Questions 16 to 18 are based on the recording you have just heard."
+        "Stick to original goals confidently."
        ],
        "answer": "C",
        "analysis": ""
@@ -6737,7 +6732,7 @@ window.CET6_PAPERS = [
         "It seeks inspiration for novel inventions.",
         "It constantly absorbs new information.",
         "It uses existing ideas to create new ones.",
-        "It repeats precedent on a regular basis. Questions 19 to 21 are based on the recording you have just heard."
+        "It repeats precedent on a regular basis."
        ],
        "answer": "C",
        "analysis": ""
@@ -6778,7 +6773,7 @@ window.CET6_PAPERS = [
         "It can ensure owners suffer fewer chronic diseases.",
         "It can benefit owners both physically and mentally.",
         "It can reduce owners' risk of getting cancer or diabetes.",
-        "It can alert owners to the seriousness of their conditions. Questions 22 to 25 are based on the recording you have just heard."
+        "It can alert owners to the seriousness of their conditions."
        ],
        "answer": "B",
        "analysis": ""
@@ -6841,7 +6836,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Moden U.S. cities were designed to make exercise unnecessary. Cars and elevators once symbolized urban areas as machines for more efficient living. Now it is clear that these improvements provide great benefits but also. {{26}} _health costs. Recent studies show that urban. {{27}} encourages more driving and is associated with heavier weight. This {{28}} suggests that the layout and design of cities can hinder or promote healthier lifestyle choices and it is. {{29}} that urban planners bear this in mind. Unfortunately, urban planning still centers in large part on solving the problems of the past. Of course cities still need to- {{30}} standard public health practices, such as separating toxic facilities from homes and restricting heavy truck traffic through. {{31}} residential areas. But it's also important to create healthier cities—and the discussion is already underway. More and more city planners are paying increasing attention to encouraging physical activity by making it easier and safer for people to recreate, walk, bike and take public transportation. Many studies of {{32}} show that people live the longest in environments where physical activity is part of everyday life. Providing more walkable spaces, better protected bike lanes and more_ {{33}} spaces are important steps. But even smaller changes can be effective. Cities can close off streets on weekends to encourage communities to get out and walk. They also can provide more seating in public places, so that less-fit residents can rest during their journeys. Using public spaces in cities as places where people can exercise promotes . {{34}} , rather than allowing physical activity to become restricted to private gyms with often-expensive monthly fees that {{35}} less wealthy people from joining.",
+   "passage": "You may not use any of the words in the bank more than once. Moden U.S. cities were designed to make exercise unnecessary. Cars and elevators once symbolized urban areas as machines for more efficient living. Now it is clear that these improvements provide great benefits but also. {{26}} _health costs. Recent studies show that urban. {{27}} encourages more driving and is associated with heavier weight. This {{28}} suggests that the layout and design of cities can hinder or promote healthier lifestyle choices and it is. {{29}} that urban planners bear this in mind. Unfortunately, urban planning still centers in large part on solving the problems of the past. Of course cities still need to- {{30}} standard public health practices, such as separating toxic facilities from homes and restricting heavy truck traffic through. {{31}} residential areas. But it's also important to create healthier cities—and the discussion is already underway. More and more city planners are paying increasing attention to encouraging physical activity by making it easier and safer for people to recreate, walk, bike and take public transportation. Many studies of {{32}} show that people live the longest in environments where physical activity is part of everyday life. Providing more walkable spaces, better protected bike lanes and more_ {{33}} spaces are important steps. But even smaller changes can be effective. Cities can close off streets on weekends to encourage communities to get out and walk. They also can provide more seating in public places, so that less-fit residents can rest during their journeys. Using public spaces in cities as places where people can exercise promotes . {{34}} , rather than allowing physical activity to become restricted to private gyms with often-expensive monthly fees that {{35}} less wealthy people from joining.",
    "bank": [
     {
      "letter": "A",
@@ -7063,7 +7058,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions:There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B),C) and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Research is meant to benefit society by raising public awareness and creating products and innovations that enhance development. For research to serve its full purpose, the results must leave the confines of research laboratories and academic journals. Findings effectively communicated can go a long way to serve the interests of the public. They can help address social injustices or improve treatments offered to patients. Many researchers seem to be content with sharing the results of thcir studies in academic journals or at conferences. But few journals allow everybody to read the findings. Even articles freely available are usually written in academic language incomprehensible to the average reader. For researchers in the tenure-track system, their main goal is winning tenure, which in part can be achieved by getting a number of papers published in prominent journals. Pressures like this mean community-level outreach is not prioritised. Many researchers lack the writing skills to describe their results to a general audience. They may also worry about whether the public will understand their findings, or about findings being used to influence controversial policies. These concerns cause some researchers to shy away from communicating their findings outside the academic community. Propagating research findings beyond academic publications is particularly crucial for addressing certain social discrepancies. It can help families, communities, healthcare providers, policymakers, government agencies and other stakeholders to understand and respond to crises that plague society. The benefits of sharing findings flow both ways. Engaging with other researchers and the public can lead to unexpected new connections and new ideas that could suggest fruitful new directions for research. To benefit both researchers and the communities, the need to find innovative, accessible ways to share the work cannot be overstated. Institutions and funding organisations should support more researchers to publish in open access journals so that the public doesn't have to pay to read them. Institutions and researchers should invest in partnerships that expand capacity for sharing results more broadly. Furthermore, ethics committees should make it mandatory for researchers to share their results with the public.Every research participant should opt in or out of receiving results, as part of the process of giving informed consent. There could be misunderstanding of the findings presented by the researcher because of technical terms. But this can be resolved by researchers engaging the services of professional writers or communication officers to help with translating their study into more accessible language and share it widely with media outlets and the public. Sharing results with the people who are most affected by them makes us better researchers and ensures that our work can be used to improve people's lives. Institutions and collaborators must recognise the value of doing so.",
+    "passage": "Research is meant to benefit society by raising public awareness and creating products and innovations that enhance development. For research to serve its full purpose, the results must leave the confines of research laboratories and academic journals. Findings effectively communicated can go a long way to serve the interests of the public. They can help address social injustices or improve treatments offered to patients. Many researchers seem to be content with sharing the results of thcir studies in academic journals or at conferences. But few journals allow everybody to read the findings. Even articles freely available are usually written in academic language incomprehensible to the average reader. For researchers in the tenure-track system, their main goal is winning tenure, which in part can be achieved by getting a number of papers published in prominent journals. Pressures like this mean community-level outreach is not prioritised. Many researchers lack the writing skills to describe their results to a general audience. They may also worry about whether the public will understand their findings, or about findings being used to influence controversial policies. These concerns cause some researchers to shy away from communicating their findings outside the academic community. Propagating research findings beyond academic publications is particularly crucial for addressing certain social discrepancies. It can help families, communities, healthcare providers, policymakers, government agencies and other stakeholders to understand and respond to crises that plague society. The benefits of sharing findings flow both ways. Engaging with other researchers and the public can lead to unexpected new connections and new ideas that could suggest fruitful new directions for research. To benefit both researchers and the communities, the need to find innovative, accessible ways to share the work cannot be overstated. Institutions and funding organisations should support more researchers to publish in open access journals so that the public doesn't have to pay to read them. Institutions and researchers should invest in partnerships that expand capacity for sharing results more broadly. Furthermore, ethics committees should make it mandatory for researchers to share their results with the public.Every research participant should opt in or out of receiving results, as part of the process of giving informed consent. There could be misunderstanding of the findings presented by the researcher because of technical terms. But this can be resolved by researchers engaging the services of professional writers or communication officers to help with translating their study into more accessible language and share it widely with media outlets and the public. Sharing results with the people who are most affected by them makes us better researchers and ensures that our work can be used to improve people's lives. Institutions and collaborators must recognise the value of doing so.",
     "questions": [
      {
       "no": 46,
@@ -7120,7 +7115,7 @@ window.CET6_PAPERS = [
        "To satisfy ethics committees' mandatory requirements of researchers.",
        "To translate their study into languages accessible to readers overseas.",
        "To make their publications correctly understood by the public.",
-       "To render their findings acceptable by prominent journals. Passage Two"
+       "To render their findings acceptable by prominent journals."
       ],
       "answer": "C",
       "analysis": ""
@@ -7262,7 +7257,7 @@ window.CET6_PAPERS = [
         "Having one's basic needs covered while away from home.",
         "Enjoying the freedom to choose where to go and work.",
         "Slowing down in one's increasingly hectic life.",
-        "Riding one's mountain bike on vacation. Questions 5 to 8 are based on the conversation you have just heard."
+        "Riding one's mountain bike on vacation."
        ],
        "answer": "D",
        "analysis": ""
@@ -7315,7 +7310,7 @@ window.CET6_PAPERS = [
         "The woman will resume her work in two weeks.",
         "The man will be back at his 100in a couple of weeks.",
         "The woman will be off work on the next two Mondays.",
-        "The man will help the woman get back to her usual self. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "The man will help the woman get back to her usual self."
        ],
        "answer": "C",
        "analysis": ""
@@ -7356,7 +7351,7 @@ window.CET6_PAPERS = [
         "They benefited a lot from their career achievements.",
         "They showed interest in their spouse's occupations.",
         "They had much in common with their spouses.",
-        "They had more education than their spouses. Questions 12 to 15 are based on the passage you have just heard."
+        "They had more education than their spouses."
        ],
        "answer": "D",
        "analysis": ""
@@ -7409,7 +7404,7 @@ window.CET6_PAPERS = [
         "They set up Internet-connected water-level sensors.",
         "They tracked the rising tides with video-cameras.",
         "They used newly-developed supercomputing facilities.",
-        "They observed the direction of water flow on the spot. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A),B),C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "They observed the direction of water flow on the spot."
        ],
        "answer": "A",
        "analysis": ""
@@ -7450,7 +7445,7 @@ window.CET6_PAPERS = [
         "Men's unwillingness to accept low wages in times of growing inflation.",
         "The wage gap between those with college degrees and those without.",
         "More jobs requiring their holders to have a college degree nowadays.",
-        "The sharp decline in marriage among men with no college degrees. Questions 19 to 21 are based on the recording you have just heard."
+        "The sharp decline in marriage among men with no college degrees."
        ],
        "answer": "D",
        "analysis": ""
@@ -7491,7 +7486,7 @@ window.CET6_PAPERS = [
         "Whether they actually signify a substantial change.",
         "Whether they effectively protect animals at large.",
         "Whether they can be considered sustainable.",
-        "Whether they can be regarded as ethical. Questions 22 to 25 are based on the recording you have just heard."
+        "Whether they can be regarded as ethical."
        ],
        "answer": "D",
        "analysis": ""
@@ -7554,7 +7549,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Our brains respond to language expressing facts diferently than they do to words conveying possibility, scientists at New York University have recently found. Their work offers new insights into the impact word choice has on how we. {{26}} between statements expressing what is real versus what is merely possible. The researchers assert their findings are important because we are presented with false information all the time. Some of this is. {{27}} ,as is the case with deceptive advertisements, but the problem is {{28}} by individuals who believe they are sharing correct information. Thus, it is more important than ever to separate the factual from the possible or merely. {{29}} in how we communicate. This is especially true as the study makes clear that information presented as fact. {{30}} special responses in our brains, which are distinct from when we process the same content with clear indicators of. {{31}} In their new study, the scientists intended to. {{32}} how the brain computes possibilities as expressed by words such as“may,”“might,” and \"if.\" The researchers compared brain responses to statements expressing factual {{33}} and those expressing possibility.\"There is a monster under my bed\" exemplifies a factual statement.“I will stay home,\" is also factual. This is opposed to statements that express possibility, like \"There might be a monster under my bed,\" or \"If it rains, I will stay home.\" The results of the study showed that factual language {{34}} a rapid increase in brain activity, with the brain responding more powerfully and showing more engagement with factual phrases compared to those communicating possibility. Thus, facts rule when it comes to the brain. Brain regions involved in processing. {{35}} rapidly distinguish facts from possibilities. Further, these regions respond in a much more robust fashion to factual statements.",
+   "passage": "You may not use any of the words in the bank more than once. Our brains respond to language expressing facts diferently than they do to words conveying possibility, scientists at New York University have recently found. Their work offers new insights into the impact word choice has on how we. {{26}} between statements expressing what is real versus what is merely possible. The researchers assert their findings are important because we are presented with false information all the time. Some of this is. {{27}} ,as is the case with deceptive advertisements, but the problem is {{28}} by individuals who believe they are sharing correct information. Thus, it is more important than ever to separate the factual from the possible or merely. {{29}} in how we communicate. This is especially true as the study makes clear that information presented as fact. {{30}} special responses in our brains, which are distinct from when we process the same content with clear indicators of. {{31}} In their new study, the scientists intended to. {{32}} how the brain computes possibilities as expressed by words such as“may,”“might,” and \"if.\" The researchers compared brain responses to statements expressing factual {{33}} and those expressing possibility.\"There is a monster under my bed\" exemplifies a factual statement.“I will stay home,\" is also factual. This is opposed to statements that express possibility, like \"There might be a monster under my bed,\" or \"If it rains, I will stay home.\" The results of the study showed that factual language {{34}} a rapid increase in brain activity, with the brain responding more powerfully and showing more engagement with factual phrases compared to those communicating possibility. Thus, facts rule when it comes to the brain. Brain regions involved in processing. {{35}} rapidly distinguish facts from possibilities. Further, these regions respond in a much more robust fashion to factual statements.",
    "bank": [
     {
      "letter": "A",
@@ -7780,7 +7775,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Could you get by without using the internet for four and a half years? That's exactly what singer and actress Selena Gomez has done in a bid to improve her mental health. She has spoken extensively about the relationship between her social media usage and her mental wellbeing, recalling feeling like “an addict” when she became Instagram's most followed user in 2016.“Taking a break from social media was the best decision that I've ever made for my mental health”, says she.“The unnecessary hate and comparisons went away once I put my phone down.\" Ditching the web at large, however, is a far more subtle and complicated prospect. The increasing digitisation of our society means that everything from paying a gas bill to plotting a route to a friend's house and even making a phone call is at the mercy of your internet connection. Actively opting out of using the internet becomes a matter of privilege. Ms Gomez's multi-millionaire status has allowed her to take the “social\" out of social media, so she can continue to leverage her enormous fame while keeping the trolls(恶意挑衅的帖子)at bay. The fact that she's still the second most-followed woman on Instagram suggests it's entirely possible to maintain a significant web profile to promote various projects-by way of a dedicated team—without being exposed to the cruel comments, hate mail and rape or death threats. It goes without saying that this is fundamentally different from how the rest of us without beauty deals and films to publicise use the likes of Instagram, TikTok and Twitter, but even the concept of a digital detox(戒瘾) requires having a device and connectivity to choose to disconnect from. The UK's digital divide has worsened over the past two years, leaving poorer families without broadband connections in their homes. Digital exclusion is a major threat to wider societal equality in the UK, so witnessing companies like Facebook championing the metaverse(元宇宙)as the next great frontier when school children are struggling to complete their homework feels particularly irritating. Consequently, it's worth bearing in mind that while deleting all social media accounts will undoubtedly make some feel infinitely better, many other people benefit from the strong sense of community that sharing platforms can breed Internet access will continue to grow in importance as we edge further towards web 3.0, and greater resources and initiatives are needed to provide the underprivileged with the connectivity they desperately need to learn, work and live. It's crucial that people who feel that social media is having a detrimental effect on their mental health are allowed to switch off and for those living in digital exclusion to be able to switch on in the first place.",
+    "passage": "Could you get by without using the internet for four and a half years? That's exactly what singer and actress Selena Gomez has done in a bid to improve her mental health. She has spoken extensively about the relationship between her social media usage and her mental wellbeing, recalling feeling like “an addict” when she became Instagram's most followed user in 2016.“Taking a break from social media was the best decision that I've ever made for my mental health”, says she.“The unnecessary hate and comparisons went away once I put my phone down.\" Ditching the web at large, however, is a far more subtle and complicated prospect. The increasing digitisation of our society means that everything from paying a gas bill to plotting a route to a friend's house and even making a phone call is at the mercy of your internet connection. Actively opting out of using the internet becomes a matter of privilege. Ms Gomez's multi-millionaire status has allowed her to take the “social\" out of social media, so she can continue to leverage her enormous fame while keeping the trolls(恶意挑衅的帖子)at bay. The fact that she's still the second most-followed woman on Instagram suggests it's entirely possible to maintain a significant web profile to promote various projects-by way of a dedicated team—without being exposed to the cruel comments, hate mail and rape or death threats. It goes without saying that this is fundamentally different from how the rest of us without beauty deals and films to publicise use the likes of Instagram, TikTok and Twitter, but even the concept of a digital detox(戒瘾) requires having a device and connectivity to choose to disconnect from. The UK's digital divide has worsened over the past two years, leaving poorer families without broadband connections in their homes. Digital exclusion is a major threat to wider societal equality in the UK, so witnessing companies like Facebook championing the metaverse(元宇宙)as the next great frontier when school children are struggling to complete their homework feels particularly irritating. Consequently, it's worth bearing in mind that while deleting all social media accounts will undoubtedly make some feel infinitely better, many other people benefit from the strong sense of community that sharing platforms can breed Internet access will continue to grow in importance as we edge further towards web 3.0, and greater resources and initiatives are needed to provide the underprivileged with the connectivity they desperately need to learn, work and live. It's crucial that people who feel that social media is having a detrimental effect on their mental health are allowed to switch off and for those living in digital exclusion to be able to switch on in the first place.",
     "questions": [
      {
       "no": 46,
@@ -7837,7 +7832,7 @@ window.CET6_PAPERS = [
        "Having access to the internet.",
        "Edging further towards web 3.0.",
        "Getting more educational resources.",
-       "Opening more social media accounts. Passage Two"
+       "Opening more social media accounts."
       ],
       "answer": "A",
       "analysis": ""
@@ -7978,7 +7973,7 @@ window.CET6_PAPERS = [
         "It calls for responsible management.",
         "It proves to be quite profitable.",
         "It is remarkably promising.",
-        "It is full of competition. Questions 5 to 8 are based on the conversation you have just heard."
+        "It is full of competition."
        ],
        "answer": "D",
        "analysis": ""
@@ -8031,7 +8026,7 @@ window.CET6_PAPERS = [
         "Study issues of public health.",
         "Alleviate the obesity problem.",
         "Raise sufficient public funding.",
-        "Train young basketball players. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A),B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Train young basketball players."
        ],
        "answer": "B",
        "analysis": ""
@@ -8072,7 +8067,7 @@ window.CET6_PAPERS = [
         "They are usually ignorant of complex human relations.",
         "They successfully imitate the manners of celebrities.",
         "They often get rewarded instead of being punished.",
-        "They are generally looked down upon in society. Questions 12 to 15 are based on the passage you have just heard."
+        "They are generally looked down upon in society."
        ],
        "answer": "C",
        "analysis": ""
@@ -8125,7 +8120,7 @@ window.CET6_PAPERS = [
         "Leave the group as soon as possible.",
         "Anticipate setbacks well in advance.",
         "Decide on new priorities speedily.",
-        "Stick to original goals confidently. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre Questions 16 to 18 are based on the recording you have just heard."
+        "Stick to original goals confidently."
        ],
        "answer": "C",
        "analysis": ""
@@ -8166,7 +8161,7 @@ window.CET6_PAPERS = [
         "It seeks inspiration for novel inventions.",
         "It constantly absorbs new information.",
         "It uses existing ideas to create new ones.",
-        "It repeats precedent on a regular basis. Questions 19 to 21 are based on the recording you have just heard."
+        "It repeats precedent on a regular basis."
        ],
        "answer": "C",
        "analysis": ""
@@ -8207,7 +8202,7 @@ window.CET6_PAPERS = [
         "It can ensure owners suffer fewer chronic diseases.",
         "It can benefit owners both physically and mentally.",
         "It can reduce owners' risk of getting cancer or diabetes.",
-        "It can alert owners to the seriousness of their conditions. Questions 22 to 25 are based on the recording you have just heard."
+        "It can alert owners to the seriousness of their conditions."
        ],
        "answer": "B",
        "analysis": ""
@@ -8270,7 +8265,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. The desert is deceiving. At first glance it looks lifeless, barren, and bone-dry. For most passersby humming through the Mojave on their way to try their luck in Las Vegas or heading towards the Grand Canyon, it's just a {{26}} stretch of land with some mountains in the distance and more. {{27}} to be a setting for a movie that takes place on Mars. The desert, however, is. {{28}} with life, mystery, and magic. The Mojave desert sees less than two inches of rain a year, and like most deserts, is a land of . {{29}} Temperature fluctuations vary from freezing to. {{30}} hot, not only between seasons, but even within the same day. At the heart of this vast, 25,000-square-mile desert is Mojave National Preserve. The folks managing and working there wear the wide-brimmed(宽边的)hats that have become. {{31}} _with places like Yosemite. The preserve is rich with history, culture, biodiversity, and endless opportunities to. {{32}} your interest,especially for anyone who loves the outdoors. For a photographer, it requires patience and. {{33}} a few spare tires to maneuver the network of unpaved “roads”, but the rewards are plenty. Photographing here requires a good,. {{34}} pair of shoes and a lot of preparation.Plenty of water, spare tires, and a full tank of gas are needed to explore this unit of the national park system, which is the third largest in the country. Like all deserts, though, if you are patient, you will be rewarded, as they often reveal their secrets slowly. During my last outing, I was surprised to see how much of the area was shaped by ancient volcanoes and geological forces, much of which remains today, giving the area a {{35}} feel and painting a colorful background for great photographs",
+   "passage": "You may not use any of the words in the bank more than once. The desert is deceiving. At first glance it looks lifeless, barren, and bone-dry. For most passersby humming through the Mojave on their way to try their luck in Las Vegas or heading towards the Grand Canyon, it's just a {{26}} stretch of land with some mountains in the distance and more. {{27}} to be a setting for a movie that takes place on Mars. The desert, however, is. {{28}} with life, mystery, and magic. The Mojave desert sees less than two inches of rain a year, and like most deserts, is a land of . {{29}} Temperature fluctuations vary from freezing to. {{30}} hot, not only between seasons, but even within the same day. At the heart of this vast, 25,000-square-mile desert is Mojave National Preserve. The folks managing and working there wear the wide-brimmed(宽边的)hats that have become. {{31}} _with places like Yosemite. The preserve is rich with history, culture, biodiversity, and endless opportunities to. {{32}} your interest,especially for anyone who loves the outdoors. For a photographer, it requires patience and. {{33}} a few spare tires to maneuver the network of unpaved “roads”, but the rewards are plenty. Photographing here requires a good,. {{34}} pair of shoes and a lot of preparation.Plenty of water, spare tires, and a full tank of gas are needed to explore this unit of the national park system, which is the third largest in the country. Like all deserts, though, if you are patient, you will be rewarded, as they often reveal their secrets slowly. During my last outing, I was surprised to see how much of the area was shaped by ancient volcanoes and geological forces, much of which remains today, giving the area a {{35}} feel and painting a colorful background for great photographs",
    "bank": [
     {
      "letter": "A",
@@ -8488,7 +8483,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One One of the great successes of the Republican Party in recent decades is the relentless propagation of a simple formula for economic growth: tax cuts. The formula doesn't work, but that has not affected its popularity. And while the cult of tax cuts has attracted many critics, it lacks for obvious rivals. Democratic politicians have tended to campaign on helping people left behind by economic growth. When Democrats do talk about encouraging economic growth, they often sound like Republicans. This is not just a political problem for Democrats; it is an economic problem for the United States. The nation needs a better story about the drivers of economic growth. The painful lessons of recent decades point to a promising candidate: higher wages. Raising the wages of American workers ought to be the priority of economic policymakers. We'd all be better off paying less attention to quarterly updates on the growth of the nation's gross domestic product (GDP) and focusing instead on the growth of workers' paychecks. Set aside, for the moment, the familiar argument for higher wages: fairmess. The argument here is that higher wages can fuel the engine of economic growth. Perhaps the most famous illustration of the benefits is the story of Henry Ford's decision in 1914 to pay S? a day to workers on his Model T assembly lines. He did it to increase production—he was paying a premium to maintain a reliable workforce. The unexpected benefit was that Ford's factory workers became Ford customers, too. The same logic still holds: Consumption drives the American economy, and workers who are paid more can spend more Mainstream economists insist that it is impossible to order up a sustainable increase in wages because compensation levels reflect the unerring judgment of market forces. The conventional wisdom held that productivity growth was the only route to higher wages. Through that lens, efforts to negotiate higher wages were counterproductive. Minimum-wage laws would raise unemployment because there was only so much money in the wage pool, and if some people got more, others would get none. It was in the context of this worldview that it became popular to argue that tax cuts would drive prosperity. Rich people would invest, productivity would increase, wages would rise. In the real world, things are more complicated. Wages are influenced by a tug of war between employers and workers, and employers have been winning. One clear piece of evidence is the widening gap between productivity growth and wage growth since roughly 1970.Productivity has more than doubled; wages have lagged far behind. A focus on wage growth would provide an antidote (矫正方法) to the attractive simplicity of the belief in the magical power of tax cuts.",
+    "passage": "One of the great successes of the Republican Party in recent decades is the relentless propagation of a simple formula for economic growth: tax cuts. The formula doesn't work, but that has not affected its popularity. And while the cult of tax cuts has attracted many critics, it lacks for obvious rivals. Democratic politicians have tended to campaign on helping people left behind by economic growth. When Democrats do talk about encouraging economic growth, they often sound like Republicans. This is not just a political problem for Democrats; it is an economic problem for the United States. The nation needs a better story about the drivers of economic growth. The painful lessons of recent decades point to a promising candidate: higher wages. Raising the wages of American workers ought to be the priority of economic policymakers. We'd all be better off paying less attention to quarterly updates on the growth of the nation's gross domestic product (GDP) and focusing instead on the growth of workers' paychecks. Set aside, for the moment, the familiar argument for higher wages: fairmess. The argument here is that higher wages can fuel the engine of economic growth. Perhaps the most famous illustration of the benefits is the story of Henry Ford's decision in 1914 to pay S? a day to workers on his Model T assembly lines. He did it to increase production—he was paying a premium to maintain a reliable workforce. The unexpected benefit was that Ford's factory workers became Ford customers, too. The same logic still holds: Consumption drives the American economy, and workers who are paid more can spend more Mainstream economists insist that it is impossible to order up a sustainable increase in wages because compensation levels reflect the unerring judgment of market forces. The conventional wisdom held that productivity growth was the only route to higher wages. Through that lens, efforts to negotiate higher wages were counterproductive. Minimum-wage laws would raise unemployment because there was only so much money in the wage pool, and if some people got more, others would get none. It was in the context of this worldview that it became popular to argue that tax cuts would drive prosperity. Rich people would invest, productivity would increase, wages would rise. In the real world, things are more complicated. Wages are influenced by a tug of war between employers and workers, and employers have been winning. One clear piece of evidence is the widening gap between productivity growth and wage growth since roughly 1970.Productivity has more than doubled; wages have lagged far behind. A focus on wage growth would provide an antidote (矫正方法) to the attractive simplicity of the belief in the magical power of tax cuts.",
     "questions": [
      {
       "no": 46,
@@ -8545,7 +8540,7 @@ window.CET6_PAPERS = [
        "People have failed to see a corresponding increase in wages and in productivity.",
        "People have been disheartened by the widening gap between the haves and have-nots.",
        "People have witnessed a tug of war between Republicans and Democrats over tax cuts.",
-       "People have seen the link disappearing between productivity and workers' well-being. Passage Two"
+       "People have seen the link disappearing between productivity and workers' well-being."
       ],
       "answer": "A",
       "analysis": ""
@@ -8686,7 +8681,7 @@ window.CET6_PAPERS = [
         "Go to see the woman's apartment.",
         "Make a phone call to his parents.",
         "Buy some furniture for the woman.",
-        "Decorate the woman's apartment. Questions 5 to 8 are based on the conversation you have just heard."
+        "Decorate the woman's apartment."
        ],
        "answer": "A",
        "analysis": ""
@@ -8739,7 +8734,7 @@ window.CET6_PAPERS = [
         "Build a prosperous nation.",
         "Make skilled professionals.",
         "Create ingenious artists.",
-        "Cultivate better citizens. Section B Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center. Questions 9 to 11 are based on the passage you have just heard."
+        "Cultivate better citizens."
        ],
        "answer": "C",
        "analysis": ""
@@ -8767,7 +8762,7 @@ window.CET6_PAPERS = [
        "options": [
         "Seeing things in black and white.",
         "Engaging in regular contemplation.",
-        "Having a special understanding of creativity. 2023 年6 月英语六级真题第1 套 第2 页，共8 页",
+        "Having a special understanding of creativity.",
         "Knowing how to make their mental batteries work."
        ],
        "answer": "D",
@@ -8780,7 +8775,7 @@ window.CET6_PAPERS = [
         "Engaging in intense activity.",
         "Fantasizing in one's down time.",
         "Working on a particular project.",
-        "Reflecting during one's relaxation. Questions 12 to 15 are based on the passage you have just heard."
+        "Reflecting during one's relaxation."
        ],
        "answer": "B",
        "analysis": ""
@@ -8833,7 +8828,7 @@ window.CET6_PAPERS = [
         "He analyzed interactive maps of mail routes.",
         "He read a large collection of books on the topic.",
         "He examined its historical trends with data science.",
-        "He collected data about its impact on local business. Section C Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center. Questions 16 to 18 are based on the recording you have just heard."
+        "He collected data about its impact on local business."
        ],
        "answer": "C",
        "analysis": ""
@@ -8874,7 +8869,7 @@ window.CET6_PAPERS = [
         "Anxiety has become a serious problem for an increasing number of people.",
         "Extreme levels of anxiety can adversely affect cognitive performance.",
         "People diagnosed with anxiety disorder may forget things selectively.",
-        "There is no direct correlation between memory and levels of anxiety. Questions 19 to 21 are based on the recording you have just heard."
+        "There is no direct correlation between memory and levels of anxiety."
        ],
        "answer": "B",
        "analysis": ""
@@ -8915,7 +8910,7 @@ window.CET6_PAPERS = [
         "Change the rules of the game in the market every year.",
         "Keep up with the latest technological developments.",
         "Learn from technological innovators to do business.",
-        "Make greater efforts to build up consumers’ confidence. 2023 年6 月英语六级真题第1 套 第3 页，共8 页 Questions 22 to 25 are based on the recording you have just heard,"
+        "Make greater efforts to build up consumers’ confidence."
        ],
        "answer": "D",
        "analysis": ""
@@ -8978,7 +8973,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. You might not know yourself as well as you think. According to a new study, people are ___ {{26}} ___ accurate judges of only some of their behaviors. While most previous studies on how well people know themselves have been done on long-term personality traits, this new study ___ {{27}} ___ how well people understand how they are acting from one moment to the next. Researchers asked participants to wear audio recorders that automatically ___ {{28}} ___ every 9.5 minutes between 7 a.m. and 2 a.m. to record {{30}} seconds of audio. These participants were then emailed surveys four times a day asking them to ___ {{29}} ___ how outgoing, agreeable, or conscientious they were during a particular hour of the day. The study used data from 248 participants, all of whom answered questions about their behavior for two ___ {{30}} ___ weeks and wore the audio device for one of those weeks. Six laboratory assistants rated each participant's audio clips to see how their observations compared with people's ___ {{31}} ___ of themselves. The six assistants were generally in agreement with one another about how the people they were observing acted. Further, participants' ratings of their own behaviors agreed with observers' for how outgoing and how conscientious they were being. But the agreement between participants and outside observers was much smaller for agreeableness. Some of this ___ {{32}} ___ could be because the observers used only audio clips, and thus could not read ___ {{33}} ___ like body language, but there are ___ {{34}} ___ other explanations, as people should be able to hear when a participant is being kind versus being rude. The weak agreement between how participants thought they were acting and what observers heard could be because people would rather ___ {{35}} ___ rude behavior. 2023 年6 月英语六级真题第3 套 第2 页，共6 页",
+   "passage": "You may not use any of the words in the bank more than once. You might not know yourself as well as you think. According to a new study, people are ___ {{26}} ___ accurate judges of only some of their behaviors. While most previous studies on how well people know themselves have been done on long-term personality traits, this new study ___ {{27}} ___ how well people understand how they are acting from one moment to the next. Researchers asked participants to wear audio recorders that automatically ___ {{28}} ___ every 9.5 minutes between 7 a.m. and 2 a.m. to record {{30}} seconds of audio. These participants were then emailed surveys four times a day asking them to ___ {{29}} ___ how outgoing, agreeable, or conscientious they were during a particular hour of the day. The study used data from 248 participants, all of whom answered questions about their behavior for two ___ {{30}} ___ weeks and wore the audio device for one of those weeks. Six laboratory assistants rated each participant's audio clips to see how their observations compared with people's ___ {{31}} ___ of themselves. The six assistants were generally in agreement with one another about how the people they were observing acted. Further, participants' ratings of their own behaviors agreed with observers' for how outgoing and how conscientious they were being. But the agreement between participants and outside observers was much smaller for agreeableness. Some of this ___ {{32}} ___ could be because the observers used only audio clips, and thus could not read ___ {{33}} ___ like body language, but there are ___ {{34}} ___ other explanations, as people should be able to hear when a participant is being kind versus being rude. The weak agreement between how participants thought they were acting and what observers heard could be because people would rather ___ {{35}} ___ rude behavior.",
    "bank": [
     {
      "letter": "A",
@@ -9122,7 +9117,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "G",
-     "text": "With only 26 students, Deep Springs is the smallest college in the country and, quite likely, the most atypical (非典型的). Located on a working cattle ranch on the California-Nevada border, Deep Springs 2023 年6 月英语六级真题第3 套 第3 页，共6 页 is a private, residential, two-year college for men, committed to educating students for \"a life of service to humanity.\" Founded by the electricity tycoon (大亨) L.L. Nunn in 1917, Deep Springs \"curriculum\" revolves around academics, labor, and self-governance. In addition to their courses, students are charged with running the 155-acre ranch and overseeing the functioning of the college. Students chair both the admissions and the curriculum committees."
+     "text": "With only 26 students, Deep Springs is the smallest college in the country and, quite likely, the most atypical (非典型的). Located on a working cattle ranch on the California-Nevada border, Deep Springs is a private, residential, two-year college for men, committed to educating students for \"a life of service to humanity.\" Founded by the electricity tycoon (大亨) L.L. Nunn in 1917, Deep Springs \"curriculum\" revolves around academics, labor, and self-governance. In addition to their courses, students are charged with running the 155-acre ranch and overseeing the functioning of the college. Students chair both the admissions and the curriculum committees."
     },
     {
      "letter": "H",
@@ -9150,7 +9145,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "N",
-     "text": "The ultimate justification for a tiny college is the conviction that each of us comes into our full humanity by close interaction with those who know and care for us, and that one of the basic purposes of higher education is social. Although we give lip service to the idea that a college education will make us better people, when all's said and done, we think of higher education primarily in economic terms. We've come to think of higher education as a means to make a living rather than make a life. We've also come to see higher education as a private good rather than a public one. Tiny colleges are not the answer to all of our educational requirements, but they're an answer to one of our most basic educational necessities; the need 2023 年6 月英语六级真题第3 套 第4 页，共6 页 to produce thoughtful, engaged, and compassionate human beings."
+     "text": "The ultimate justification for a tiny college is the conviction that each of us comes into our full humanity by close interaction with those who know and care for us, and that one of the basic purposes of higher education is social. Although we give lip service to the idea that a college education will make us better people, when all's said and done, we think of higher education primarily in economic terms. We've come to think of higher education as a means to make a living rather than make a life. We've also come to see higher education as a private good rather than a public one. Tiny colleges are not the answer to all of our educational requirements, but they're an answer to one of our most basic educational necessities; the need to produce thoughtful, engaged, and compassionate human beings."
     }
    ],
    "questions": [
@@ -9208,7 +9203,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One If you're someone who has turned to snacking on junk food more in the pandemic (大流行病), you're not alone. Investigative reporter Michael Moss says processed food is engineered to hook you, not unlike alcohol, cigarettes, or other harmful substances. His 2013 book, Salt Sugar Fat, explored food companies' aggressive marketing of those products and their impact on our health. In his new book, Hooked, Moss updates the food giants' efforts to keep us eating what they serve, and how they're responding to complaints from consumers and health advocates. Processed food is inexpensive, it's legal, and it's everywhere. Companies' advertising is cueing us to remember those products and we want those products constantly. So the food environment is one of those key things that makes food even more problematic for so many people. Memory, nostalgia (怀旧) in particular, plays a big role in the foods we crave. Soda companies discovered that if they put a soda in the hands of a child when they're at a ball game with their parents, that soda will forever be associated with that joyous moment. Later in life, when that child wants to experience a joyous moment, they're going to think of soda. Many people seek comfort in the snacks they remember from childhood. Moss examines the way companies capitalize on our memories, cravings and brain chemistry to keep us snacking. One of the reasons I came to think that some of these food products are even more powerful, more troublesome than drugs can be is memory. What we eat is all about memory. And we begin forming memories for food at a really early age. And we keep those memories for a lifetime. Knowing this, the food industry spends lots of time trying to shape the memories that we have for their products. One of the features of addiction that scientists studying drug addiction discovered back in the 1990s was that the faster a substance hits the brain, the more apt we are as a result to act impulsively. There's nothing faster than food in its ability to hit the brain. For Moss, this puts the notion of \"fast food\" in an entirely new light as this isn't limited to fast food chains-almost 90% of food products in grocery stores are processed foods. Everything in the industry is about speed, from manufacturing to packaging. Overall, Moss outlines the industry's dependence on making their products inexpensive, super 2023 年6 月英语六级真题第3 套 第5 页，共6 页 delicious, and incredibly convenient for consumers. Now that more and more people care about what they put in their bodies and are wanting to eat healthier, these companies are finding it really difficult to meet that new demand because of their own addiction to making these convenience foods.",
+    "passage": "If you're someone who has turned to snacking on junk food more in the pandemic (大流行病), you're not alone. Investigative reporter Michael Moss says processed food is engineered to hook you, not unlike alcohol, cigarettes, or other harmful substances. His 2013 book, Salt Sugar Fat, explored food companies' aggressive marketing of those products and their impact on our health. In his new book, Hooked, Moss updates the food giants' efforts to keep us eating what they serve, and how they're responding to complaints from consumers and health advocates. Processed food is inexpensive, it's legal, and it's everywhere. Companies' advertising is cueing us to remember those products and we want those products constantly. So the food environment is one of those key things that makes food even more problematic for so many people. Memory, nostalgia (怀旧) in particular, plays a big role in the foods we crave. Soda companies discovered that if they put a soda in the hands of a child when they're at a ball game with their parents, that soda will forever be associated with that joyous moment. Later in life, when that child wants to experience a joyous moment, they're going to think of soda. Many people seek comfort in the snacks they remember from childhood. Moss examines the way companies capitalize on our memories, cravings and brain chemistry to keep us snacking. One of the reasons I came to think that some of these food products are even more powerful, more troublesome than drugs can be is memory. What we eat is all about memory. And we begin forming memories for food at a really early age. And we keep those memories for a lifetime. Knowing this, the food industry spends lots of time trying to shape the memories that we have for their products. One of the features of addiction that scientists studying drug addiction discovered back in the 1990s was that the faster a substance hits the brain, the more apt we are as a result to act impulsively. There's nothing faster than food in its ability to hit the brain. For Moss, this puts the notion of \"fast food\" in an entirely new light as this isn't limited to fast food chains-almost 90% of food products in grocery stores are processed foods. Everything in the industry is about speed, from manufacturing to packaging. Overall, Moss outlines the industry's dependence on making their products inexpensive, super delicious, and incredibly convenient for consumers. Now that more and more people care about what they put in their bodies and are wanting to eat healthier, these companies are finding it really difficult to meet that new demand because of their own addiction to making these convenience foods.",
     "questions": [
      {
       "no": 46,
@@ -9265,7 +9260,7 @@ window.CET6_PAPERS = [
        "They think speed of production outweighs consumers' health.",
        "They believe their industry would perish without fast foods.",
        "They have to strike a balance between taste and nutrition.",
-       "They are hooked on manufacturing convenience foods. Passage Two"
+       "They are hooked on manufacturing convenience foods."
       ],
       "answer": "D",
       "analysis": ""
@@ -9273,7 +9268,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Chimpanzees (黑猩猩), human beings' closest animal relatives, share up to 98% of our genes. Yet humans and chimpanzees lead very different lives. Fewer than 300,000 wild chimpanzees live in a few forested corners of Africa today, while humans have colonized every corner of the globe. At more than 7 billion, human population dwarfs that of nearly all other mammals—despite our physical weaknesses. What could account for our species' incredible evolutionary successes? One obvious answer is our big brains. It could be that our raw intelligence gave us an unprecedented ability to think outside the box, innovating solutions to thorny problems as people migrated across the globe. But a growing number of cognitive scientists and anthropologists ( 人类学家) are rejecting that explanation. They think that, rather than making our living as innovators, we survive and thrive precisely because we don't think for ourselves. Instead, people cope with challenging climates and ecological contexts by carefully copying others. In a famous study, psychologists Victoria Horner and Andrew Whiten showed two groups of test subjects-children and chimpanzees-a mechanical box with a treat inside. In one condition, the box was opaque, while in the other it was transparent. The experimenters demonstrated how to open the box to retrieve the treat, but they also included the irrelevant step of tapping on the box with a stick. Oddly, the children carefully copied all the steps to open the box, even when they could see that the stick had no practical effect. That is, they copied irrationally: Instead of doing only what was necessary to get their reward, children slavishly imitated every action they'd witnessed. Of course, that study only included three- and four-year-olds. But additional research has shown that older children and adults are even more likely to mindlessly copy others' actions, and infants are less likely to over-imitate—that is, to precisely copy even impractical actions. 2023 年6 月英语六级真题第3 套 第6 页，共6 页 By contrast, chimpanzees in the study only over-imitated in the opaque condition. In the transparent condition-where they saw that the stick was mechanically useless-they ignored that step entirely. Other research has since supported these findings. When it comes to copying, chimpanzees are more rational than human children or adults. Where does the seemingly irrational human preference for over-imitation come from? Anthropologist Joseph Henrich points out that people around the world rely on technologies that are often so complex that no one can learn them rationally. Instead, people must learn them step by step, trusting in the wisdom of more experienced elders and peers. So the next time you hear someone arguing passionately that everyone should embrace nonconformity and avoid imitating others, you might laugh a little bit. We're not chimpanzees, after all.",
+    "passage": "Chimpanzees (黑猩猩), human beings' closest animal relatives, share up to 98% of our genes. Yet humans and chimpanzees lead very different lives. Fewer than 300,000 wild chimpanzees live in a few forested corners of Africa today, while humans have colonized every corner of the globe. At more than 7 billion, human population dwarfs that of nearly all other mammals—despite our physical weaknesses. What could account for our species' incredible evolutionary successes? One obvious answer is our big brains. It could be that our raw intelligence gave us an unprecedented ability to think outside the box, innovating solutions to thorny problems as people migrated across the globe. But a growing number of cognitive scientists and anthropologists ( 人类学家) are rejecting that explanation. They think that, rather than making our living as innovators, we survive and thrive precisely because we don't think for ourselves. Instead, people cope with challenging climates and ecological contexts by carefully copying others. In a famous study, psychologists Victoria Horner and Andrew Whiten showed two groups of test subjects-children and chimpanzees-a mechanical box with a treat inside. In one condition, the box was opaque, while in the other it was transparent. The experimenters demonstrated how to open the box to retrieve the treat, but they also included the irrelevant step of tapping on the box with a stick. Oddly, the children carefully copied all the steps to open the box, even when they could see that the stick had no practical effect. That is, they copied irrationally: Instead of doing only what was necessary to get their reward, children slavishly imitated every action they'd witnessed. Of course, that study only included three- and four-year-olds. But additional research has shown that older children and adults are even more likely to mindlessly copy others' actions, and infants are less likely to over-imitate—that is, to precisely copy even impractical actions. By contrast, chimpanzees in the study only over-imitated in the opaque condition. In the transparent condition-where they saw that the stick was mechanically useless-they ignored that step entirely. Other research has since supported these findings. When it comes to copying, chimpanzees are more rational than human children or adults. Where does the seemingly irrational human preference for over-imitation come from? Anthropologist Joseph Henrich points out that people around the world rely on technologies that are often so complex that no one can learn them rationally. Instead, people must learn them step by step, trusting in the wisdom of more experienced elders and peers. So the next time you hear someone arguing passionately that everyone should embrace nonconformity and avoid imitating others, you might laugh a little bit. We're not chimpanzees, after all.",
     "questions": [
      {
       "no": 51,
@@ -9407,7 +9402,7 @@ window.CET6_PAPERS = [
         "Economics.",
         "Philosophy.",
         "Computer science.",
-        "Western art. Questions 5 to 8 are based on the conversation you have just heard."
+        "Western art."
        ],
        "answer": "C",
        "analysis": ""
@@ -9460,7 +9455,7 @@ window.CET6_PAPERS = [
         "He has a strong ability to connect with people.",
         "He has a high proficiency in several languages.",
         "He has a sound knowledge of sports consultancy.",
-        "He has a natural capacity to cooperate with others. Section B Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center. Questions 9 to 11 are based on the passage you have just heard."
+        "He has a natural capacity to cooperate with others."
        ],
        "answer": "D",
        "analysis": ""
@@ -9487,7 +9482,7 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "They prevent kids from enjoying adventure sports.",
-        "They help kids guard against any possible injuries. 2023 年6 月英语六级真题第2 套 第2 页，共8 页",
+        "They help kids guard against any possible injuries.",
         "They rob kids of the chance to cultivate their courage.",
         "They deprive kids of the opportunity to develop team spirit."
        ],
@@ -9501,7 +9496,7 @@ window.CET6_PAPERS = [
         "Help them take up these sports when they are more mature.",
         "Let them participate in some less risky outdoor activities.",
         "Ask them to try some forms of indoor sports.",
-        "Introduce them to these sports step by step. Questions 12 to 15 are based on the passage you have just heard."
+        "Introduce them to these sports step by step."
        ],
        "answer": "C",
        "analysis": ""
@@ -9554,7 +9549,7 @@ window.CET6_PAPERS = [
         "It can be solved.",
         "It is certain to worsen.",
         "It will be fixed by tech companies.",
-        "It is unavoidable in the long run. Section C Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center. Questions 16 to 18 are based on the recording you have just heard."
+        "It is unavoidable in the long run."
        ],
        "answer": "B",
        "analysis": ""
@@ -9595,7 +9590,7 @@ window.CET6_PAPERS = [
         "Taking mini-breaks means better job performance.",
         "Cyberloafing generally does more harm than good.",
         "Worker turnover is linked to the time allowed for cyberloafing.",
-        "Employees who indulge in internet surfing are most likely to quit. Questions 19 to 21 are based on the recording you have just heard,"
+        "Employees who indulge in internet surfing are most likely to quit."
        ],
        "answer": "D",
        "analysis": ""
@@ -9634,9 +9629,9 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "A special prize was awarded to Julius Morton.",
-        "One million trees were planted throughout Nebraska. 2023 年6 月英语六级真题第2 套 第3 页，共8 页",
+        "One million trees were planted throughout Nebraska.",
         "The state government declared it the official Arbor Day.",
-        "Nebraska earned the nickname \"the Tree Planters State\". Questions 22 to 25 are based on the recording you have just heard."
+        "Nebraska earned the nickname \"the Tree Planters State\"."
        ],
        "answer": "A",
        "analysis": ""
@@ -9699,7 +9694,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Imagine sitting down to a big dinner: a massive steak, a large portion of fried potatoes, and cake for dessert. After eating so much, you should be too full to eat another bite. But some people experience a powerful urge to keep eating, even after ___ {{26}} ___ in a huge meal, a behavior that makes little sense, as most adults are well-versed in the dangers of obesity, which researchers have shown correlates with ___ {{27}} ___ health issues and is even linked to increased ___ {{28}} ___ risk. But some people still keep eating long after they should stop, a phenomenon Dr. Susan Thompson calls \" insatiable ( 永不满足的) hunger.\" It is characterized by two main ___ {{29}} ___: not being satisfied by eating, and having a desire to stay sedentary (久坐不动的). This is at ___ {{30}} ___ with how humans are biologically programmed. When there was a great deal of food available, ancient people would gorge on calories; this massive calorie intake was accompanied by an urge to get active. Humans were also programmed for something called \"compensation,\" which is the brain's ___ {{31}} ___ mechanism for preventing the accumulation of excess weight. With compensation, if you eat one large meal in the morning, you are naturally ___ {{32}} ___ to eat less for the rest of the day. But recent studies show that 70% of American adults have lost the ability to naturally compensate for the calories they consume; worse ___ {{33}} ___, a significant number of them report ___ {{34}} ___ hunger halfway through an eating session, but, by the end of the meal, they feel the same or higher levels of hunger than when they sat down. Dr. Thompson argues that the main cause of this phenomenon is the modern diet, which is ___ {{35}} ___ of food high in sugar, carbohydrates and calories. 2023 年6 月英语六级真题第2 套 第4 页，共8 页",
+   "passage": "You may not use any of the words in the bank more than once. Imagine sitting down to a big dinner: a massive steak, a large portion of fried potatoes, and cake for dessert. After eating so much, you should be too full to eat another bite. But some people experience a powerful urge to keep eating, even after ___ {{26}} ___ in a huge meal, a behavior that makes little sense, as most adults are well-versed in the dangers of obesity, which researchers have shown correlates with ___ {{27}} ___ health issues and is even linked to increased ___ {{28}} ___ risk. But some people still keep eating long after they should stop, a phenomenon Dr. Susan Thompson calls \" insatiable ( 永不满足的) hunger.\" It is characterized by two main ___ {{29}} ___: not being satisfied by eating, and having a desire to stay sedentary (久坐不动的). This is at ___ {{30}} ___ with how humans are biologically programmed. When there was a great deal of food available, ancient people would gorge on calories; this massive calorie intake was accompanied by an urge to get active. Humans were also programmed for something called \"compensation,\" which is the brain's ___ {{31}} ___ mechanism for preventing the accumulation of excess weight. With compensation, if you eat one large meal in the morning, you are naturally ___ {{32}} ___ to eat less for the rest of the day. But recent studies show that 70% of American adults have lost the ability to naturally compensate for the calories they consume; worse ___ {{33}} ___, a significant number of them report ___ {{34}} ___ hunger halfway through an eating session, but, by the end of the meal, they feel the same or higher levels of hunger than when they sat down. Dr. Thompson argues that the main cause of this phenomenon is the modern diet, which is ___ {{35}} ___ of food high in sugar, carbohydrates and calories.",
    "bank": [
     {
      "letter": "A",
@@ -9835,7 +9830,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "E",
-     "text": "Curran describes socially prescribed perfectionism as \"My self-esteem is contingent on what other people think.\" His study didn't examine the causal reasons for its rise, but he assumes that the rise of both standardized testing and social media might play a role. These days, LinkedIn alerts us when our rival gets a new job, and Instagram can let us know how well \"liked\" our lives are compared with a friend's. In an opinion piece earlier this year, Curran and Hill argue that society has also become more dog-eat-dog. \"Over the last 50 years, public interest and civic responsibility have been progressively eroded,\" they write, \"replaced by a focus on self-interest and competition in a supposedly free and open marketplace.\" We strive for perfection, it seems, because we feel we must in order to get ahead. Michael Brustein, a clinical psychologist in Manhattan, says when he first began practicing in 2007, he was surprised by how prevalent perfectionism was among his clients, despite how little his graduate training had focused on the 2023 年6 月英语六级真题第2 套 第5 页，共8 页 phenomenon. He sees perfectionism in, among others, clients who are entrepreneurs, artists, and tech employees. \"You're in New York because you're ambitious, you have this need to strive,\" he says. \"But then your whole identity gets wrapped into a goal.\""
+     "text": "Curran describes socially prescribed perfectionism as \"My self-esteem is contingent on what other people think.\" His study didn't examine the causal reasons for its rise, but he assumes that the rise of both standardized testing and social media might play a role. These days, LinkedIn alerts us when our rival gets a new job, and Instagram can let us know how well \"liked\" our lives are compared with a friend's. In an opinion piece earlier this year, Curran and Hill argue that society has also become more dog-eat-dog. \"Over the last 50 years, public interest and civic responsibility have been progressively eroded,\" they write, \"replaced by a focus on self-interest and competition in a supposedly free and open marketplace.\" We strive for perfection, it seems, because we feel we must in order to get ahead. Michael Brustein, a clinical psychologist in Manhattan, says when he first began practicing in 2007, he was surprised by how prevalent perfectionism was among his clients, despite how little his graduate training had focused on the phenomenon. He sees perfectionism in, among others, clients who are entrepreneurs, artists, and tech employees. \"You're in New York because you're ambitious, you have this need to strive,\" he says. \"But then your whole identity gets wrapped into a goal.\""
     },
     {
      "letter": "F",
@@ -9875,7 +9870,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 38,
-     "statement": "The author believes perfectionism may sometimes be constructive. 2023 年6 月英语六级真题第2 套 第6 页，共8 页",
+     "statement": "The author believes perfectionism may sometimes be constructive.",
      "answer": "F"
     },
     {
@@ -9917,7 +9912,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One How on earth did we come to this? We protect our children obsessively from every harm; we scrutinize every carer, teacher or doctor with whom they come into contact. Yet despite all this, one group, which in no way has their best interests at heart, has almost unconstrained access. We seem to take it for granted that advertisers and marketers are allowed to condition even the youngest children. Before children have even developed a proper sense of their own identity, or learned to handle money, they're encouraged to associate status and self-worth with stuff, and to look to external things such as fame and wealth for validation. We're turning out little consumers rather than young citizens who will value themselves for what they contribute to the society in which they live. We've reached this point so gradually that many of us have never questioned it. It's crept up on us in the 60years since advertisers started to target the young and found that they could recruit them to a commercial assault on their parents. We've come to know it as \"pester power\" or the ability of children to pressure parents to make certain purchases. Many psychologists, child development experts and educators point to research suggesting that this emerging cradle-to-grave consumerism is contributing to growing rates of low self-esteem, depression and other forms of mental illness. Not all psychologists agree. There're plenty working hand in glove with a ￡12bn-a-year industry that has turned the manipulation of adult emotions and desires into an art form-often literally. It's also one that's forever developing new ways to persuade our children to desire material possessions, and because of advertisements' viral effect they only need to infect a few to reach the many. Advertising and marketing can serve a useful purpose for children. Marketing may help socialize children as consumers, inform them about products, and help them carve out unique identities as they reach adulthood. Then, should we ban all advertising aimed at young children? I say yes. Of course there'll be plenty of objections to an outright ban on advertising to the under-11s. There'll be those who argue that would be a breach of freedom of speech and infringe the rights of corporations to brainwash little children into demanding their products. Most parents hate what advertising does to their children, but we do have the power to end it and let our children grow up free from many of the pressures of consumerism until they're old enough to make their own decisions. And though advertising is only part of an all-pervasive ( 无处不在的) marketing culture we need to make a start somewhere. Let's ban all advertising targeting children of primary school age and younger now.",
+    "passage": "How on earth did we come to this? We protect our children obsessively from every harm; we scrutinize every carer, teacher or doctor with whom they come into contact. Yet despite all this, one group, which in no way has their best interests at heart, has almost unconstrained access. We seem to take it for granted that advertisers and marketers are allowed to condition even the youngest children. Before children have even developed a proper sense of their own identity, or learned to handle money, they're encouraged to associate status and self-worth with stuff, and to look to external things such as fame and wealth for validation. We're turning out little consumers rather than young citizens who will value themselves for what they contribute to the society in which they live. We've reached this point so gradually that many of us have never questioned it. It's crept up on us in the 60years since advertisers started to target the young and found that they could recruit them to a commercial assault on their parents. We've come to know it as \"pester power\" or the ability of children to pressure parents to make certain purchases. Many psychologists, child development experts and educators point to research suggesting that this emerging cradle-to-grave consumerism is contributing to growing rates of low self-esteem, depression and other forms of mental illness. Not all psychologists agree. There're plenty working hand in glove with a ￡12bn-a-year industry that has turned the manipulation of adult emotions and desires into an art form-often literally. It's also one that's forever developing new ways to persuade our children to desire material possessions, and because of advertisements' viral effect they only need to infect a few to reach the many. Advertising and marketing can serve a useful purpose for children. Marketing may help socialize children as consumers, inform them about products, and help them carve out unique identities as they reach adulthood. Then, should we ban all advertising aimed at young children? I say yes. Of course there'll be plenty of objections to an outright ban on advertising to the under-11s. There'll be those who argue that would be a breach of freedom of speech and infringe the rights of corporations to brainwash little children into demanding their products. Most parents hate what advertising does to their children, but we do have the power to end it and let our children grow up free from many of the pressures of consumerism until they're old enough to make their own decisions. And though advertising is only part of an all-pervasive ( 无处不在的) marketing culture we need to make a start somewhere. Let's ban all advertising targeting children of primary school age and younger now.",
     "questions": [
      {
       "no": 46,
@@ -9926,7 +9921,7 @@ window.CET6_PAPERS = [
        "Advertisers.",
        "Carers.",
        "Teachers.",
-       "Doctors. 2023 年6 月英语六级真题第2 套 第7 页，共8 页"
+       "Doctors."
       ],
       "answer": "A",
       "analysis": ""
@@ -9974,7 +9969,7 @@ window.CET6_PAPERS = [
        "It would deprive them of the chance to learn about products.",
        "It would render them unable to carve out unique identities.",
        "It would breach their freedom as would-be consumers.",
-       "It would violate the rights endowed upon advertisers. Passage Two"
+       "It would violate the rights endowed upon advertisers."
       ],
       "answer": "D",
       "analysis": ""
@@ -9982,7 +9977,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Many oppose workplace surveillance, because of the inherent dehumanizing effect it has and the relentless pressure it brings. But it's on the rise around the world as firms look to become more efficient by squeezing more productivity from their workers. More than half of companies with over $750m in annual revenue used \"non-traditional” monitoring techniques on staff last year. Monitoring employee performance gives firms the ability to assess how their staff are performing and interacting, which can be good for both the firm and employees themselves. A growing number of analytics companies offer this service. They gather \"data exhaust\" left by employees' email and instant messaging apps, and use name badges equipped with radio-frequency identification devices and microphones. These can check how much time you spend talking, your volume and tone of voice, even if you do not dominate conversations. While this may sound intrusive, exponents argue that it can also protect employees against bullying and sexual harassment. Some of this data analysis can produce unexpected results. For example, it was found that people who sat at 12-person lunch tables tended to interact, share ideas more and outperform those who regularly sat at four-person tables, a fact that would probably have gone undetected without such data analysis. Over the last few years a Stockholm co-working space called Epicenter has gone much further and holds popular \"chipping parties\", where people can have microchips implanted in their hands. They can use the implants to access electronically-controlled doors, or monitor how typing speed correlates with heart rate. Implanted chips may seem extreme, but it is a relatively small step from ID cards and biometrics to such devices. As long as such schemes are voluntary, there will probably be a growing number of convenience-oriented uses so that a substantial number of workers would opt to have a chip inserted. But if implanted chips are used to reduce slack time or rest breaks, that could prove to be detrimental. And if surveillance tools take away autonomy, that's when they prove most unpopular. A lot depends on how such monitoring initiatives are communicated and this could prevent possible revolts being staged. 2023 年6 月英语六级真题第2 套 第8 页，共8 页 If bosses don't communicate effectively, employees assume the worst. But if they're open about the information they're collecting and what they're doing with it, research suggests 46% of employees are generally okay with it. Although many such monitoring schemes use anonymised data and participation is voluntary, many staffers remain sceptical and fear an erosion of their civil liberties. So workplace surveillance could be empowering for staff and useful for companies looking to become more efficient and profitable. But implemented in the wrong way, it could also become an unpopular tool of oppression that proves counterproductive.",
+    "passage": "Many oppose workplace surveillance, because of the inherent dehumanizing effect it has and the relentless pressure it brings. But it's on the rise around the world as firms look to become more efficient by squeezing more productivity from their workers. More than half of companies with over $750m in annual revenue used \"non-traditional” monitoring techniques on staff last year. Monitoring employee performance gives firms the ability to assess how their staff are performing and interacting, which can be good for both the firm and employees themselves. A growing number of analytics companies offer this service. They gather \"data exhaust\" left by employees' email and instant messaging apps, and use name badges equipped with radio-frequency identification devices and microphones. These can check how much time you spend talking, your volume and tone of voice, even if you do not dominate conversations. While this may sound intrusive, exponents argue that it can also protect employees against bullying and sexual harassment. Some of this data analysis can produce unexpected results. For example, it was found that people who sat at 12-person lunch tables tended to interact, share ideas more and outperform those who regularly sat at four-person tables, a fact that would probably have gone undetected without such data analysis. Over the last few years a Stockholm co-working space called Epicenter has gone much further and holds popular \"chipping parties\", where people can have microchips implanted in their hands. They can use the implants to access electronically-controlled doors, or monitor how typing speed correlates with heart rate. Implanted chips may seem extreme, but it is a relatively small step from ID cards and biometrics to such devices. As long as such schemes are voluntary, there will probably be a growing number of convenience-oriented uses so that a substantial number of workers would opt to have a chip inserted. But if implanted chips are used to reduce slack time or rest breaks, that could prove to be detrimental. And if surveillance tools take away autonomy, that's when they prove most unpopular. A lot depends on how such monitoring initiatives are communicated and this could prevent possible revolts being staged. If bosses don't communicate effectively, employees assume the worst. But if they're open about the information they're collecting and what they're doing with it, research suggests 46% of employees are generally okay with it. Although many such monitoring schemes use anonymised data and participation is voluntary, many staffers remain sceptical and fear an erosion of their civil liberties. So workplace surveillance could be empowering for staff and useful for companies looking to become more efficient and profitable. But implemented in the wrong way, it could also become an unpopular tool of oppression that proves counterproductive.",
     "questions": [
      {
       "no": 51,
@@ -10115,7 +10110,7 @@ window.CET6_PAPERS = [
         "Go to see the woman's apartment.",
         "Make a phone call to his parents.",
         "Buy some furniture for the woman.",
-        "Decorate the woman's apartment. Questions 5 to 8 are based on the conversation you have just heard."
+        "Decorate the woman's apartment."
        ],
        "answer": "A",
        "analysis": ""
@@ -10168,7 +10163,7 @@ window.CET6_PAPERS = [
         "Build a prosperous nation.",
         "Make skilled professionals.",
         "Create ingenious artists.",
-        "Cultivate better citizens. Section B Directions: In this section, you will hear two long conversations. At the end of each conversation, you will hear four questions. Both the conversations and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center. Questions 9 to 11 are based on the passage you have just heard."
+        "Cultivate better citizens."
        ],
        "answer": "C",
        "analysis": ""
@@ -10196,7 +10191,7 @@ window.CET6_PAPERS = [
        "options": [
         "Seeing things in black and white.",
         "Engaging in regular contemplation.",
-        "Having a special understanding of creativity. 2023 年6 月英语六级真题第1 套 第2 页，共8 页",
+        "Having a special understanding of creativity.",
         "Knowing how to make their mental batteries work."
        ],
        "answer": "D",
@@ -10209,7 +10204,7 @@ window.CET6_PAPERS = [
         "Engaging in intense activity.",
         "Fantasizing in one's down time.",
         "Working on a particular project.",
-        "Reflecting during one's relaxation. Questions 12 to 15 are based on the passage you have just heard."
+        "Reflecting during one's relaxation."
        ],
        "answer": "B",
        "analysis": ""
@@ -10262,7 +10257,7 @@ window.CET6_PAPERS = [
         "He analyzed interactive maps of mail routes.",
         "He read a large collection of books on the topic.",
         "He examined its historical trends with data science.",
-        "He collected data about its impact on local business. Section C Directions: In this section, you will hear three passages. At the end of each passage, you will hear three or four questions. Both the passages and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the center. Questions 16 to 18 are based on the recording you have just heard."
+        "He collected data about its impact on local business."
        ],
        "answer": "C",
        "analysis": ""
@@ -10303,7 +10298,7 @@ window.CET6_PAPERS = [
         "Anxiety has become a serious problem for an increasing number of people.",
         "Extreme levels of anxiety can adversely affect cognitive performance.",
         "People diagnosed with anxiety disorder may forget things selectively.",
-        "There is no direct correlation between memory and levels of anxiety. Questions 19 to 21 are based on the recording you have just heard."
+        "There is no direct correlation between memory and levels of anxiety."
        ],
        "answer": "B",
        "analysis": ""
@@ -10344,7 +10339,7 @@ window.CET6_PAPERS = [
         "Change the rules of the game in the market every year.",
         "Keep up with the latest technological developments.",
         "Learn from technological innovators to do business.",
-        "Make greater efforts to build up consumers’ confidence. 2023 年6 月英语六级真题第1 套 第3 页，共8 页 Questions 22 to 25 are based on the recording you have just heard,"
+        "Make greater efforts to build up consumers’ confidence."
        ],
        "answer": "D",
        "analysis": ""
@@ -10407,7 +10402,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Scientists recently examined studies on dog intelligence and compared them with research into the minds of other intelligent animals. The researchers found that dogs are among the more intelligent carnivores ( 食肉动物), social hunters and domestic animals, but that their intelligence does not ___ {{26}} ___ other intelligent animals in any of those categories. Though a significant body of research has examined dog cognition ___ {{27}} ___, the authors of this new study found little to warrant the ___ {{28}} ___ of work that has been devoted to the topic. Stephen Lea, lead author of the new study, argues that many researchers seem to have designed their studies to ___ {{29}} ___ how clever dogs are, rather than simply to study dogs' brains. Lea and a colleague examined more than 300 studies of dog cognition, comparing the studies' results with those from research into other animals. The researchers made specific comparisons between the different species in different categories of intelligence. These comparisons ___ {{30}} ___ that dogs are intelligent, but their intelligence is not as ___ {{31}} ___ as some researchers might have believed. In many areas, though, comparisons were not possible. For example, the researchers noted that both dogs and cats are known to be able to recognize and ___ {{32}} ___ human voices. But the investigators could not find any data to indicate which species can remember a greater number of ___ {{33}} ___ human voices, so it was impossible to compare the two on that front. However, not all researchers agree ___ {{34}} ___ with the findings of this study. Zachary Silver, an American researcher, believes the authors of the new study ___ {{35}} ___ the idea that an excessive amount of research has been devoted to dogs, as the field of dog cognition is young, and there is much to be learned about how dogs think. 2023 年6 月英语六级真题第1 套 第4 页，共8 页",
+   "passage": "You may not use any of the words in the bank more than once. Scientists recently examined studies on dog intelligence and compared them with research into the minds of other intelligent animals. The researchers found that dogs are among the more intelligent carnivores ( 食肉动物), social hunters and domestic animals, but that their intelligence does not ___ {{26}} ___ other intelligent animals in any of those categories. Though a significant body of research has examined dog cognition ___ {{27}} ___, the authors of this new study found little to warrant the ___ {{28}} ___ of work that has been devoted to the topic. Stephen Lea, lead author of the new study, argues that many researchers seem to have designed their studies to ___ {{29}} ___ how clever dogs are, rather than simply to study dogs' brains. Lea and a colleague examined more than 300 studies of dog cognition, comparing the studies' results with those from research into other animals. The researchers made specific comparisons between the different species in different categories of intelligence. These comparisons ___ {{30}} ___ that dogs are intelligent, but their intelligence is not as ___ {{31}} ___ as some researchers might have believed. In many areas, though, comparisons were not possible. For example, the researchers noted that both dogs and cats are known to be able to recognize and ___ {{32}} ___ human voices. But the investigators could not find any data to indicate which species can remember a greater number of ___ {{33}} ___ human voices, so it was impossible to compare the two on that front. However, not all researchers agree ___ {{34}} ___ with the findings of this study. Zachary Silver, an American researcher, believes the authors of the new study ___ {{35}} ___ the idea that an excessive amount of research has been devoted to dogs, as the field of dog cognition is young, and there is much to be learned about how dogs think.",
    "bank": [
     {
      "letter": "A",
@@ -10547,7 +10542,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "F",
-     "text": "Recent scientific studies support these ancient teachings. Individuals who regularly engage in gratitude exercises, such as counting their blessings or expressing gratitude to others, exhibit increased satisfaction with relationships and fewer symptoms of physical illness. And the benefits are not only psychological and physical. They may also be moral—those who practice gratitude also view their lives less materialistically and suffer from less envy. 2023 年6 月英语六级真题第1 套 第5 页，共8 页"
+     "text": "Recent scientific studies support these ancient teachings. Individuals who regularly engage in gratitude exercises, such as counting their blessings or expressing gratitude to others, exhibit increased satisfaction with relationships and fewer symptoms of physical illness. And the benefits are not only psychological and physical. They may also be moral—those who practice gratitude also view their lives less materialistically and suffer from less envy."
     },
     {
      "letter": "G",
@@ -10575,7 +10570,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "M",
-     "text": "When Defoe depicted Robinson Crusoe making thanksgiving a daily part of his island life, he was anticipating findings in social science and medicine that would not appear for hundreds of years. Yet he was also reflecting the wisdom of religious and philosophical traditions that extend back thousands of years. Gratitude is one of the healthiest and most nourishing of all states of mind, and those who adopt it as a habit are enriching not only their own lives but also the lives of those around them. 2023 年6 月英语六级真题第1 套 第6 页，共8 页"
+     "text": "When Defoe depicted Robinson Crusoe making thanksgiving a daily part of his island life, he was anticipating findings in social science and medicine that would not appear for hundreds of years. Yet he was also reflecting the wisdom of religious and philosophical traditions that extend back thousands of years. Gratitude is one of the healthiest and most nourishing of all states of mind, and those who adopt it as a habit are enriching not only their own lives but also the lives of those around them."
     }
    ],
    "questions": [
@@ -10633,7 +10628,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A),B),C)and D).You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Technology is never a neutral tool for achieving human ends. Technological innovations reshape people as they use these innovations to control their environment. Artificial intelligence, for example, is altering humanity. While the term AI conjures up anxieties about killer robots or catastrophic levels of unemployment, there are other, deeper implications. As AI increasingly shapes the human experience, how does this change what it means to be human? Central to the problem is a person's capacity to make choices, particularly judgments that have moral implications. Aristotle argued that the capacity for making practical judgments depends on regularly making them—on habit and practice. We see the emergence of machines as substitute judges in a variety of everyday contexts as a potential threat to people learning how to effectively exercise judgment themselves. In the workplace, managers routinely make decisions about who to hire or fire and which loan to approve, to name a few. These are areas where algorithmic (算法的) prescription is replacing human judgment, and so people who might have had the chance to develop practical judgment in these areas no longer will. Recommendation engines, which are increasingly prevalent intermediaries in people's consumption of culture, may serve to constrain choice and minimize luck. By presenting consumers with algorithmically selected choices of what to watch, read, stream and visit next, companies are replacing human taste with machine taste. In one sense, this is helpful. After all, machines can survey a wider range of choices than any individual is likely to have the time or energy to do on their own. At the same time, though, this selection is optimizing for what people are likely to prefer based on what they've preferred in the past. We think there is some risk that people's options will be constrained by their past in a new and unanticipated way. As machine learning algorithms improve and as they train on more extensive data sets, larger parts of everyday life are likely to become utterly predictable. The predictions are going to get better and better, and they will ultimately make common experiences more efficient and pleasant. Algorithms could soon-if they don't already—have a better idea about which show you'd like to 2023 年6 月英语六级真题第1 套 第7 页，共8 页 watch next and which job candidate you should hire than you do. One day, humans may even find a way for machines to make these decisions without some of the biases that humans typically display. But to the extent that unpredictability is part of how people understand themselves and part of what people like about themselves, humanity is in the process of losing something significant. As they become more and more predictable, the creatures inhabiting the increasingly AI-mediated world will become less and less like us.",
+    "passage": "Technology is never a neutral tool for achieving human ends. Technological innovations reshape people as they use these innovations to control their environment. Artificial intelligence, for example, is altering humanity. While the term AI conjures up anxieties about killer robots or catastrophic levels of unemployment, there are other, deeper implications. As AI increasingly shapes the human experience, how does this change what it means to be human? Central to the problem is a person's capacity to make choices, particularly judgments that have moral implications. Aristotle argued that the capacity for making practical judgments depends on regularly making them—on habit and practice. We see the emergence of machines as substitute judges in a variety of everyday contexts as a potential threat to people learning how to effectively exercise judgment themselves. In the workplace, managers routinely make decisions about who to hire or fire and which loan to approve, to name a few. These are areas where algorithmic (算法的) prescription is replacing human judgment, and so people who might have had the chance to develop practical judgment in these areas no longer will. Recommendation engines, which are increasingly prevalent intermediaries in people's consumption of culture, may serve to constrain choice and minimize luck. By presenting consumers with algorithmically selected choices of what to watch, read, stream and visit next, companies are replacing human taste with machine taste. In one sense, this is helpful. After all, machines can survey a wider range of choices than any individual is likely to have the time or energy to do on their own. At the same time, though, this selection is optimizing for what people are likely to prefer based on what they've preferred in the past. We think there is some risk that people's options will be constrained by their past in a new and unanticipated way. As machine learning algorithms improve and as they train on more extensive data sets, larger parts of everyday life are likely to become utterly predictable. The predictions are going to get better and better, and they will ultimately make common experiences more efficient and pleasant. Algorithms could soon-if they don't already—have a better idea about which show you'd like to watch next and which job candidate you should hire than you do. One day, humans may even find a way for machines to make these decisions without some of the biases that humans typically display. But to the extent that unpredictability is part of how people understand themselves and part of what people like about themselves, humanity is in the process of losing something significant. As they become more and more predictable, the creatures inhabiting the increasingly AI-mediated world will become less and less like us.",
     "questions": [
      {
       "no": 46,
@@ -10690,7 +10685,7 @@ window.CET6_PAPERS = [
        "They will have lost the most significant human element of being intelligent.",
        "They will no longer possess the human characteristic of being unpredictable.",
        "They will not be able to understand themselves as we can do today.",
-       "They will be deprived of what their predecessors were proud of about themselves. Passage Two"
+       "They will be deprived of what their predecessors were proud of about themselves."
       ],
       "answer": "B",
       "analysis": ""
@@ -10698,7 +10693,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Phonics, which involves sounding out words syllable （音节) by syllable, is the best way to teach children to read. But in many classrooms, this can be a dirty word. So much so that some teachers have had to sneak phonics teaching materials into the classroom. Most American children are taught to read in a way that study after study has found to be wrong. The consequences of this are striking. Less than half of all American adults were proficient readers in 2017. American fourth graders rank 15th on the Progress in International Literacy Study, an international exam. America is stuck in a debate about teaching children to read that has been going on for decades. Some advocate teaching symbol-sound relationships (the sound k can be spelled as c, k, ck, or ch), known as phonics. Others support an immersive approach (using pictures of a cat to learn the word cat), known as \"whole language\". Most teachers today, almost three out of four according to a survey by the Ed Week Research Centre in 2019, use a mix called \"balanced literacy\". This combination of methods is ineffective. \"You can't sprinkle in a little phonics,\" says Tenette Smith, executive director of elementary education and reading at Mississippi's education department. \"It has to be systematic and explicitly taught.\" Mississippi, often behind in social policy, has set an example here. In a state once notorious for its low 2023 年6 月英语六级真题第1 套 第8 页，共8 页 reading scores, the Mississippi state legislature passed new literacy standards in 2013. Since then Mississippi has seen remarkable gains. Its fourth graders have moved from 49th (out of 50 states) to 29th on the National Assessment of Educational Progress, a nationwide exam. In 2019 it was the only state to improve its scores. For the first time since measurement began, Mississippi's pupils are now average readers, a remarkable achievement in such a poor state. Mississippi's success is attributed to implementing reading methods supported by a body of research known as the science of reading. In 1997 Congress requested the National Institute of Child Health and Human Development and the Department of Education to convene a National Reading Panel to end the \"reading wars\" and synthesize the evidence. The panel found that phonics, along with explicit instruction in phonemic (音位的)awareness, fluency and comprehension, worked best. Yet over two decades on, \"balanced literacy\" is still being taught in classrooms. But advances in statistics and brain imaging have disproved the whole-language method. To the teacher who is a proficient reader, literacy seems like a natural process that requires educated guessing, rather than the deliberate process emphasized by phonics. Teachers can imagine that they learned to read through osmosis (潜移默化) when they were children. Without proper training, they bring this to classrooms.",
+    "passage": "Phonics, which involves sounding out words syllable （音节) by syllable, is the best way to teach children to read. But in many classrooms, this can be a dirty word. So much so that some teachers have had to sneak phonics teaching materials into the classroom. Most American children are taught to read in a way that study after study has found to be wrong. The consequences of this are striking. Less than half of all American adults were proficient readers in 2017. American fourth graders rank 15th on the Progress in International Literacy Study, an international exam. America is stuck in a debate about teaching children to read that has been going on for decades. Some advocate teaching symbol-sound relationships (the sound k can be spelled as c, k, ck, or ch), known as phonics. Others support an immersive approach (using pictures of a cat to learn the word cat), known as \"whole language\". Most teachers today, almost three out of four according to a survey by the Ed Week Research Centre in 2019, use a mix called \"balanced literacy\". This combination of methods is ineffective. \"You can't sprinkle in a little phonics,\" says Tenette Smith, executive director of elementary education and reading at Mississippi's education department. \"It has to be systematic and explicitly taught.\" Mississippi, often behind in social policy, has set an example here. In a state once notorious for its low reading scores, the Mississippi state legislature passed new literacy standards in 2013. Since then Mississippi has seen remarkable gains. Its fourth graders have moved from 49th (out of 50 states) to 29th on the National Assessment of Educational Progress, a nationwide exam. In 2019 it was the only state to improve its scores. For the first time since measurement began, Mississippi's pupils are now average readers, a remarkable achievement in such a poor state. Mississippi's success is attributed to implementing reading methods supported by a body of research known as the science of reading. In 1997 Congress requested the National Institute of Child Health and Human Development and the Department of Education to convene a National Reading Panel to end the \"reading wars\" and synthesize the evidence. The panel found that phonics, along with explicit instruction in phonemic (音位的)awareness, fluency and comprehension, worked best. Yet over two decades on, \"balanced literacy\" is still being taught in classrooms. But advances in statistics and brain imaging have disproved the whole-language method. To the teacher who is a proficient reader, literacy seems like a natural process that requires educated guessing, rather than the deliberate process emphasized by phonics. Teachers can imagine that they learned to read through osmosis (潜移默化) when they were children. Without proper training, they bring this to classrooms.",
     "questions": [
      {
       "no": 51,
@@ -10831,7 +10826,7 @@ window.CET6_PAPERS = [
         "They are both animal lovers.",
         "They enjoy perfect health.",
         "They only eat organic food.",
-        "They are cutting back on coffee. Questions 5 to 8 are based on the conversation you have just heard."
+        "They are cutting back on coffee."
        ],
        "answer": "B",
        "analysis": ""
@@ -10884,7 +10879,7 @@ window.CET6_PAPERS = [
         "Making rational and productive decisions.",
         "Focusing on employees9 career growth.",
         "Preserving their power and prestige.",
-        "Smoothing relationships in the workplace. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must 编者注：2023年3 月六级考试共考了一套听力、一套阅读、三篇写作和三篇翻译，请读者知悉。 1 • 2023年3 月六级真题（第一套）・ choose the best answer from the four choices marked"
+        "Smoothing relationships in the workplace."
        ],
        "answer": "C",
        "analysis": ""
@@ -10925,7 +10920,7 @@ window.CET6_PAPERS = [
         "Being super sports stars without appearing arrogant.",
         "Keeping athletes away from drug or alcohol problems.",
         "Preventing certain athletes from getting in trouble with the law.",
-        "Separating an athlete's professional life from their personal life. Questions 12 to 15 are based on the passage you have just heard."
+        "Separating an athlete's professional life from their personal life."
        ],
        "answer": "D",
        "analysis": ""
@@ -10978,7 +10973,7 @@ window.CET6_PAPERS = [
         "She called it romantic.",
         "She rejected it flatly.",
         "She said she would think about it.",
-        "She welcomed it with open arms. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "She welcomed it with open arms."
        ],
        "answer": "B",
        "analysis": ""
@@ -11019,7 +11014,7 @@ window.CET6_PAPERS = [
         "The Americans are apparently more outgoing than the Chinese.",
         "People in the same geographical area may differ in personality.",
         "People share many personality traits despite their nationalities.",
-        "The link between temperature and personality is fairly weak. Questions 19 to 21 are based on the recording you have just heard."
+        "The link between temperature and personality is fairly weak."
        ],
        "answer": "D",
        "analysis": ""
@@ -11036,7 +11031,7 @@ window.CET6_PAPERS = [
         "A growing number of US seniors face the risk of early mortality.",
         "Correlations have been found between loneliness and ill health.",
         "Chronic loneliness does harm to senior citizens in particular.",
-        "The number of older Americans living alone is on the rise. • 2023年3 月六级真题（第一套）• 2"
+        "The number of older Americans living alone is on the rise."
        ],
        "answer": "C",
        "analysis": ""
@@ -11060,7 +11055,7 @@ window.CET6_PAPERS = [
         "Living with one's children.",
         "Meaningful social contact.",
         "Meeting social expectations.",
-        "Timely medical intervention. Questions 22 to 25 are based on the recording you have just heard."
+        "Timely medical intervention."
        ],
        "answer": "B",
        "analysis": ""
@@ -11123,7 +11118,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Unthinkable as it may be, humanity, every last person, could someday be wiped from the face of the Earth. We have learned to worry about asteroids (小行星)and super volcanoes, but the more likely {{26}} . according to Nick Bostrom, a professor of philosophy at Oxford, is that we humans will destroy ourselves. Professor Bostrom, who directs Oxfdrd's Future of Humanity Institute, has argued over the course of several papers that human {{27}} risks are poorly understood and, worse still, {{28}} underestimated by society. Some of these existential risks are fairly well known, especially the natural ones. But others are {{29}} or even exotic. Most worrying to Bostrom is the subset of existential risks that {{30}} from human technology, a subset that he expects to grow in number and potency over the next century. Despite his concerns about the risks {{31}} to humans by technological progress, Bostrom is no luddite (科 技进步反对者).In fact, he is a longtime {{32}} of trans-humanism- the effort to improve the human condition, and even human nature itself, through technological means. In the long run he sees technology as a bridge, a bridge we humans must cross with great care, in order to reach new and better modes of being. In his work, Bostrom uses the tools of philosophy and mathematics, in {{33}} . probability theory, to try and determine how we as a {{34}} might achieve this safe passage. What follows is my conversation with Bostrom about some of the most interesting and worrying existential risks that humanity might {{35}} in the decades and centuries to come, and about what we can do to make sure we outlast them.",
+   "passage": "You may not use any of the words in the bank more than once. Unthinkable as it may be, humanity, every last person, could someday be wiped from the face of the Earth. We have learned to worry about asteroids (小行星)and super volcanoes, but the more likely {{26}} . according to Nick Bostrom, a professor of philosophy at Oxford, is that we humans will destroy ourselves. Professor Bostrom, who directs Oxfdrd's Future of Humanity Institute, has argued over the course of several papers that human {{27}} risks are poorly understood and, worse still, {{28}} underestimated by society. Some of these existential risks are fairly well known, especially the natural ones. But others are {{29}} or even exotic. Most worrying to Bostrom is the subset of existential risks that {{30}} from human technology, a subset that he expects to grow in number and potency over the next century. Despite his concerns about the risks {{31}} to humans by technological progress, Bostrom is no luddite (科 技进步反对者).In fact, he is a longtime {{32}} of trans-humanism- the effort to improve the human condition, and even human nature itself, through technological means. In the long run he sees technology as a bridge, a bridge we humans must cross with great care, in order to reach new and better modes of being. In his work, Bostrom uses the tools of philosophy and mathematics, in {{33}} . probability theory, to try and determine how we as a {{34}} might achieve this safe passage. What follows is my conversation with Bostrom about some of the most interesting and worrying existential risks that humanity might {{35}} in the decades and centuries to come, and about what we can do to make sure we outlast them.",
    "bank": [
     {
      "letter": "A",
@@ -11349,7 +11344,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One The suggestion that people should aim fbr dietary diversity by trying to eat a variety of foods has been a basic public health recommendation fbr decades in the United States and elsewhere. Now, however, experts are warning that aiming for a diverse diet may actually lead to just eating more calories, and, thus, to obesity. One issue is that people may not interpret “variety“ the way nutritionists intend. This problem is highlighted by new research conducted by the American Heart Association. Researchers reviewed all the evidence published related to dietary diversity and saw a correlation between dietary diversity and a greater intake of both healthy and unhealthy foods. This had implications for obesity, as researchers found a greater prevalence of obesity amongst people with a greater dietary diversity. One author of the new study explained that their findings contradict standard dietary advice, as most dietary guidelines around the world include a statement of eating a variety of foods. But this advice does not seem to be supported by science, possibly because there is little agreement about the meaning of “dietary diversity,which is not clearly and consistently defined. Some experts measure dietary diversity by counting the number of food groups eaten, while others look at the distribution of calories across individual foods, and still others measure how different the foods eaten are from each other. Although the findings of this new study contradict standard dietary advice, they do not come as a surprise to all of the researchers involved. Dr. Rao, one of the study authors, noted that, after 20 years of experience in the field of obesity, he has observed that people who have a regimented lifestyle and diet tend to be thinner and healthier than people with a wide variety of consumption. This anecdotal evidence matches the conclusions of the study, which found no evidence that dietary diversity promotes healthy body weight or optimal eating patterns, and limited evidence shows that eating a variety of foods is actually associated with consuming more calories, poor eating patterns and weight gain. Further, there is some evidence that a greater variety of food options in a single meal may delay people's feeling of fullness and actually increase how much they eat. Based on their findings, the researchers endorse a diet consisting of a limited number of healthy foods such as vegetables, fruits, grains, and poultry. They also recommend that people simultaneously endeavor to restrict consumption of sweets, sugar and red meat. The researchers stress, however, that their dietary recommendations do not imply dietary diversity is never positive, and that, in the past, diversity in diets of whole, unprocessed food may have actually been very beneficial.",
+    "passage": "The suggestion that people should aim fbr dietary diversity by trying to eat a variety of foods has been a basic public health recommendation fbr decades in the United States and elsewhere. Now, however, experts are warning that aiming for a diverse diet may actually lead to just eating more calories, and, thus, to obesity. One issue is that people may not interpret “variety“ the way nutritionists intend. This problem is highlighted by new research conducted by the American Heart Association. Researchers reviewed all the evidence published related to dietary diversity and saw a correlation between dietary diversity and a greater intake of both healthy and unhealthy foods. This had implications for obesity, as researchers found a greater prevalence of obesity amongst people with a greater dietary diversity. One author of the new study explained that their findings contradict standard dietary advice, as most dietary guidelines around the world include a statement of eating a variety of foods. But this advice does not seem to be supported by science, possibly because there is little agreement about the meaning of “dietary diversity,which is not clearly and consistently defined. Some experts measure dietary diversity by counting the number of food groups eaten, while others look at the distribution of calories across individual foods, and still others measure how different the foods eaten are from each other. Although the findings of this new study contradict standard dietary advice, they do not come as a surprise to all of the researchers involved. Dr. Rao, one of the study authors, noted that, after 20 years of experience in the field of obesity, he has observed that people who have a regimented lifestyle and diet tend to be thinner and healthier than people with a wide variety of consumption. This anecdotal evidence matches the conclusions of the study, which found no evidence that dietary diversity promotes healthy body weight or optimal eating patterns, and limited evidence shows that eating a variety of foods is actually associated with consuming more calories, poor eating patterns and weight gain. Further, there is some evidence that a greater variety of food options in a single meal may delay people's feeling of fullness and actually increase how much they eat. Based on their findings, the researchers endorse a diet consisting of a limited number of healthy foods such as vegetables, fruits, grains, and poultry. They also recommend that people simultaneously endeavor to restrict consumption of sweets, sugar and red meat. The researchers stress, however, that their dietary recommendations do not imply dietary diversity is never positive, and that, in the past, diversity in diets of whole, unprocessed food may have actually been very beneficial.",
     "questions": [
      {
       "no": 46,
@@ -11406,7 +11401,7 @@ window.CET6_PAPERS = [
        "They are more likely to eat foods beneficial to their health.",
        "They don't have any problems getting sufficient nutrition.",
        "They don't feel they have had enough until they overeat.",
-       "They tend to consume more sweets, sugar and red meat. Passage Two"
+       "They tend to consume more sweets, sugar and red meat."
       ],
       "answer": "A",
       "analysis": ""
@@ -11547,7 +11542,7 @@ window.CET6_PAPERS = [
         "Change her research methodology.",
         "Narrow down her dissertation topic.",
         "Consult her professor more.",
-        "Follow the man's advice. Questions 5 to 8 are based on the conversation you have just heard."
+        "Follow the man's advice."
        ],
        "answer": "D",
        "analysis": ""
@@ -11600,7 +11595,7 @@ window.CET6_PAPERS = [
         "Switch to a vegetarian diet.",
         "Follow a personalized diet.",
         "Adhere to doctors' advice.",
-        "Cut carbohydrate intake. Section B Directions： In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Cut carbohydrate intake."
        ],
        "answer": "B",
        "analysis": ""
@@ -11641,7 +11636,7 @@ window.CET6_PAPERS = [
         "Produce a surprising healing effect.",
         "Weaken one's immunity in the long run.",
         "Make people more susceptible to illness.",
-        "Provide protection against mental illnesses. Questions 12 to 15 are based on the passage you have just heard."
+        "Provide protection against mental illnesses."
        ],
        "answer": "A",
        "analysis": ""
@@ -11694,7 +11689,7 @@ window.CET6_PAPERS = [
         "Cultivate self-control.",
         "Filter their email boxes.",
         "Respond only after work.",
-        "Check only when necessary. Section C Directions： In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Check only when necessary."
        ],
        "answer": "A",
        "analysis": ""
@@ -11735,7 +11730,7 @@ window.CET6_PAPERS = [
         "They can attract customers with the healthy qualities of their products.",
         "They can boost sales of healthy foods by making them visually appealing.",
         "They can turn to marketing professors for advice.",
-        "They can rely on advertising for sales promotion. Questions 19 to 21 are based on the recording you have just heard."
+        "They can rely on advertising for sales promotion."
        ],
        "answer": "B",
        "analysis": ""
@@ -11776,7 +11771,7 @@ window.CET6_PAPERS = [
         "Purchasing only this kind of products for home cleaning.",
         "Writing positive comments about them on social media.",
         "Demonstrating on TV how effective these products are.",
-        "Telling one another about their incomparable virtues. Questions 22 to 25 are based on the recording you have just heard."
+        "Telling one another about their incomparable virtues."
        ],
        "answer": "C",
        "analysis": ""
@@ -11839,7 +11834,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. American colleges and universities are using 64 percent less coal than they did a decade ago, burning 700,000 tons last year, down from 2 million tons in 2008, the U. S. Energy Information Administration (EIA) said in a report {{26}} yesterday. All 57 schools that were burning coal in 2008 are using less now, and 20 have {{27}} coal completely, EIA found. Most universities have turned to natural gas as a {{28}} , with state funding backing the fuel switch. While academic institutions use less than 0.1 percent of U. S. coal burned for power, campus coal use has a history dating back to the 1800s when {{29}} to power was scarce. Many universities still operate their own power plants. The Public Utility Regulatory Policies Act of 1978 encouraged more electricity generation by allowing institutions to sell {{30}} power to utilities. But EIA noted many coal-fired universities have signed onto the American College and University Presidents Climate Commitment, which was launched in 2007. About 665 schools are part of the program, which aims to {{31}} greenhouse gas emissions. Thirty percent of the participants have pledged to be carbon {{32}} within 20 years. The Sierra Club's Beyond Coal campaign, which also leads campaigns for universities to withdraw their {{33}} in coal and other fossil fuels, lists 22 schools that have pledged to move “beyond coal,“ including Clemson University, Indiana University, Ohio University, Penn State University, the University of Louisville and the University of Tennessee, Knoxville. The largest coal use {{34}} at colleges were in Michigan, Missouri, Tennessee and Indiana. Indiana's universities alone cut coal {{35}} by 81 percent between 2008 and 2015. During the same period, Michigan made an 80 percent cut and Tennessee cut back by 94 percent at state institutions.",
+   "passage": "You may not use any of the words in the bank more than once. American colleges and universities are using 64 percent less coal than they did a decade ago, burning 700,000 tons last year, down from 2 million tons in 2008, the U. S. Energy Information Administration (EIA) said in a report {{26}} yesterday. All 57 schools that were burning coal in 2008 are using less now, and 20 have {{27}} coal completely, EIA found. Most universities have turned to natural gas as a {{28}} , with state funding backing the fuel switch. While academic institutions use less than 0.1 percent of U. S. coal burned for power, campus coal use has a history dating back to the 1800s when {{29}} to power was scarce. Many universities still operate their own power plants. The Public Utility Regulatory Policies Act of 1978 encouraged more electricity generation by allowing institutions to sell {{30}} power to utilities. But EIA noted many coal-fired universities have signed onto the American College and University Presidents Climate Commitment, which was launched in 2007. About 665 schools are part of the program, which aims to {{31}} greenhouse gas emissions. Thirty percent of the participants have pledged to be carbon {{32}} within 20 years. The Sierra Club's Beyond Coal campaign, which also leads campaigns for universities to withdraw their {{33}} in coal and other fossil fuels, lists 22 schools that have pledged to move “beyond coal,“ including Clemson University, Indiana University, Ohio University, Penn State University, the University of Louisville and the University of Tennessee, Knoxville. The largest coal use {{34}} at colleges were in Michigan, Missouri, Tennessee and Indiana. Indiana's universities alone cut coal {{35}} by 81 percent between 2008 and 2015. During the same period, Michigan made an 80 percent cut and Tennessee cut back by 94 percent at state institutions.",
    "bank": [
     {
      "letter": "A",
@@ -12073,7 +12068,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions： There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A ), B ), C) and £)). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One How can one person enjoy good health, while another person looks old before her time? Humans have been asking this question for thousands of years, and recently, it's becoming clearer and clearer to scientists that the differences between people's rates of aging lie in the complex interactions among genes, social relationships, environments and lifestyles. Even though you were born with a particular set of genes, the way you live can influence how they express themselves. Some lifestyle factors may even turn genes on or shut them off. Deep within the genetic heart of all our cells are telomeres, or repeating segments of noncoding DNA that live at the ends of the chromosomes (染色体). They form caps at the ends of the chromosomes and keep the genetic material together. Shortening with each cell division, they help determine how fast a cell ages. When they become too short, the cell stops dividing altogether. This isn't the only reason a cell can age—there are other stresses on cells we don't yet understand very well- but short telomeres are one of the major reasons human cells grow old. We've devoted most of our careers to studying telomeres, and one extraordinary discovery from our labs is that telomeres can actually lengthen. Scientists have learned that several thought patterns appear to be unhealthy for telomeres, and one of them is cynical hostility. Cynical hostility is defined by high anger and frequent thoughts that other people cannot be trusted. Someone with hostility doesn't just think, “I hate to stand in long lines\"； they think, “Others deliberately sped up and beat me to my rightful position in the line!”—and then get violently agitated. People who score high on measures of cynical hostility tend to get more heart disease, metabolic disease and often die at younger ages. They also have shorter telomeres. In a study of British civil servants, men who scored high on measures of cynical hostility had shorter telomeres than men whose hostility scores were low. The most hostile men were 30% more likely to have short telomeres. What this means： aging is a dynamic process that could possibly be accelerated or slowed—and, in some aspects, even reversed. To an extent, it has surprised us and the rest of the scientific community that telomeres do not simply carry out the commands issued by your genetic code. Your telomeres are listening to you. The foods you eat, your response to challenges, the amount of exercise you get, and many other factors appear to influence your telomeres and can prevent premature aging at the cellular level. One of the keys to enjoying good health is simply doing your part to foster healthy cell renewal.",
+    "passage": "How can one person enjoy good health, while another person looks old before her time? Humans have been asking this question for thousands of years, and recently, it's becoming clearer and clearer to scientists that the differences between people's rates of aging lie in the complex interactions among genes, social relationships, environments and lifestyles. Even though you were born with a particular set of genes, the way you live can influence how they express themselves. Some lifestyle factors may even turn genes on or shut them off. Deep within the genetic heart of all our cells are telomeres, or repeating segments of noncoding DNA that live at the ends of the chromosomes (染色体). They form caps at the ends of the chromosomes and keep the genetic material together. Shortening with each cell division, they help determine how fast a cell ages. When they become too short, the cell stops dividing altogether. This isn't the only reason a cell can age—there are other stresses on cells we don't yet understand very well- but short telomeres are one of the major reasons human cells grow old. We've devoted most of our careers to studying telomeres, and one extraordinary discovery from our labs is that telomeres can actually lengthen. Scientists have learned that several thought patterns appear to be unhealthy for telomeres, and one of them is cynical hostility. Cynical hostility is defined by high anger and frequent thoughts that other people cannot be trusted. Someone with hostility doesn't just think, “I hate to stand in long lines\"； they think, “Others deliberately sped up and beat me to my rightful position in the line!”—and then get violently agitated. People who score high on measures of cynical hostility tend to get more heart disease, metabolic disease and often die at younger ages. They also have shorter telomeres. In a study of British civil servants, men who scored high on measures of cynical hostility had shorter telomeres than men whose hostility scores were low. The most hostile men were 30% more likely to have short telomeres. What this means： aging is a dynamic process that could possibly be accelerated or slowed—and, in some aspects, even reversed. To an extent, it has surprised us and the rest of the scientific community that telomeres do not simply carry out the commands issued by your genetic code. Your telomeres are listening to you. The foods you eat, your response to challenges, the amount of exercise you get, and many other factors appear to influence your telomeres and can prevent premature aging at the cellular level. One of the keys to enjoying good health is simply doing your part to foster healthy cell renewal.",
     "questions": [
      {
       "no": 46,
@@ -12130,7 +12125,7 @@ window.CET6_PAPERS = [
        "It may vary from individual to individual.",
        "It challenges scientists to explore further.",
        "It depends on one's genetic code.",
-       "It may be controlled to a degree. Passage Two"
+       "It may be controlled to a degree."
       ],
       "answer": "D",
       "analysis": ""
@@ -12271,7 +12266,7 @@ window.CET6_PAPERS = [
         "It would give him more time to be with his loved ones.",
         "It would be good for those who value relationships.",
         "It would mean major sacrifices for him.",
-        "It would deprive him of his individuality. Questions 5 to 8 are based on the conversation you have just heard."
+        "It would deprive him of his individuality."
        ],
        "answer": "C",
        "analysis": ""
@@ -12324,7 +12319,7 @@ window.CET6_PAPERS = [
         "She is eccentric like any other artist.",
         "She is a very nice and intelligent artist.",
         "She is as lucky as any acclaimed artist.",
-        "She is one of the most productive artists. Section B Directions ： In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "She is one of the most productive artists."
        ],
        "answer": "B",
        "analysis": ""
@@ -12365,7 +12360,7 @@ window.CET6_PAPERS = [
         "Talk with the offender calmly.",
         "Accept the offender's apology.",
         "Find out why he committed the offense.",
-        "Determine how serious the offense was. Questions 12 to 15 are based on the passage you have just heard."
+        "Determine how serious the offense was."
        ],
        "answer": "B",
        "analysis": ""
@@ -12418,7 +12413,7 @@ window.CET6_PAPERS = [
         "They are usually crowded.",
         "They use high-tech systems.",
         "They accept smartcards only.",
-        "They are colourfully decorated. Section C Directions ： In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "They are colourfully decorated."
        ],
        "answer": "B",
        "analysis": ""
@@ -12459,7 +12454,7 @@ window.CET6_PAPERS = [
         "Share their food with the bear they see.",
         "Be prepared to run into a hungry bear.",
         "Try to be friendly with the bear they meet.",
-        "Refrain from teasing bears with cubs. Questions 19 to 21 are based on the recording you have just heard."
+        "Refrain from teasing bears with cubs."
        ],
        "answer": "D",
        "analysis": ""
@@ -12500,7 +12495,7 @@ window.CET6_PAPERS = [
         "When we start to feel superior.",
         "When we mix with prejudiced people.",
         "When we live in an isolated neighborhood.",
-        "When we try to keep up with those around us. Questions 22 to 25 are based on the recording you have just heard."
+        "When we try to keep up with those around us."
        ],
        "answer": "D",
        "analysis": ""
@@ -12563,7 +12558,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. The task of the global strategist of a business is to build a platform of capabilities derived from the resources, experiences and innovations of units operating in multiple locations, to transplant those capabilities wherever {{26}} , and then to systematically upgrade and renew them—ahead of the competition. Apple is an outstanding case of a company whose unique capabilities give it a worldwide {{27}} advantage, particularly with respect to its ability to build platforms from a product base that integrates functional and {{28}} design. Apple has been able to leverage and exploit its California-based design and marketing advantages successfully throughout the world. IKEA is another such case. The do-it-yourself furniture and houseware company first developed a compelling set of capabilities to design, manufacture and {{29}} furniture at low cost and sell it in a novel way in Sweden. Later, IKEA successfully {{30}} this formula in many other countries. By contrast, Telefonica, a Spanish telecommunications company that is now the world's fifth largest telecom by {{31}} , first developed its special advantage abroad. In 1989 and 1990, Telefonica had the opportunity to enter Chile and Argentina, countries that shared many institutional and cultural characteristics with its home country but that were {{32}} more rapid market reform. Throughout the 1990s, Telefonica took what it learned in Chile and Argentina about reconstructing former state-owned telecoms to other Latin American countries that were privatizing their state telecoms and deregulating their telecom markets. These examples might lead the reader to believe that creating a global advantage is an easy task. But many other {{33}} of expensive failed experiments suggest that creating a lasting global advantage actually requires a great deal of {{34}} and operational finesse (技巧).Our research suggests that global winners typically create and sustain their international presence through a systematic process of {{35}} , renewing and enhancing their core capabilities.",
+   "passage": "You may not use any of the words in the bank more than once. The task of the global strategist of a business is to build a platform of capabilities derived from the resources, experiences and innovations of units operating in multiple locations, to transplant those capabilities wherever {{26}} , and then to systematically upgrade and renew them—ahead of the competition. Apple is an outstanding case of a company whose unique capabilities give it a worldwide {{27}} advantage, particularly with respect to its ability to build platforms from a product base that integrates functional and {{28}} design. Apple has been able to leverage and exploit its California-based design and marketing advantages successfully throughout the world. IKEA is another such case. The do-it-yourself furniture and houseware company first developed a compelling set of capabilities to design, manufacture and {{29}} furniture at low cost and sell it in a novel way in Sweden. Later, IKEA successfully {{30}} this formula in many other countries. By contrast, Telefonica, a Spanish telecommunications company that is now the world's fifth largest telecom by {{31}} , first developed its special advantage abroad. In 1989 and 1990, Telefonica had the opportunity to enter Chile and Argentina, countries that shared many institutional and cultural characteristics with its home country but that were {{32}} more rapid market reform. Throughout the 1990s, Telefonica took what it learned in Chile and Argentina about reconstructing former state-owned telecoms to other Latin American countries that were privatizing their state telecoms and deregulating their telecom markets. These examples might lead the reader to believe that creating a global advantage is an easy task. But many other {{33}} of expensive failed experiments suggest that creating a lasting global advantage actually requires a great deal of {{34}} and operational finesse (技巧).Our research suggests that global winners typically create and sustain their international presence through a systematic process of {{35}} , renewing and enhancing their core capabilities.",
    "bank": [
     {
      "letter": "A",
@@ -12801,7 +12796,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions： There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A ) , B) , C) and D ). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Pass 噂 One Some people in the US have asserted that forgiving student loan debt is one way to stimulate the economy and give assistance to those in need. One government proposition is to eliminate $ 10,000 of debt for 4 economically distressed? students. Some in US Congress have gone so far as to suggest forgiving up to $ 50,000 in debt per student borrower, but does forgiving student debt necessarily correlate to helping the economically disadvantaged? The answer is no. This policy is just giving money away to universities and the most affluent students in attendance. Federal Reserve data reveals that the highest-income 40 percent of households owe approximately 60 percent of outstanding student debt, while the lowest 40 percent owe just under 20 percent. This could be due to a combination of factors： students from high-income households are more likely to go to expensive colleges, less likely to receive financial aid, and more likely to have high incomes post-graduation. Plus, the majority of student debt is held by graduate degree earners, who earn approximately 25 percent more than their undergraduate counterparts. Clearly, giving free reign to banks to forgive student debt is a step in the wrong direction. Other proposals for broader, long-term student loan plans have some fundamental problems. One idea is to cancel student debt only for undergraduate degrees and for students making less than $ 125,000. This attempts to address the fact that Congress5 previously mentioned student loan forgiveness plan largely helps out the wealthy, but is an adverse incentive for universities to keep raising tuition and for students to choose to major in low-earning degree programs. Colleges have no reason to make their programs more affordable if they believe students will just take out more debt. And, students will feel more comfortable making the irresponsible decision to go tens of thousands of dollars in debt to major in impractical or idealistic subjects if they know their loans will be forgiven. This is especially concerning given the pandemic (大流行病)has rendered a college education practically worthless. Students are paying tens of thousands of dollars per year to live at home and be lectured on the Internet. Do we really want to tell colleges that they can get away with providing belowaverage service for an outrageous cost? In the case of any of these student debt plans, working-class Americans who chose not to or could not afford to go to college will be subsidizing the education of the professional class. Plumbers and retail workers will be paying for the degrees of doctors and lawyers. The US government's effort to help those in debt is commendable but is this really the solution that will help the poor financially recover?",
+    "passage": "Pass 噂 One Some people in the US have asserted that forgiving student loan debt is one way to stimulate the economy and give assistance to those in need. One government proposition is to eliminate $ 10,000 of debt for 4 economically distressed? students. Some in US Congress have gone so far as to suggest forgiving up to $ 50,000 in debt per student borrower, but does forgiving student debt necessarily correlate to helping the economically disadvantaged? The answer is no. This policy is just giving money away to universities and the most affluent students in attendance. Federal Reserve data reveals that the highest-income 40 percent of households owe approximately 60 percent of outstanding student debt, while the lowest 40 percent owe just under 20 percent. This could be due to a combination of factors： students from high-income households are more likely to go to expensive colleges, less likely to receive financial aid, and more likely to have high incomes post-graduation. Plus, the majority of student debt is held by graduate degree earners, who earn approximately 25 percent more than their undergraduate counterparts. Clearly, giving free reign to banks to forgive student debt is a step in the wrong direction. Other proposals for broader, long-term student loan plans have some fundamental problems. One idea is to cancel student debt only for undergraduate degrees and for students making less than $ 125,000. This attempts to address the fact that Congress5 previously mentioned student loan forgiveness plan largely helps out the wealthy, but is an adverse incentive for universities to keep raising tuition and for students to choose to major in low-earning degree programs. Colleges have no reason to make their programs more affordable if they believe students will just take out more debt. And, students will feel more comfortable making the irresponsible decision to go tens of thousands of dollars in debt to major in impractical or idealistic subjects if they know their loans will be forgiven. This is especially concerning given the pandemic (大流行病)has rendered a college education practically worthless. Students are paying tens of thousands of dollars per year to live at home and be lectured on the Internet. Do we really want to tell colleges that they can get away with providing belowaverage service for an outrageous cost? In the case of any of these student debt plans, working-class Americans who chose not to or could not afford to go to college will be subsidizing the education of the professional class. Plumbers and retail workers will be paying for the degrees of doctors and lawyers. The US government's effort to help those in debt is commendable but is this really the solution that will help the poor financially recover?",
     "questions": [
      {
       "no": 46,
@@ -12858,7 +12853,7 @@ window.CET6_PAPERS = [
        "Plumbers and retail workers will have a chance of becoming professionals.",
        "Working-class students will have increasing access to subsidized education.",
        "Blue-collar workers will have to bear the cost of educating would-be high-eamers.",
-       "A growing number of students will be able to earn degrees in medicine and law. Passage Two"
+       "A growing number of students will be able to earn degrees in medicine and law."
       ],
       "answer": "C",
       "analysis": ""
@@ -13069,7 +13064,7 @@ window.CET6_PAPERS = [
      "questions": [
       {
        "no": 9,
-       "stem": "答案详解 What did researchers discover about rats placed",
+       "stem": "What did researchers discover about rats placed briefly in a stressful situation?",
        "options": [
         "The rate of their growth increased dramatically.",
         "The growth of their new brain cells doubled.",
@@ -13204,7 +13199,7 @@ window.CET6_PAPERS = [
      "questions": [
       {
        "no": 19,
-       "stem": "What does the speaker say about the cleaning products industry in recent years? O 【精析】细节辨认题。句Q9）中提到，近年来，许多 国家提供更多环保清洁产品的小公司的数量激 增，而且他们的生意也做得很好。因此答案 为C）。 20. Why are newly developed cleaning products selling well?",
+       "stem": "What does the speaker say about the cleaning products industry in recent years?",
        "options": [
         "It has witnessed a spectacular surge in demand.",
         "It has met much criticism from environmentalists.",
@@ -13296,7 +13291,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Directions： In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once. During the summer, when I was a visiting poet at a residency out of state, an angry, confused woman wandered into my class and said： ”I have three guns and I want to use them.\" We all {{26}} . It wasn't clear if she had the guns, but we each know that, when we teach in America, we are already in danger. I was dizzy with fear. The woman, who later turned out to be a schizophrenic (精神分裂症患者) without {{27}} to her medications, was, by some force, wrestled out and {{28}} away, then put in a hospital for observation, in a step that was actually safer for everyone than any one of us pressing charges. My class went on； we talked about poems. But despite the fact that the rest of our days on campus passed {{29}} , I was rattled. I couldn't shake the sense that in this country we always live at {{30}} risk. A few months later, crisis {{31}} again. While my husband was locking his bike to drop off our 3-year-old daughter for her preschool-aged day camp, a different woman approached. Swiftly and for no {{32}} reason, she bent down, picked up our daughter, and began to carry her down the street. It was so fast and confusing that my daughter {{33}} cried. My husband, in a burst of speed, chased the woman and reclaimed our daughter. The woman, clearly confused, retreated into the public library. A {{34}} of homeless people who generally know the other homeless in the area said they did not recognize the woman. The woman was so clearly unwell that when she was taken into custody she was incoherent. Heartbreakingly, she called our daughter by the name of someone else's child. Each part of the episode was haunting as it was {{35}} .",
+   "passage": "During the summer, when I was a visiting poet at a residency out of state, an angry, confused woman wandered into my class and said： ”I have three guns and I want to use them.\" We all {{26}} . It wasn't clear if she had the guns, but we each know that, when we teach in America, we are already in danger. I was dizzy with fear. The woman, who later turned out to be a schizophrenic (精神分裂症患者) without {{27}} to her medications, was, by some force, wrestled out and {{28}} away, then put in a hospital for observation, in a step that was actually safer for everyone than any one of us pressing charges. My class went on； we talked about poems. But despite the fact that the rest of our days on campus passed {{29}} , I was rattled. I couldn't shake the sense that in this country we always live at {{30}} risk. A few months later, crisis {{31}} again. While my husband was locking his bike to drop off our 3-year-old daughter for her preschool-aged day camp, a different woman approached. Swiftly and for no {{32}} reason, she bent down, picked up our daughter, and began to carry her down the street. It was so fast and confusing that my daughter {{33}} cried. My husband, in a burst of speed, chased the woman and reclaimed our daughter. The woman, clearly confused, retreated into the public library. A {{34}} of homeless people who generally know the other homeless in the area said they did not recognize the woman. The woman was so clearly unwell that when she was taken into custody she was incoherent. Heartbreakingly, she called our daughter by the name of someone else's child. Each part of the episode was haunting as it was {{35}} .",
    "bank": [
     {
      "letter": "A",
@@ -13719,7 +13714,7 @@ window.CET6_PAPERS = [
         "It offers a greater variety of items.",
         "It helps avoid unnecessary spending.",
         "It changes one's way of living.",
-        "It saves one's time for shopping. Questions 5 to 8 are based on the conversation you have just heard."
+        "It saves one's time for shopping."
        ],
        "answer": "B",
        "analysis": ""
@@ -13760,7 +13755,7 @@ window.CET6_PAPERS = [
         "Talk to his wife about the contract terms.",
         "Pay the first month's rent and a deposit.",
         "Check the references of the flat owner.",
-        "Consult his solicitor one more time. 2022年9月英语六级真题第1套第 1页共11页一"
+        "Consult his solicitor one more time."
        ],
        "answer": "B",
        "analysis": ""
@@ -13772,7 +13767,7 @@ window.CET6_PAPERS = [
         "She can have a wonderful view of the pond.",
         "She will be much closer to her work place.",
         "She can make friends with new neighbours.",
-        "She will have plenty of space for her shoes. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once After you hear a question, you must choose the best answer from the four choices marked A), BJ,"
+        "She will have plenty of space for her shoes."
        ],
        "answer": "D",
        "analysis": ""
@@ -13866,7 +13861,7 @@ window.CET6_PAPERS = [
         "Being dismissed as hypocritical.",
         "Not getting the reward they deserve",
         "Having to make too many sacrifices.",
-        "Being misunderstood by people around Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Being misunderstood by people around"
        ],
        "answer": "A",
        "analysis": ""
@@ -13882,7 +13877,7 @@ window.CET6_PAPERS = [
        "options": [
         "They are increasingly aware of gender differences",
         "They engage themselves in positive recollection.",
-        "They begin to see the importance of friendship 2022年9月英语六级真题第1套第 2页共11页一",
+        "They begin to see the importance of friendship",
         "They make friends with peers of the same sex."
        ],
        "answer": "A",
@@ -13907,7 +13902,7 @@ window.CET6_PAPERS = [
         "They prioritize romance over friendship.",
         "They try to strengthen same-sex friendships",
         "They begin to take friendship more seriously",
-        "They compete intensely for romantic partners Questions 19 to 21 are based on the recording you have just heard."
+        "They compete intensely for romantic partners"
        ],
        "answer": "D",
        "analysis": ""
@@ -13935,7 +13930,7 @@ window.CET6_PAPERS = [
        "options": [
         "After receiving a job offer",
         "During a job interview.",
-        "When con伍ming an interview.",
+        "When confirming an interview.",
         "Upon completing a cover letter."
        ],
        "answer": "B",
@@ -13948,7 +13943,7 @@ window.CET6_PAPERS = [
         "Describe the true state of their health.",
         "Provide all the information required.",
         "Stress the irrelevance of their disability to the job.",
-        "A void mentioning the name of their dis ab血y Questions 22 to 25 are based on the recording you have just heard."
+        "Avoid mentioning the name of their disability"
        ],
        "answer": "D",
        "analysis": ""
@@ -14001,7 +13996,7 @@ window.CET6_PAPERS = [
         "Sociable people were immune to all distractions.",
         "Shy quiet people were most adversely impacted.",
         "Less outgoing people were more affected by silence",
-        "Confident people were unaffected by high-arousal music 2022年9月英语六级真题第1套第3页共11页一"
+        "Confident people were unaffected by high-arousal music"
        ],
        "answer": "B",
        "analysis": ""
@@ -14011,7 +14006,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) with a single line through the centre. You may not use any of the words in the bank more than once. The now extinct passenger pigeon has the dubious honor of being the last species anyone ever expected to disappear. At one point, there were more passenger pigeons than any other species of bird. Rough {{26}} of their population went as high as five billion and they accounted for around 40 percent of the total indigenous bird population of North America in the early 19th century. Despite their huge population, passenger pigeons were {{27}} to human intrusion into their nesting territory. Their nests were shabby things and two weeks after the eggs 'the parent pigeons would abandon their offspring, leaving them to take care of themselves. People discovered that these baby pigeons were really tasty, and the adult birds were also quite {{28}} First the Native Americans and then the transplanted Europeans came to consider the birds a great {{29}} . By the 1850s, commercial trapping of passenger pigeons was proceeding at an _l1 pace. Hundreds of thousands of the birds were being harvested every day to be made into popular pigeon pies. In addition, large {{30}} of the pigeons'nesting territory were being cleared away for planting crops and creating pasture land. As numerous as the passenger pigeons were, they were not an {{31}} resource. By the 1880s, it was noticed that the bird population had become seriously {{32}} The last passenger pigeons killed in the wild were shot in 1899. Eventually those billions and billions of birds shrank to a single remaining {{33}} a passenger pigeon named Martha? who died on September 1, 1914, in captivity at the Cincinnati Zoo. In addition to being the end of an era, it was also the first time humans were able to exactly time the extinction of a species.",
+   "passage": "You may not use any of the words in the bank more than once. The now extinct passenger pigeon has the dubious honor of being the last species anyone ever expected to disappear. At one point, there were more passenger pigeons than any other species of bird. Rough {{26}} of their population went as high as five billion and they accounted for around 40 percent of the total indigenous bird population of North America in the early 19th century. Despite their huge population, passenger pigeons were {{27}} to human intrusion into their nesting territory. Their nests were shabby things and two weeks after the eggs 'the parent pigeons would abandon their offspring, leaving them to take care of themselves. People discovered that these baby pigeons were really tasty, and the adult birds were also quite {{28}} First the Native Americans and then the transplanted Europeans came to consider the birds a great {{29}} . By the 1850s, commercial trapping of passenger pigeons was proceeding at an _l1 pace. Hundreds of thousands of the birds were being harvested every day to be made into popular pigeon pies. In addition, large {{30}} of the pigeons'nesting territory were being cleared away for planting crops and creating pasture land. As numerous as the passenger pigeons were, they were not an {{31}} resource. By the 1880s, it was noticed that the bird population had become seriously {{32}} The last passenger pigeons killed in the wild were shot in 1899. Eventually those billions and billions of birds shrank to a single remaining {{33}} a passenger pigeon named Martha? who died on September 1, 1914, in captivity at the Cincinnati Zoo. In addition to being the end of an era, it was also the first time humans were able to exactly time the extinction of a species.",
    "bank": [
     {
      "letter": "A",
@@ -14155,7 +14150,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "G",
-     "text": "A Kentucky b仆1 similar to the one in Florida was met with complaints from educators, and was then amended to promote computer science education initiatives with no mention of foreign language requirements. Instead, the state will provide support for higher quality certified teachers for programming classes. Under the Washington bill, 2022年9月英语六级真题第1套第5页共11页一 public universities would accept two years of computer science classes in place of two years of foreign language for admission purposes. A report detailing the opinions of state university officials is due to the Legislature by November 2017"
+     "text": "A Kentucky b仆1 similar to the one in Florida was met with complaints from educators, and was then amended to promote computer science education initiatives with no mention of foreign language requirements. Instead, the state will provide support for higher quality certified teachers for programming classes. Under the Washington bill, public universities would accept two years of computer science classes in place of two years of foreign language for admission purposes. A report detailing the opinions of state university officials is due to the Legislature by November 2017"
     },
     {
      "letter": "H",
@@ -14175,7 +14170,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "L",
-     "text": "Even with the benefits and skill sets languages provide, recruiters and employers value computer skills more. According to the National Association of Colleges and Employers'2016 report, study abroad and foreign language fluency were not very influential in the employee hiring processes, but 55 percent of employers looked for computer skills on applicants' resumes. However, although 2016 computer science graduates can expect to make the second highest starting salary compared with other jobs this year, the Bureau of Labor predicts the demand for computer programmers will 2022年9月英语六级真题第1套第6页共11页一 decrease 8 percent or by 26,500 jobs by 2024"
+     "text": "Even with the benefits and skill sets languages provide, recruiters and employers value computer skills more. According to the National Association of Colleges and Employers'2016 report, study abroad and foreign language fluency were not very influential in the employee hiring processes, but 55 percent of employers looked for computer skills on applicants' resumes. However, although 2016 computer science graduates can expect to make the second highest starting salary compared with other jobs this year, the Bureau of Labor predicts the demand for computer programmers will decrease 8 percent or by 26,500 jobs by 2024"
     },
     {
      "letter": "M",
@@ -14234,14 +14229,14 @@ window.CET6_PAPERS = [
     },
     {
      "no": 45,
-     "statement": "A distinguished high school language teacher also believes it is advisable to start learning a foreign language at an earlier age 2022年9月英语六级真题第1套第7页共11页一 Section C Directions: There are 2 passages in this section.",
+     "statement": "A distinguished high school language teacher also believes it is advisable to start learning a foreign language at an earlier age.",
      "answer": "N"
     }
    ]
   },
   "careful": [
    {
-    "passage": "Passage One The U. S. and China don't agree on much these days. Germany and France share a border and a currency but are frequently at odds. The U. K. and India like to march to their own drum. But there's one issue on which all these countries see eye to eye: Technology companies are too big, too powerful, and too profitable. And that power is only likely to intensify, leaving governments with no choice but to confront it head-on by taking the companies to court, passing new competition laws, and perhaps even breaking up the tech giants. China is the latest to implement an anti-trust crackdown, unveiling anti-monopoly rules last month. The draft rules followed the s咡）rise suspension of a $ 37 b仆lion stock offering by billionaire Jack Ma's Ant Group Co., making clear that no company can evade the government's regulation. The moves in China coincide with accelerating efforts in the U. S. and Europe to rein in Amazon. com, Apple, Facebook, and Google \"The big get bigger and bigger but without being better,\" says Andreas Schwab, a German member of the European Parliament who championed a 2014 resolution to break up Google, \"Growing economic power, growing influence on local markets all over the world, and a growing concern of competitors and consumers altogether have made it happen now.\" In this new anti-trust era, the old focus on pricing power no longer applies, because several of the biggest tech companies have established trillion-dollar monopolies by charging consumers next to nothing. Tech giants are increasingly assuming powerful positions in banking, finance, advertising, retail, and other markets that force smaller businesses to rely on their platforms to reach customers. For years, Europe alone confronted the power of d屯ital giants. Governments were alarmed that European companies were failing to match Silicon Valley's innovations or to stop Google and Facebook from vacuuming up personal data and, with that, advertising revenue. Led by Margrethe Vestager, the European Union's competition chief, countries have sought to police the market and encourage fair play. In China the crackdown has been driven at least partly by fear that the homegrown tech industry is becoming too powerful. The country has long championed Alibaba and Tencent, but their massive accumulation of data on the Chinese citizenry is a growing concern for Beijing. In the U.S. , a new breed of anti-trust experts argues that consideration should be given 2022 年 9 月英语六级真题第 1 套第 8 页共 11 页 一 to privacy, control over data, workers'rights? and the overall impact on smaller companies And the public in general have grown increasingly skeptical of social media companies More than 60% say the sector has a negative effect on the country, and almost half want more regulation for social med团，according to a 2020 Pew Research Center study",
+    "passage": "The U. S. and China don't agree on much these days. Germany and France share a border and a currency but are frequently at odds. The U. K. and India like to march to their own drum. But there's one issue on which all these countries see eye to eye: Technology companies are too big, too powerful, and too profitable. And that power is only likely to intensify, leaving governments with no choice but to confront it head-on by taking the companies to court, passing new competition laws, and perhaps even breaking up the tech giants. China is the latest to implement an anti-trust crackdown, unveiling anti-monopoly rules last month. The draft rules followed the s咡）rise suspension of a $ 37 b仆lion stock offering by billionaire Jack Ma's Ant Group Co., making clear that no company can evade the government's regulation. The moves in China coincide with accelerating efforts in the U. S. and Europe to rein in Amazon. com, Apple, Facebook, and Google \"The big get bigger and bigger but without being better,\" says Andreas Schwab, a German member of the European Parliament who championed a 2014 resolution to break up Google, \"Growing economic power, growing influence on local markets all over the world, and a growing concern of competitors and consumers altogether have made it happen now.\" In this new anti-trust era, the old focus on pricing power no longer applies, because several of the biggest tech companies have established trillion-dollar monopolies by charging consumers next to nothing. Tech giants are increasingly assuming powerful positions in banking, finance, advertising, retail, and other markets that force smaller businesses to rely on their platforms to reach customers. For years, Europe alone confronted the power of d屯ital giants. Governments were alarmed that European companies were failing to match Silicon Valley's innovations or to stop Google and Facebook from vacuuming up personal data and, with that, advertising revenue. Led by Margrethe Vestager, the European Union's competition chief, countries have sought to police the market and encourage fair play. In China the crackdown has been driven at least partly by fear that the homegrown tech industry is becoming too powerful. The country has long championed Alibaba and Tencent, but their massive accumulation of data on the Chinese citizenry is a growing concern for Beijing. In the U.S. , a new breed of anti-trust experts argues that consideration should be given to privacy, control over data, workers'rights? and the overall impact on smaller companies And the public in general have grown increasingly skeptical of social media companies More than 60% say the sector has a negative effect on the country, and almost half want more regulation for social med团，according to a 2020 Pew Research Center study",
     "questions": [
      {
       "no": 46,
@@ -14273,7 +14268,7 @@ window.CET6_PAPERS = [
       "options": [
        "They can no longer do business independent of tech giants",
        "They are frequently denied access to tech giants'platforms",
-       "They have to change marketing strateg比s to keep customers",
+       "They have to change marketing strategies to keep customers",
        "They no longer have the power to price their own products"
       ],
       "answer": "A",
@@ -14283,9 +14278,9 @@ window.CET6_PAPERS = [
       "no": 49,
       "stem": "What have EU countries done to confront the power of digital giants?",
       "options": [
-       "They have imposed strict regulation over d屯ital giants'advertising",
+       "They have imposed strict regulation over digital giants' advertising",
        "They have considered regulatory action to promote fair competition",
-       "They have limited sales of d屯ital giants'products",
+       "They have limited sales of digital giants' products",
        "They have sought to protect consumers'privacy"
       ],
       "answer": "B",
@@ -14298,7 +14293,7 @@ window.CET6_PAPERS = [
        "They are invading people's privacy",
        "They are increasingly influential.",
        "They are becoming untrustworthy",
-       "They are growing out of control. Passage Two"
+       "They are growing out of control."
       ],
       "answer": "C",
       "analysis": ""
@@ -14306,7 +14301,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Born from the accessibility of mass air travel, modem international tourism has been popularized as \"holiday-making\" in regions that offer comparative advantages of sand, sun 2022年9月英语六级真题第1套第9页共11页一 and sea. Travel is often portrayed as a tool for personal growth and tourism as an economic motor for destination countries and cities. There is a tendency to assume that tourism is good for everyone involved. Today the big bang of tourism drives over 1.2 billion tourists across international borders annually. Many popular places are literally being loved to death. Recent protests in ports of call like Venice and Barcelona against disturbances created by cruise ships show the unfortunate consequences of emphasizing quantity over quality in tourism Uncontrolled tourism development has become a primary driver of social and environmental disruption. Tourism studies provide much documentation of the many negative social impacts of tourism and resulting resentment that local populations direct toward visitors. Antagonism toward tourists typically develops in mature, heavily visited destinations Protests in heavily visited destinations suggest that traditional tourism has overstayed its welcome. Residents often become如strated when the benefits of tourism are not felt locally. Although it can generate foreign exchange, income and employment, there's no guarantee that multinational hotel chains will allocate these benefits equitably among local communities. On the contrary, when people stay at large resorts or on cruise ships, they make most of their purchases there, leaving local commun山es little opportunity to benefit from tourist spending. These forms of tourism widen economic and political gaps between haves and have-nots at local destinations. In recent decades, local residents in destination communities also have found themselves negotiating new cultural boundaries, class dynamics, service industry roles and lifestyle transformations. For example, data show that tourism activity corresponds to increased social problems as local residents adopt the behaviors of tourists. What does all this mean for the everyday traveler? F订st, all tourists should make every effort to honor their hosts and respect local conditions. This means being prepared to adapt to local customs and norms, rather than expecting local conditions to adapt to travelers. Second, tourism is a market-based activity and works best when consumers reward better performers. In the information age, there's little excuse for travelers being uninformed about where their vacation money goes and who it enriches. Informed travelers also are better able to distinguish between multinational companies and local entrepreneurs whose businesses provide direct social, environmental, and economic benefits for local residents. Such businesses are in love with the destination and are therefore deserving of market reward. In the long run, being a responsible traveler means ensuring net positive impacts for local people and environments. With the info皿ation available at our fingertips, there has never been more opportunity to do so. 2022年9月英语六级真题第1套第 10页共11页一",
+    "passage": "Born from the accessibility of mass air travel, modem international tourism has been popularized as \"holiday-making\" in regions that offer comparative advantages of sand, sun and sea. Travel is often portrayed as a tool for personal growth and tourism as an economic motor for destination countries and cities. There is a tendency to assume that tourism is good for everyone involved. Today the big bang of tourism drives over 1.2 billion tourists across international borders annually. Many popular places are literally being loved to death. Recent protests in ports of call like Venice and Barcelona against disturbances created by cruise ships show the unfortunate consequences of emphasizing quantity over quality in tourism Uncontrolled tourism development has become a primary driver of social and environmental disruption. Tourism studies provide much documentation of the many negative social impacts of tourism and resulting resentment that local populations direct toward visitors. Antagonism toward tourists typically develops in mature, heavily visited destinations Protests in heavily visited destinations suggest that traditional tourism has overstayed its welcome. Residents often become如strated when the benefits of tourism are not felt locally. Although it can generate foreign exchange, income and employment, there's no guarantee that multinational hotel chains will allocate these benefits equitably among local communities. On the contrary, when people stay at large resorts or on cruise ships, they make most of their purchases there, leaving local commun山es little opportunity to benefit from tourist spending. These forms of tourism widen economic and political gaps between haves and have-nots at local destinations. In recent decades, local residents in destination communities also have found themselves negotiating new cultural boundaries, class dynamics, service industry roles and lifestyle transformations. For example, data show that tourism activity corresponds to increased social problems as local residents adopt the behaviors of tourists. What does all this mean for the everyday traveler? F订st, all tourists should make every effort to honor their hosts and respect local conditions. This means being prepared to adapt to local customs and norms, rather than expecting local conditions to adapt to travelers. Second, tourism is a market-based activity and works best when consumers reward better performers. In the information age, there's little excuse for travelers being uninformed about where their vacation money goes and who it enriches. Informed travelers also are better able to distinguish between multinational companies and local entrepreneurs whose businesses provide direct social, environmental, and economic benefits for local residents. Such businesses are in love with the destination and are therefore deserving of market reward. In the long run, being a responsible traveler means ensuring net positive impacts for local people and environments. With the info皿ation available at our fingertips, there has never been more opportunity to do so.",
     "questions": [
      {
       "no": 51,
@@ -14439,7 +14434,7 @@ window.CET6_PAPERS = [
         "Her tastes in books changed.",
         "She realized the power of reading.",
         "Her reading opened her eyes to the world.",
-        "She began to perceive the world differently. Questions 5 to 8 are based on the conversation you have just heard."
+        "She began to perceive the world differently."
        ],
        "answer": "C",
        "analysis": ""
@@ -14492,7 +14487,7 @@ window.CET6_PAPERS = [
         "Study fashion design at college.",
         "Improve her marketing strategy.",
         "Add designs for women.",
-        "Expand her business. 2022年6 月英语六级真题第1 套第1 页共1 0 页b y :新一文化 Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Expand her business."
        ],
        "answer": "A",
        "analysis": ""
@@ -14533,7 +14528,7 @@ window.CET6_PAPERS = [
         "Dispense with experimental testing.",
         "Predict whether compounds are toxic.",
         "Foresee human reaction to antibiotics.",
-        "Combat bacteria's resistance to antibiotics. Questions 12 to 15 are based on the passage you have just heard."
+        "Combat bacteria's resistance to antibiotics."
        ],
        "answer": "B",
        "analysis": ""
@@ -14586,7 +14581,7 @@ window.CET6_PAPERS = [
         "Looking the speaker in the eye.",
         "Listening carefully to the speaker.",
         "Measuring the speaker's breathing rate.",
-        "Focusing on the speaker's facial expressions. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "Focusing on the speaker's facial expressions."
        ],
        "answer": "D",
        "analysis": ""
@@ -14601,7 +14596,7 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "They don't treat patients with due respect.",
-        "They witness a lot of doctor-patient conflicts. 2022年6 月英语六级真题第1 套第2 页共1 0 页b y :新一文化",
+        "They witness a lot of doctor-patient conflicts.",
         "They have to deal with social workers9 strikes.",
         "They don't care how much patients have to pay."
        ],
@@ -14627,7 +14622,7 @@ window.CET6_PAPERS = [
         "Cooperative.",
         "Appreciative.",
         "Passive.",
-        "Responsive. Questions 19 to 21 are based on the recording you have just heard."
+        "Responsive."
        ],
        "answer": "B",
        "analysis": ""
@@ -14668,7 +14663,7 @@ window.CET6_PAPERS = [
         "It is characterized by diversity.",
         "Its goals are quite inconsistent.",
         "Its members have similar backgrounds.",
-        "It is connected by a unique mechanism. Questions 22 to 25 are based on the recording you have just heard."
+        "It is connected by a unique mechanism."
        ],
        "answer": "A",
        "analysis": ""
@@ -14721,7 +14716,7 @@ window.CET6_PAPERS = [
         "They do not resist novel lifestyles.",
         "They do not try to keep up with others.",
         "They do not care what they have acquired.",
-        "They do not pressure themselves to get rich. 2022年6 月英语六级真题第1 套第3 页共1 0 页b y :新一文化"
+        "They do not pressure themselves to get rich."
        ],
        "answer": "D",
        "analysis": ""
@@ -14731,7 +14726,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A Directionsr In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a 'word bank following the passage. Read the passage through carefully before making your choices, Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once. Thinking kind thoughts about yourself and your loved ones can prove beneficial for your overall wellbeing, empirical evidence has shown. Researchers carried out an investigation to explore the {{26}} between having kind thoughts and a person's psychological state. For the study, five groups of participants were presented with a different set of audio instructions, some of which encouraged the participants to think {{27}} about themselves and others which persuaded them to think in a self^critical manner. After listening to the audio instructions, the participants were asked to answer a series of questions. These included whether they felt agitated, how likely they were to show kindness to themselves and how {{28}} they felt to other individuals. The participants who were instructed to think kindly about themselves were more likely to exhibit a bodily response associated with being relaxed and feeling safe. Their heart rates also dropped, which is a healthy sign of a heart that can respond flexibly to situations. Yet, {{29}} , those who listened to the critical audio clips were noted as having a higher heart rate and sweat response afterwards, both of which {{30}} feelings of threat and distress. Having the ability to switch off the body's natural threat response can {{31}} a person's immune system. This, in turn, gives them a greater likelihood of recovering quickly from illness. These findings help us to further understand some of our clinical trials research findings, where we show that individuals with {{32}} depression benefit particularly from self-awareness-based {{33}} therapy. They essentially learn to become more sympathetic to themselves. 2022年6 月英语六级真题第2 套 第1 页共8 页 The sense is that for people {{34}} to depression, meeting their negative thoughts and feelings with {{35}} is a radically different way; that these thoughts are not facts. It introduces a different way of being and knowing that is quite transformative for many people.",
+   "passage": "You may not use any of the words in the bank more than once. Thinking kind thoughts about yourself and your loved ones can prove beneficial for your overall wellbeing, empirical evidence has shown. Researchers carried out an investigation to explore the {{26}} between having kind thoughts and a person's psychological state. For the study, five groups of participants were presented with a different set of audio instructions, some of which encouraged the participants to think {{27}} about themselves and others which persuaded them to think in a self^critical manner. After listening to the audio instructions, the participants were asked to answer a series of questions. These included whether they felt agitated, how likely they were to show kindness to themselves and how {{28}} they felt to other individuals. The participants who were instructed to think kindly about themselves were more likely to exhibit a bodily response associated with being relaxed and feeling safe. Their heart rates also dropped, which is a healthy sign of a heart that can respond flexibly to situations. Yet, {{29}} , those who listened to the critical audio clips were noted as having a higher heart rate and sweat response afterwards, both of which {{30}} feelings of threat and distress. Having the ability to switch off the body's natural threat response can {{31}} a person's immune system. This, in turn, gives them a greater likelihood of recovering quickly from illness. These findings help us to further understand some of our clinical trials research findings, where we show that individuals with {{32}} depression benefit particularly from self-awareness-based {{33}} therapy. They essentially learn to become more sympathetic to themselves. The sense is that for people {{34}} to depression, meeting their negative thoughts and feelings with {{35}} is a radically different way; that these thoughts are not facts. It introduces a different way of being and knowing that is quite transformative for many people.",
    "bank": [
     {
      "letter": "A",
@@ -14859,7 +14854,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "C",
-     "text": "Recent years have seen a big change in our view of forests. Peter Wohlleben's book The Hidden Life o f Trees (2015), an international bestseller, suggests that trees can warn each other of danger through a “wood wide web“ of roots and fungi (真菌).They 2022年6 月英语六级真题第2 套 第2 页共8 页 support each other through sharing of nutrients and information, and they even keep ancient stumps alive by feeding them solutions of sugars. Such insights have made us aware of deep ecological relationships between humans and the more-than-human world."
+     "text": "Recent years have seen a big change in our view of forests. Peter Wohlleben's book The Hidden Life o f Trees (2015), an international bestseller, suggests that trees can warn each other of danger through a “wood wide web“ of roots and fungi (真菌).They support each other through sharing of nutrients and information, and they even keep ancient stumps alive by feeding them solutions of sugars. Such insights have made us aware of deep ecological relationships between humans and the more-than-human world."
     },
     {
      "letter": "D",
@@ -14875,7 +14870,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "G",
-     "text": "The current crisis is not the first that humans have encountered, and a look at the struggles with pollution in recent history reveals transformations that once seemed unimaginable. The \"London fbg?, that came to define the capital through British novels and thrillers is in reality smog or smoke, a legacy of industrialisation. After a century of ignorance, London was hit by the Great Smog of December 1952- the worst air-pollution event in the history of the United Kingdom which caused the deaths of approximately 12,000 people. Shortly thereafter, public initiatives and political campaigns led to strict regulations and new laws, including the Clean Air Act (1956). Today, London has effectively reduced traffic emissions through the introduction of a 2022年6 月英语六级真题第2 套 第3 页共8 页 Congestion Charge Zone in 2003, and an Ultra Low Emission Zone in 2019."
+     "text": "The current crisis is not the first that humans have encountered, and a look at the struggles with pollution in recent history reveals transformations that once seemed unimaginable. The \"London fbg?, that came to define the capital through British novels and thrillers is in reality smog or smoke, a legacy of industrialisation. After a century of ignorance, London was hit by the Great Smog of December 1952- the worst air-pollution event in the history of the United Kingdom which caused the deaths of approximately 12,000 people. Shortly thereafter, public initiatives and political campaigns led to strict regulations and new laws, including the Clean Air Act (1956). Today, London has effectively reduced traffic emissions through the introduction of a Congestion Charge Zone in 2003, and an Ultra Low Emission Zone in 2019."
     },
     {
      "letter": "H",
@@ -14949,7 +14944,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "2022年6 月英语六级真题第2 套 第4 页共8 Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Since American idol star Taryn Southern started composing music with AI in 2017, musicians all over the world have begun wondering about the implications of AI and modem technology where music production is concerned. Using AI in the creation of music is perceived by some as a helpful tool and by others as almost ccthe beginning of the end”. In Taryn's case, AI software enabled her to communicate melodies and chords that she didn't know how to put together herself. The end product was therefore a collaborative effort, rather than a piece entirely produced by technology. Taryn's story has a distinctly positive feel that highlights the advantages of using AI in music production. It can serve as a source of inspiration, and as an ideal jumping-off point should a musician be hit with writer's b/oc左(文思枯竭). Contrary to seeing AI as a tool, some musicians consider it to be hugely detrimental to the music scene. At the moment, because such technology is still so young, the music it's producing is not necessarily what we want to hear. In short, it's not of great quality. Those who have produced their own music, or even fans of authentic, artistic music, will also argue that a computer could never emulate the work (and human touch) of a true musician. Music has been an integral part of the story of humans for ages; in fact, the first known piece of music is believed to be around 3,400 years old. Songs have long been used as a means of communicating messages and folk stories, covering everything from societal ethics to world history. Since many people see music as such an inherently human expression, it is often considered as too precious to impart to technology. The thought of a computer generating a “random“ piece of music that hasn't been painstakingly created by an artist is almost seen as sacrilegious (亵渎神圣的). Regardless of which side of the argument you fall on, it seems likely that the use of AI in music production will only become more frequent. Our modem world is preoccupied with technological advancements. Instead of shying away from the idea of this bleak future, the best approach to take is one of optimism and curiosity. While there are always bound to be stubborn old-school musicians who refuse to use tech, music producers should consider AI as something to be embraced. AI music software is still very much in its infancy, but with more investors interested in the development and outcomes of such technology, and considering the rapid growth rate of other tech advances in recent years, it's only a matter of time before Ai-produced music is seen as the new norm. 2022年6 月英语六级真题第2 套 第5 页共8 页",
+    "passage": "Since American idol star Taryn Southern started composing music with AI in 2017, musicians all over the world have begun wondering about the implications of AI and modem technology where music production is concerned. Using AI in the creation of music is perceived by some as a helpful tool and by others as almost ccthe beginning of the end”. In Taryn's case, AI software enabled her to communicate melodies and chords that she didn't know how to put together herself. The end product was therefore a collaborative effort, rather than a piece entirely produced by technology. Taryn's story has a distinctly positive feel that highlights the advantages of using AI in music production. It can serve as a source of inspiration, and as an ideal jumping-off point should a musician be hit with writer's b/oc左(文思枯竭). Contrary to seeing AI as a tool, some musicians consider it to be hugely detrimental to the music scene. At the moment, because such technology is still so young, the music it's producing is not necessarily what we want to hear. In short, it's not of great quality. Those who have produced their own music, or even fans of authentic, artistic music, will also argue that a computer could never emulate the work (and human touch) of a true musician. Music has been an integral part of the story of humans for ages; in fact, the first known piece of music is believed to be around 3,400 years old. Songs have long been used as a means of communicating messages and folk stories, covering everything from societal ethics to world history. Since many people see music as such an inherently human expression, it is often considered as too precious to impart to technology. The thought of a computer generating a “random“ piece of music that hasn't been painstakingly created by an artist is almost seen as sacrilegious (亵渎神圣的). Regardless of which side of the argument you fall on, it seems likely that the use of AI in music production will only become more frequent. Our modem world is preoccupied with technological advancements. Instead of shying away from the idea of this bleak future, the best approach to take is one of optimism and curiosity. While there are always bound to be stubborn old-school musicians who refuse to use tech, music producers should consider AI as something to be embraced. AI music software is still very much in its infancy, but with more investors interested in the development and outcomes of such technology, and considering the rapid growth rate of other tech advances in recent years, it's only a matter of time before Ai-produced music is seen as the new norm.",
     "questions": [
      {
       "no": 46,
@@ -15006,7 +15001,7 @@ window.CET6_PAPERS = [
        "It will continue to arouse the interest of music investors.",
        "It has the prospect of becoming the norm in the future.",
        "It will be gradually accepted by old-school musicians.",
-       "It may eventually lose its freshness and appeal. Passage Two"
+       "It may eventually lose its freshness and appeal."
       ],
       "answer": "B",
       "analysis": ""
@@ -15014,7 +15009,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "A few weeks ago, a well-meaning professor tried to explain the physiological process behind viruses and the human body in a tweet and was immediately criticized for a mistake in his information. He then issued an apology and deleted his erroneous tweet. Communicating science beyond the academic bubble is necessary to augmenting public understanding of health and environmental issues and helping individuals make well-informed personal decisions. However, scientists who engage in science communication must acknowledge that even in their area, their expertise is deep but narrow. They need to recognize the constraints in their own knowledge. That is not to suggest that they only write or present on their own research, but rather, that they consult with an expert if the topic is outside of their discipline. Fact-checking with a scientist who works in the specialty will prevent the unintentional 2022年6 月英语六级真题第2 套 第6 页共8 页 spread of misinformation, and the process of doing so may yield tiny pieces of interesting new information that can be incorporated. Some have argued that the public is not educated enough to understand scientific information, especially for any complex phenomena, but this is absurd. Science instruction can be found at all levels of public education with most secondary schools offering classes on biology, physics, and chemistry. If anything, social media has shown that the public craves knowledge based on a solid scientific foundation. Even the public discourse that follows most scientific articles shows that online readers can understand even the most baffling of scientific principles. It is equally imperative to emphasize that being an expert on a topic does not automatically make a scholar qualified to communicate it to a nonscientific audience. A number of scientists recently have been offering public-aimed explanations of scientific phenomena. Even though they have appropriate credentials, they often do very little in the way of explaining. One biologist shared an intricate analogy involving a library, books, paper, a recipe, ingredients, and a cake to explain the process behind vaccines. Any explanation that requires a written key to keep track of what each item represents is not a clear example for public consumption. Science communication is a science in and of itself. It requires rigorous training and instruction. A scientist should take communication courses that can teach a person how to identify and eliminate jargon and how to develop effective analogies to explain complex concepts. One cannot assume communication expertise-imagine if someone just decided that they were a physicist and started trying to contribute to the field without the necessary background. Doing a poor job communicating science to the public will only create confusion and widen the gap between science and society, a gap that scientists are trying to close.",
+    "passage": "A few weeks ago, a well-meaning professor tried to explain the physiological process behind viruses and the human body in a tweet and was immediately criticized for a mistake in his information. He then issued an apology and deleted his erroneous tweet. Communicating science beyond the academic bubble is necessary to augmenting public understanding of health and environmental issues and helping individuals make well-informed personal decisions. However, scientists who engage in science communication must acknowledge that even in their area, their expertise is deep but narrow. They need to recognize the constraints in their own knowledge. That is not to suggest that they only write or present on their own research, but rather, that they consult with an expert if the topic is outside of their discipline. Fact-checking with a scientist who works in the specialty will prevent the unintentional spread of misinformation, and the process of doing so may yield tiny pieces of interesting new information that can be incorporated. Some have argued that the public is not educated enough to understand scientific information, especially for any complex phenomena, but this is absurd. Science instruction can be found at all levels of public education with most secondary schools offering classes on biology, physics, and chemistry. If anything, social media has shown that the public craves knowledge based on a solid scientific foundation. Even the public discourse that follows most scientific articles shows that online readers can understand even the most baffling of scientific principles. It is equally imperative to emphasize that being an expert on a topic does not automatically make a scholar qualified to communicate it to a nonscientific audience. A number of scientists recently have been offering public-aimed explanations of scientific phenomena. Even though they have appropriate credentials, they often do very little in the way of explaining. One biologist shared an intricate analogy involving a library, books, paper, a recipe, ingredients, and a cake to explain the process behind vaccines. Any explanation that requires a written key to keep track of what each item represents is not a clear example for public consumption. Science communication is a science in and of itself. It requires rigorous training and instruction. A scientist should take communication courses that can teach a person how to identify and eliminate jargon and how to develop effective analogies to explain complex concepts. One cannot assume communication expertise-imagine if someone just decided that they were a physicist and started trying to contribute to the field without the necessary background. Doing a poor job communicating science to the public will only create confusion and widen the gap between science and society, a gap that scientists are trying to close.",
     "questions": [
      {
       "no": 51,
@@ -15045,7 +15040,7 @@ window.CET6_PAPERS = [
       "stem": "What does the author say we can learn from social media?",
       "options": [
        "A solid academic foundation is essential to understanding baffling scientific principles.",
-       "Modem technology has facilitated communication between scientists and the public. 2022年6 月英语六级真题第2 套 第7 页共8 页",
+       "Modem technology has facilitated communication between scientists and the public.",
        "Scientific articles have gained increasing popularity among the general public.",
        "The public's understanding of science is much better than some have claimed."
       ],
@@ -15148,7 +15143,7 @@ window.CET6_PAPERS = [
         "Her tastes in books changed.",
         "She realized the power of reading.",
         "Her reading opened her eyes to the world.",
-        "She began to perceive the world differently. Questions 5 to 8 are based on the conversation you have just heard."
+        "She began to perceive the world differently."
        ],
        "answer": "C",
        "analysis": ""
@@ -15201,7 +15196,7 @@ window.CET6_PAPERS = [
         "Study fashion design at college.",
         "Improve her marketing strategy.",
         "Add designs for women.",
-        "Expand her business. 2022年6 月英语六级真题第1 套第1 页共1 0 页b y :新一文化 Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Expand her business."
        ],
        "answer": "A",
        "analysis": ""
@@ -15242,7 +15237,7 @@ window.CET6_PAPERS = [
         "Dispense with experimental testing.",
         "Predict whether compounds are toxic.",
         "Foresee human reaction to antibiotics.",
-        "Combat bacteria's resistance to antibiotics. Questions 12 to 15 are based on the passage you have just heard."
+        "Combat bacteria's resistance to antibiotics."
        ],
        "answer": "B",
        "analysis": ""
@@ -15295,7 +15290,7 @@ window.CET6_PAPERS = [
         "Looking the speaker in the eye.",
         "Listening carefully to the speaker.",
         "Measuring the speaker's breathing rate.",
-        "Focusing on the speaker's facial expressions. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "Focusing on the speaker's facial expressions."
        ],
        "answer": "D",
        "analysis": ""
@@ -15310,7 +15305,7 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "They don't treat patients with due respect.",
-        "They witness a lot of doctor-patient conflicts. 2022年6 月英语六级真题第1 套第2 页共1 0 页b y :新一文化",
+        "They witness a lot of doctor-patient conflicts.",
         "They have to deal with social workers9 strikes.",
         "They don't care how much patients have to pay."
        ],
@@ -15336,7 +15331,7 @@ window.CET6_PAPERS = [
         "Cooperative.",
         "Appreciative.",
         "Passive.",
-        "Responsive. Questions 19 to 21 are based on the recording you have just heard."
+        "Responsive."
        ],
        "answer": "B",
        "analysis": ""
@@ -15377,7 +15372,7 @@ window.CET6_PAPERS = [
         "It is characterized by diversity.",
         "Its goals are quite inconsistent.",
         "Its members have similar backgrounds.",
-        "It is connected by a unique mechanism. Questions 22 to 25 are based on the recording you have just heard."
+        "It is connected by a unique mechanism."
        ],
        "answer": "A",
        "analysis": ""
@@ -15430,7 +15425,7 @@ window.CET6_PAPERS = [
         "They do not resist novel lifestyles.",
         "They do not try to keep up with others.",
         "They do not care what they have acquired.",
-        "They do not pressure themselves to get rich. 2022年6 月英语六级真题第1 套第3 页共1 0 页b y :新一文化"
+        "They do not pressure themselves to get rich."
        ],
        "answer": "D",
        "analysis": ""
@@ -15440,7 +15435,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. The city of Bath was founded by the Romans almost two thousand years ago. It has been famous for its {{26}} pleasing architecture and healing thermal springs ever since. There are three hot springs in Bath; one is the King's Spring, upon which the Roman Baths and a temple were {{27}} . The other two are the Cross Spring and the Hetling Spring, close to each other in Hot Bath Street. Although Bath is {{28}} known as a Roman and Georgian city, many people came in the intervening centuries to make use of the {{29}} waters. While the Georgians made \"taking the waters' or bathing particularly fashionable, it was {{30}} generations who paved the way, creating greater interest in Bath and its springs. Charles II , desperate for an heir and unable to produce a {{31}} son, came to Bath to take the waters in the hope that their magical powers would do something to {{32}} the situation. Craving for a male heir, James and Mary both came to Bath and soon after produced a son, which bred many conspiracy theories about who was the real father of their {{33}} . Regardless, the \"miracle9 created something of a boom in tourism for Bath and once Queen Anne had paid a visit in 1702, sealing it as the place to be, the whole nation {{34}} to the city. Afterwards, the spas (矿泉疗 养浴场)in Bath continued to go in and out of fashion for more than 150 years until they closed completely. The new Bath Spa, which opened in 2006, {{35}} modem architecture with the ancient spring, now the New Royal Bath.",
+   "passage": "You may not use any of the words in the bank more than once. The city of Bath was founded by the Romans almost two thousand years ago. It has been famous for its {{26}} pleasing architecture and healing thermal springs ever since. There are three hot springs in Bath; one is the King's Spring, upon which the Roman Baths and a temple were {{27}} . The other two are the Cross Spring and the Hetling Spring, close to each other in Hot Bath Street. Although Bath is {{28}} known as a Roman and Georgian city, many people came in the intervening centuries to make use of the {{29}} waters. While the Georgians made \"taking the waters' or bathing particularly fashionable, it was {{30}} generations who paved the way, creating greater interest in Bath and its springs. Charles II , desperate for an heir and unable to produce a {{31}} son, came to Bath to take the waters in the hope that their magical powers would do something to {{32}} the situation. Craving for a male heir, James and Mary both came to Bath and soon after produced a son, which bred many conspiracy theories about who was the real father of their {{33}} . Regardless, the \"miracle9 created something of a boom in tourism for Bath and once Queen Anne had paid a visit in 1702, sealing it as the place to be, the whole nation {{34}} to the city. Afterwards, the spas (矿泉疗 养浴场)in Bath continued to go in and out of fashion for more than 150 years until they closed completely. The new Bath Spa, which opened in 2006, {{35}} modem architecture with the ancient spring, now the New Royal Bath.",
    "bank": [
     {
      "letter": "A",
@@ -15576,7 +15571,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "E",
-     "text": "“I diagnose them through conversation,says Dr. Mustahid. '\"Sometimes it's really obvious things that local doctors don't have the patience to talk through with their patients. For example, a common complaint mothers come in with is that their children refuse to eat their meals. The mothers are concerned they are dealing with indigestion, 2022年6 月英语六级真题第1 套第5 页共1 0 页b y :新一文化 but it's because they are feeding the children packaged chips which are cheap and convenient. I tell them it is ruining their appetite and ask them to cut back on unhealthy snacks.\" Dr. Mustahid says building awareness about health and nutrition is important for island patients who are cut off from mainland resources."
+     "text": "“I diagnose them through conversation,says Dr. Mustahid. '\"Sometimes it's really obvious things that local doctors don't have the patience to talk through with their patients. For example, a common complaint mothers come in with is that their children refuse to eat their meals. The mothers are concerned they are dealing with indigestion, 共1 0 页b y :新一文化 but it's because they are feeding the children packaged chips which are cheap and convenient. I tell them it is ruining their appetite and ask them to cut back on unhealthy snacks.\" Dr. Mustahid says building awareness about health and nutrition is important for island patients who are cut off from mainland resources."
     },
     {
      "letter": "F",
@@ -15600,7 +15595,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "K",
-     "text": "Nevertheless, TD's remote consultations seem to be popular: Of 3,000 patients, at least 2022年6 月英语六级真题第1 套第6 页共1 0 页b y :新一文化 200 have returned for follow-ups, according to TD. The reason, explains one resident, might be the simple gesture of treating the island inhabitants with respect. ctDr. Apa is patient,“ he says, “At government hospitals, the doctors treat us very badly, but here they listen to us, I can repeat myself many times and no one gets annoyed.^^"
+     "text": "Nevertheless, TD's remote consultations seem to be popular: Of 3,000 patients, at least 共1 0 页b y :新一文化 200 have returned for follow-ups, according to TD. The reason, explains one resident, might be the simple gesture of treating the island inhabitants with respect. ctDr. Apa is patient,“ he says, “At government hospitals, the doctors treat us very badly, but here they listen to us, I can repeat myself many times and no one gets annoyed.^^"
     }
    ],
    "questions": [
@@ -15658,7 +15653,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each o f them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Selective colleges and universities in the U.S. are under fire for being too elite and too expensive, and for not training graduates for the world of work. Such charges ignore the fact that these institutions continue to prepare students for success in their work, for thoughtful engagement in civic life, for lifelong learning, and for understanding the world and those with whom they live. These colleges and universities must be doing something right. Applications are at record highs, and their financial aid programs make them more accessible than ever. This model of education has long played a central role in creating opportunity, driving economic 2022年6 月英语六级真题第1 套第7 页共1 0 页b y :新一文化 growth, and spurring innovation. Yet, there is growing skepticism about the value of this model. The recent tax reform bill is a wake-up call that our strongest colleges and universities are under assault by some in government. The initial proposals would have made education unaffordable for many by taxing tuition waivers for graduate students and ending deductions for student loan interest. Thankfully, these provisions were ultimately stripped from the bill, but lawmakers let stand a new tax on the investment income of some colleges and universities. While these attacks are motivated by misguided ideas, we need to do a better job of explaining why these claims are false and why what we do is valuable. We cannot take for granted that any of this is obvious. It is often said that elite colleges and universities do not train students, particularly those who study the liberal arts, for the workforce. But this can be refuted by scholarly research. The data are clear: a liberal arts education is great career preparation, both for excellent lifetime earnings and for satisfaction with the work. This education develops the skills of critical thinking, rigorous analysis of data and facts, communication with the written and spoken word, understanding of cultural differences and issues, and the ability to keep learning. In fact, liberal arts graduates do extremely well in every imaginable field. Access to an education at selective colleges and universities is now more available than ever to low-and middle-income families. We have built endowments from donations by alumni (校友)and parents who understand and appreciate our mission to provide access and opportunity, and a significant portion of the returns from these endowments is used to fund financial aid. Ironically, the new tax on endowments drains financial aid funds from the very schools most able to offer opportunity to those who have earned a spot but cannot otherwise afford this education. Beyond the virtue of access to those who have earned a place at these schools, the diversity of economic backgrounds enhances the education and experience of all of our students.",
+    "passage": "Selective colleges and universities in the U.S. are under fire for being too elite and too expensive, and for not training graduates for the world of work. Such charges ignore the fact that these institutions continue to prepare students for success in their work, for thoughtful engagement in civic life, for lifelong learning, and for understanding the world and those with whom they live. These colleges and universities must be doing something right. Applications are at record highs, and their financial aid programs make them more accessible than ever. This model of education has long played a central role in creating opportunity, driving economic 共1 0 页b y :新一文化 growth, and spurring innovation. Yet, there is growing skepticism about the value of this model. The recent tax reform bill is a wake-up call that our strongest colleges and universities are under assault by some in government. The initial proposals would have made education unaffordable for many by taxing tuition waivers for graduate students and ending deductions for student loan interest. Thankfully, these provisions were ultimately stripped from the bill, but lawmakers let stand a new tax on the investment income of some colleges and universities. While these attacks are motivated by misguided ideas, we need to do a better job of explaining why these claims are false and why what we do is valuable. We cannot take for granted that any of this is obvious. It is often said that elite colleges and universities do not train students, particularly those who study the liberal arts, for the workforce. But this can be refuted by scholarly research. The data are clear: a liberal arts education is great career preparation, both for excellent lifetime earnings and for satisfaction with the work. This education develops the skills of critical thinking, rigorous analysis of data and facts, communication with the written and spoken word, understanding of cultural differences and issues, and the ability to keep learning. In fact, liberal arts graduates do extremely well in every imaginable field. Access to an education at selective colleges and universities is now more available than ever to low-and middle-income families. We have built endowments from donations by alumni (校友)and parents who understand and appreciate our mission to provide access and opportunity, and a significant portion of the returns from these endowments is used to fund financial aid. Ironically, the new tax on endowments drains financial aid funds from the very schools most able to offer opportunity to those who have earned a spot but cannot otherwise afford this education. Beyond the virtue of access to those who have earned a place at these schools, the diversity of economic backgrounds enhances the education and experience of all of our students.",
     "questions": [
      {
       "no": 46,
@@ -15691,7 +15686,7 @@ window.CET6_PAPERS = [
        "They would have stripped many students of life's chances.",
        "They would have deducted graduate student loan interest.",
        "They would have added to many students5 financial burden.",
-       "They would have increased the number of tuition waivers. 2022年6 月英语六级真题第1 套第8 页共1 0 页b y :新一文化"
+       "They would have increased the number of tuition waivers."
       ],
       "answer": "C",
       "analysis": ""
@@ -15715,7 +15710,7 @@ window.CET6_PAPERS = [
        "Every student can choose the institution they wish to attend.",
        "All students can benefit from a diversified student population.",
        "All students will be able to earn a place on university campus.",
-       "Less privileged students will be more competitive at elite schools. Passage Two"
+       "Less privileged students will be more competitive at elite schools."
       ],
       "answer": "B",
       "analysis": ""
@@ -15723,7 +15718,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "When a group of Australians was asked why they believed climate change was not happening, about 36% said it was “common sense”, according to a report published last year by the Commonwealth Scientific and Industrial Research Organization. This was the most popular reason fbr their opinion, with only 11% saying their belief that climate change was not happening was based on scientific research. But what do we mean by an appeal to common sense? Presumably it's an appeal to rationality of some sort that forms the basis of more complex reasoning. The appeal to common sense, however, is usually nothing more than an appeal to thinking that just feels right, but what feels right to one person may not feel right to another. Whether it feels right is usually a reflection of the world view and ideologies we have internalised, and that frames how we interact with new ideas. When new ideas are in accord with what we already believe, they are more readily accepted. When they are not, they, and the arguments that lead to them, are more readily rejected. We often mistake this automatic compatibility testing of new ideas with existing beliefs as an application of common sense, but, in reality, it is more about judging than thinking. As Nobelist Daniel Kahneman notes in Thinking, Fast and Slow, when we arrive at conclusions in this way, the outcomes also feel true, regardless of whether they are. We are not psychologically well equipped to judge our own thinking. We are also highly susceptible to a range of cognitive biases such as giving preference to the first things that come to mind when making decisions or giving weight to evidence. One way we can check our internal biases and inconsistencies is through the social verification of knowledge, in which we test our ideas in a rigorous and systematic way to see if they make sense not just to us, but to other people. The outstanding example of this socially shared cognition is science. That does not mean that individuals are not capable of excellent thinking, nor does it mean no individual is rational. But the extent to which individuals can do this on their own is a function of how well integrated they are with communities of systematic inquiry in the first place. You can't learn to think well by yourself. In matters of science at least, those who value their common sense over methodological, collaborative investigation imagine themselves to be more free in their thinking, unbound 2022年6 月英语六级真题第1 套第9 页共1 0 页b y :新一文化 by involvement with the group, but in reality they are tightly bound by their capabilities and perspectives. We are smarter together than we are individually, and perhaps that's just common sense.",
+    "passage": "When a group of Australians was asked why they believed climate change was not happening, about 36% said it was “common sense”, according to a report published last year by the Commonwealth Scientific and Industrial Research Organization. This was the most popular reason fbr their opinion, with only 11% saying their belief that climate change was not happening was based on scientific research. But what do we mean by an appeal to common sense? Presumably it's an appeal to rationality of some sort that forms the basis of more complex reasoning. The appeal to common sense, however, is usually nothing more than an appeal to thinking that just feels right, but what feels right to one person may not feel right to another. Whether it feels right is usually a reflection of the world view and ideologies we have internalised, and that frames how we interact with new ideas. When new ideas are in accord with what we already believe, they are more readily accepted. When they are not, they, and the arguments that lead to them, are more readily rejected. We often mistake this automatic compatibility testing of new ideas with existing beliefs as an application of common sense, but, in reality, it is more about judging than thinking. As Nobelist Daniel Kahneman notes in Thinking, Fast and Slow, when we arrive at conclusions in this way, the outcomes also feel true, regardless of whether they are. We are not psychologically well equipped to judge our own thinking. We are also highly susceptible to a range of cognitive biases such as giving preference to the first things that come to mind when making decisions or giving weight to evidence. One way we can check our internal biases and inconsistencies is through the social verification of knowledge, in which we test our ideas in a rigorous and systematic way to see if they make sense not just to us, but to other people. The outstanding example of this socially shared cognition is science. That does not mean that individuals are not capable of excellent thinking, nor does it mean no individual is rational. But the extent to which individuals can do this on their own is a function of how well integrated they are with communities of systematic inquiry in the first place. You can't learn to think well by yourself. In matters of science at least, those who value their common sense over methodological, collaborative investigation imagine themselves to be more free in their thinking, unbound 共1 0 页b y :新一文化 by involvement with the group, but in reality they are tightly bound by their capabilities and perspectives. We are smarter together than we are individually, and perhaps that's just common sense.",
     "questions": [
      {
       "no": 51,
@@ -15856,7 +15851,7 @@ window.CET6_PAPERS = [
         "Help David retrieve his essays.",
         "Introduce David to her parents.",
         "Offer David some refreshments",
-        "Accompany David to his home. Questions 5 to 8 are based on the conversation you have just herd."
+        "Accompany David to his home."
        ],
        "answer": "C",
        "analysis": ""
@@ -15909,7 +15904,7 @@ window.CET6_PAPERS = [
         "She doesn’t have much freedom for imagination.",
         "It is not easy to make her readers believe in her.",
         "It is difficult to attract young readers.",
-        "She has to combine fact with fiction. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "She has to combine fact with fiction."
        ],
        "answer": "A",
        "analysis": ""
@@ -15950,7 +15945,7 @@ window.CET6_PAPERS = [
         "It resembles a picture in the encyclopedia.",
         "It appears in the shape of a cocoa seed.",
         "It has the drink’s logo in the middle.",
-        "It displays the image of Santa Claus. Questions 12 to 15 are based on the passage you have just beard."
+        "It displays the image of Santa Claus."
        ],
        "answer": "B",
        "analysis": ""
@@ -16003,7 +15998,7 @@ window.CET6_PAPERS = [
         "Contagious.",
         "Temporary.",
         "Unpredictable.",
-        "Measurable. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "Measurable."
        ],
        "answer": "A",
        "analysis": ""
@@ -16061,7 +16056,7 @@ window.CET6_PAPERS = [
         "They will be more demanding of their next generation.",
         "They will end up lonely, dependent and dissatisfied.",
         "They will experience more setbacks than successes.",
-        "They will find it difficult to get along with others. Questions 19 to 21 are based on the recording you have just heard."
+        "They will find it difficult to get along with others."
        ],
        "answer": "B",
        "analysis": ""
@@ -16085,7 +16080,7 @@ window.CET6_PAPERS = [
         "It will enable them to learn from mistakes.",
         "It will help them to handle disappointment.",
         "It will do much good to their mental health.",
-        "It will build their ability to endure hardships. Questions 22 to 25 are based on the recording you have just heard."
+        "It will build their ability to endure hardships."
        ],
        "answer": "B",
        "analysis": ""
@@ -16148,7 +16143,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. If you think life is wonderful and expect it to stay that way, then you may have a good chance of living to a ripe old age, at least that is what the findings of a new study suggest. That study found that participants who reported the highest levels of optimism were far more likely to live to age 85 or {{26}} . This was compared to those participants who reported the lowest levels of optimism. It is {{27}} that the findings held even after the researchers considered factors that could {{28}} the link, including whether participants had health conditions, such as heart disease or cancer, or whether they experienced depression. The results add to a growing body of evidence that certain psychological factors may predict a longer life {{29}} . For example, previous studies have found that more optimistic people have a lower risk of developing chronic diseases, and a lower risk of {{30}} death. However, the new study appears to be the first to {{31}} look at the relationship between optimism and longevity. The researchers {{32}} that the link found in the new study was not as strong when they factored in the effects of certain health behaviors, including exercise levels, sleep habits and diet. This suggests that these behaviors may, at least in part, explain the link. In other words, optimism may {{33}} good habits that bolster health. It is also important to note that the study found only a {{34}} , as researchers did not prove for certain that optimism leads to a longer life. However, if the findings are true, they suggest that optimism could serve as a psychological {{35}} that promotes health and a longer life.",
+   "passage": "You may not use any of the words in the bank more than once. If you think life is wonderful and expect it to stay that way, then you may have a good chance of living to a ripe old age, at least that is what the findings of a new study suggest. That study found that participants who reported the highest levels of optimism were far more likely to live to age 85 or {{26}} . This was compared to those participants who reported the lowest levels of optimism. It is {{27}} that the findings held even after the researchers considered factors that could {{28}} the link, including whether participants had health conditions, such as heart disease or cancer, or whether they experienced depression. The results add to a growing body of evidence that certain psychological factors may predict a longer life {{29}} . For example, previous studies have found that more optimistic people have a lower risk of developing chronic diseases, and a lower risk of {{30}} death. However, the new study appears to be the first to {{31}} look at the relationship between optimism and longevity. The researchers {{32}} that the link found in the new study was not as strong when they factored in the effects of certain health behaviors, including exercise levels, sleep habits and diet. This suggests that these behaviors may, at least in part, explain the link. In other words, optimism may {{33}} good habits that bolster health. It is also important to note that the study found only a {{34}} , as researchers did not prove for certain that optimism leads to a longer life. However, if the findings are true, they suggest that optimism could serve as a psychological {{35}} that promotes health and a longer life.",
    "bank": [
     {
      "letter": "A",
@@ -16370,7 +16365,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Social media is absolutely everywhere. Billions of people use social media on a daily basis to create, share, and exchange ideas, messages, and information. Both individuals and businesses post regularly to engage and interact with people from around the world. It is a powerful communication medium that simultaneously provides immediate, frequent, permanent, and wide-reaching information across the globe. People post their lives on social media for the world to see. Facebook, Twitter, LinkedIn, and countless other social channels provide a quick and simple way to glimpse into a job candidate’s personal life—both the positive and negative sides of it. Social media screening is tempting to use as part of the hiring process, but should employers make use of it when researching a potential candidate’s background? Incorporating the use of social media to screen job candidates is not an uncommon practice. A 2018 survey found that almost 70% of employers use social media to screen candidates before hiring them. But there are consequences and potential legal risks involved too. When done inappropriately, social media screening can be considered unethical or even illegal. Social media screening is essentially scrutinising a job candidate’s private life. It can reveal information about protected characteristics like age, race, nationality, disability, gender, religion, etc and that could bias a hiring decision. Pictures or comments on a private page that are taken out of context could ruin a perfectly good candidate’s chances of getting hired. This process could potentially give an unfair advantage to one candidate over another. It creates an unequal playing field and potentially provides hiring managers with information that can impact their hiring decision in a negative way. It’s hard to ignore social media as a screening tool. While there are things that you shouldn’t see, there are some things that can be lawfully considered—making it a valuable source of relevant information too. Using social media screening appropriately can help ensure that you don’t hire a toxic employee who will cost you money or stain your company’s reputation. Consider the lawful side of this process and you may be able to hire the best employee ever. There is a delicate balance. Screening job candidates on social media must be done professionally and responsibly. Companies should stipulate that they will never ask for passwords, be consistent, document decisions, consider the source used and be aware that other laws may apply. In light of this it is probably best to look later in the process and ask human resources for help in navigating it. Social media is here to stay. But before using social media to screen job candidates, consulting with management and legal teams beforehand is essential in order to comply with all laws.",
+    "passage": "Social media is absolutely everywhere. Billions of people use social media on a daily basis to create, share, and exchange ideas, messages, and information. Both individuals and businesses post regularly to engage and interact with people from around the world. It is a powerful communication medium that simultaneously provides immediate, frequent, permanent, and wide-reaching information across the globe. People post their lives on social media for the world to see. Facebook, Twitter, LinkedIn, and countless other social channels provide a quick and simple way to glimpse into a job candidate’s personal life—both the positive and negative sides of it. Social media screening is tempting to use as part of the hiring process, but should employers make use of it when researching a potential candidate’s background? Incorporating the use of social media to screen job candidates is not an uncommon practice. A 2018 survey found that almost 70% of employers use social media to screen candidates before hiring them. But there are consequences and potential legal risks involved too. When done inappropriately, social media screening can be considered unethical or even illegal. Social media screening is essentially scrutinising a job candidate’s private life. It can reveal information about protected characteristics like age, race, nationality, disability, gender, religion, etc and that could bias a hiring decision. Pictures or comments on a private page that are taken out of context could ruin a perfectly good candidate’s chances of getting hired. This process could potentially give an unfair advantage to one candidate over another. It creates an unequal playing field and potentially provides hiring managers with information that can impact their hiring decision in a negative way. It’s hard to ignore social media as a screening tool. While there are things that you shouldn’t see, there are some things that can be lawfully considered—making it a valuable source of relevant information too. Using social media screening appropriately can help ensure that you don’t hire a toxic employee who will cost you money or stain your company’s reputation. Consider the lawful side of this process and you may be able to hire the best employee ever. There is a delicate balance. Screening job candidates on social media must be done professionally and responsibly. Companies should stipulate that they will never ask for passwords, be consistent, document decisions, consider the source used and be aware that other laws may apply. In light of this it is probably best to look later in the process and ask human resources for help in navigating it. Social media is here to stay. But before using social media to screen job candidates, consulting with management and legal teams beforehand is essential in order to comply with all laws.",
     "questions": [
      {
       "no": 46,
@@ -16427,7 +16422,7 @@ window.CET6_PAPERS = [
        "Hiring professionals to navigate the whole process.",
        "Anticipating potential risks involved in the process.",
        "Seeking advice from management and legal experts.",
-       "Stipulating a set of rules for asking specific questions. Passage Two"
+       "Stipulating a set of rules for asking specific questions."
       ],
       "answer": "C",
       "analysis": ""
@@ -16568,7 +16563,7 @@ window.CET6_PAPERS = [
         "It would help to protect the environment.",
         "It would generate money for public health.",
         "It would need support from the general public.",
-        "It would force poor people to change their diet. Questions 5 to 8 are based on the conversation you have just heard."
+        "It would force poor people to change their diet."
        ],
        "answer": "A",
        "analysis": ""
@@ -16621,7 +16616,7 @@ window.CET6_PAPERS = [
         "An understanding leadership.",
         "A nurturing environment.",
         "Mutual respect among colleagues.",
-        "Highly cooperative teammates. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear four questions. Both the passage and the questions will be spoken only once. After you hear a question, you musts choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Highly cooperative teammates."
        ],
        "answer": "D",
        "analysis": ""
@@ -16662,7 +16657,7 @@ window.CET6_PAPERS = [
         "To make up for their natural absence of vision.",
         "To adapt themselves to a particular lifestyle.",
         "To facilitate their travel over long distances.",
-        "To survive in the ever-changing weather. Questions 12 to 15 are based on the passage you have just heard."
+        "To survive in the ever-changing weather."
        ],
        "answer": "B",
        "analysis": ""
@@ -16715,7 +16710,7 @@ window.CET6_PAPERS = [
         "Explain its message to their children.",
         "Check if their children have enjoyed it.",
         "Encourage their children to retell the story.",
-        "Ask their children to describe its characters. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you musts choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "Ask their children to describe its characters."
        ],
        "answer": "A",
        "analysis": ""
@@ -16756,7 +16751,7 @@ window.CET6_PAPERS = [
         "The chemicals on shoes can deteriorate air quality.",
         "Shoes can upset family members with their noise.",
         "The marks left by shoes are hard to erase.",
-        "Shoes can leave scratches on the floor. Questions 19 to 21 are based on the recording you have just heard."
+        "Shoes can leave scratches on the floor."
        ],
        "answer": "A",
        "analysis": ""
@@ -16797,7 +16792,7 @@ window.CET6_PAPERS = [
         "Try to understand what messages they convey.",
         "Pay attention to their possible consequences.",
         "Consider them from different perspectives.",
-        "Make sure they are brought under control. Questions 22 to 25 are based on the recording you have just heard."
+        "Make sure they are brought under control."
        ],
        "answer": "A",
        "analysis": ""
@@ -16860,7 +16855,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. According to psychologist Sharon Draper, our clothing choices can absolutely affect our wellbeing. When we. wear ill-fitting clothes, or feel over- or under-dressed for an event, it’s natural to feel self-conscious or even stressed. Conversely, she says, opting for clothes that fit well and _ {{26}} with your sense of style can improve your confidence. But can you improve your health through your {{27}} clothing, without having to dash out and buy a whole new {{28}} ? “Absolutely,” says Draper. If your goal is to improve your thinking, she recommends picking clothes that fit well and are unlikely to encourage restlessness, so, avoid bows, ties and unnecessary {{29}} . It also helps to opt for clothes you {{30}} as tying in with your goals, so, if you want to perform better at work, select pieces you view as professional. Draper says this fits in with the concept of behavioral activation, whereby {{31}} in a behavior (in this case, selecting clothes) can set you on the path to then achieving your goals (working harder). Another way to improve your {{32}} of mind is to mix things up. Draper says we often feel stuck in a rut (常规) if we wear the same clothes - even if they’re our favorites - thus oping for an item you don’t wear often, or adding something different to an outfit, such as a hat, can {{33}} shit your mood. On days when you’re really {{34}} to brave the world, Draper suggests selecting sentimental items of clothing, such as ones you wore on a special day, or given to you by a loved one, as clothes with {{35}} associations can help you tap into constructive emotions.",
+   "passage": "You may not use any of the words in the bank more than once. According to psychologist Sharon Draper, our clothing choices can absolutely affect our wellbeing. When we. wear ill-fitting clothes, or feel over- or under-dressed for an event, it’s natural to feel self-conscious or even stressed. Conversely, she says, opting for clothes that fit well and _ {{26}} with your sense of style can improve your confidence. But can you improve your health through your {{27}} clothing, without having to dash out and buy a whole new {{28}} ? “Absolutely,” says Draper. If your goal is to improve your thinking, she recommends picking clothes that fit well and are unlikely to encourage restlessness, so, avoid bows, ties and unnecessary {{29}} . It also helps to opt for clothes you {{30}} as tying in with your goals, so, if you want to perform better at work, select pieces you view as professional. Draper says this fits in with the concept of behavioral activation, whereby {{31}} in a behavior (in this case, selecting clothes) can set you on the path to then achieving your goals (working harder). Another way to improve your {{32}} of mind is to mix things up. Draper says we often feel stuck in a rut (常规) if we wear the same clothes - even if they’re our favorites - thus oping for an item you don’t wear often, or adding something different to an outfit, such as a hat, can {{33}} shit your mood. On days when you’re really {{34}} to brave the world, Draper suggests selecting sentimental items of clothing, such as ones you wore on a special day, or given to you by a loved one, as clothes with {{35}} associations can help you tap into constructive emotions.",
    "bank": [
     {
      "letter": "A",
@@ -17094,7 +17089,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One The subject of automation and its role in our economy has taken hold in American public discourse. Technology broadly and automation specifically are dramatically reshaping the way we work. And we need to have a plan for what’s still to come. We don’t have to look further than our own communities to see the devastating impact of automation. From automated warehouses to cashierless grocery stores to neighborhood libraries that offer self-checkout lanes instead of employing real people—automation is increasingly replacing jobs and leaving too few good new jobs behind. The statistics in manufacturing are staggering. Despite the widespread fears about trade, a recent report showed that just 13 percent of jobs lost in manufacturing are due to trade—the rest of the losses have been due to advances in technology. That is why more people are criticizing the ever-increasing role of technology in our economy. Our country is manufacturing more than ever before, but we are doing it with fewer workers. However it’s not just factories that are seeing losses-software and information technology are also having a dramatic impact on jobs most people think are secure from the forces of a rapidly-changing economy. Something transformative is happening in America that is having an adverse effect on American families. Whether policymakers and politicians admit it or not, workers have made clear their feelings. about their economic insecurity and desire to keep good jobs in America. So why are people so insistent on ignoring the perils of automation? They are failing to look ahead at a time when planning for the future is more important than ever. Resisting automation is futile: it is as inevitable as industrialization was before it. I sincerely hope that those who assert that automation will make us more effective and pave the way for new occupations are right, but the reality of automation’s detrimental effects on workers makes me skeptical. No one can currently say where the new jobs are coming from or when, and any sensible company or country should prepare for all alternatives. I’m not overstating the danger: look at what’s happened to the labor force. According to economic research, one in six working-age men, 25-54, doesn’t have a job. Fifty years ago, nearly 100 percent of men that age were working. Women’s labor force participation, meanwhile, has slipped back to the level it was at in the late 1980s. American families and prominent business leaders are aware that there’s a big problem with automation. The value of a college degree is diminishing, and our upward mobility is declining. If we want an economy that allows everyone to be economically secure, we need to start thinking about how we can rightfully address automation.",
+    "passage": "The subject of automation and its role in our economy has taken hold in American public discourse. Technology broadly and automation specifically are dramatically reshaping the way we work. And we need to have a plan for what’s still to come. We don’t have to look further than our own communities to see the devastating impact of automation. From automated warehouses to cashierless grocery stores to neighborhood libraries that offer self-checkout lanes instead of employing real people—automation is increasingly replacing jobs and leaving too few good new jobs behind. The statistics in manufacturing are staggering. Despite the widespread fears about trade, a recent report showed that just 13 percent of jobs lost in manufacturing are due to trade—the rest of the losses have been due to advances in technology. That is why more people are criticizing the ever-increasing role of technology in our economy. Our country is manufacturing more than ever before, but we are doing it with fewer workers. However it’s not just factories that are seeing losses-software and information technology are also having a dramatic impact on jobs most people think are secure from the forces of a rapidly-changing economy. Something transformative is happening in America that is having an adverse effect on American families. Whether policymakers and politicians admit it or not, workers have made clear their feelings. about their economic insecurity and desire to keep good jobs in America. So why are people so insistent on ignoring the perils of automation? They are failing to look ahead at a time when planning for the future is more important than ever. Resisting automation is futile: it is as inevitable as industrialization was before it. I sincerely hope that those who assert that automation will make us more effective and pave the way for new occupations are right, but the reality of automation’s detrimental effects on workers makes me skeptical. No one can currently say where the new jobs are coming from or when, and any sensible company or country should prepare for all alternatives. I’m not overstating the danger: look at what’s happened to the labor force. According to economic research, one in six working-age men, 25-54, doesn’t have a job. Fifty years ago, nearly 100 percent of men that age were working. Women’s labor force participation, meanwhile, has slipped back to the level it was at in the late 1980s. American families and prominent business leaders are aware that there’s a big problem with automation. The value of a college degree is diminishing, and our upward mobility is declining. If we want an economy that allows everyone to be economically secure, we need to start thinking about how we can rightfully address automation.",
     "questions": [
      {
       "no": 46,
@@ -17151,7 +17146,7 @@ window.CET6_PAPERS = [
        "College graduates’ job prospects.",
        "Women’s access to employment.",
        "People’s economic security.",
-       "People’s social mobility Passage Two"
+       "People’s social mobility"
       ],
       "answer": "C",
       "analysis": ""
@@ -17292,7 +17287,7 @@ window.CET6_PAPERS = [
         "Pour out his frustrations on a rate-your-employer website.",
         "Network with his close friends to find a better employer.",
         "Do some practice for the exit interview.",
-        "Prepare a comprehensive exit report. Questions 5 to 8 are based on the conversation you have just heard."
+        "Prepare a comprehensive exit report."
        ],
        "answer": "A",
        "analysis": ""
@@ -17345,7 +17340,7 @@ window.CET6_PAPERS = [
         "It was memorable.",
         "It was unbearable.",
         "It was fruitful. '.",
-        "It was uneventful. Section B Directions: In this section, you will hear two passages. At the end of each passage , you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question , you must choose the best answer from the four choices marked"
+        "It was uneventful."
        ],
        "answer": "C",
        "analysis": ""
@@ -17386,7 +17381,7 @@ window.CET6_PAPERS = [
         "Explain all the jargon terms.",
         "Do away with jargon terms.",
         "Find appropriate topics.",
-        "Stimulate their interest. Questions 12 to 15 are based on the passage you have just heard."
+        "Stimulate their interest."
        ],
        "answer": "B",
        "analysis": ""
@@ -17439,7 +17434,7 @@ window.CET6_PAPERS = [
         "It ruined the state's cotton and beef industries.",
         "It totally destroyed the state's rural landscape.",
         "It resulted in an oil surplus all over the world.",
-        "It radically transformed the state's economy. Section C Directions: In this section , you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once . After you hear a question , you must choose the best answer from the four choices marked"
+        "It radically transformed the state's economy."
        ],
        "answer": "D",
        "analysis": ""
@@ -17480,7 +17475,7 @@ window.CET6_PAPERS = [
         "It was based only on the perspective of employees.",
         "It provided meaningful clues to solving the problem.",
         "It was conducted from frontline managers' point of view.",
-        "It collected feedback from both employers and employees. Questions 19 to 21 are based on the recording you have just heard."
+        "It collected feedback from both employers and employees."
        ],
        "answer": "A",
        "analysis": ""
@@ -17521,7 +17516,7 @@ window.CET6_PAPERS = [
         "They will wait to see its effect.",
         "They welcome it with open arms.",
         "They accept it with reservations.",
-        "They are strongly opposed to it. Questions 22 to 25 are based on the recording you have just heard."
+        "They are strongly opposed to it."
        ],
        "answer": "C",
        "analysis": ""
@@ -17584,7 +17579,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension ( 40 minutes) with. a. single line through the centre. You may not use any of the words in the bank more than once. At 43, I've reached the stage where women are warned to watch out for the creeping sadness of middle age. We're served up an endless stream of advice on \"how to survive your 40s\", as if we're in the endurance stage of a slow limp toward {{26}} . This is the age women start to become \"invisible\"-our value, attractiveness and power supposedly {{27}} by the vanishing of youth. But I don't feel like I'm fading into {{28}} . I feel more seen than I ever have, and for. the first time in my life, I have a clear-eyed view of myself that is {{29}} , compassionate and accepting. When I look in the mirror, I'm proud of who I am-even those \"broken\" parts that for so long seemed impossible to love. So when advertisers try to sell me ways to \"turn back the clock\", I have to {{30}} a laugh. I wouldn't go back to the crippling self-consciousness of my youth if you paid me. This hard-won sense of self-acceptance is one of the joys of being an older woman. But it's a narrative often {{31}} out by the shame that marketers rely on to peddle us their diet pills, miracle face creams and breathable yoga pants-as if self-love is a {{32}} commodity. *\u0002 2021 \u0007 6 )3 For some women I know, this sense of trust and self-belief later in life gave them the courage to leave dysfunctional relationships or {{33}} on new career paths. Others talked about enjoying their own company, of growth through {{34}} , deepening bonds of friendships, the ability to be more compassionate, less judgmental and to listen more and appreciate the small pleasures. Life past 40 is far from smooth sailing, but it's so much more than the reductive {{35}} we see in women's magazines and on the Hollywood big screen.",
+   "passage": "with. a. single line through the centre. You may not use any of the words in the bank more than once. At 43, I've reached the stage where women are warned to watch out for the creeping sadness of middle age. We're served up an endless stream of advice on \"how to survive your 40s\", as if we're in the endurance stage of a slow limp toward {{26}} . This is the age women start to become \"invisible\"-our value, attractiveness and power supposedly {{27}} by the vanishing of youth. But I don't feel like I'm fading into {{28}} . I feel more seen than I ever have, and for. the first time in my life, I have a clear-eyed view of myself that is {{29}} , compassionate and accepting. When I look in the mirror, I'm proud of who I am-even those \"broken\" parts that for so long seemed impossible to love. So when advertisers try to sell me ways to \"turn back the clock\", I have to {{30}} a laugh. I wouldn't go back to the crippling self-consciousness of my youth if you paid me. This hard-won sense of self-acceptance is one of the joys of being an older woman. But it's a narrative often {{31}} out by the shame that marketers rely on to peddle us their diet pills, miracle face creams and breathable yoga pants-as if self-love is a {{32}} commodity. *\u0002 2021 \u0007 6 )3 For some women I know, this sense of trust and self-belief later in life gave them the courage to leave dysfunctional relationships or {{33}} on new career paths. Others talked about enjoying their own company, of growth through {{34}} , deepening bonds of friendships, the ability to be more compassionate, less judgmental and to listen more and appreciate the small pleasures. Life past 40 is far from smooth sailing, but it's so much more than the reductive {{35}} we see in women's magazines and on the Hollywood big screen.",
    "bank": [
     {
      "letter": "A",
@@ -17807,7 +17802,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One You can't see it, smell it, or hear it, and people disagree on how precisely to define it, or where exactly it comes from. It isn't a school subject or an academic discipline, but it can be learned. It is a quality that is required of artists, but it is also present in the lives of scientists and entrepreneurs. All of us benefit from it and we thrive mentally and spiritually when we are able to wield it. It is a delicate thing, easily stamped out; in fact, it flourishes most fully when people are playful and childlike. Meanwhile, it works best in conjunction with deep knowledge and expertise. This mysterious-but teachable-quality is creativity, the subject of a recently-published report by Durham· Commission on Creativity and Education; The report concludes that· creativity-should not inhabit the school curriculum only as it relates to drama, music, art and other obviously creative subjects, but that creative thinking ought to run through all of school life, infusing (jEr,ffi) the way humanities and natural sciences are learned. The authors, who focus on education in England, off er a number of sensible recommendations, some of which are an attempt to alleviate the uninspiring and fact-based approach to education that has crept into policy in recent years. When children are regarded as vessels to be filled with facts, creativity does not prosper; nor does it when teachers' sole objective is coaching children towards exams. One suggestion from the commission is a network of teacher-led \"creativity collaboratives\", along the lines of existing maths hubs. ( rp it:,,) , with the aim of supporting teaching for creativity through the school curriculum. Nevertheless, it is arts subjects through which creativity can most obviously be fostered. The value placed on them by the independent education sector is clear. One only has to look at the remarkable arts facilities at Britain's top private schools to comprehend this. But in the state sector the excessive focus on English, maths and science threatens to crush arts subjects; meanwhile, reduced school budgets mean diminishing extracurricular activities. There has been a 28.1 % decline in students taking creative subjects at high schools since 2014, though happily, art and design have seen a recent increase. This discrepancy between state and private education is a matter of social justice. It is simply wrong and unfair that most children have a fraction of the access to choirs, orchestras, art studios and drama that *\u0002 2021 ip 6 }J their more privileged peers enjoy. As lives are affected by any number of looming challenges-climate crisis, automation in the workplace-humans are going to need creative thinking more than ever. For all of our sakes, creativity in education, and for all, must become a priority.",
+    "passage": "You can't see it, smell it, or hear it, and people disagree on how precisely to define it, or where exactly it comes from. It isn't a school subject or an academic discipline, but it can be learned. It is a quality that is required of artists, but it is also present in the lives of scientists and entrepreneurs. All of us benefit from it and we thrive mentally and spiritually when we are able to wield it. It is a delicate thing, easily stamped out; in fact, it flourishes most fully when people are playful and childlike. Meanwhile, it works best in conjunction with deep knowledge and expertise. This mysterious-but teachable-quality is creativity, the subject of a recently-published report by Durham· Commission on Creativity and Education; The report concludes that· creativity-should not inhabit the school curriculum only as it relates to drama, music, art and other obviously creative subjects, but that creative thinking ought to run through all of school life, infusing (jEr,ffi) the way humanities and natural sciences are learned. The authors, who focus on education in England, off er a number of sensible recommendations, some of which are an attempt to alleviate the uninspiring and fact-based approach to education that has crept into policy in recent years. When children are regarded as vessels to be filled with facts, creativity does not prosper; nor does it when teachers' sole objective is coaching children towards exams. One suggestion from the commission is a network of teacher-led \"creativity collaboratives\", along the lines of existing maths hubs. ( rp it:,,) , with the aim of supporting teaching for creativity through the school curriculum. Nevertheless, it is arts subjects through which creativity can most obviously be fostered. The value placed on them by the independent education sector is clear. One only has to look at the remarkable arts facilities at Britain's top private schools to comprehend this. But in the state sector the excessive focus on English, maths and science threatens to crush arts subjects; meanwhile, reduced school budgets mean diminishing extracurricular activities. There has been a 28.1 % decline in students taking creative subjects at high schools since 2014, though happily, art and design have seen a recent increase. This discrepancy between state and private education is a matter of social justice. It is simply wrong and unfair that most children have a fraction of the access to choirs, orchestras, art studios and drama that *\u0002 2021 ip 6 }J their more privileged peers enjoy. As lives are affected by any number of looming challenges-climate crisis, automation in the workplace-humans are going to need creative thinking more than ever. For all of our sakes, creativity in education, and for all, must become a priority.",
     "questions": [
      {
       "no": 46,
@@ -17864,7 +17859,7 @@ window.CET6_PAPERS = [
        "Increasing government investment in school education.",
        "Narrowing the existing gap between the rich and the poor.",
        "Providing all children with equal access to arts education.",
-       "Focusing on meeting the needs of under-privileged students. Passage Two"
+       "Focusing on meeting the needs of under-privileged students."
       ],
       "answer": "",
       "analysis": ""
@@ -18006,7 +18001,7 @@ window.CET6_PAPERS = [
         "It can alter people's mindsets.",
         "It can lead to new discoveries.",
         "It enables people to learn and grow.",
-        "It is conducive to critical thinking. Questions 5 to 8 are based on the conversation you have just heard."
+        "It is conducive to critical thinking."
        ],
        "answer": "C",
        "analysis": ""
@@ -18059,7 +18054,7 @@ window.CET6_PAPERS = [
         "Research as many different options as possible.",
         "Avoid going over the same options repeatedly.",
         "Focus on what is practical.",
-        "Trust their gut instinct. Section B Directions: In this section , you will hear two passages. At the end of each passage , you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question , you must choose the best answer from the four choices marked"
+        "Trust their gut instinct."
        ],
        "answer": "B",
        "analysis": ""
@@ -18100,7 +18095,7 @@ window.CET6_PAPERS = [
         "Diligent students tend to do their homework independently.",
         "The focus of homework should always be on school subjects.",
         "Doing homework exerts a positive effect on kids' personality development.",
-        "The benefits of doing homework vary widely from individual to individual. Questions 12 to 15 are based on the passage you have just heard."
+        "The benefits of doing homework vary widely from individual to individual."
        ],
        "answer": "C",
        "analysis": ""
@@ -18153,7 +18148,7 @@ window.CET6_PAPERS = [
         "He won an award from the US government for his work.",
         "He gained recognition from rocket scientists worldwide.",
         "He was granted over 200 patents in rocket technology.",
-        "He boosted the military strength of the United States. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "He boosted the military strength of the United States."
        ],
        "answer": "C",
        "analysis": ""
@@ -18194,7 +18189,7 @@ window.CET6_PAPERS = [
         "They have unrealistic expectations.",
         "They of ten work without any pay.",
         "Few can find willing investors.",
-        "Many are idealistic dreamers. Questions 19 to 21 are based on the recording you have just heard."
+        "Many are idealistic dreamers."
        ],
        "answer": "B",
        "analysis": ""
@@ -18235,7 +18230,7 @@ window.CET6_PAPERS = [
         "The process of ageing can ultimately be brought under control.",
         "Improved health care for the elderly will contribute to longevity.",
         "Prevention of heart disease and stroke will increase life expectancy.",
-        "The resolution of age-related diseases will solve the mystery of ageing. Questions 22 to 25 are based on the recording you have just heard."
+        "The resolution of age-related diseases will solve the mystery of ageing."
        ],
        "answer": "D",
        "analysis": ""
@@ -18298,7 +18293,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension ( 40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. I'm always baffled when I walk into a pharmacy and see shelves bursting with various vitamins, extracts and other supplements, all promising to accelerate or promote weight loss. Aisles of marketing genius belie (t,{fifp) the fact that, {{26}} , weight loss is dictated by the laws of arithmetic. Economist Jessica Irvine wrote a book about how she used math to help her lose more than 18 kilograms. If calories taken in are less than calories {{27}} , weight shall be lost, and so it is with money. Despite the {{28}} of financial products, services and solutions geared towards accumulating wealth, if all begins with the same {{29}} : getting ahead financially requires a reduction of spending, so that income is greater than expenses. I was reminded of this again recently listening to an interview with Nicole Haddow, the author of Smashed Avocado, explaining how she cracked the property market at {{31}} . It was quite a {{30}} , given where she had been two years earlier. Nicole didn't celebrate her {{30}} th birthday as she had {{31}} . She was sobbing at the dinner table with her parents, with whom she had just moved back in. She had no stable income, $12,000 in credit-card debt and no plan, but to her {{32}} , her father, an accountant, told her that her financial {{33}} wasn't 2021 ff: 6 A {{26}} * as bad as she thought. He said, on her income, with some changes, she would be able to buy an investment unit within two years, which she did. Nicole admitted she was fortunate, as she was able to live with her parents and {{34}} her spending­ and life-to get herself on track financially. Creating a gap between her income and spending required a paradigm shift·and ĝ sacrifice and commitment, but by going into financial lockdown, Nicole gained financial independence. A) abundance F) expended K) perm;mently B) astonishment G) feat L) plight C) entailed H) fiscally M) prosper D) envisaged I) impetus N) shatter E) equation J) overhaul 0) ultimately Section B . Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2. France's beloved cathedral only minutes away from complete destruction A) Notre Dame Cathedral in the heart of Paris was within \"15 to {{30}} minutes\" of complete destruction as firefighters battled to stop flames reaching its bell towers on Monday evening, French authorities have revealed. A greater disaster was averted by members of the Paris fire brigade, who risked their lives to remain inside the burning monument to create a wall of water between the raging fire and the two towers on the west of the building. B) The revelation of how close. France came to losing its most famous cathedral emerged as pQlice investigators questioned workers involved in the restoration of the monument to try to estfl.blish the cause of the devastating blaze. Paris prosecutor Remy Heitz Ğaid that an initial fire alert was sounded at 6:20 pm on Monday evening but no fire was found. The second alert was sounded at 6:43 pm, and the blaze was discovered on the roof. C) More than € 650 million was raised in a few hours on Tuesday as French business leaders and global corporations announced they would donate to a restoration campaign launched by the president, Emmanuel Macron. But as the. emergency services picked through the burnt debris, a row was resurfacing over accusations that the beloved cathedral, immortalised in Victor Hugo's novel, was already crumbling before the fire. D) The cathedral is owned by the French state and has been at the centre of a years-long dispute over who should finance restoration work of the collapsing staircases, crumbling statues and cracked walls. Jean­ Michel Leniaud, the president of the scientific council at the N_ational Heritage Institute, said: \"What happened was bound to happen . .The lack of adequate maintenance and daily attention to such a majestic building is the cause of this catastrophe.\" After the blaze was declared completely extinguished, 15 hours after it started, the junior interior minister, Laurent Nunez, said the structure had been saved but remained vulnerable. He praised the actions of the firefighters but admitted the fate of the cathedral had been uncertain. \"They saved the main structure, but it all came down to 15- {{30}} minutes,\" Nunez said. E) In a surprise televised address on Tuesday evening, Macron said he wanted to see the cathedral rebuilt within five years. \"The fire at Notre Dame reminds us that we will always have challenges to overcome,\" Macron said, \"Notre Dame is our history, our literature, the centre of our life. It is the standard by which we measure our distances. It's so many books, so many paintings. It's the cathedral 7\\#.l 2021 6 Jj {{27}} of every French person, even those who have never visited it. This history is ours and so we will rebuild Notre Dame. It is what the French people expect; it is what our history deserves. It is our deep destiny. We will rebuild Notre Dame so it is even more beautiful than before. I want it done in the next five years. We can do it. After the time of testing comes a time of reflection and then of action.\" F) The fire, which had started at the base of the 93-metre spire (tu) at about 6: 40 pm on Monday, spread through the cathedral's roof, made up of hundreds of oak beams, some dating back to the 13th century. These beams, known as la foret (the forest) because of their density, formed the cross­ shaped roof that ran the length of the central part of the cathedral. As hundreds of tourists and Parisians stood and watched the flames leaping from the roof, there was shock and tears as the cathedral spire caught fire, burned and then collapsed into itself. G) A collection of dramatic videos and photos quickly spread across social media, showing the horrifying destruction, and attracting emotional responses from people all over the world. Indeed, within minutes the fire occupied headlines of every major global newspaper and television network. This is not surprising given Notre Dame Cathedral, meaning \"Our Lady\", is one of the most recognised symbols of the city of Paris attracting millions of tourists every year. H) While the world looked on, the 500 firefighters at the scene then battled to prevent the flames from reaching the two main towers, where the cathedral bells hang. If the wooden frame of the towers had caught fire, it could have sent the bells-the largest of which, the Emmanuel Bell, weighs 13 tons­ crashing down, potentially causing the collapse of both towers. Police and fire services will spend the next 48 hours assessing the \"security and safety\" of the 850-year-old ·structure. Nunez said: \"We have identified vulnerabilities throughout the structure, all of which still need securing.\" As a result, residents of five buildings around the northern side of the cathedral were being temporarily evacuated, he added. Architects have identified three main holes in the structure, in the locations of the spire, the main hall and the upper rooms to the north of the central aisle. Most of the wooden roof beams have been burned, and parts of the concrete holding up the roof have collapsed. I) The interior minister, Christophe Castaner, visited the cathedral on Tuesday afternoon to see the extent of the devastation. Ash covered the marble diamond-patterned floor and floated in large pools of grey water from the fire hoses. Behind a heap of blackened oak beams that lay piled up where they had fallen, daylight from vast holes in the cathedral roof lit a golden cross over a statue by Nicolas Coustou, which appeared to have escaped- damage. Preliminary inspections also suggested -the three ornate (v11!iwBfi1139) stained glass \"rose\" windows appeared to have survived the fire, officials said. However, fire officers have said a complete inventory of the damage will not be possible until the cathedral structure has been deemed safe. J) The culture minister, Franck Riester, said religious relics saved from the cathedral were being securely held at the Hotel de Ville, and works of art that sustained smoke damage were being taken to the Louvre, the world's largest art museum, where they would be dried out, repaired and stored. Sixteen copper statues that decorated the spire had been removed for restoration only a few days before the fire. Relics at the top of the spire are believed lost as the spire was destroyed. As well as damage from the heat, which firefighters said reached more than 800 ·c , experts also need to assess damage from the vast quantities of water firefighters poured into the cathedral. One casualty of this was The Great Organ constructed in the 1730s, which was said to have escaped the flames but been significantly damaged by water. K) French political commentators noted the devastating fire had succeeded where Macron had failed in uniting the country. But criticism over the original state of the building is likely to intensify over coming days. Leniaud told La Croix newspaper: \"This is not about looking for people to blame. The responsibility is collective because this is the most loved monument in the country.\" Alexandre Gady, an art historian, agreed. \"We've been saying for years that the budget for maintaining historic 2021 6 jj {{28}} * monuments is too low,\" Gady said. The Paris prosecutor's office has opened an inquiry into \"involuntary destruction by fire\", indicating they believe the cause of the blaze was accidental rather than criminal.",
+   "passage": "You may not use any of the words in the bank more than once. I'm always baffled when I walk into a pharmacy and see shelves bursting with various vitamins, extracts and other supplements, all promising to accelerate or promote weight loss. Aisles of marketing genius belie (t,{fifp) the fact that, {{26}} , weight loss is dictated by the laws of arithmetic. Economist Jessica Irvine wrote a book about how she used math to help her lose more than 18 kilograms. If calories taken in are less than calories {{27}} , weight shall be lost, and so it is with money. Despite the {{28}} of financial products, services and solutions geared towards accumulating wealth, if all begins with the same {{29}} : getting ahead financially requires a reduction of spending, so that income is greater than expenses. I was reminded of this again recently listening to an interview with Nicole Haddow, the author of Smashed Avocado, explaining how she cracked the property market at {{31}} . It was quite a {{30}} , given where she had been two years earlier. Nicole didn't celebrate her {{30}} th birthday as she had {{31}} . She was sobbing at the dinner table with her parents, with whom she had just moved back in. She had no stable income, $12,000 in credit-card debt and no plan, but to her {{32}} , her father, an accountant, told her that her financial {{33}} wasn't 2021 ff: 6 A {{26}} * as bad as she thought. He said, on her income, with some changes, she would be able to buy an investment unit within two years, which she did. Nicole admitted she was fortunate, as she was able to live with her parents and {{34}} her spending­ and life-to get herself on track financially. Creating a gap between her income and spending required a paradigm shift·and ĝ sacrifice and commitment, but by going into financial lockdown, Nicole gained financial independence. A) abundance F) expended K) perm;mently B) astonishment G) feat L) plight C) entailed H) fiscally M) prosper D) envisaged I) impetus N) shatter E) equation J) overhaul 0) ultimately France's beloved cathedral only minutes away from complete destruction A) Notre Dame Cathedral in the heart of Paris was within \"15 to {{30}} minutes\" of complete destruction as firefighters battled to stop flames reaching its bell towers on Monday evening, French authorities have revealed. A greater disaster was averted by members of the Paris fire brigade, who risked their lives to remain inside the burning monument to create a wall of water between the raging fire and the two towers on the west of the building. B) The revelation of how close. France came to losing its most famous cathedral emerged as pQlice investigators questioned workers involved in the restoration of the monument to try to estfl.blish the cause of the devastating blaze. Paris prosecutor Remy Heitz Ğaid that an initial fire alert was sounded at 6:20 pm on Monday evening but no fire was found. The second alert was sounded at 6:43 pm, and the blaze was discovered on the roof. C) More than € 650 million was raised in a few hours on Tuesday as French business leaders and global corporations announced they would donate to a restoration campaign launched by the president, Emmanuel Macron. But as the. emergency services picked through the burnt debris, a row was resurfacing over accusations that the beloved cathedral, immortalised in Victor Hugo's novel, was already crumbling before the fire. D) The cathedral is owned by the French state and has been at the centre of a years-long dispute over who should finance restoration work of the collapsing staircases, crumbling statues and cracked walls. Jean­ Michel Leniaud, the president of the scientific council at the N_ational Heritage Institute, said: \"What happened was bound to happen . .The lack of adequate maintenance and daily attention to such a majestic building is the cause of this catastrophe.\" After the blaze was declared completely extinguished, 15 hours after it started, the junior interior minister, Laurent Nunez, said the structure had been saved but remained vulnerable. He praised the actions of the firefighters but admitted the fate of the cathedral had been uncertain. \"They saved the main structure, but it all came down to 15- {{30}} minutes,\" Nunez said. E) In a surprise televised address on Tuesday evening, Macron said he wanted to see the cathedral rebuilt within five years. \"The fire at Notre Dame reminds us that we will always have challenges to overcome,\" Macron said, \"Notre Dame is our history, our literature, the centre of our life. It is the standard by which we measure our distances. It's so many books, so many paintings. It's the cathedral 7\\#.l 2021 6 Jj {{27}} of every French person, even those who have never visited it. This history is ours and so we will rebuild Notre Dame. It is what the French people expect; it is what our history deserves. It is our deep destiny. We will rebuild Notre Dame so it is even more beautiful than before. I want it done in the next five years. We can do it. After the time of testing comes a time of reflection and then of action.\" F) The fire, which had started at the base of the 93-metre spire (tu) at about 6: 40 pm on Monday, spread through the cathedral's roof, made up of hundreds of oak beams, some dating back to the 13th century. These beams, known as la foret (the forest) because of their density, formed the cross­ shaped roof that ran the length of the central part of the cathedral. As hundreds of tourists and Parisians stood and watched the flames leaping from the roof, there was shock and tears as the cathedral spire caught fire, burned and then collapsed into itself. G) A collection of dramatic videos and photos quickly spread across social media, showing the horrifying destruction, and attracting emotional responses from people all over the world. Indeed, within minutes the fire occupied headlines of every major global newspaper and television network. This is not surprising given Notre Dame Cathedral, meaning \"Our Lady\", is one of the most recognised symbols of the city of Paris attracting millions of tourists every year. H) While the world looked on, the 500 firefighters at the scene then battled to prevent the flames from reaching the two main towers, where the cathedral bells hang. If the wooden frame of the towers had caught fire, it could have sent the bells-the largest of which, the Emmanuel Bell, weighs 13 tons­ crashing down, potentially causing the collapse of both towers. Police and fire services will spend the next 48 hours assessing the \"security and safety\" of the 850-year-old ·structure. Nunez said: \"We have identified vulnerabilities throughout the structure, all of which still need securing.\" As a result, residents of five buildings around the northern side of the cathedral were being temporarily evacuated, he added. Architects have identified three main holes in the structure, in the locations of the spire, the main hall and the upper rooms to the north of the central aisle. Most of the wooden roof beams have been burned, and parts of the concrete holding up the roof have collapsed. I) The interior minister, Christophe Castaner, visited the cathedral on Tuesday afternoon to see the extent of the devastation. Ash covered the marble diamond-patterned floor and floated in large pools of grey water from the fire hoses. Behind a heap of blackened oak beams that lay piled up where they had fallen, daylight from vast holes in the cathedral roof lit a golden cross over a statue by Nicolas Coustou, which appeared to have escaped- damage. Preliminary inspections also suggested -the three ornate (v11!iwBfi1139) stained glass \"rose\" windows appeared to have survived the fire, officials said. However, fire officers have said a complete inventory of the damage will not be possible until the cathedral structure has been deemed safe. J) The culture minister, Franck Riester, said religious relics saved from the cathedral were being securely held at the Hotel de Ville, and works of art that sustained smoke damage were being taken to the Louvre, the world's largest art museum, where they would be dried out, repaired and stored. Sixteen copper statues that decorated the spire had been removed for restoration only a few days before the fire. Relics at the top of the spire are believed lost as the spire was destroyed. As well as damage from the heat, which firefighters said reached more than 800 ·c , experts also need to assess damage from the vast quantities of water firefighters poured into the cathedral. One casualty of this was The Great Organ constructed in the 1730s, which was said to have escaped the flames but been significantly damaged by water. K) French political commentators noted the devastating fire had succeeded where Macron had failed in uniting the country. But criticism over the original state of the building is likely to intensify over coming days. Leniaud told La Croix newspaper: \"This is not about looking for people to blame. The responsibility is collective because this is the most loved monument in the country.\" Alexandre Gady, an art historian, agreed. \"We've been saying for years that the budget for maintaining historic 2021 6 jj {{28}} * monuments is too low,\" Gady said. The Paris prosecutor's office has opened an inquiry into \"involuntary destruction by fire\", indicating they believe the cause of the blaze was accidental rather than criminal.",
    "bank": [
     {
      "letter": "A",
@@ -18516,7 +18511,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section . Each passage is fallowed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One We often think of drawing as something that takes inborn talent, but this kind of thinking stems from our misclassification of drawing as, primarily, an art form rather than a tool for learning. Researchers, teachers, and artists are starting to see how drawing can positively impact a wide variety of skills and disciplines. Most of us have spent some time drawing before, but at some point, most of us stop drawing. There are people who don't, obviously, and thank god for that: a world without designers and artists would be a very shabby one indeed. Some argue that so many adults have abandoned drawing because we've miscategorized it and given it a very narrow definition. In his book, Stick Figures: Drawing as a Human Practice, Professor D. B. Dowd argues that we have misfiled the significance of drawing because we see it as a professional skill instead of a personal capacity. We mistakenly think of \"good\" drawings as those which work as recreations of the real world, as realistic illusions. Rather, drawing should be recategorized as a symbolic tool. Human beings have been drawing for 73 ,OOO years. It's part of what it means to be human. We don't have the strength of chimpanzees (:ic.fiq) because we've given up animal strength to manipulate subtle instruments, like hammers, spears, and-later-pens and pencils. The human hand is an extremely dense network of nerve endings. In many ways, human beings are built to draw. Some researchers argue that doodling ( 6 ) activates the brain's so-called default circuitessentially, the areas of the brain responsible for maintaining a baseline level of activity in the absence of other stimuli. Because of this, some believe that doodling during a boring lecture can help students pay attention. In one study, participants were asked to listen to a list of names while either doodling or sitting still. Those who doodled remembered 29 percent more of the names than those who did not. There's also evidence that drawing talent is based on how accurately someone perceives the world. The human visual system tends to misjudge size, shape, color, and angles but artists perceive these *\u0002 20211P 6 J3 qualities more accurately than non-artists. Cultivating drawing talent can become an essential tool to improve people's observational skills in fields where the visual is important. Rather than ·think of drawing as a talent that some creative people are gifted in, we should consider it as a tool for seeing and understanding the world better-one that just so happens to double as an art form. Both absent-minded doodling and copying from life have been shown to positively affect your memory and visual perception, so complain loudly the next time your school board slashes the art department's budget.",
+    "passage": "We often think of drawing as something that takes inborn talent, but this kind of thinking stems from our misclassification of drawing as, primarily, an art form rather than a tool for learning. Researchers, teachers, and artists are starting to see how drawing can positively impact a wide variety of skills and disciplines. Most of us have spent some time drawing before, but at some point, most of us stop drawing. There are people who don't, obviously, and thank god for that: a world without designers and artists would be a very shabby one indeed. Some argue that so many adults have abandoned drawing because we've miscategorized it and given it a very narrow definition. In his book, Stick Figures: Drawing as a Human Practice, Professor D. B. Dowd argues that we have misfiled the significance of drawing because we see it as a professional skill instead of a personal capacity. We mistakenly think of \"good\" drawings as those which work as recreations of the real world, as realistic illusions. Rather, drawing should be recategorized as a symbolic tool. Human beings have been drawing for 73 ,OOO years. It's part of what it means to be human. We don't have the strength of chimpanzees (:ic.fiq) because we've given up animal strength to manipulate subtle instruments, like hammers, spears, and-later-pens and pencils. The human hand is an extremely dense network of nerve endings. In many ways, human beings are built to draw. Some researchers argue that doodling ( 6 ) activates the brain's so-called default circuitessentially, the areas of the brain responsible for maintaining a baseline level of activity in the absence of other stimuli. Because of this, some believe that doodling during a boring lecture can help students pay attention. In one study, participants were asked to listen to a list of names while either doodling or sitting still. Those who doodled remembered 29 percent more of the names than those who did not. There's also evidence that drawing talent is based on how accurately someone perceives the world. The human visual system tends to misjudge size, shape, color, and angles but artists perceive these *\u0002 20211P 6 J3 qualities more accurately than non-artists. Cultivating drawing talent can become an essential tool to improve people's observational skills in fields where the visual is important. Rather than ·think of drawing as a talent that some creative people are gifted in, we should consider it as a tool for seeing and understanding the world better-one that just so happens to double as an art form. Both absent-minded doodling and copying from life have been shown to positively affect your memory and visual perception, so complain loudly the next time your school board slashes the art department's budget.",
     "questions": [
      {
       "no": 46,
@@ -18573,7 +18568,7 @@ window.CET6_PAPERS = [
        "Sensitivity to cognitive stimulation.",
        "Subtlety of representation.",
        "Accuracy in categorization.",
-       "Precision in visual perception. Passage Two Questions 51 to SS are based on the following passage. The car has reshaped our cities. It seems to offer autonomy for everyone. There is something almost delightful in the detachment from reality of advertisements showing mass-produced cars marketed as symbols of individuality and of freedom when most of their lives will be spent making short journeys on choked roads. For all the fuss made about top speeds, cornering ability and acceleration, the most useful gadgets on a modern car are those which work when you're going very slowly: parking sensors, sound systems, and navigation apps which will show a way around upcoming traffic jams. This seems to be one of the few areas where the benefit of sharing personal information comes straight back to the sharer: because these apps know where almost all the users are, and how fast they are moving almost all the time, they can spot traffic congestion cm\u0004) very quickly and suggest ways round it. The problem comes when everyone is using a navigation app which tells them to avoid everyone else using the same gadget. Traffic jams often appear where no one has enough information to avoid them. When a lucky few have access to the knowledge, they will benefit greatly. But when everyone has perfect information, traffic jams simply spread onto the side roads that seem to offer a way round them. This new congestion teaches us two things. The first is that the promises of technology will never be realised as fully as we hope; they will be limited by their unforeseen and unintended consequ,ences. Sitting in a more comfortable car in a different traffic jam is pleasant but hardly the liberation that once seemed to be promised. The second is that self-organisation will not get us where we want to go. The efforts of *#Jl 2021 6 ff millions of drivers to get ahead do not miraculously produce a situation in which everyone does better than before, but one in which almost everyone does rather worse. Central control and collective organisation can produce smoother and fairer outcomes, though even that much is never guaranteed. Similar limits can be foreseen for the much greater advances promised by self-driving cars. Last week, one operated by the taxi company Uber struck ñnd killed a woman pushing her bicycle across a wide road in Arizona. This was the first recorded death involving a car which was supposed to be fully autonomous. Experts have said that it suggests a \"catastrophic failure\" of technology. Increasingly, even Silicon Valley has to acknowledge the costs of the intoxicating (òA ó D$ IW) hurry that characterises its culture. What traffic teaches us is that reckless and uncontrolled change is as likely to harm us as it is to benefit us, and that thoughtful regulation is necessary for a better future."
+       "Precision in visual perception."
       ],
       "answer": "D",
       "analysis": ""
@@ -18581,7 +18576,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Passage Two Questions 51 to SS are based on the following passage. The car has reshaped our cities. It seems to offer autonomy for everyone. There is something almost delightful in the detachment from reality of advertisements showing mass-produced cars marketed as symbols of individuality and of freedom when most of their lives will be spent making short journeys on choked roads. For all the fuss made about top speeds, cornering ability and acceleration, the most useful gadgets on a modern car are those which work when you're going very slowly: parking sensors, sound systems, and navigation apps which will show a way around upcoming traffic jams. This seems to be one of the few areas where the benefit of sharing personal information comes straight back to the sharer: because these apps know where almost all the users are, and how fast they are moving almost all the time, they can spot traffic congestion cm\u0004) very quickly and suggest ways round it. The problem comes when everyone is using a navigation app which tells them to avoid everyone else using the same gadget. Traffic jams often appear where no one has enough information to avoid them. When a lucky few have access to the knowledge, they will benefit greatly. But when everyone has perfect information, traffic jams simply spread onto the side roads that seem to offer a way round them. This new congestion teaches us two things. The first is that the promises of technology will never be realised as fully as we hope; they will be limited by their unforeseen and unintended consequ,ences. Sitting in a more comfortable car in a different traffic jam is pleasant but hardly the liberation that once seemed to be promised. The second is that self-organisation will not get us where we want to go. The efforts of *#Jl 2021 6 ff millions of drivers to get ahead do not miraculously produce a situation in which everyone does better than before, but one in which almost everyone does rather worse. Central control and collective organisation can produce smoother and fairer outcomes, though even that much is never guaranteed. Similar limits can be foreseen for the much greater advances promised by self-driving cars. Last week, one operated by the taxi company Uber struck ñnd killed a woman pushing her bicycle across a wide road in Arizona. This was the first recorded death involving a car which was supposed to be fully autonomous. Experts have said that it suggests a \"catastrophic failure\" of technology. Increasingly, even Silicon Valley has to acknowledge the costs of the intoxicating (òA ó D$ IW) hurry that characterises its culture. What traffic teaches us is that reckless and uncontrolled change is as likely to harm us as it is to benefit us, and that thoughtful regulation is necessary for a better future.",
+    "passage": "Questions 51 to SS are based on the following passage. The car has reshaped our cities. It seems to offer autonomy for everyone. There is something almost delightful in the detachment from reality of advertisements showing mass-produced cars marketed as symbols of individuality and of freedom when most of their lives will be spent making short journeys on choked roads. For all the fuss made about top speeds, cornering ability and acceleration, the most useful gadgets on a modern car are those which work when you're going very slowly: parking sensors, sound systems, and navigation apps which will show a way around upcoming traffic jams. This seems to be one of the few areas where the benefit of sharing personal information comes straight back to the sharer: because these apps know where almost all the users are, and how fast they are moving almost all the time, they can spot traffic congestion cm\u0004) very quickly and suggest ways round it. The problem comes when everyone is using a navigation app which tells them to avoid everyone else using the same gadget. Traffic jams often appear where no one has enough information to avoid them. When a lucky few have access to the knowledge, they will benefit greatly. But when everyone has perfect information, traffic jams simply spread onto the side roads that seem to offer a way round them. This new congestion teaches us two things. The first is that the promises of technology will never be realised as fully as we hope; they will be limited by their unforeseen and unintended consequ,ences. Sitting in a more comfortable car in a different traffic jam is pleasant but hardly the liberation that once seemed to be promised. The second is that self-organisation will not get us where we want to go. The efforts of *#Jl 2021 6 ff millions of drivers to get ahead do not miraculously produce a situation in which everyone does better than before, but one in which almost everyone does rather worse. Central control and collective organisation can produce smoother and fairer outcomes, though even that much is never guaranteed. Similar limits can be foreseen for the much greater advances promised by self-driving cars. Last week, one operated by the taxi company Uber struck ñnd killed a woman pushing her bicycle across a wide road in Arizona. This was the first recorded death involving a car which was supposed to be fully autonomous. Experts have said that it suggests a \"catastrophic failure\" of technology. Increasingly, even Silicon Valley has to acknowledge the costs of the intoxicating (òA ó D$ IW) hurry that characterises its culture. What traffic teaches us is that reckless and uncontrolled change is as likely to harm us as it is to benefit us, and that thoughtful regulation is necessary for a better future.",
     "questions": [
      {
       "no": 51,
@@ -18714,7 +18709,7 @@ window.CET6_PAPERS = [
         "Pour out his frustrations on a rate-your-employer website.",
         "Network with his close friends to find a better employer.",
         "Do some practice for the exit interview.",
-        "Prepare a comprehensive exit report. Questions 5 to 8 are based on the conversation you have just heard."
+        "Prepare a comprehensive exit report."
        ],
        "answer": "A",
        "analysis": ""
@@ -18767,7 +18762,7 @@ window.CET6_PAPERS = [
         "It was memorable.",
         "It was unbearable.",
         "It was fruitful. '.",
-        "It was uneventful. Section B Directions: In this section, you will hear two passages. At the end of each passage , you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question , you must choose the best answer from the four choices marked"
+        "It was uneventful."
        ],
        "answer": "C",
        "analysis": ""
@@ -18808,7 +18803,7 @@ window.CET6_PAPERS = [
         "Explain all the jargon terms.",
         "Do away with jargon terms.",
         "Find appropriate topics.",
-        "Stimulate their interest. Questions 12 to 15 are based on the passage you have just heard."
+        "Stimulate their interest."
        ],
        "answer": "B",
        "analysis": ""
@@ -18861,7 +18856,7 @@ window.CET6_PAPERS = [
         "It ruined the state's cotton and beef industries.",
         "It totally destroyed the state's rural landscape.",
         "It resulted in an oil surplus all over the world.",
-        "It radically transformed the state's economy. Section C Directions: In this section , you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once . After you hear a question , you must choose the best answer from the four choices marked"
+        "It radically transformed the state's economy."
        ],
        "answer": "D",
        "analysis": ""
@@ -18902,7 +18897,7 @@ window.CET6_PAPERS = [
         "It was based only on the perspective of employees.",
         "It provided meaningful clues to solving the problem.",
         "It was conducted from frontline managers' point of view.",
-        "It collected feedback from both employers and employees. Questions 19 to 21 are based on the recording you have just heard."
+        "It collected feedback from both employers and employees."
        ],
        "answer": "A",
        "analysis": ""
@@ -18943,7 +18938,7 @@ window.CET6_PAPERS = [
         "They will wait to see its effect.",
         "They welcome it with open arms.",
         "They accept it with reservations.",
-        "They are strongly opposed to it. Questions 22 to 25 are based on the recording you have just heard."
+        "They are strongly opposed to it."
        ],
        "answer": "C",
        "analysis": ""
@@ -19006,7 +19001,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension ( 40 minutes) with a single line through the centre. You may not use any of the words in the bank more than once . A new study has drawn a bleak picture of cultural inclusiveness reflected in the children's literature available in Australia. Dr. Helen Adam from Edith Cowan University's School of Education {{26}} the cultural diversity of children's books. She examined the books {{27}} in the kindergarten rooms of four day-'care centers in Western Australia. Just 18 percent of 2,413 books in the total collection contained any {{28}} of nonzwhite people. Minority cultures were often featured in stereotypical or tokenistic ways, for example, by {{29}} Asian culture with chopsticks and traditional dress. Characters that did represent a minority culture usually had {{30}} roles in the books. The main characters were mostly Caucasian. This causes concern as it can lead to an impression that whiteness is of greater value. Dr. Adam said children formed impressions about 'difference' and identity from a very young age. Evidence has shown they develop own-race . {{31}} from as young as three months of age. The books we /\\f& 2021 6 Jj share with young children can be a valuable opportunity to develop children's understanding of themselves and others. Books can also allow children to see diversity. They discover both similarities and differences between themselves and others. This can help develop understanding, acceptance andČ of diversity. Census data has shown Australians come from more than 200 countries. They speak over 300 languages at home. Additionally, Australians belong to more than 100 different religious groups. They also work in more than 1, OOO different occupations. \"Australia is a multicultural society. The current --1!_ promotion of white middle-class ideas and lifestyles risks _li__ children from minority groups. This can give white middle-class children a sense of {{35}} or privilege,\" Dr. Adam said.",
+   "passage": "You may not use any of the words in the bank more than once . A new study has drawn a bleak picture of cultural inclusiveness reflected in the children's literature available in Australia. Dr. Helen Adam from Edith Cowan University's School of Education {{26}} the cultural diversity of children's books. She examined the books {{27}} in the kindergarten rooms of four day-'care centers in Western Australia. Just 18 percent of 2,413 books in the total collection contained any {{28}} of nonzwhite people. Minority cultures were often featured in stereotypical or tokenistic ways, for example, by {{29}} Asian culture with chopsticks and traditional dress. Characters that did represent a minority culture usually had {{30}} roles in the books. The main characters were mostly Caucasian. This causes concern as it can lead to an impression that whiteness is of greater value. Dr. Adam said children formed impressions about 'difference' and identity from a very young age. Evidence has shown they develop own-race . {{31}} from as young as three months of age. The books we /\\f& 2021 6 Jj share with young children can be a valuable opportunity to develop children's understanding of themselves and others. Books can also allow children to see diversity. They discover both similarities and differences between themselves and others. This can help develop understanding, acceptance andČ of diversity. Census data has shown Australians come from more than 200 countries. They speak over 300 languages at home. Additionally, Australians belong to more than 100 different religious groups. They also work in more than 1, OOO different occupations. \"Australia is a multicultural society. The current --1!_ promotion of white middle-class ideas and lifestyles risks _li__ children from minority groups. This can give white middle-class children a sense of {{35}} or privilege,\" Dr. Adam said.",
    "bank": [
     {
      "letter": "A",
@@ -19224,7 +19219,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Humans are fascinated by the source of their failings and virtues. This preoccupation inevitably leads to an old debate: whether nature or nurture moulds us more. A revolution in genetics has poised this as a modern political question about the character of our society: personalities are hard-wired into our genes' what can governments do to help us? It feels morally questionable, yet claims of genetic selection by intelligence are making headlines. This is down to\" hereditarian\" CilHitag) science and a recent paper claimed \"differences in exam performance between pupils attending selective and non-selective schools mirror the genetic differences between them\". With such an assertion, the work was predictably greeted by a lot of absurd claims about \"genetics determining academic success\". What the research revealed was the rather less surprising result: the educational benefits of selective schools largely disappear once pupils' inborn ability and socio­ economic background were taken into account. It is a glimpse of the blindingly obvious-and there's nothing to back strongly either a hereditary or environmental argument. Yet the paper does say children are \"unintentionally genetically selected\" by the school system. Central to hereditarian science is a tall claim: that identifiable variations in genetic sequences can predict an individual's aptness to learn, reason and solve problems. This is problematic on many levels. A teacher could not seriously tell a parent their child has a low genetic tendency to study when external factors clearly exist. Unlike-minded academics say the inheritability of human traits is scientifically unsound. At best there is a weak statistical association and not a causal link between DNA and intelligence. Yet sophisticated statistics are used to create an intimidatory atmosphere of scientific certainty. While there's an undoubted genetic basis to individual difference, it is wrong to think that socially 2021 6 J=i 6 * defined groups can be genetically accounted for. The fixation on genes as destiny is surely false too. Medical predictability can rarely be based on DNA alone; the environment matters too. Something as complex as intellect is likely to be affected by many factors beyond genes. If hereditarians want to advance their cause it will require more balanced interpretation and not just acts. of advocacy. Genetic selection is a way of exerting influence over others, \"the ultimate collective control of human destinies,\" as writer H. G. Wells put it. Knowledge becomes power and power requires a sense of responsibility. In understanding cognitive ability, we must not elevate discrimination to a science; allowing people to climb the ladder of life only as far as their cells might suggest. This will need a more sceptical eye on the science. As technology progresses, we all have a duty to make sure that we shape a future that we would want to find ourselves in.",
+    "passage": "Humans are fascinated by the source of their failings and virtues. This preoccupation inevitably leads to an old debate: whether nature or nurture moulds us more. A revolution in genetics has poised this as a modern political question about the character of our society: personalities are hard-wired into our genes' what can governments do to help us? It feels morally questionable, yet claims of genetic selection by intelligence are making headlines. This is down to\" hereditarian\" CilHitag) science and a recent paper claimed \"differences in exam performance between pupils attending selective and non-selective schools mirror the genetic differences between them\". With such an assertion, the work was predictably greeted by a lot of absurd claims about \"genetics determining academic success\". What the research revealed was the rather less surprising result: the educational benefits of selective schools largely disappear once pupils' inborn ability and socio­ economic background were taken into account. It is a glimpse of the blindingly obvious-and there's nothing to back strongly either a hereditary or environmental argument. Yet the paper does say children are \"unintentionally genetically selected\" by the school system. Central to hereditarian science is a tall claim: that identifiable variations in genetic sequences can predict an individual's aptness to learn, reason and solve problems. This is problematic on many levels. A teacher could not seriously tell a parent their child has a low genetic tendency to study when external factors clearly exist. Unlike-minded academics say the inheritability of human traits is scientifically unsound. At best there is a weak statistical association and not a causal link between DNA and intelligence. Yet sophisticated statistics are used to create an intimidatory atmosphere of scientific certainty. While there's an undoubted genetic basis to individual difference, it is wrong to think that socially 2021 6 J=i 6 * defined groups can be genetically accounted for. The fixation on genes as destiny is surely false too. Medical predictability can rarely be based on DNA alone; the environment matters too. Something as complex as intellect is likely to be affected by many factors beyond genes. If hereditarians want to advance their cause it will require more balanced interpretation and not just acts. of advocacy. Genetic selection is a way of exerting influence over others, \"the ultimate collective control of human destinies,\" as writer H. G. Wells put it. Knowledge becomes power and power requires a sense of responsibility. In understanding cognitive ability, we must not elevate discrimination to a science; allowing people to climb the ladder of life only as far as their cells might suggest. This will need a more sceptical eye on the science. As technology progresses, we all have a duty to make sure that we shape a future that we would want to find ourselves in.",
     "questions": [
      {
       "no": 46,
@@ -19281,7 +19276,7 @@ window.CET6_PAPERS = [
        "Exaggerating the power of technology in shaping the world.",
        "Losing sight of professional ethics in conducting research.",
        "Misunderstanding the findings of human cognition research.",
-       "Promoting discrimination in the name of science. Passage Two Questions 51 to SS are based on the following passage. Nicola Sturgeon's speech last Tuesday setting out the Scottish government's legislative programme for the year ahead confirmed what was already pretty clear. Scottish councils are set to be the first in the UK with the power to levy charges on visitors, with Edinburgh likely to lead the way. Tourist taxes are not new. The Himayalan kingdom of Bhutan has a longstanding policy of charging visitors a daily fee. France's tax on overnight stays was introduced to assist thermal spa (t'lffi.jjl) towns to develop, and around half of French local authorities use it today. But such levies are on the rise. Moves by Barcelona and Venice to deal with the phenomenon of \"over-tourism\" through the use of charges have recently gained prominence. Japan and Greece are among the countries to have recently introduced tourist taxes. That the UK lags behind gs due to our weak, by international standards, local government, as well as the opposition to taxes and regulation of our aggressively pro-market ruling party. Some UK cities have lobbied without success for the power to levy a charge on visitors. Such levies are no universal remedy as the amounts raised would be tiny compared with what has been taken away by central government since 2010. Still, it is to be hoped that the Scottish government's bold move will prompt others to act. There is 2021 6 }3 7 * no reason why visitors to the UK, or domestic tourists on holiday in hotspots such as Cornwall, should be exempt from taxation-particularly when vital local services including waste collection, park maintenance and arts and culture spending are under unprecedented strain. On the contrary, compelling tourists to make a financial contribution to the places they visit beyond their personal consumption should be part of a wider cultural shift. Westerners with disposable incomes have often behaved as if they have a right to go wherever they choose with little regard for the consequences. Just as the environmental harm caused by aviation and other transport must come under far greater scrutiny, the social cost of tourism must also be confronted. This includes the impact of short-term lets on housing costs and quality of life for residents. Several European capitals, including Paris and Berlin, are leading a campaign for tougher regulation by the European Union. It also includes the impact of overcrowding, litter and the kinds of behaviour associated with noisy parties. There is no \"one size fits all\" solution to this problem. The existence of new revenue streams for some but not all councils is complicated, and businesses are often opposed, fearing higher costs will make them uncompetitive. But those places that want them must be given the chance to make tourist taxes work."
+       "Promoting discrimination in the name of science."
       ],
       "answer": "D",
       "analysis": ""
@@ -19289,7 +19284,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Passage Two Questions 51 to SS are based on the following passage. Nicola Sturgeon's speech last Tuesday setting out the Scottish government's legislative programme for the year ahead confirmed what was already pretty clear. Scottish councils are set to be the first in the UK with the power to levy charges on visitors, with Edinburgh likely to lead the way. Tourist taxes are not new. The Himayalan kingdom of Bhutan has a longstanding policy of charging visitors a daily fee. France's tax on overnight stays was introduced to assist thermal spa (t'lffi.jjl) towns to develop, and around half of French local authorities use it today. But such levies are on the rise. Moves by Barcelona and Venice to deal with the phenomenon of \"over-tourism\" through the use of charges have recently gained prominence. Japan and Greece are among the countries to have recently introduced tourist taxes. That the UK lags behind gs due to our weak, by international standards, local government, as well as the opposition to taxes and regulation of our aggressively pro-market ruling party. Some UK cities have lobbied without success for the power to levy a charge on visitors. Such levies are no universal remedy as the amounts raised would be tiny compared with what has been taken away by central government since 2010. Still, it is to be hoped that the Scottish government's bold move will prompt others to act. There is 2021 6 }3 7 * no reason why visitors to the UK, or domestic tourists on holiday in hotspots such as Cornwall, should be exempt from taxation-particularly when vital local services including waste collection, park maintenance and arts and culture spending are under unprecedented strain. On the contrary, compelling tourists to make a financial contribution to the places they visit beyond their personal consumption should be part of a wider cultural shift. Westerners with disposable incomes have often behaved as if they have a right to go wherever they choose with little regard for the consequences. Just as the environmental harm caused by aviation and other transport must come under far greater scrutiny, the social cost of tourism must also be confronted. This includes the impact of short-term lets on housing costs and quality of life for residents. Several European capitals, including Paris and Berlin, are leading a campaign for tougher regulation by the European Union. It also includes the impact of overcrowding, litter and the kinds of behaviour associated with noisy parties. There is no \"one size fits all\" solution to this problem. The existence of new revenue streams for some but not all councils is complicated, and businesses are often opposed, fearing higher costs will make them uncompetitive. But those places that want them must be given the chance to make tourist taxes work.",
+    "passage": "Questions 51 to SS are based on the following passage. Nicola Sturgeon's speech last Tuesday setting out the Scottish government's legislative programme for the year ahead confirmed what was already pretty clear. Scottish councils are set to be the first in the UK with the power to levy charges on visitors, with Edinburgh likely to lead the way. Tourist taxes are not new. The Himayalan kingdom of Bhutan has a longstanding policy of charging visitors a daily fee. France's tax on overnight stays was introduced to assist thermal spa (t'lffi.jjl) towns to develop, and around half of French local authorities use it today. But such levies are on the rise. Moves by Barcelona and Venice to deal with the phenomenon of \"over-tourism\" through the use of charges have recently gained prominence. Japan and Greece are among the countries to have recently introduced tourist taxes. That the UK lags behind gs due to our weak, by international standards, local government, as well as the opposition to taxes and regulation of our aggressively pro-market ruling party. Some UK cities have lobbied without success for the power to levy a charge on visitors. Such levies are no universal remedy as the amounts raised would be tiny compared with what has been taken away by central government since 2010. Still, it is to be hoped that the Scottish government's bold move will prompt others to act. There is 2021 6 }3 7 * no reason why visitors to the UK, or domestic tourists on holiday in hotspots such as Cornwall, should be exempt from taxation-particularly when vital local services including waste collection, park maintenance and arts and culture spending are under unprecedented strain. On the contrary, compelling tourists to make a financial contribution to the places they visit beyond their personal consumption should be part of a wider cultural shift. Westerners with disposable incomes have often behaved as if they have a right to go wherever they choose with little regard for the consequences. Just as the environmental harm caused by aviation and other transport must come under far greater scrutiny, the social cost of tourism must also be confronted. This includes the impact of short-term lets on housing costs and quality of life for residents. Several European capitals, including Paris and Berlin, are leading a campaign for tougher regulation by the European Union. It also includes the impact of overcrowding, litter and the kinds of behaviour associated with noisy parties. There is no \"one size fits all\" solution to this problem. The existence of new revenue streams for some but not all councils is complicated, and businesses are often opposed, fearing higher costs will make them uncompetitive. But those places that want them must be given the chance to make tourist taxes work.",
     "questions": [
      {
       "no": 51,
@@ -19328,23 +19323,6 @@ window.CET6_PAPERS = [
       "analysis": ""
      },
      {
-      "no": 55,
-      "stem": "What are UK people's opinions about the levy of tourist tax?",
-      "options": [
-       "Supportive.",
-       "Skeptical.",
-       "Divided.",
-       "Unclear. Part N Translation ( 30 minutes) Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2 . --D«EFGHI*J•-*•'D&F*J·--IKfilo ··· ,m ffif 1gJE,LMN¥-r ,ffl.*O1Ji' ,m7.J<Ylti'ftL*P?tmiX1UL:P..Q&ffflSDRvlcS 131c?frI:fll!TUEJr, Wftff * J Im*:m Jt@Jf!Jff!. ,4ff&ffflSVs! T*:ffl:*1HhfWo 1988 .ill(lS i L , fij} _ !L 1i #JH:HJHf fiL :(£ m ii* r: * * &f Xi/Y\" LlHtE , , * ltfE-I Z[SQmA\\I*h]^_,--`ab*J•*I§wfficdefo /\\ 2021 6 fj 8"
-      ],
-      "answer": "C",
-      "analysis": ""
-     }
-    ]
-   },
-   {
-    "passage": "",
-    "questions": [
-     {
       "no": 54,
       "stem": "What does the author say about Western tourists?",
       "options": [
@@ -19354,6 +19332,18 @@ window.CET6_PAPERS = [
        "They subject the effects of tourism to scrutiny."
       ],
       "answer": "",
+      "analysis": ""
+     },
+     {
+      "no": 55,
+      "stem": "What are UK people's opinions about the levy of tourist tax?",
+      "options": [
+       "Supportive.",
+       "Skeptical.",
+       "Divided.",
+       "Unclear. Part N Translation ( 30 minutes)"
+      ],
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -19372,8 +19362,7 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案5题[6, 28, 37, 47, 49]",
   "answerCount": 48,
   "totalCount": 55,
-  "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第3篇阅读文章。可对照原卷练习。"
+  "gradeable": true
  },
  {
   "writing": {
@@ -19428,7 +19417,7 @@ window.CET6_PAPERS = [
         "Revise the terms and conditions of the contract.",
         "Consult her lawyer about the insurance policy.",
         "Talk to the manager of Safe House Insurance.",
-        "File a lawsuit against the insurance company. Questions 5 to 8 are based on the conversation you have just heard."
+        "File a lawsuit against the insurance company."
        ],
        "answer": "D",
        "analysis": ""
@@ -19481,7 +19470,7 @@ window.CET6_PAPERS = [
         "It will be smarter than human beings.",
         "Chips will be inserted in human brains.",
         "It will take away humans’ jobs altogether.",
-        "Life will become like a science fiction film. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Life will become like a science fiction film."
        ],
        "answer": "",
        "analysis": ""
@@ -19522,7 +19511,7 @@ window.CET6_PAPERS = [
         "A proper mindset.",
         "An ambitious plan.",
         "An optimistic attitude.",
-        "A keen interest. Questions 12 to 15 are based on the passage you have just heard."
+        "A keen interest."
        ],
        "answer": "",
        "analysis": ""
@@ -19575,7 +19564,7 @@ window.CET6_PAPERS = [
         "Design their own uniform to appear unique.",
         "Fight the ever-changing trends in fashion.",
         "Do whatever is possible to look smart.",
-        "Wear classic pieces to impress their clients. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Wear classic pieces to impress their clients."
        ],
        "answer": "",
        "analysis": ""
@@ -19616,7 +19605,7 @@ window.CET6_PAPERS = [
         "They are mostly durable.",
         "They are easily disposable.",
         "They serve multiple purposes.",
-        "They benefit the environment. Questions 19 to 21 are based on the recording you have just heard."
+        "They benefit the environment."
        ],
        "answer": "",
        "analysis": ""
@@ -19657,7 +19646,7 @@ window.CET6_PAPERS = [
         "They seem positive.",
         "They are illustrative.",
         "They seem intuitive.",
-        "They are conclusive. A®. 2020 12 £ 2 Questions 22 to 25 are based on the recording you have just heard."
+        "They are conclusive. A®. 2020 12 £ 2"
        ],
        "answer": "",
        "analysis": ""
@@ -19720,7 +19709,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A Directions; In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once. Social distancing is putting people out of work, canceling school and tanking the stock market. It has been {{26}} by fear, and it is creating even more fear as money problems and uncertainty grow. However, at its core is love, and a sacrifice to protect those most {{27}} ___ to the coronavirus’ -$•) effects—the elderly, people with compromised immune systems, and those whose life-saving resources would be used up by a {{28}} ___ epidemic. Americans make life-saving decisions every day as a matter of course. We cut food into bite-sized pieces, we wear seatbelts, and we take care not to exceed the speed limit. But social distancing is {{29}} in that it is completely self-sacrificing. Those who will benefit may be the elderly relatives of the {{30}} ___ person we didn’t pass in Starbucks, on the subway, or in the elevator. Social distancing is millions of people making hundreds of sacrifices to keep the elderly alive. It doesn’t include the {{31}} to run from society or make an excuse to avoid one’s obligations—such as life-saving medical work or the parental obligation to buy groceries. What it does include is applying love through caution. And in doing so, it offers an {{32}} opportunity for those who care about the elderly to find new ways to love them. If we’re not {{33}} as much in our normal work or school, we have extra time to call parents and grandparents. We can also ask elderly relatives how to best support them {{34}} and use our sacrifices as an opportunity to bring us, our community and the world {{35}} .",
+   "passage": "You may not use any of the words in the bank more than once. Social distancing is putting people out of work, canceling school and tanking the stock market. It has been {{26}} by fear, and it is creating even more fear as money problems and uncertainty grow. However, at its core is love, and a sacrifice to protect those most {{27}} ___ to the coronavirus’ -$•) effects—the elderly, people with compromised immune systems, and those whose life-saving resources would be used up by a {{28}} ___ epidemic. Americans make life-saving decisions every day as a matter of course. We cut food into bite-sized pieces, we wear seatbelts, and we take care not to exceed the speed limit. But social distancing is {{29}} in that it is completely self-sacrificing. Those who will benefit may be the elderly relatives of the {{30}} ___ person we didn’t pass in Starbucks, on the subway, or in the elevator. Social distancing is millions of people making hundreds of sacrifices to keep the elderly alive. It doesn’t include the {{31}} to run from society or make an excuse to avoid one’s obligations—such as life-saving medical work or the parental obligation to buy groceries. What it does include is applying love through caution. And in doing so, it offers an {{32}} opportunity for those who care about the elderly to find new ways to love them. If we’re not {{33}} as much in our normal work or school, we have extra time to call parents and grandparents. We can also ask elderly relatives how to best support them {{34}} and use our sacrifices as an opportunity to bring us, our community and the world {{35}} .",
    "bank": [
     {
      "letter": "A",
@@ -19954,7 +19943,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B~), C) andD). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Why does social media trigger feelings of loneliness and inadequacy? Because instead of being real life, it is, for the most part, impression management, a way of marketing yourself, carefully choosing and filtering the pictures and words to put your best face forward. Online “friends” made through social mediado not follow the normal psychological progression of an interpersonal relationship . You share neither physical time nor emotional conversations over the Internet. You simply communicate photographs and catchy posts to a diverse group of people whom you have “friended ” or “followed” based on an accidental interaction. This is not to say that your social media friends can’t be real friends . They absolutely can, but the two are not synonymous . Generally speaking , there are no unfiltered comments or casually taken photos on our social media pages. And, rightfully so, because it wouldn’t feel safe to be completely authentic and vulnerable with some of our “friends” whom we don’t actually know or with whom trust has yet to be built. Social media can certainly be an escape from the daily grind, but we must be cautioned against the negative effects, such as addiction, on a person’s overall psychological well-being. As humans, we yearn for social connection. Scrolling through pages of pictures and comments, however, does not provide the same degree of fulfillment as face to face interactions do. Also, we tend to idealize others’ lives and compare our downfalls to their greatest accomplishments, ending in feelings of loneliness and inadequacy. Social media can lead people on the unhealthy quest for perfection. Some people begin to attend certain events or travel to different places so that they can snap that “perfect” photo. They begin to seek validation through the number of people who “like” their posts. In order for it to play a psychologically healthy role in your social life, social media should supplement an already healthy social network. Pictures and posts should be byproducts of life’s treasured moments and fun times, not the planned and calculated image that one is putting out into cyberspace in an attempt to fill insecurities or unmet needs. Ultimately, social media has increased our ability to connect with various types of people all over the globe. It has opened doors for businesses and allowed us to stay connected to people whom we may not otherwise get to follow. However, social media should feel like a fun experience, not one that contributes 7x^2020^12^ to negative thoughts and feelings. If the latter is the case, increasing face to face time with trusted friends, and minimizing time scrolling online, will prove to be a reminder that your social network is much more rewarding than any “like,” “follow” or “share” can be.",
+    "passage": "Why does social media trigger feelings of loneliness and inadequacy? Because instead of being real life, it is, for the most part, impression management, a way of marketing yourself, carefully choosing and filtering the pictures and words to put your best face forward. Online “friends” made through social mediado not follow the normal psychological progression of an interpersonal relationship . You share neither physical time nor emotional conversations over the Internet. You simply communicate photographs and catchy posts to a diverse group of people whom you have “friended ” or “followed” based on an accidental interaction. This is not to say that your social media friends can’t be real friends . They absolutely can, but the two are not synonymous . Generally speaking , there are no unfiltered comments or casually taken photos on our social media pages. And, rightfully so, because it wouldn’t feel safe to be completely authentic and vulnerable with some of our “friends” whom we don’t actually know or with whom trust has yet to be built. Social media can certainly be an escape from the daily grind, but we must be cautioned against the negative effects, such as addiction, on a person’s overall psychological well-being. As humans, we yearn for social connection. Scrolling through pages of pictures and comments, however, does not provide the same degree of fulfillment as face to face interactions do. Also, we tend to idealize others’ lives and compare our downfalls to their greatest accomplishments, ending in feelings of loneliness and inadequacy. Social media can lead people on the unhealthy quest for perfection. Some people begin to attend certain events or travel to different places so that they can snap that “perfect” photo. They begin to seek validation through the number of people who “like” their posts. In order for it to play a psychologically healthy role in your social life, social media should supplement an already healthy social network. Pictures and posts should be byproducts of life’s treasured moments and fun times, not the planned and calculated image that one is putting out into cyberspace in an attempt to fill insecurities or unmet needs. Ultimately, social media has increased our ability to connect with various types of people all over the globe. It has opened doors for businesses and allowed us to stay connected to people whom we may not otherwise get to follow. However, social media should feel like a fun experience, not one that contributes 7x^2020^12^ to negative thoughts and feelings. If the latter is the case, increasing face to face time with trusted friends, and minimizing time scrolling online, will prove to be a reminder that your social network is much more rewarding than any “like,” “follow” or “share” can be.",
     "questions": [
      {
       "no": 46,
@@ -20011,7 +20000,7 @@ window.CET6_PAPERS = [
        "Use social media to increase their ability to connect with various types of people.",
        "Stay connected to those whom they may not otherwise get to know and befriend.",
        "Try to prevent negative thoughts and feelings from getting into the online pages.",
-       "Strengthen ties with real-life friends instead of caring about their online image. Passage Two"
+       "Strengthen ties with real-life friends instead of caring about their online image."
       ],
       "answer": "",
       "analysis": ""
@@ -20153,7 +20142,7 @@ window.CET6_PAPERS = [
         "Clearer road signs.",
         "More people driving safely.",
         "Stricter traffic rules.",
-        "More self-driving trucks on the road. Questions 5 to 8 are based on the conversation you have just heard."
+        "More self-driving trucks on the road."
        ],
        "answer": "B",
        "analysis": ""
@@ -20206,7 +20195,7 @@ window.CET6_PAPERS = [
         "The importance of cultivating close relationships with clients.",
         "The need for getting recommendations from their managers.",
         "The advantages of permanent full-time employment.",
-        "The way to explore employees’ interests and talents. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A ), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. A&2020^12£ 24 Questions 9 to 11 are based on the passage you have just heard."
+        "The way to explore employees’ interests and talents."
        ],
        "answer": "",
        "analysis": ""
@@ -20247,7 +20236,7 @@ window.CET6_PAPERS = [
         "Enabling them to simplify their mathematical formulas.",
         "Helping them determine what to sell and at what price.",
         "Enabling them to sell their products at a higher price.",
-        "Helping them advertise a greater variety of products. Questions 12 to 15 are based on the passage you have just heard."
+        "Helping them advertise a greater variety of products."
        ],
        "answer": "B",
        "analysis": ""
@@ -20300,7 +20289,7 @@ window.CET6_PAPERS = [
         "They tend to favor lower temperatures.",
         "They suffer from rapid temperature changes.",
         "They are not bothered by temperature extremes.",
-        "They become less sensitive to high temperatures. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A') , B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "They become less sensitive to high temperatures."
        ],
        "answer": "A",
        "analysis": ""
@@ -20341,7 +20330,7 @@ window.CET6_PAPERS = [
         "It proved hard to depict objectively.",
         "It went hand in hand with sadness.",
         "It helped increase low-arousal emotions.",
-        "It tended to intensify negative emotions. Questions 19 to 21 are based on the recording you have just heard."
+        "It tended to intensify negative emotions."
        ],
        "answer": "",
        "analysis": ""
@@ -20382,7 +20371,7 @@ window.CET6_PAPERS = [
         "It is believed to remain basically constant.",
         "It is a prerequisite for any mental activity.",
         "It is conducive to relieving mental exhaustion.",
-        "It is thought to be related to food consumption. Questions 22 to 25 are based on the recording you have just heard."
+        "It is thought to be related to food consumption."
        ],
        "answer": "A",
        "analysis": ""
@@ -20445,7 +20434,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A Directions; In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once. Virtually every activity that entails or facilitates in-person human interaction seems to be in the midst of a total meltdown as the coronavirus outbreak erases Americans’ desire to travel. Amtrak says bookings are down 50 precent and cancelations are up 300 percent. Hotels in San Francisco are experiencing {{26}} rates between 70 and 80 percent. Broadway goes dark on Thursday night. Universities, now emptying their campuses, have never tried online learning on this {{27}} . White­ collar companies like Amazon, Apple, and the New York Times are asking employees to work from home for the {{28}} future. But what happens after the coronavirus? In some ways, the answer iss All the old normal stuff. The pandemic will take lives, {{29}} economies and destroy routines, but it will pass. Americans will never stop going to basketball games. They won’t stop going on vacation. They’ll meet to do business. No decentralizing technology so far—not telephones, not television, and not the internet—has dented that human desire to shake hands, despite technologists’ {{30}} ___ to the contrary. Yet there are real reasons to think that things will not return to the way they were last week. Small {{31}} create small societal shifts; big ones change things for good. The New York transit strike of A&2020 4£12Jj {{26}} 1980 is {{32}} ___ with prompting several long-term changes in the city, including bus and bike lanes, and women wearing sports shoes to work. The Spanish flu pandemic of 1918 prompted the development of national health care in Europe. Here and now, this might not even be a question of {{33}} . It’s not clear that the cruise industry will {{34}} . Or that public transit won’t go broke without {{35}} assistance. The infrastructure might not even be in place to do what we were doing in 2019. A) credentials F) foreseeable K) subtle B) credited G) predictions L) summoned C) cumulative H) preference M) survive D) disruptions I) scale N) vacancy E) federal J) strangle O) wedge Section B . Each paragraph is marked with a letter. Answer the questions by marking the corresponding letter on Answer Sheet 2. Slow Hope A) Our world is full of—mostly untold—stories of slow hope, driven by the idea that change is possible. They are ‘slow’ in their unfolding, and they are slow because they come with setbacks. B) At the beginning of time—so goes the myth—humans suffered, shivering in the cold and dark until the titan ( g. A) Prometheus stole fire from the gods. Just as in the myth, technology—first fire and stone tools, and later farming, the steam engine and industry, fossil fuels, chemicals and nuclear power— has allowed us to alter and control the natural world. The myth also reminds us that these advances have come at a price: as a punishment for Prometheus’ crime, the gods created Pandora, and they gave her a box filled with evils and curses. When Pandora’s box was opened, it unleashed swarms of diseases and disasters upon humankind. C) Today we can no longer ignore the ecological curses that we have released in our search for warmth and comfort. In engineering and exploiting and transforming our habitat, we have opened tens of thousands of Pandora’s boxes. In recent decades, environmental threats have expanded beyond regional boundaries to have global reach and, most hauntingly, are multiplying at a dizzying rate. On a regular basis, we are reminded that we are running out of time. Year after year, faster and faster, consumption outpaces the biological capacity of our planet. Stories of accelerated catastrophe multiply. We fear the breakdown of the electric grid, the end of non-renewable resources, the expansion of deserts, the loss of islands, and the pollution of our air and water. D) Acceleration is the signature of our time. Populations and economic activity grew slowly for much of human history. For thousands of years and well into early modern times, world economies saw no growth at all, but from around the mid-19 th century and again, in particular, since the mid-20 th, the real GDP has increased at an enormous speed, and so has human consumption. In the Middle Ages, households in Central Europe might have owned fewer than {{30}} objects on average? in 1900, this number had increased to 400, and in 2020 to 15,000. The acceleration of human production, consumption and travel has changed the animate and inanimate spheres. It has echoed through natural processes on which humans depend. Species extinction, deforestation, damming of rivers, occurrence of floods, the depletion of ozone, the degradation of ocean systems and many other areas are all experiencing acceleration. If represented graphically, the curve for all these changes looks rather like that well-known hockey stick: with little change over millennia and a dramatic upswing over the past decades. E) Some of today’s narratives about the future seem to suggest that we too, like Prometheus, will be saved A 2020 12 {{27}} by a new Hercules, a divine engineer, someone who will mastermind, manoeuvre and manipulate our planet. They suggest that geoengineering, cold fusion or faster-than-light spaceships might transcend once and for all the terrestrial constraints of rising temperatures, lack of energy, scarcity of food, lack of space, mountains of waste, polluted water—you name it. F) Yet, if we envisage our salvation to come from a deus ex machina 0^®^), from a divine engineer or a tech solutionist who will miraculously conjure up a new source of energy or another cure-all with revolutionary potency, we might be looking in the wrong place. The fact that we now imagine our planet as a whole does not mean that the ‘rescue’ of our planet will come with one big global stroke of genius and technology. It will more likely come by many small acts. Global heating and environmental degradation are not technological problems. They are highly political issues that are informed by powerful interests. Moreover, if history is a guide, then we can assume that any major transformations will once again be followed by a huge set of unintended consequences. So what do we do? G) This much is clear: we need to find ways that help us flatten the hockey-stick curves that reflect our ever-faster pace of ecological destruction and social acceleration. If we acknowledge that human manipulation of the Earth has been a destructive force, we can also imagine that human endeavours can help us build a less destructive world in the centuries to come. We might keep making mistakes. But we will also keep learning from our mistakes. H) To counter the fears of disaster, we need to identify stories, visions and actions that work quietly towards a more hopeful future. Instead of one big narrative, a story of unexpected rescue by a largerthan-life hero, we need multiple stories: we need stories, not only of what Rob Nixon of Princeton University has called the ‘slow violence’ of environmental degradation (that is, the damage that is often invisible at first and develops slowly and gradually), but also stories of what I call ‘slow hope’. I) We need an acknowledgement of our present ecological plight but also a language of positive change, visions of a better future. In The Principle of Hope (1954-1959), Ernst Bloch, one of the leading philosophers of the future, wrote that ‘ the most tragic form of loss... is the loss of the capacity to imagine that things could be different’. We need to identify visions and paths that will help us imagine a different, more just and more ecological world. Hope, for Bloch, has its starting point in fear, in uncertainty, and in crisis: it is a creative force that goes hand in hand with utopian (J»4€/p6(r) ‘wishful images’. It can be found in cultural products of the past—in fairy tales, in fiction, in architecture, in music, in the movies—in products of the human mind that contain ‘the outlines of a better world’. What makes us ‘authentic’ as humans are visions of our ‘potential’. In other words: living in hope makes us human. J) The power of small, grassroots movements to make changes that spread beyond their place of origin can be seen with the Slow Food movement, which began in Italy in the 1980s. The rise of fast-food restaurants after the Second World War produced a society full of cheap, industrially made foodstuffs. Under the leadership of Carlo Petrini, the Slow Food movement began in Piedmont, a region of Italy with a long history of poverty, violence and resistance to oppression. The movement transformed it into a region hospitable to traditional food cultures—based on native plants and breeds of animals. Today, Slow Food operates in more than 160 countries, poor and rich. It has given rise to thousands of projects around the globe, representing democratic politics, food sovereignty, biodiversity and sustainable agriculture. K) The unscrupulous of food and the destruction of foodstuffs will (commodification continue to devastate soils, livelihoods and ecologies. Slow Food cannot undo the irresistible developments of the global food economy, but it can upset its theorists, it can ‘speak differently’, and it can allow people and their local food traditions and environments to flourish. Even in the United States—the fast-food nation—small farms and urban gardens are on the rise. The US Department of Agriculture provides an Urban Agriculture Toolkit and, according to a recent report, American millennials --ft) are changing their diets. In 2017, 6 per cent of US consumers claimed to be strictly vegetarian, up from 1 per cent in 2014. As more people realise that ‘eating is an agricultural act’, as the US poet and environmental activist Wendell Berry put it in 1989, slow hope advances. A& 2020 12 {{28}} ",
+   "passage": "You may not use any of the words in the bank more than once. Virtually every activity that entails or facilitates in-person human interaction seems to be in the midst of a total meltdown as the coronavirus outbreak erases Americans’ desire to travel. Amtrak says bookings are down 50 precent and cancelations are up 300 percent. Hotels in San Francisco are experiencing {{26}} rates between 70 and 80 percent. Broadway goes dark on Thursday night. Universities, now emptying their campuses, have never tried online learning on this {{27}} . White­ collar companies like Amazon, Apple, and the New York Times are asking employees to work from home for the {{28}} future. But what happens after the coronavirus? In some ways, the answer iss All the old normal stuff. The pandemic will take lives, {{29}} economies and destroy routines, but it will pass. Americans will never stop going to basketball games. They won’t stop going on vacation. They’ll meet to do business. No decentralizing technology so far—not telephones, not television, and not the internet—has dented that human desire to shake hands, despite technologists’ {{30}} ___ to the contrary. Yet there are real reasons to think that things will not return to the way they were last week. Small {{31}} create small societal shifts; big ones change things for good. The New York transit strike of A&2020 4£12Jj {{26}} 1980 is {{32}} ___ with prompting several long-term changes in the city, including bus and bike lanes, and women wearing sports shoes to work. The Spanish flu pandemic of 1918 prompted the development of national health care in Europe. Here and now, this might not even be a question of {{33}} . It’s not clear that the cruise industry will {{34}} . Or that public transit won’t go broke without {{35}} assistance. The infrastructure might not even be in place to do what we were doing in 2019. A) credentials F) foreseeable K) subtle B) credited G) predictions L) summoned C) cumulative H) preference M) survive D) disruptions I) scale N) vacancy E) federal J) strangle O) wedge Slow Hope A) Our world is full of—mostly untold—stories of slow hope, driven by the idea that change is possible. They are ‘slow’ in their unfolding, and they are slow because they come with setbacks. B) At the beginning of time—so goes the myth—humans suffered, shivering in the cold and dark until the titan ( g. A) Prometheus stole fire from the gods. Just as in the myth, technology—first fire and stone tools, and later farming, the steam engine and industry, fossil fuels, chemicals and nuclear power— has allowed us to alter and control the natural world. The myth also reminds us that these advances have come at a price: as a punishment for Prometheus’ crime, the gods created Pandora, and they gave her a box filled with evils and curses. When Pandora’s box was opened, it unleashed swarms of diseases and disasters upon humankind. C) Today we can no longer ignore the ecological curses that we have released in our search for warmth and comfort. In engineering and exploiting and transforming our habitat, we have opened tens of thousands of Pandora’s boxes. In recent decades, environmental threats have expanded beyond regional boundaries to have global reach and, most hauntingly, are multiplying at a dizzying rate. On a regular basis, we are reminded that we are running out of time. Year after year, faster and faster, consumption outpaces the biological capacity of our planet. Stories of accelerated catastrophe multiply. We fear the breakdown of the electric grid, the end of non-renewable resources, the expansion of deserts, the loss of islands, and the pollution of our air and water. D) Acceleration is the signature of our time. Populations and economic activity grew slowly for much of human history. For thousands of years and well into early modern times, world economies saw no growth at all, but from around the mid-19 th century and again, in particular, since the mid-20 th, the real GDP has increased at an enormous speed, and so has human consumption. In the Middle Ages, households in Central Europe might have owned fewer than {{30}} objects on average? in 1900, this number had increased to 400, and in 2020 to 15,000. The acceleration of human production, consumption and travel has changed the animate and inanimate spheres. It has echoed through natural processes on which humans depend. Species extinction, deforestation, damming of rivers, occurrence of floods, the depletion of ozone, the degradation of ocean systems and many other areas are all experiencing acceleration. If represented graphically, the curve for all these changes looks rather like that well-known hockey stick: with little change over millennia and a dramatic upswing over the past decades. E) Some of today’s narratives about the future seem to suggest that we too, like Prometheus, will be saved A 2020 12 {{27}} by a new Hercules, a divine engineer, someone who will mastermind, manoeuvre and manipulate our planet. They suggest that geoengineering, cold fusion or faster-than-light spaceships might transcend once and for all the terrestrial constraints of rising temperatures, lack of energy, scarcity of food, lack of space, mountains of waste, polluted water—you name it. F) Yet, if we envisage our salvation to come from a deus ex machina 0^®^), from a divine engineer or a tech solutionist who will miraculously conjure up a new source of energy or another cure-all with revolutionary potency, we might be looking in the wrong place. The fact that we now imagine our planet as a whole does not mean that the ‘rescue’ of our planet will come with one big global stroke of genius and technology. It will more likely come by many small acts. Global heating and environmental degradation are not technological problems. They are highly political issues that are informed by powerful interests. Moreover, if history is a guide, then we can assume that any major transformations will once again be followed by a huge set of unintended consequences. So what do we do? G) This much is clear: we need to find ways that help us flatten the hockey-stick curves that reflect our ever-faster pace of ecological destruction and social acceleration. If we acknowledge that human manipulation of the Earth has been a destructive force, we can also imagine that human endeavours can help us build a less destructive world in the centuries to come. We might keep making mistakes. But we will also keep learning from our mistakes. H) To counter the fears of disaster, we need to identify stories, visions and actions that work quietly towards a more hopeful future. Instead of one big narrative, a story of unexpected rescue by a largerthan-life hero, we need multiple stories: we need stories, not only of what Rob Nixon of Princeton University has called the ‘slow violence’ of environmental degradation (that is, the damage that is often invisible at first and develops slowly and gradually), but also stories of what I call ‘slow hope’. I) We need an acknowledgement of our present ecological plight but also a language of positive change, visions of a better future. In The Principle of Hope (1954-1959), Ernst Bloch, one of the leading philosophers of the future, wrote that ‘ the most tragic form of loss... is the loss of the capacity to imagine that things could be different’. We need to identify visions and paths that will help us imagine a different, more just and more ecological world. Hope, for Bloch, has its starting point in fear, in uncertainty, and in crisis: it is a creative force that goes hand in hand with utopian (J»4€/p6(r) ‘wishful images’. It can be found in cultural products of the past—in fairy tales, in fiction, in architecture, in music, in the movies—in products of the human mind that contain ‘the outlines of a better world’. What makes us ‘authentic’ as humans are visions of our ‘potential’. In other words: living in hope makes us human. J) The power of small, grassroots movements to make changes that spread beyond their place of origin can be seen with the Slow Food movement, which began in Italy in the 1980s. The rise of fast-food restaurants after the Second World War produced a society full of cheap, industrially made foodstuffs. Under the leadership of Carlo Petrini, the Slow Food movement began in Piedmont, a region of Italy with a long history of poverty, violence and resistance to oppression. The movement transformed it into a region hospitable to traditional food cultures—based on native plants and breeds of animals. Today, Slow Food operates in more than 160 countries, poor and rich. It has given rise to thousands of projects around the globe, representing democratic politics, food sovereignty, biodiversity and sustainable agriculture. K) The unscrupulous of food and the destruction of foodstuffs will (commodification continue to devastate soils, livelihoods and ecologies. Slow Food cannot undo the irresistible developments of the global food economy, but it can upset its theorists, it can ‘speak differently’, and it can allow people and their local food traditions and environments to flourish. Even in the United States—the fast-food nation—small farms and urban gardens are on the rise. The US Department of Agriculture provides an Urban Agriculture Toolkit and, according to a recent report, American millennials --ft) are changing their diets. In 2017, 6 per cent of US consumers claimed to be strictly vegetarian, up from 1 per cent in 2014. As more people realise that ‘eating is an agricultural act’, as the US poet and environmental activist Wendell Berry put it in 1989, slow hope advances. A& 2020 12 {{28}}",
    "bank": [
     {
      "letter": "A",
@@ -20663,7 +20652,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) andD). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Vegetarians would prefer not to be compelled to eat meat. Yet the reverse compulsion (?£&) is hidden in the proposals for a new plant-based “planetary diet. ” Nowhere is this more visible than in India. Earlier this year, the EAT-Lancet Commission released its global report on nutrition and called for a global shift to a more plant-based diet and for “ substantially reducing consumption of animal source foods.” In countries like India, that call could become a tool to aggravate an already tense political situation and stress already undernourished populations. The EAT report presumes that “traditional diets” in countries like India include little red meat, which might be consumed only on special occasions or as minor ingredients in mixed dishes. In India, however, there is a vast difference between what people would wish to consume and what they have to consume because of innumerable barriers around class, religion, culture, cost, geography, etc. Policymakers in India have traditionally pushed for a cereal-heavy “vegetarian diet” on a meat-eating population as a way of providing the cheapest sources of food. Currently, under an aggressive Hindu nationalist government, Muslims, Christians, disadvantaged classes and indigenous communities are being compelled to give up their traditional foods. None of these concerns seem to have been appreciated by the EAT-Lancet Commission’s representative, Brent Loken, who said “India has got such a great example” in sourcing protein from plants. But how much of a model for the world is India’s vegetarianism? In the Global Hunger Index 2019, the country ranks 102nd out of 117. Data from the National Family Health Survey indicate that only 10 percent of infants of 6 to 23 months are adequately fed. Which is why calls for a plant-based diet modeled on India risk offering another whip with which to beat already vulnerable communities in developing countries. A diet directed at the affluent West fails to recognize that in low-income countries undernourished children are known to benefit from the consumption of milk and other animal source foods, improving cognitive functions, while reducing the prevalence of nutritional deficiencies as well as mortality. A& 2020 EAT-Lancet claimed its intention was to “spark conversations” among all Indian stakeholders. Yet vocal critics of the food processing industry and food fortification strategies have been left out of the debate. But the most conspicuous omission may well be the absence of India’s farmers. The government, however, seems to have given the report a thumbs-up. Rather than addressing chronic hunger and malnutrition through an improved access to wholesome and nutrient-dense foods, the government is opening the door for company-dependent solutions, ignoring the environmental and economic cost, which will destroy local food systems. It’s a model full of danger for future generations.",
+    "passage": "Vegetarians would prefer not to be compelled to eat meat. Yet the reverse compulsion (?£&) is hidden in the proposals for a new plant-based “planetary diet. ” Nowhere is this more visible than in India. Earlier this year, the EAT-Lancet Commission released its global report on nutrition and called for a global shift to a more plant-based diet and for “ substantially reducing consumption of animal source foods.” In countries like India, that call could become a tool to aggravate an already tense political situation and stress already undernourished populations. The EAT report presumes that “traditional diets” in countries like India include little red meat, which might be consumed only on special occasions or as minor ingredients in mixed dishes. In India, however, there is a vast difference between what people would wish to consume and what they have to consume because of innumerable barriers around class, religion, culture, cost, geography, etc. Policymakers in India have traditionally pushed for a cereal-heavy “vegetarian diet” on a meat-eating population as a way of providing the cheapest sources of food. Currently, under an aggressive Hindu nationalist government, Muslims, Christians, disadvantaged classes and indigenous communities are being compelled to give up their traditional foods. None of these concerns seem to have been appreciated by the EAT-Lancet Commission’s representative, Brent Loken, who said “India has got such a great example” in sourcing protein from plants. But how much of a model for the world is India’s vegetarianism? In the Global Hunger Index 2019, the country ranks 102nd out of 117. Data from the National Family Health Survey indicate that only 10 percent of infants of 6 to 23 months are adequately fed. Which is why calls for a plant-based diet modeled on India risk offering another whip with which to beat already vulnerable communities in developing countries. A diet directed at the affluent West fails to recognize that in low-income countries undernourished children are known to benefit from the consumption of milk and other animal source foods, improving cognitive functions, while reducing the prevalence of nutritional deficiencies as well as mortality. A& 2020 EAT-Lancet claimed its intention was to “spark conversations” among all Indian stakeholders. Yet vocal critics of the food processing industry and food fortification strategies have been left out of the debate. But the most conspicuous omission may well be the absence of India’s farmers. The government, however, seems to have given the report a thumbs-up. Rather than addressing chronic hunger and malnutrition through an improved access to wholesome and nutrient-dense foods, the government is opening the door for company-dependent solutions, ignoring the environmental and economic cost, which will destroy local food systems. It’s a model full of danger for future generations.",
     "questions": [
      {
       "no": 46,
@@ -20720,7 +20709,7 @@ window.CET6_PAPERS = [
        "It accepts them at the expense of the long-term interests of its people.",
        "It intends them to spark conversations among all Indian stakeholders.",
        "It gives them approval regardless of opposition from nutrition experts.",
-       "It welcomes them as a tool to address chronic hunger and malnutrition. Passage Two"
+       "It welcomes them as a tool to address chronic hunger and malnutrition."
       ],
       "answer": "A",
       "analysis": ""
@@ -20861,7 +20850,7 @@ window.CET6_PAPERS = [
         "Revise the terms and conditions of the contract.",
         "Consult her lawyer about the insurance policy.",
         "Talk to the manager of Safe House Insurance.",
-        "File a lawsuit against the insurance company. Questions 5 to 8 are based on the conversation you have just heard."
+        "File a lawsuit against the insurance company."
        ],
        "answer": "D",
        "analysis": ""
@@ -20914,7 +20903,7 @@ window.CET6_PAPERS = [
         "It will be smarter than human beings.",
         "Chips will be inserted in human brains.",
         "It will take away humans’ jobs altogether.",
-        "Life will become like a science fiction film. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Life will become like a science fiction film."
        ],
        "answer": "",
        "analysis": ""
@@ -20955,7 +20944,7 @@ window.CET6_PAPERS = [
         "A proper mindset.",
         "An ambitious plan.",
         "An optimistic attitude.",
-        "A keen interest. Questions 12 to 15 are based on the passage you have just heard."
+        "A keen interest."
        ],
        "answer": "",
        "analysis": ""
@@ -21008,7 +20997,7 @@ window.CET6_PAPERS = [
         "Design their own uniform to appear unique.",
         "Fight the ever-changing trends in fashion.",
         "Do whatever is possible to look smart.",
-        "Wear classic pieces to impress their clients. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked"
+        "Wear classic pieces to impress their clients."
        ],
        "answer": "",
        "analysis": ""
@@ -21049,7 +21038,7 @@ window.CET6_PAPERS = [
         "They are mostly durable.",
         "They are easily disposable.",
         "They serve multiple purposes.",
-        "They benefit the environment. Questions 19 to 21 are based on the recording you have just heard."
+        "They benefit the environment."
        ],
        "answer": "",
        "analysis": ""
@@ -21090,7 +21079,7 @@ window.CET6_PAPERS = [
         "They seem positive.",
         "They are illustrative.",
         "They seem intuitive.",
-        "They are conclusive. A®. 2020 12 £ 2 Questions 22 to 25 are based on the recording you have just heard."
+        "They are conclusive. A®. 2020 12 £ 2"
        ],
        "answer": "",
        "analysis": ""
@@ -21153,7 +21142,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A Directions; In this section, there is a passage with ten blanks. You are required to select one word for each blank from a list of choices given in a word bank following the passage. Read the passage through carefully before making your choices. Each choice in the bank is identified by a letter. Please mark the corresponding letter for each item on Answer Sheet 2 with a single line through the centre. You may not use any of the words in the bank more than once. The idea of taxing things that are bad for society has a powerful allure. It offers the possibility of a double benefit— {{26}} ___ harmful activities, while also providing the government with revenue. Take sin taxes. Taxes on alcohol make it more expensive to get drunk, which reduces excessive drinking and {{27}} driving. At the same time, they provide state and local governments with billions of dollars of revenue. Tobacco taxes, which generate more than twice as much, have proven {{28}} in the decline of smoking, which has saved millions of lives. Taxes can also be an important tool for environmental protection, and many economists say taxing carbon would be the best way to reduce greenhouse gas emissions. Economic theory says that unlike income or sales taxes, carbon taxes can actually increase economic efficiency; because companies that {{29}} ___ carbon dioxide into the sky don’t pay the costs of the climate change they cause, carbon taxes would restore the proper {{30}} to the market. In reality, carbon taxes alone won’t be enough to halt global warming, but they would be a useful part of any climate plan. What’s more, the revenue from this tax, which would {{31}} ___ be hundreds of billions of dollars per year, could be handed out to citizens as a {{32}} or used to fund green infrastructure projects. Similarly, a wealth tax has been put forward as a way to reduce inequality while raising revenue. The revenue from this tax, which some experts {{33}} will be over $4 trillion per decade, would be designated for housing, child care, health care and other government benefits. If you believe, as many do, that wealth inequality is {{34}} bad, then these taxes improve society while also {{35}} government coffers",
+   "passage": "You may not use any of the words in the bank more than once. The idea of taxing things that are bad for society has a powerful allure. It offers the possibility of a double benefit— {{26}} ___ harmful activities, while also providing the government with revenue. Take sin taxes. Taxes on alcohol make it more expensive to get drunk, which reduces excessive drinking and {{27}} driving. At the same time, they provide state and local governments with billions of dollars of revenue. Tobacco taxes, which generate more than twice as much, have proven {{28}} in the decline of smoking, which has saved millions of lives. Taxes can also be an important tool for environmental protection, and many economists say taxing carbon would be the best way to reduce greenhouse gas emissions. Economic theory says that unlike income or sales taxes, carbon taxes can actually increase economic efficiency; because companies that {{29}} ___ carbon dioxide into the sky don’t pay the costs of the climate change they cause, carbon taxes would restore the proper {{30}} to the market. In reality, carbon taxes alone won’t be enough to halt global warming, but they would be a useful part of any climate plan. What’s more, the revenue from this tax, which would {{31}} ___ be hundreds of billions of dollars per year, could be handed out to citizens as a {{32}} or used to fund green infrastructure projects. Similarly, a wealth tax has been put forward as a way to reduce inequality while raising revenue. The revenue from this tax, which some experts {{33}} will be over $4 trillion per decade, would be designated for housing, child care, health care and other government benefits. If you believe, as many do, that wealth inequality is {{34}} bad, then these taxes improve society while also {{35}} government coffers",
    "bank": [
     {
      "letter": "A",
@@ -21399,7 +21388,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions; There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) andD). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One What is the place of art in a culture of inattention? Recent visitors to the Louvre report that tourists can now spend only a minute in front of the Mona Lisa before being asked to move on. Much of that time, for some of them, is spent taking photographs not even of the painting but of themselves with the painting in the background. One view is that we have democratised tourism and gallery-going so much that we have made it effectively impossible to appreciate what we’ve travelled to see. In this oversubscribed society, experience becomes a commodity like any other. There are queues to climb Mt. Jolmo Lungma as well as to see famous paintings. Leisure, thus conceived, is hard labour, and returning to work becomes a well-earned break from the ordeal. What gets lost in this industrialised haste is the quality of looking. Consider an extreme example, the late philosopher Richard Wollheim. When he visited the Louvre he could spend as much as four hours sitting before a painting. The first hour, he claimed, was necessary for misperceptions to be eliminated. It was only then that the picture would begin to disclose itself. This seems unthinkable today, but it is still possible to organise. Even in the busiest museums there are many rooms and many pictures worth hours of contemplation which the crowds largely ignore. Sometimes the largest crowds are partly the products of bad management; the Mona Lisa is such a hurried experience today partly because the museum is being reorganised. The Uffizi in Florence, another site of cultural pilgrimage, has cut its entry queues down to seven minutes by clever management. And there are some forms of art, those designed to be spectacles as well as objects of contemplation, which can work perfectly well in the face of huge crowds. Olafur Eliasson’s current Tate Modern show, for instance, might seem nothing more than an entertainment, overrun as it is with kids romping in fog rooms and spray mist installations. But it’s more than that: where Eliasson is at his most entertaining, he is at his most serious too, and his disorienting installations bring home the reality of the destructive effects we are having on the planet—not least what we are doing to the glaciers of Eliasson’s beloved Iceland. Marcel Proust, another lover of the Louvre, wrote- “It is only through art that we can escape from ourselves and know how another person sees the universe, whose landscapes would otherwise have remained as unknown as any on the moon.” If any art remains worth seeing, it must lead us to such escapes. But a minute in front of a painting in a hurried crowd won’t do that.",
+    "passage": "What is the place of art in a culture of inattention? Recent visitors to the Louvre report that tourists can now spend only a minute in front of the Mona Lisa before being asked to move on. Much of that time, for some of them, is spent taking photographs not even of the painting but of themselves with the painting in the background. One view is that we have democratised tourism and gallery-going so much that we have made it effectively impossible to appreciate what we’ve travelled to see. In this oversubscribed society, experience becomes a commodity like any other. There are queues to climb Mt. Jolmo Lungma as well as to see famous paintings. Leisure, thus conceived, is hard labour, and returning to work becomes a well-earned break from the ordeal. What gets lost in this industrialised haste is the quality of looking. Consider an extreme example, the late philosopher Richard Wollheim. When he visited the Louvre he could spend as much as four hours sitting before a painting. The first hour, he claimed, was necessary for misperceptions to be eliminated. It was only then that the picture would begin to disclose itself. This seems unthinkable today, but it is still possible to organise. Even in the busiest museums there are many rooms and many pictures worth hours of contemplation which the crowds largely ignore. Sometimes the largest crowds are partly the products of bad management; the Mona Lisa is such a hurried experience today partly because the museum is being reorganised. The Uffizi in Florence, another site of cultural pilgrimage, has cut its entry queues down to seven minutes by clever management. And there are some forms of art, those designed to be spectacles as well as objects of contemplation, which can work perfectly well in the face of huge crowds. Olafur Eliasson’s current Tate Modern show, for instance, might seem nothing more than an entertainment, overrun as it is with kids romping in fog rooms and spray mist installations. But it’s more than that: where Eliasson is at his most entertaining, he is at his most serious too, and his disorienting installations bring home the reality of the destructive effects we are having on the planet—not least what we are doing to the glaciers of Eliasson’s beloved Iceland. Marcel Proust, another lover of the Louvre, wrote- “It is only through art that we can escape from ourselves and know how another person sees the universe, whose landscapes would otherwise have remained as unknown as any on the moon.” If any art remains worth seeing, it must lead us to such escapes. But a minute in front of a painting in a hurried crowd won’t do that.",
     "questions": [
      {
       "no": 46,
@@ -21456,7 +21445,7 @@ window.CET6_PAPERS = [
        "Enable us to live a much fuller life.",
        "Allow us to escape the harsh reality.",
        "Help us to see the world from a different perspective.",
-       "Urge us to explore the unknown domain of the universe. Passage Two"
+       "Urge us to explore the unknown domain of the universe."
       ],
       "answer": "",
       "analysis": ""
@@ -21597,7 +21586,7 @@ window.CET6_PAPERS = [
         "By applying the latest research methods.",
         "By makingfull use of the existing data.",
         "Bybuilding upon previous discoveries.",
-        "By utilizing morepowerful computers. Questions5to8arebased on the conversation youhave just heard."
+        "By utilizing morepowerful computers."
        ],
        "answer": "B",
        "analysis": ""
@@ -21650,7 +21639,7 @@ window.CET6_PAPERS = [
         "They call for scientific methods to interpret.",
         "They mirror their long-cherished wishes.",
         "They reflect their complicated emotions.",
-        "They are often related to irrational feelings. 2020.9/1（第1套） SectionB singlelinethroughthecentre."
+        "They are often related to irrational feelings. 2020.9/1（"
        ],
        "answer": "C",
        "analysis": ""
@@ -21744,7 +21733,7 @@ window.CET6_PAPERS = [
         "Their appreciation of help from the outsiders.",
         "Their sense of sharing and caring.",
         "Their readiness to adapt to technology.",
-        "Theirbelief in creatingwealthfor themselves. SectionC Directions：Inthissection,youwillhearthreerecordingsof lecturesortalksfollowed by three orfour questions.The recordings will be played only once.After you heara question,you must choose the best answer from the four choices marked A),B),C）and D).Then mark the corresponding letter on Answer Sheet1 witha single line through the centre. Questions16to18arebasedon therecordingyouhavejustheard."
+        "Theirbelief in creatingwealthfor themselves."
        ],
        "answer": "B",
        "analysis": ""
@@ -21785,7 +21774,7 @@ window.CET6_PAPERS = [
         "They tried to effect social change by force.",
         "They disrupted the nation's social stability.",
         "They served as a driving force for progress.",
-        "They did more harm than good to humanity. Questions19to21arebasedon therecordingyouhavejustheard."
+        "They did more harm than good to humanity."
        ],
        "answer": "C",
        "analysis": ""
@@ -21802,7 +21791,7 @@ window.CET6_PAPERS = [
         "Few of us can ignore changesin our immediate environment.",
         "It isimpossiblefor us to beimmune from outside influence.",
         "Few of us can remain unaware ofwhat happens around us.",
-        "It is important for us to keep in touch with our own world. 2020.9/2（第1套）"
+        "It is important for us to keep in touch with our own world. 2020.9/2（"
        ],
        "answer": "B",
        "analysis": ""
@@ -21826,7 +21815,7 @@ window.CET6_PAPERS = [
         "They are quite susceptible to suicide.",
         "They improvepeople's quality of life.",
         "They suffer a great deal from ill health.",
-        "Theyhelppeople solve mental problems. Questions22to 25arebased on therecordingyou havejustheard."
+        "Theyhelppeople solve mental problems."
        ],
        "answer": "A",
        "analysis": ""
@@ -21889,7 +21878,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "ReadingComprehension (40minutes) SectionA . couple of months recently that it {{26}} on me why I had not yet left the family home. It wasn't that I relied on them for {{27}} _reasons, or to keep my life in order, or to ease the chaos of the home. These days, I rely on them for their company. I missed cominghome and talking about my day at work,and I missed being able to read their faces and sense how their day was. I missed having unique {{28}} into tiny details that make a life. While the conversation about young adults stayinglonger at home is {{29}} by talk of laziness，of dependence, of an inability for young people to pullthemselves together,_ {{30}} do we talk of the way, together. Over the years thepower dynamichas changed and is nolonger definedby one being the giver and another,the taker. So, what does this say for our relationships within the family home? According to psychologist Sabina Read,there are “some very positive possible {{32}} when adult children share the family home\"，noting the“parent-child relationship may indeed strengthen and mature”in theprocess. But, she notes, a strong {{33}} doesn't simply come with time.“The many changing factors of the relationship need to be acknowledged,rather than hoping that the mere passage of time will {{34}} connect parents to their adult children. It's important to acknowledge that the relationship parameters 2020.9/1（第2套） have changed to avoid falling back into {{35}} from the teen years.\"",
+   "passage": "couple of months recently that it {{26}} on me why I had not yet left the family home. It wasn't that I relied on them for {{27}} _reasons, or to keep my life in order, or to ease the chaos of the home. These days, I rely on them for their company. I missed cominghome and talking about my day at work,and I missed being able to read their faces and sense how their day was. I missed having unique {{28}} into tiny details that make a life. While the conversation about young adults stayinglonger at home is {{29}} by talk of laziness，of dependence, of an inability for young people to pullthemselves together,_ {{30}} do we talk of the way, together. Over the years thepower dynamichas changed and is nolonger definedby one being the giver and another,the taker. So, what does this say for our relationships within the family home? According to psychologist Sabina Read,there are “some very positive possible {{32}} when adult children share the family home\"，noting the“parent-child relationship may indeed strengthen and mature”in theprocess. But, she notes, a strong {{33}} doesn't simply come with time.“The many changing factors of the relationship need to be acknowledged,rather than hoping that the mere passage of time will {{34}} connect parents to their adult children. It's important to acknowledge that the relationship parameters 2020.9/1（第2套） have changed to avoid falling back into {{35}} from the teen years.\"",
    "bank": [
     {
      "letter": "A",
@@ -22123,7 +22112,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "SectionC Directions: There are 2 passages in this section. Each passage is fouowed by some questions or D). You should decide on the best choice and mark the corresponding leter on Answer Sheet2withasingleline through thecentre. Passage One 2020.9/4（第2套） books at a rate of up to seven a year.But a passing reference in a recent profile by Glamour magazine Steel has given that 20-hour figure when describing her“exhausting”process in the past:“I start the book and don't leave my desk until the first draft is finished.” She goes from bed,to desk, to bath, weeks,”she says.Meals are brought to her desk,where she types until her fingers swell and her nails bleed. The business news website Quartz held Steel up as an inspiration,writing that if only we all followed her“actually extremely liberating” example of industrious sleeplessness,we would be quick to seeresults. Well, indeed. With research results showing the cumulative effects of sleep loss and its impact on productivity，doubt has been voiced about the accuracy of Steel's self-assessment.Her output may be undeniable，but sceptics have suggested that she is guilty of erasing the role of ghostwriters（代笔人）at worst,gross exaggeration atbest. Maryanne TayloroftheSleepWorks.While you could work that long,the impact on productivitywould make it hardly worthwhile. If Steel was routinely sleeping for four hours a night,she would be drastically underestimating thenegativeimpact,saysAlison Gardiner,founderof the sleepimprovement programme Sleepstation.“It's akin to being drunk.\" It's possible that Steel is exaggerating the demands of her schedule.Self-imposed sleeplessness has “become a bit of a status symbol\"，says Taylor,a misguided measure to prove how powerful and productive you are.Margaret Thatcher was also said to get by onfour hours a night,while the130-hour workweeks endured bytech heads has been held up as key to their success. That is startingtochangewith increased awareness of theimportance of sleepfor mentalhealth. “People are starting to realise that sleep should not be something that you fit in between everything else,” says Taylor. with an unusual body clock, says sleep expert Dr.Sophie Bostock.“It's probably present in fewer than 1% of the population.\" to suggest that 20-hour days are simply a question of discipline for the rest of us.",
+    "passage": "2020.9/4（第2套） books at a rate of up to seven a year.But a passing reference in a recent profile by Glamour magazine Steel has given that 20-hour figure when describing her“exhausting”process in the past:“I start the book and don't leave my desk until the first draft is finished.” She goes from bed,to desk, to bath, weeks,”she says.Meals are brought to her desk,where she types until her fingers swell and her nails bleed. The business news website Quartz held Steel up as an inspiration,writing that if only we all followed her“actually extremely liberating” example of industrious sleeplessness,we would be quick to seeresults. Well, indeed. With research results showing the cumulative effects of sleep loss and its impact on productivity，doubt has been voiced about the accuracy of Steel's self-assessment.Her output may be undeniable，but sceptics have suggested that she is guilty of erasing the role of ghostwriters（代笔人）at worst,gross exaggeration atbest. Maryanne TayloroftheSleepWorks.While you could work that long,the impact on productivitywould make it hardly worthwhile. If Steel was routinely sleeping for four hours a night,she would be drastically underestimating thenegativeimpact,saysAlison Gardiner,founderof the sleepimprovement programme Sleepstation.“It's akin to being drunk.\" It's possible that Steel is exaggerating the demands of her schedule.Self-imposed sleeplessness has “become a bit of a status symbol\"，says Taylor,a misguided measure to prove how powerful and productive you are.Margaret Thatcher was also said to get by onfour hours a night,while the130-hour workweeks endured bytech heads has been held up as key to their success. That is startingtochangewith increased awareness of theimportance of sleepfor mentalhealth. “People are starting to realise that sleep should not be something that you fit in between everything else,” says Taylor. with an unusual body clock, says sleep expert Dr.Sophie Bostock.“It's probably present in fewer than 1% of the population.\" to suggest that 20-hour days are simply a question of discipline for the rest of us.",
     "questions": [
      {
       "no": 46,
@@ -22156,7 +22145,7 @@ window.CET6_PAPERS = [
        "They arequestionable.",
        "They are alterable.",
        "They areirresistible.",
-       "They are verifiable. 2020.9/5（第2套）"
+       "They are verifiable. 2020.9/5（"
       ],
       "answer": "A",
       "analysis": ""
@@ -22322,7 +22311,7 @@ window.CET6_PAPERS = [
         "By applying the latest research methods.",
         "By makingfull use of the existing data.",
         "Bybuilding upon previous discoveries.",
-        "By utilizing morepowerful computers. Questions5to8arebased on the conversation youhave just heard."
+        "By utilizing morepowerful computers."
        ],
        "answer": "B",
        "analysis": ""
@@ -22375,7 +22364,7 @@ window.CET6_PAPERS = [
         "They call for scientific methods to interpret.",
         "They mirror their long-cherished wishes.",
         "They reflect their complicated emotions.",
-        "They are often related to irrational feelings. 2020.9/1（第1套） SectionB singlelinethroughthecentre."
+        "They are often related to irrational feelings. 2020.9/1（"
        ],
        "answer": "C",
        "analysis": ""
@@ -22469,7 +22458,7 @@ window.CET6_PAPERS = [
         "Their appreciation of help from the outsiders.",
         "Their sense of sharing and caring.",
         "Their readiness to adapt to technology.",
-        "Theirbelief in creatingwealthfor themselves. SectionC Directions：Inthissection,youwillhearthreerecordingsof lecturesortalksfollowed by three orfour questions.The recordings will be played only once.After you heara question,you must choose the best answer from the four choices marked A),B),C）and D).Then mark the corresponding letter on Answer Sheet1 witha single line through the centre. Questions16to18arebasedon therecordingyouhavejustheard."
+        "Theirbelief in creatingwealthfor themselves."
        ],
        "answer": "B",
        "analysis": ""
@@ -22510,7 +22499,7 @@ window.CET6_PAPERS = [
         "They tried to effect social change by force.",
         "They disrupted the nation's social stability.",
         "They served as a driving force for progress.",
-        "They did more harm than good to humanity. Questions19to21arebasedon therecordingyouhavejustheard."
+        "They did more harm than good to humanity."
        ],
        "answer": "C",
        "analysis": ""
@@ -22527,7 +22516,7 @@ window.CET6_PAPERS = [
         "Few of us can ignore changesin our immediate environment.",
         "It isimpossiblefor us to beimmune from outside influence.",
         "Few of us can remain unaware ofwhat happens around us.",
-        "It is important for us to keep in touch with our own world. 2020.9/2（第1套）"
+        "It is important for us to keep in touch with our own world. 2020.9/2（"
        ],
        "answer": "B",
        "analysis": ""
@@ -22551,7 +22540,7 @@ window.CET6_PAPERS = [
         "They are quite susceptible to suicide.",
         "They improvepeople's quality of life.",
         "They suffer a great deal from ill health.",
-        "Theyhelppeople solve mental problems. Questions22to 25arebased on therecordingyou havejustheard."
+        "Theyhelppeople solve mental problems."
        ],
        "answer": "A",
        "analysis": ""
@@ -22614,7 +22603,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) SectionA eachblankfroma listof choicesgiveninawordbankfolulowing thepassage.Readthe passagethroughcarefullybeforemakingyourchoices.Eachchoiceinthebankis identifiedbyaletter.PleasemarkthecorrespondingletterforeachitemonAnswer Sheet2withasinglelinethroughthecentre.Youmaynotuseanyofthewordsinthe bankmorethanonce. Overall,men are more likely than women to make excuses.Several studies suggest that men feel theneed to appear competent in all {{26}} ，whilewomen worry only about the skills inwhich they've invested {{27}} _.Ask a man and a woman to go diving for the first time,and the woman is likely to jumpin,while theman is likely tosayhe'snotfeeling toowell. Ironically,it is often success that leads people to flirt with failure.Praise won for {{28}} a skill suddenly puts onein the position of having everything tolose.Rather than putting their reputation on the line again, many successful people develop a handicap—drinking, {{29}} _, depression—that allows them tokeep their status no matter what the future brings.An advertisingexecutive {{30}} for depression shortly after winning an award put it this way:“Without my depression，Id be afailure now; with it, I'm a success ‘on hold.'\" In fact, the people most likely to become chronic excuse makers are those {{31}} with success. Such people are so afraid of being {{32}} a failure at anything that they constantly develop onehandicap or another in order to explain awayfailure. Thoughself-handicappingcanbeaneffectivewayofcopingwithperformanceanxietynowand then,in the end,researchers say,it will lead to {{33}} .In the long run,excuse makers fail to live up to their true_ {{34}} and lose the status they care so much about.And despite their protests to the {{35}} ，theyhave only themselves to blame.",
+   "passage": "Youmaynotuseanyofthewordsinthe bankmorethanonce. Overall,men are more likely than women to make excuses.Several studies suggest that men feel theneed to appear competent in all {{26}} ，whilewomen worry only about the skills inwhich they've invested {{27}} _.Ask a man and a woman to go diving for the first time,and the woman is likely to jumpin,while theman is likely tosayhe'snotfeeling toowell. Ironically,it is often success that leads people to flirt with failure.Praise won for {{28}} a skill suddenly puts onein the position of having everything tolose.Rather than putting their reputation on the line again, many successful people develop a handicap—drinking, {{29}} _, depression—that allows them tokeep their status no matter what the future brings.An advertisingexecutive {{30}} for depression shortly after winning an award put it this way:“Without my depression，Id be afailure now; with it, I'm a success ‘on hold.'\" In fact, the people most likely to become chronic excuse makers are those {{31}} with success. Such people are so afraid of being {{32}} a failure at anything that they constantly develop onehandicap or another in order to explain awayfailure. Thoughself-handicappingcanbeaneffectivewayofcopingwithperformanceanxietynowand then,in the end,researchers say,it will lead to {{33}} .In the long run,excuse makers fail to live up to their true_ {{34}} and lose the status they care so much about.And despite their protests to the {{35}} ，theyhave only themselves to blame.",
    "bank": [
     {
      "letter": "A",
@@ -22800,7 +22789,7 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 36,
-     "statement": "A study found that there are similar changes in brain structure between those who are bilingual from birth and those who start learning a second language later. 2020.9/5（第1套） use two languagesby middleschool. English texts. used to social and cultural diversity. concentratebetter onwhatthey aredoing. SectionC D).You should decide on the best choice and mark the corresponding letter on Answer Sheet2withasinglelinethroughthecentre. Passage One Questions 46 to50arebasedon thefollowingpassage. healthy eating disputed. Obesity raises susceptibility to cancer, and Britain is the sixth most obese solutions gets diverted by ideological arguments around responsibility and choice.And the water is muddied by lobbyingfrom theindustries thatprofitfrom consumption of obesity-inducingproducts. pollute and poison but it takes time，and success often starts small.So it is heartening to note that a programme in Leeds has achieved a reduction in childhood obesity，becoming the first UK city to When28%ofEnglishchildren aged twoto15are obese,anational shifton thescaleachievedbyLeeds beascheme calledHENRY，whichhelpsparents reward behaviours thatpreventobesityin children. Many members of parliament are uncomfortable even with their owngovernment's anti-obesity taxes can be blunt instruments，but their harshest critics can rarely suggest better methods. These critics justopposeregulation itself. The relationship between poor health and inequality is too pronounced for governments to be prone to diefrom avoidable causes than counterparts in more affluent places.As the structural nature of publichealth problemsbecomes harder toignore，the complaint about overprotective govermment loses potency. In fact,the polarised debate over public health interventions should have been abandoned long ago. Government action works when individuals aremotivated torespond.Individuals need governments that expand access to good choices. The HENRY programme was delivered in part through children's individual self-reliance.The function of a well-designed state interventionis not to deprive people of liberty but to build social capacity and infrastructure that helps people take responsibility for their 2020.9/6（第1套） wellbeing.The obesity crisis will not have a solution devised by let or right ideology—-but experience emergenciesseriously. 46. Why is the obesity problem in Britain so difficult to solve? A)Government health budgets are depleted. B）People disagree as to who should do what. C) Individuals are not ready to take their responsibilities. D）Industry lobbying makes it hard to get healthy foods. 47. What can we learn from the past experience in tackling public health emergencies? A)Governments have a role to play. B)Public health is a scientific issue. C）Priority should be given to deprived regions. D）Businesses'responsibility should be stressed. 48. What does the author imply about some critics of bans and taxes concerning unhealthy drinks? A)They are not aware of the consequences of obesity. B) They have not come up with anything more constructive. C)They are uncomfortable with parliament's anti-obesity debate. D) They have their own motives in opposing government regulation. 49.Why does the author stress the relationship between poor health and inequality? A) To demonstrate the dilemma of people living in deprived areas. C)To highlight the area deserving the most attention from the public. D）To justify govermment intervention in solving the obesity problem, 50.Whenwill govermment action be effective? A)When the polarised debate is abandoned. B）When ideological differences are resolved. C）Whenindividuals have the incentive to act accordingly. D)When theprivate sector realises the severityof the crisis. PassageTwo Questions 51 to 55 are based on the following passage. Home to virgin reefs,rare sharks andvast numbers of exoticfish,the Coral Sea is a unique haven ahead,the region will also become the world's largest marine protected area,with restrictions or bans on fishing,mining and marine farming. The Coral Sea reserve would cover almost 990 00 square kilometres and stretch as far as 1100 kilometres from the coast.Unveiled recently by environment minister Tony Burke,，the proposal would be the last in a series of proposed marine reserves around Australia's coast. But the scheme is attracting criticism from scientists and conservation groups,，who argue that the government hasn't gone far enough in protecting the Coral Sea, or in other marine reserves in the coastalnetwork. HughPossingham，director of the Centre of Excellence for Environmental Decisions at the University of Queensland,points out that little more than half of the Coral Sea reserve is proposed as “no take” area, in which all fishing would be banned. The world's largest existing marine reserve, established last year by the British government in the Indian Ocean,spans554 000 km²andis a no-take zone throughout. An alliance of campaigning conversation groups argues that more of the Coral Sea shouldreceive thislevel of protection. “I would like to have seen more protection for coral reefs,” says Terry Hughes, director of the them would be outside the no-take area and vulnerable to catch-and-release fishing\". As Nature went to press,the Australian government had not responded to specific criticisms of the 2020.9/7（第1套） area,”he says. alsolevelled at the CoralSeaplan. 51. What do we learn from the passage about the Coral Sea? A)It isexceptionally rich inmarine life. B）It is the biggest marine protected area. C)It remains largely undisturbed by humans. D）It is a unique haven of endangered species. 52. What does the Australian government plan to do according to Tony Burke? A)Make a new proposal to protect the Coral Sea. B)）Revise its conservation plan owing to criticisms. C)Upgrade the established reserves to protect marine life. D) Complete the series of marine reserves around its coast. 53.What is scientists'argument about the Coral Sea proposal? A）The government has not done enough for marine protection. B）It will not improve the marine reserves along Australia's coast. C）The government has not consulted them in drawing up theproposal. D）It is notbased on sufficient investigations into the ecological system. 54.WhatdoesmarinegeologistRobinBeamansay abouttheCoralSeaplan? A)It can compare with the British government's effort in the Indian Ocean. B)Itwillresultin theestablishmentof theworld'slargestmarinereserve. C)Itwillensure thesustainabilityof thefishingindustry around the coast. 55.What do critics thinkof the CoralSeaplan? A) It will do more harm than good to the environment. B)Itwill adversely affectAustralia'sfishing industry. C)Itwillprotectregions that actuallyrequire littleprotection. D）It willwin little supportfrom environmental organisations. PartIV",
+     "statement": "A study found that there are similar changes in brain structure between those who are bilingual from birth and those who start learning a second language later.",
      "answer": "H"
     },
     {
@@ -22861,7 +22850,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "2020.9/5（第1套） use two languagesby middleschool. English texts. used to social and cultural diversity. concentratebetter onwhatthey aredoing. SectionC D).You should decide on the best choice and mark the corresponding letter on Answer Sheet2withasinglelinethroughthecentre. Passage One Questions 46 to50arebasedon thefollowingpassage. healthy eating disputed. Obesity raises susceptibility to cancer, and Britain is the sixth most obese solutions gets diverted by ideological arguments around responsibility and choice.And the water is muddied by lobbyingfrom theindustries thatprofitfrom consumption of obesity-inducingproducts. pollute and poison but it takes time，and success often starts small.So it is heartening to note that a programme in Leeds has achieved a reduction in childhood obesity，becoming the first UK city to When28%ofEnglishchildren aged twoto15are obese,anational shifton thescaleachievedbyLeeds beascheme calledHENRY，whichhelpsparents reward behaviours thatpreventobesityin children. Many members of parliament are uncomfortable even with their owngovernment's anti-obesity taxes can be blunt instruments，but their harshest critics can rarely suggest better methods. These critics justopposeregulation itself. The relationship between poor health and inequality is too pronounced for governments to be prone to diefrom avoidable causes than counterparts in more affluent places.As the structural nature of publichealth problemsbecomes harder toignore，the complaint about overprotective govermment loses potency. In fact,the polarised debate over public health interventions should have been abandoned long ago. Government action works when individuals aremotivated torespond.Individuals need governments that expand access to good choices. The HENRY programme was delivered in part through children's individual self-reliance.The function of a well-designed state interventionis not to deprive people of liberty but to build social capacity and infrastructure that helps people take responsibility for their 2020.9/6（第1套） wellbeing.The obesity crisis will not have a solution devised by let or right ideology—-but experience emergenciesseriously.",
+    "passage": "healthy eating disputed. Obesity raises susceptibility to cancer, and Britain is the sixth most obese solutions gets diverted by ideological arguments around responsibility and choice.And the water is muddied by lobbyingfrom theindustries thatprofitfrom consumption of obesity-inducingproducts. pollute and poison but it takes time，and success often starts small.So it is heartening to note that a programme in Leeds has achieved a reduction in childhood obesity，becoming the first UK city to When28%ofEnglishchildren aged twoto15are obese,anational shifton thescaleachievedbyLeeds beascheme calledHENRY，whichhelpsparents reward behaviours thatpreventobesityin children. Many members of parliament are uncomfortable even with their owngovernment's anti-obesity taxes can be blunt instruments，but their harshest critics can rarely suggest better methods. These critics justopposeregulation itself. The relationship between poor health and inequality is too pronounced for governments to be prone to diefrom avoidable causes than counterparts in more affluent places.As the structural nature of publichealth problemsbecomes harder toignore，the complaint about overprotective govermment loses potency. In fact,the polarised debate over public health interventions should have been abandoned long ago. Government action works when individuals aremotivated torespond.Individuals need governments that expand access to good choices. The HENRY programme was delivered in part through children's individual self-reliance.The function of a well-designed state interventionis not to deprive people of liberty but to build social capacity and infrastructure that helps people take responsibility for their 2020.9/6（第1套） wellbeing.The obesity crisis will not have a solution devised by let or right ideology—-but experience emergenciesseriously.",
     "questions": [
      {
       "no": 46,
@@ -23059,7 +23048,7 @@ window.CET6_PAPERS = [
         "It may increase the expenses of sports competitions.",
         "It may lead to athletes' over reliance on equipment.",
         "It may give an unfair advantage to some athletes.",
-        "It may change the nature of sports competitions. Questions 5 to 8 are based on the conversation you have just heard."
+        "It may change the nature of sports competitions."
        ],
        "answer": "C",
        "analysis": ""
@@ -23112,7 +23101,7 @@ window.CET6_PAPERS = [
         "Trendy style.",
         "Unique design.",
         "Lower import duties.",
-        "Lower shipping costs. Section B Directions ：In this section , you will hear two passages. At the end of each passage , you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question , you must choose the best answer from the four choices marked A ) , B) , C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Lower shipping costs."
        ],
        "answer": "C",
        "analysis": ""
@@ -23153,7 +23142,7 @@ window.CET6_PAPERS = [
         "Smash the toys to release their bottled-up resentments.",
         "Take the boss doll apart as long as they reassemble it.",
         "Design and install stress-reducing gadgets.",
-        "Strike at the boss doll as hard as they like. Questions 12 to 15 are based on the passage you have just heard."
+        "Strike at the boss doll as hard as they like."
        ],
        "answer": "B",
        "analysis": ""
@@ -23206,7 +23195,7 @@ window.CET6_PAPERS = [
         "The worsening of natural environment.",
         "The abundant provision of rich foods.",
         "The accelerated pace of present-day life.",
-        "The adverse impact of the food industry. Section C Directions: In this section , you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question , you must choose the best answer from the four choices marked A),B),C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "The adverse impact of the food industry."
        ],
        "answer": "A",
        "analysis": ""
@@ -23247,7 +23236,7 @@ window.CET6_PAPERS = [
         "Failure to keep a promise.",
         "Lack of frankness.",
         "Feelings of betrayal.",
-        "Loss of contact. Questions 19 to 21 are based on the recording you have just heard."
+        "Loss of contact."
        ],
        "answer": "C",
        "analysis": ""
@@ -23288,7 +23277,7 @@ window.CET6_PAPERS = [
         "They floated down an eastward flowing river.",
         "They lay buried deep in the sand for millions of years.",
         "They were skeletons of dinosaurs inhabiting the locality.",
-        "They were remains of dinosaurs killed in a volcanic explosion. Questions 22 to 25 are based on the recording you have just heard."
+        "They were remains of dinosaurs killed in a volcanic explosion."
        ],
        "answer": "A",
        "analysis": ""
@@ -23351,7 +23340,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. The United Nations issued a report last week warning that humans are destroying nature at such a rate that life on Earth is at risk. When the report came out, it naturally {{26}} headlines. But obviously it didn’t hijack the news agenda in the manner of a major terrorist attack or {{27}} of war. The report from the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services (IPBES ) is clear on what's at {{28}} and what needs to change. IPBES chair Robert Watson says the “ {{29}} evidence” an presents “ ominous (凶兆的) picture” . “The health of ecosystems on which we and all other species depend is {{30}} more rapidly than ever, ” Robert Watson said. We are {{31}} the very foundations of our economies , live-lihoods ,food security , health and quality of life worldwide. '' The report says it\"s not too late if we make\" transformative change” 一fundamental, system-wide reorganization — at every level from local to global , and we need to focus on how to make that happen. First , don't indulge in despair , because despair leads to inertia and doing nothing means certain {{32}} . Every action to save nature will improve our collective and personal futures and the only way to respond to a threat of this scale is with {{33}} action rooted in headstrong optimism- Second , we need relentless focus , just like when paramedics ( 救护人员) arrive on a scene and use the concept of triage(伤员 鉴别分类)\"to ensure the most {{34}} cases get treated first. Saving the natural world needs that kind of thinking. We don't have the {{35}} to do everything at once . We need to make hard choices.",
+   "passage": "You may not use any of the words in the bank more than once. The United Nations issued a report last week warning that humans are destroying nature at such a rate that life on Earth is at risk. When the report came out, it naturally {{26}} headlines. But obviously it didn’t hijack the news agenda in the manner of a major terrorist attack or {{27}} of war. The report from the Intergovernmental Science-Policy Platform on Biodiversity and Ecosystem Services (IPBES ) is clear on what's at {{28}} and what needs to change. IPBES chair Robert Watson says the “ {{29}} evidence” an presents “ ominous (凶兆的) picture” . “The health of ecosystems on which we and all other species depend is {{30}} more rapidly than ever, ” Robert Watson said. We are {{31}} the very foundations of our economies , live-lihoods ,food security , health and quality of life worldwide. '' The report says it\"s not too late if we make\" transformative change” 一fundamental, system-wide reorganization — at every level from local to global , and we need to focus on how to make that happen. First , don't indulge in despair , because despair leads to inertia and doing nothing means certain {{32}} . Every action to save nature will improve our collective and personal futures and the only way to respond to a threat of this scale is with {{33}} action rooted in headstrong optimism- Second , we need relentless focus , just like when paramedics ( 救护人员) arrive on a scene and use the concept of triage(伤员 鉴别分类)\"to ensure the most {{34}} cases get treated first. Saving the natural world needs that kind of thinking. We don't have the {{35}} to do everything at once . We need to make hard choices.",
    "bank": [
     {
      "letter": "A",
@@ -23577,7 +23566,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: there are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A) , B) , C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One People often discuss the dangers of too much stress , but lately a very different view of stress is gaining popularity: this view of stress , held by members of the positive stress movement , argues that stress might actually be beneficial The positive stress movement is made up of people such as Zachary Rapp who are looking for an edge in a competitive world, and Rapp's routine is a good example of followers of the movement. He wakes up most mornings at dawn, goes for a run, sips black coffee while ripping through emails, and then steps into a freezing cold shower. This is a routine designed to reduce the stress of running simultaneously three different health and biotechnology companies for 18 hours a day. Although Rapp's practices may sound extreme, he is part of a growing movement, consisting largely of tech industry workers who claim that such radical tactics will help them live better and longer. Inspired by influential figures in different fields, including entertainers, athletes, entrepreneurs and scientists, positive stress practitioners seek out some combination of extreme temperatures, restrictive diets, punishing exercise routines and general discomfort. Rapp argues that positive stress keeps him balanced. In addition to running and freezing showers, Rapp uses ice baths, hot yoga, and unconventional eating practices such as climinating dairy , sugar , alcohol and various other foods high in carbohydrates . He believes that these practices? which put stress on his body, actually make him feel less stress from work. However, Rapp does not credit anyone in particular for his choices: he said he started using these methods in college 7 where he got into the habit of taking ice baths to recover from sports. He got back into it while trying to get his three companies off the ground. Rapp works long hours and sleeps only five to seven hours a night but he said he only gets sick once a year. For him, the difference between day-to-day stress, like the kind we feel when moving apartments, and positive stress is that the latter involves pushing the body to extremes and forcing it to build up a tolerance. One thought leader in the positive stress world is Dutch extreme athlete Wim Hof, who earned the name\" ice man\" for his ability to withstand severe cold using deep breathing exercises. Hof's ideas have become popular among tech industry elites and, thanks to Hof, cold showers are now a trend ; indeed , some even call it a form of therapy. But it is important to note that not everyone agrees with these practitioners ; indeed, some medical professionals argue that positive stress is not for everyone , and that it might even be dangerous for people who are unhealthy or older.",
+    "passage": "People often discuss the dangers of too much stress , but lately a very different view of stress is gaining popularity: this view of stress , held by members of the positive stress movement , argues that stress might actually be beneficial The positive stress movement is made up of people such as Zachary Rapp who are looking for an edge in a competitive world, and Rapp's routine is a good example of followers of the movement. He wakes up most mornings at dawn, goes for a run, sips black coffee while ripping through emails, and then steps into a freezing cold shower. This is a routine designed to reduce the stress of running simultaneously three different health and biotechnology companies for 18 hours a day. Although Rapp's practices may sound extreme, he is part of a growing movement, consisting largely of tech industry workers who claim that such radical tactics will help them live better and longer. Inspired by influential figures in different fields, including entertainers, athletes, entrepreneurs and scientists, positive stress practitioners seek out some combination of extreme temperatures, restrictive diets, punishing exercise routines and general discomfort. Rapp argues that positive stress keeps him balanced. In addition to running and freezing showers, Rapp uses ice baths, hot yoga, and unconventional eating practices such as climinating dairy , sugar , alcohol and various other foods high in carbohydrates . He believes that these practices? which put stress on his body, actually make him feel less stress from work. However, Rapp does not credit anyone in particular for his choices: he said he started using these methods in college 7 where he got into the habit of taking ice baths to recover from sports. He got back into it while trying to get his three companies off the ground. Rapp works long hours and sleeps only five to seven hours a night but he said he only gets sick once a year. For him, the difference between day-to-day stress, like the kind we feel when moving apartments, and positive stress is that the latter involves pushing the body to extremes and forcing it to build up a tolerance. One thought leader in the positive stress world is Dutch extreme athlete Wim Hof, who earned the name\" ice man\" for his ability to withstand severe cold using deep breathing exercises. Hof's ideas have become popular among tech industry elites and, thanks to Hof, cold showers are now a trend ; indeed , some even call it a form of therapy. But it is important to note that not everyone agrees with these practitioners ; indeed, some medical professionals argue that positive stress is not for everyone , and that it might even be dangerous for people who are unhealthy or older.",
     "questions": [
      {
       "no": 46,
@@ -23634,7 +23623,7 @@ window.CET6_PAPERS = [
        "Its true effect remains to be verified.",
        "Its side effect should not be ignored.",
        "Its effect varies considerably from person to person.",
-       "Its practitioners should not take it as a form of therapy. Passage Two"
+       "Its practitioners should not take it as a form of therapy."
       ],
       "answer": "C",
       "analysis": ""
@@ -23775,7 +23764,7 @@ window.CET6_PAPERS = [
         "Her persistence",
         "Her experience",
         "Her competence",
-        "Her confidence Directions: Answer the questions 5 to 8 based on the following conversation."
+        "Her confidence"
        ],
        "answer": "",
        "analysis": ""
@@ -23803,7 +23792,7 @@ window.CET6_PAPERS = [
        "options": [
         "All the roles are played by famous actors and actresses.",
         "It is based on the real-life experiences of some celebrities.",
-        "Its plots and events reveal a lot about Frankie&#39;s actual life.",
+        "Its plots and events reveal a lot about Frankie's actual life.",
         "It is written, directed, edite d and produced by Frankie himself."
        ],
        "answer": "D",
@@ -23828,7 +23817,7 @@ window.CET6_PAPERS = [
         "It has drawn criticisms from scientists.",
         "It has been showing for over a decade.",
         "It is a ridiculous piece of satire.",
-        "It is against common sense. Directions: Answer the questions 9 to 11 based on the following passage."
+        "It is against common sense."
        ],
        "answer": "",
        "analysis": ""
@@ -23869,7 +23858,7 @@ window.CET6_PAPERS = [
         "It prevents us from worrying.",
         "It slows down our aging process.",
         "It enables us to accomplish more in life.",
-        "It provides us with more chances to learn. Directions: Answer the questions 12 to 15 based on the following passage."
+        "It provides us with more chances to learn."
        ],
        "answer": "",
        "analysis": ""
@@ -23896,7 +23885,7 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "To find how happiness relates to daydreaming.",
-        "To observe how one&#39;s mind affects one&#39;s behavior.",
+        "To observe how one's mind affects one's behavior.",
         "To see why daydreaming impacts what one is doing.",
         "To study the relation between heal th and daydreaming."
        ],
@@ -23922,7 +23911,7 @@ window.CET6_PAPERS = [
         "Subjects with clear goals in mind outperformed those without clear goals.",
         "The difference in performance between the two groups was insignificant.",
         "Non-daydreamers were more focused on their tasks than daydreamers.",
-        "Daydreamers did better than non-daydreamers in task performance. Directions: Answer the questions 16 to 18 based on the following recording."
+        "Daydreamers did better than non-daydreamers in task performance."
        ],
        "answer": "",
        "analysis": ""
@@ -23963,7 +23952,7 @@ window.CET6_PAPERS = [
         "Wood was harmonious with nature.",
         "Wooden buildings kept the cold out.",
         "Timber was abundant in Scandinavia.",
-        "The Vikings liked wooden strctures. Directions: Answer the questions 19 to 21 based on the following recording."
+        "The Vikings liked wooden strctures."
        ],
        "answer": "",
        "analysis": ""
@@ -24001,10 +23990,10 @@ window.CET6_PAPERS = [
        "no": 21,
        "stem": "",
        "options": [
-        "Infants&#39;facial expressions.",
+        "Infants'facial expressions.",
         "Babies emotions.",
-        "Babies&#39; interaction with adult.",
-        "Infants&#39; behaviors. Directions: Answer the questions 22 to 25 based on the following recording."
+        "Babies' interaction with adult.",
+        "Infants' behaviors."
        ],
        "answer": "A",
        "analysis": ""
@@ -24018,7 +24007,7 @@ window.CET6_PAPERS = [
        "no": 22,
        "stem": "",
        "options": [
-        "It may harm the culture of today&#39;s workplace.",
+        "It may harm the culture of today's workplace.",
         "It may hinder individual career advancement.",
         "It may result in unwillingness to take risks.",
         "It may put too much pressure on team members."
@@ -24067,7 +24056,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) The persistent haze over many of our cities is a reminder of the polluted air that we breathe. Over 80% of the worlds urban population is breathing air that fails to meet World Health Organisation sidelines, and an estimated 4.5 million people died {{26}} from outdoor air pollution in 2015. Globally, urban populations are expected to double in the next 40 years, and an extra 2 billion people will need new places to live, as well as services and ways to move around their cities. What is more important, the decisions that we make now about the design of our cities will {{27}} the everyday lives and health of the coming generations. So what would a smog-free, or at least low-pollution, city be like? Traffic has become {{28}} with air pollution, and many countries intend to ban the sale of petrol and diesel cars in the next two decades. But simply {{29}} to electric cars will not mean pollution-free cities. The level of emissions they cause will depend on how the electricity to run them is {{30}} , while brakes, tyres and roads all create tiny airborne {{31}} as they wear out. Across the developed world, car use is in decline as more people move to city centres, while young people especially are {{32}} for other means of travel. Researchers are already asking if motor vehicle use has reached its {{33}} and will decline, but transport planners have yet to catch up with this {{34}} , instead of laying new roads to tackle traffic jams. As users of London's orbital M25 motorway will know, new roads rapidly fill with more traffic. In the US, studies have shown that doubling the size a road can {{35}} double the traffic, taking us back to the starting point. A.alternate B.crown C.determine D.generated E.locating F.merged G.miniatures H.opting I.particles J.peak K.prematurely L.simply M.switching N.synonymous O.trend Why more Farmers Are Switching to grass-Fed meat and dairy [A]Though he didn't come from a farming family, from a young age Tim Joseph was fascinated by the idea of living off the land. Reading magazines like The Stockman Grass Farmer and Graze, he \"got hooked on the idea of grassfed agriculture—that all energy and wealth comes from the sun,” he explains, \"and the shorter the distance between the sun and the end product, \" the higher the profit to the farmer. [B]Joseph wanted to put this theory to the test, so in 2009, he and his wife Laura launched Maple Hill Creamery, an organic, all grass-fed yogurt company in upstate New York. He quickly learned what the market has demonstrated: Demand for grass-fed products currently outstrips supply. Grass-fed beef is enjoying a 25 to {{30}} percent annual growth rate, while sales of grass-fed yogurt and kefir have in the last year increased by over 38 percent, compared with a drop of just under percent in the total yogurt and kefir market, according to natural and organic market research company SPINS. Joseph's top priority became getting his hands on enough grass-fed milk to keep customers satisfied, since his own 64-cow herd wasn't going to suffice. [C]His first partnership was with Paul and Phyllis Van Amburgh, owners of the Sharon Springs, N.Y., farm Dharma Lea. The Van Amburghs, too, were true believers in grass-fed. In addition to supplying milk from their own 85-head herd they began to help other farmers in the area convert from conventional to certified organic and grass-fed in order to enter the Maple hill supply chain. Since 2010, the couple has helped close to 125 small dairy farms convert to grass-fed, with more than 80 percent of those farms coming on board during the last two years. [D] All this conversion has helped Maple Hill grow 40 to 50 percent every year since it began, says Joseph, with no end in sight. Joseph has learned that a farmer has to have a certain mindset to successfully convert. But convincing open-minded dairy people is actually not that hard, when you look at the economics. Grass-fed milk can fetch up two-and-a-half times the price of conventional milk. Another factor is the squeeze that conventional dairy farmers have felt as the price of grain they feed their cows has gone up, tightening their profit margins. By replacing expensive grain feed with regenerative management practices grazing animals on grasses coaxed from the pastureland's latent seed bank, and fertilized by the cows' own manure—grass-fed farmers are completely insulated from spikes in the price of feed. [E] Champions of this type of regenerative grazing also point to its animal welfare, climate and health benefits: Grass-fed animals live longer out of confinement. Grazing herds stimulate microbial activity in the soil, helping to capture water and sequester carbon. And grass-fed dairy and meat have been shown to be higher in certain nutrients and healthy fats. [F] In the grass-fed system, farmers are also not subject to the wildly fluctuating milk prices of the international commodity market. The unpredictability of global demand and the lag-time it takes to add more cows to a herd to meet demand can result in events like the recent cheese glut. Going grass-fed is a \"safe refuge, \" says Joseph, a way for \"family-scale farms to stay viable.” \"Usually a farmer will get to the point where financially, what they're doing is not working, says Paul Van Amburgh. That's when they call Maple Hill. If the farm is well managed,has enough land, and the desire to convert is sincere, a relationship can begin. Through regular regional educational meetings, a large annual meeting, individual farm visits and thousands of phone calls, the Van Amburghs pass on the principles of pasture management. Maple Hill signs a contract pledging to buy the farmer's milk at a guaranteed base price plus quality premiums and incentives for higher protein, butterfat and other solids. [G] While Maple Hill’s conversion program is unusually hands-on and comprehensive (Joseph calls sharing his knowledge network through peer-to-peer learning \"a core piece of our culture\"), it is just one of a growing number of businesses committed to slowly changing the way America farms. Last summer, Massachusetts grass-fed beef advocate Ridge Shinn launched Big Picture Beef, a network of small grass-fed beef farms in New England and New York that is projected to bring to market 2,500 head of cattle from more than 125 producers this year. Early indications are that Shinn will have no shortage of farm members. Since he began to informally announce the network at farming conferences and on social media, he's received a steady stream of inquiries from interested farmers. [H] Shinn says he will provide services ranging from formal seminars to on-farm workshops on holistic management, to\"one-on-one hand-holding and an almost 24/7 phone hotline\" for farmers who are converting. In exchange, he guarantees an above-market price for each animal and, for maximum traceability, a calf-to-customer electronic ear tag ID system like that used in the European Union. [I] Though advocates portray grass-fed products as a win-win situation for all, they do have downsides. Price, for one: Joseph says his products are priced 10 to 20 percent above organic versions, but depending on the product chosen, compared to non-organic conventional yogurt, consumers could pay a premium of {{30}} to 50 percent or more for grass-fed. As for the meat, Shinn says his grass-fed hamburger will be priced 20 to 25 percent over the conventional alternative. But a peek at the prices on online grocer Fresh Direct suggests a grass-fed premium of anywhere from {{35}} to 60 percent. [J] And not every farmer has the option of going grass-fed: For both beef and dairy production, it requires, at least in the beginning, more pastureland. Grass-fed beef production tends to be more labor intensive as well. But Shinn counters that if you factor in the hidden cost of government corn subsidies, environment degradation, and decreased human health and animal welfare, grass-fed is the more cost-effective model. \"The sun provides the lowest cost of production and the cheapest meat, \"he says. [K] Another grass-fed booster spurring farmers to convert is EPIC, which makes meat-based protein bars. Founders Taylor Collins and his wife, Katie Forrest, used to be vegan endurance athletes; now they're advocates of grass-fed meat. Very soon after launching EPIC's most successful product - the Bison Bacon Cranberry Bar - Collins and Forrest found they 'd exhausted their sources for bison raised exclusively on pasture. [L] But after General Mills bought EPIC in 2016, Collins and Forrest suddenly had sources they needed to expand their supply chain. So the company teamed up with Wisconsin-based rancher Northstar Bison. EPIC fronted the money for the purchase of S2.5 million worth of young bison that will be raised according to its grass-fed protocols, with a guaranteed purchase price.",
+   "passage": "The persistent haze over many of our cities is a reminder of the polluted air that we breathe. Over 80% of the worlds urban population is breathing air that fails to meet World Health Organisation sidelines, and an estimated 4.5 million people died {{26}} from outdoor air pollution in 2015. Globally, urban populations are expected to double in the next 40 years, and an extra 2 billion people will need new places to live, as well as services and ways to move around their cities. What is more important, the decisions that we make now about the design of our cities will {{27}} the everyday lives and health of the coming generations. So what would a smog-free, or at least low-pollution, city be like? Traffic has become {{28}} with air pollution, and many countries intend to ban the sale of petrol and diesel cars in the next two decades. But simply {{29}} to electric cars will not mean pollution-free cities. The level of emissions they cause will depend on how the electricity to run them is {{30}} , while brakes, tyres and roads all create tiny airborne {{31}} as they wear out. Across the developed world, car use is in decline as more people move to city centres, while young people especially are {{32}} for other means of travel. Researchers are already asking if motor vehicle use has reached its {{33}} and will decline, but transport planners have yet to catch up with this {{34}} , instead of laying new roads to tackle traffic jams. As users of London's orbital M25 motorway will know, new roads rapidly fill with more traffic. In the US, studies have shown that doubling the size a road can {{35}} double the traffic, taking us back to the starting point. A.alternate B.crown C.determine D.generated E.locating F.merged G.miniatures H.opting I.particles J.peak K.prematurely L.simply M.switching N.synonymous O.trend Why more Farmers Are Switching to grass-Fed meat and dairy [A]Though he didn't come from a farming family, from a young age Tim Joseph was fascinated by the idea of living off the land. Reading magazines like The Stockman Grass Farmer and Graze, he \"got hooked on the idea of grassfed agriculture—that all energy and wealth comes from the sun,” he explains, \"and the shorter the distance between the sun and the end product, \" the higher the profit to the farmer. [B]Joseph wanted to put this theory to the test, so in 2009, he and his wife Laura launched Maple Hill Creamery, an organic, all grass-fed yogurt company in upstate New York. He quickly learned what the market has demonstrated: Demand for grass-fed products currently outstrips supply. Grass-fed beef is enjoying a 25 to {{30}} percent annual growth rate, while sales of grass-fed yogurt and kefir have in the last year increased by over 38 percent, compared with a drop of just under percent in the total yogurt and kefir market, according to natural and organic market research company SPINS. Joseph's top priority became getting his hands on enough grass-fed milk to keep customers satisfied, since his own 64-cow herd wasn't going to suffice. [C]His first partnership was with Paul and Phyllis Van Amburgh, owners of the Sharon Springs, N.Y., farm Dharma Lea. The Van Amburghs, too, were true believers in grass-fed. In addition to supplying milk from their own 85-head herd they began to help other farmers in the area convert from conventional to certified organic and grass-fed in order to enter the Maple hill supply chain. Since 2010, the couple has helped close to 125 small dairy farms convert to grass-fed, with more than 80 percent of those farms coming on board during the last two years. [D] All this conversion has helped Maple Hill grow 40 to 50 percent every year since it began, says Joseph, with no end in sight. Joseph has learned that a farmer has to have a certain mindset to successfully convert. But convincing open-minded dairy people is actually not that hard, when you look at the economics. Grass-fed milk can fetch up two-and-a-half times the price of conventional milk. Another factor is the squeeze that conventional dairy farmers have felt as the price of grain they feed their cows has gone up, tightening their profit margins. By replacing expensive grain feed with regenerative management practices grazing animals on grasses coaxed from the pastureland's latent seed bank, and fertilized by the cows' own manure—grass-fed farmers are completely insulated from spikes in the price of feed. [E] Champions of this type of regenerative grazing also point to its animal welfare, climate and health benefits: Grass-fed animals live longer out of confinement. Grazing herds stimulate microbial activity in the soil, helping to capture water and sequester carbon. And grass-fed dairy and meat have been shown to be higher in certain nutrients and healthy fats. [F] In the grass-fed system, farmers are also not subject to the wildly fluctuating milk prices of the international commodity market. The unpredictability of global demand and the lag-time it takes to add more cows to a herd to meet demand can result in events like the recent cheese glut. Going grass-fed is a \"safe refuge, \" says Joseph, a way for \"family-scale farms to stay viable.” \"Usually a farmer will get to the point where financially, what they're doing is not working, says Paul Van Amburgh. That's when they call Maple Hill. If the farm is well managed,has enough land, and the desire to convert is sincere, a relationship can begin. Through regular regional educational meetings, a large annual meeting, individual farm visits and thousands of phone calls, the Van Amburghs pass on the principles of pasture management. Maple Hill signs a contract pledging to buy the farmer's milk at a guaranteed base price plus quality premiums and incentives for higher protein, butterfat and other solids. [G] While Maple Hill’s conversion program is unusually hands-on and comprehensive (Joseph calls sharing his knowledge network through peer-to-peer learning \"a core piece of our culture\"), it is just one of a growing number of businesses committed to slowly changing the way America farms. Last summer, Massachusetts grass-fed beef advocate Ridge Shinn launched Big Picture Beef, a network of small grass-fed beef farms in New England and New York that is projected to bring to market 2,500 head of cattle from more than 125 producers this year. Early indications are that Shinn will have no shortage of farm members. Since he began to informally announce the network at farming conferences and on social media, he's received a steady stream of inquiries from interested farmers. [H] Shinn says he will provide services ranging from formal seminars to on-farm workshops on holistic management, to\"one-on-one hand-holding and an almost 24/7 phone hotline\" for farmers who are converting. In exchange, he guarantees an above-market price for each animal and, for maximum traceability, a calf-to-customer electronic ear tag ID system like that used in the European Union. [I] Though advocates portray grass-fed products as a win-win situation for all, they do have downsides. Price, for one: Joseph says his products are priced 10 to 20 percent above organic versions, but depending on the product chosen, compared to non-organic conventional yogurt, consumers could pay a premium of {{30}} to 50 percent or more for grass-fed. As for the meat, Shinn says his grass-fed hamburger will be priced 20 to 25 percent over the conventional alternative. But a peek at the prices on online grocer Fresh Direct suggests a grass-fed premium of anywhere from {{35}} to 60 percent. [J] And not every farmer has the option of going grass-fed: For both beef and dairy production, it requires, at least in the beginning, more pastureland. Grass-fed beef production tends to be more labor intensive as well. But Shinn counters that if you factor in the hidden cost of government corn subsidies, environment degradation, and decreased human health and animal welfare, grass-fed is the more cost-effective model. \"The sun provides the lowest cost of production and the cheapest meat, \"he says. [K] Another grass-fed booster spurring farmers to convert is EPIC, which makes meat-based protein bars. Founders Taylor Collins and his wife, Katie Forrest, used to be vegan endurance athletes; now they're advocates of grass-fed meat. Very soon after launching EPIC's most successful product - the Bison Bacon Cranberry Bar - Collins and Forrest found they 'd exhausted their sources for bison raised exclusively on pasture. [L] But after General Mills bought EPIC in 2016, Collins and Forrest suddenly had sources they needed to expand their supply chain. So the company teamed up with Wisconsin-based rancher Northstar Bison. EPIC fronted the money for the purchase of S2.5 million worth of young bison that will be raised according to its grass-fed protocols, with a guaranteed purchase price.",
    "bank": [
     {
      "letter": "A",
@@ -24337,7 +24326,7 @@ window.CET6_PAPERS = [
       "options": [
        "They want their children to participate even though they don’t see much benefit.",
        "They don’t want their kids to participate but find it hard to keep them from going.",
-       "They don&#39;t want their kids to miss any chance to broaden their horizons despite.",
+       "They don't want their kids to miss any chance to broaden their horizons despite.",
        "They want their children to experience adventures but they don’t want them to run risks."
       ],
       "answer": "A",
@@ -24350,7 +24339,7 @@ window.CET6_PAPERS = [
        "Bringing a community together with ingenuity.",
        "Resolving the existing discrepancies in society.",
        "Avoiding creating new gaps among students.",
-       "Giving poor students preferential treatment. Rising temperatures and overfishing in the pristine （未受污染的） waters around the Antarctic could see King penguin populations pushed to the brink of extinction by the end of the century, according to a new study. The study’s report states that as global warming transforms the environment in the world’s last great wilderness, 70 percent of king penguins could either disappear or be forced to find new breeding grounds. Co-author Céline Le Bohec, from the University of Strasbourg in France, warned: “If there’re no actions aimed at halting or controlling global warming, and the pace of the current human-induced changes such as climate change and overfishing stays the same, the species may soon disappear.” The findings come amid growing concern over the future of the Antarctic. Earlier this month a separate study found that a combination of climate change and industrial fishing is threatening the krill （ 磷 虾 ） population in Antarctic waters, with a potentially disastrous impact on whales, seals and penguins. But today’s report is the starkest warning yet of the potentially devastating impact of climate change and human exploitation on the Antarctic’s delicate ecosystems. Le Bohec said,“Unless current greenhouse gas emissions drop, 70 percent of king penguins—1.1 million breeding pairs—will be forced to relocate their breeding grounds, or face extinction by 2100.” King penguins are the second-largest type of penguin and only breed on specific isolated islands in the Southern Ocean where there is no ice cover and easy access to the sea. As the ocean warms, a body of water called the Antarctic Polar Front—an upward movement of nutrient-rich sea that supports a huge abundance of marine life—is being pushed further south. This means that king penguins, which feed on fish and krill in this body of water, have to travel further to their feeding grounds, leaving their hungry chicks for longer. And as this distance between their breeding grounds and their food grows, entire colonies could be wiped out. Le Bohec said,“The plight of the king penguin should serve as a warning about the future of entire marine environment in the Antarctic. Penguins, like other seabirds and marine mammals, occupy higher levels in the food chain and they are what we call bio-indicators of their ecosystems.” Penguins are sensitive indicators of changes in marine ecosystems. As such, they are key species for understanding and predicting impacts of global change on Antarctic and sub-Antarctic marine ecosystems. The report found that although some king penguins may be able to relocate to new breeding grounds closer to their retreating food source, suitable new habitats would be scarce. Only a handful of islands in the Southern Ocean are suitable for sustaining large breeding colonies."
+       "Giving poor students preferential treatment."
       ],
       "answer": "C",
       "analysis": ""
@@ -24400,7 +24389,7 @@ window.CET6_PAPERS = [
       "no": 54,
       "stem": "What happens when sea levels rise in the Antarctic?",
       "options": [
-       "Many baby king penguins can&#39;t have food in time.",
+       "Many baby king penguins can't have food in time.",
        "Many king penguins could no longer live on krill.",
        "Whales will invade king penguins’ breeding grounds.",
        "Whales will have to travel long distances to find food."
@@ -24517,10 +24506,10 @@ window.CET6_PAPERS = [
        "no": 6,
        "stem": "",
        "options": [
-        "Her previous debt hadn&#39;t been cleared yet.",
+        "Her previous debt hadn't been cleared yet.",
         "Her credit history was considered poor.",
         "She had apparently asked for too much.",
-        "She didn&#39;t pay her mortgage in time."
+        "She didn't pay her mortgage in time."
        ],
        "answer": "C",
        "analysis": ""
@@ -24544,7 +24533,7 @@ window.CET6_PAPERS = [
         "Seek advice from an expert about fundraising.",
         "Ask for smaller loans from different lenders.",
         "Build up her own finances step by step.",
-        "Revise her business proposal carefully. Directions: Answer the questions 9 to 11 based on the following passage."
+        "Revise her business proposal carefully."
        ],
        "answer": "A",
        "analysis": ""
@@ -24585,7 +24574,7 @@ window.CET6_PAPERS = [
         "It saves a lot of electricity.",
         "It needs little maintenance.",
         "It causes hardly any pollution.",
-        "It loosens soil while weeding. Directions: Answer the questions 12 to 15 based on the following passage."
+        "It loosens soil while weeding."
        ],
        "answer": "C",
        "analysis": ""
@@ -24602,7 +24591,7 @@ window.CET6_PAPERS = [
         "It has turned certain insects into a new food source.",
         "It has started on expand business outside the UK.",
         "It has imported some exotic foods from overseas.",
-        "It has joined hands with Sainsbury&#39;s to sell pet insects."
+        "It has joined hands with Sainsbury's to sell pet insects."
        ],
        "answer": "B",
        "analysis": ""
@@ -24638,7 +24627,7 @@ window.CET6_PAPERS = [
         "It is environmentally friendly.",
         "It is a promising industry.",
         "It requires new technology.",
-        "It saves huge amounts of labour. Directions: Answer the questions 16 to 18 based on the following recording."
+        "It saves huge amounts of labour."
        ],
        "answer": "B",
        "analysis": ""
@@ -24679,7 +24668,7 @@ window.CET6_PAPERS = [
         "Auditory aids are as important as visual aids.",
         "Visual aids are helpful to all types of learners.",
         "Reading plain texts is more effective than viewing pictures.",
-        "Scientific concepts are hard to understand without visual app. Directions: Answer the questions 19 to 21 based on the following recording."
+        "Scientific concepts are hard to understand without visual app."
        ],
        "answer": "B",
        "analysis": ""
@@ -24717,10 +24706,10 @@ window.CET6_PAPERS = [
        "no": 21,
        "stem": "",
        "options": [
-        "Loss of workers&#39; personal dignity.",
-        "Deprivation of workers&#39; creativity.",
-        "Deterioration of workers&#39; mental health.",
-        "Unequal distribution of working hours. Directions: Answer the questions 22 to 25 based on the following recording."
+        "Loss of workers' personal dignity.",
+        "Deprivation of workers' creativity.",
+        "Deterioration of workers' mental health.",
+        "Unequal distribution of working hours."
        ],
        "answer": "A",
        "analysis": ""
@@ -24746,7 +24735,7 @@ window.CET6_PAPERS = [
        "no": 23,
        "stem": "",
        "options": [
-        "The city&#39;s airports are outdated.",
+        "The city's airports are outdated.",
         "The city had just been reunified.",
         "The city wanted to boost its economy.",
         "The city wanted to attract more tourists."
@@ -24783,7 +24772,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) The number of devices you can talk to is multiplying—first it was your phone,then your car, and now you can tell your kitchen appliance what to do. But even without gadgets that understand our spoken commands, research suggests that, as bizarre as it sounds, under certain {{26}} , people regularly ascribe human traits to everyday objects. Sometimes we see things as human because we are {{27}} . In one experiment,people who reported feeling isolated were more likely than others to attribute {{28}} to various gadgets. In turn, feeling close to objects can {{29}} loneliness. When college students were reminded of a time they had been {{30}} in a social setting they compensated by exaggerating their number of friends—unless they were first given tasks that caused them to interact with their phone as if it had human qualities. The phone {{31}} stood in for real friends. At other times, we personify products on an effort to understand them. One study found that three in four respondents yelled at their computer. Further,the more their computer gave them problems, the more likely the respondents were to report that it had its own \"beliefs and {{32}} \". So how do people assigh traits to an object? In part, we rely on looks. On humans, wide faces are {{33}} with dominance. Similarly, people rated cars, clocks and watches with wide faces as more dominant-looking than narrowfaced ones,andpreferred them—especially in {{34}} situations. An analysis of car sales in Germany found that cars with grilles(护栅)that were up turned like smiles sold best. The purchasers saw this {{35}} as increasing a car's friendliness. A.alleviate B.apparently C.arrogant D.associated E.circumstances F.competitive G.conceded H.consciousness I.desires J.excluded K.feature L.lonely M.separate N.spectacularly O.warrant How Much Protein Do You Really Need? [A] The marketing is enticing: Get stronger muscles and healthier bodies with minimal effort by adding protein powder to your morning shake or juice drink. Or grab a protein bar at lunch or for a quick snack. Today, you can find protein supplements everywhere-online, at the pharmacy grocery store, or health food store. They come in powders, pills, and bars. With more than $12 billion in sales this year, the industry is booming and, according to the market research company, Grand View Research, is on track to sell billions more by 2025. But do we really need all this supplemental protein? It depends. There are pros, cons and some ho-hums to consider. [B] For starters, protein is critical for every cell in our body. It helps build nails, hair, bones, and muscles. It can also help you feel fuller longer than eating foods without protein. And, unlike nutrients that are found only in a few foods, protein is pretty much ubiquitous. \"The typical American diet is a lot higher in protein than a lot of us think, \"says registered dietitian Angela Pipitone with Johns Hopkins McKusick-Nathans Institute of Genetic Medicine. She says it's in foods many of us expect, such as beef, chicken, and other types of meat and dairy. But it's also in foods that may not come immediately to mind like vegetables, fruit, beans and grains. [C] The U.S. government's recommended daily allowance (RDA) for the average adult is 50 to 60 grams of protein a day. This may sound like a lot, but Pipitone says: “We get bits of protein here and there and that really adds up throughout the day. \"Take, for example, breakfast. If you ate two eggs topped with a little bit of cheese and an orange on the side, you already have 22 grams of protein. Each egg gives you 7 grams; the cheese gives you around 6 grams and the orange - about 2 grams. Add a lunch of chicken, rice, and broccoli, and you are already over the recommended 50 grams. \"You can get enough protein and meet the RDA before you even get to dinner, says Pipitone. [D]So if it's so easy to get your protein in food, why add more in the form of powders, snack bars or a boost at your local juice bar? No need to, says Pipitone because, in fact, most of us already get enough protein in our diet. “Whole foods are always the best option rather than adding supplements,” she says, noting the FDA does not regulate supplements as stringently as foods or drugs, so there could be less protein, more sugar, and some additives you wouldn’t expect, such as caffeine and even steroids. [E]If you are considering a supplement, read the list of ingredients, she says although this is not always foolproof. \"I’ve seen very expensive protein supplements that claim to be high quality but they might not really be beneficial for the average healthy adult,” she says. \"It could just be a waste of money.” [F]But there are certain situations that do warrant extra protein. \"Anytime you're in an anabolic state or building muscle,” Pipitone says, such as if you're an extreme endurance athlete, training for a marathon, or you're a body builder. If you're moderately exercising for 150 minutes a week, as the Centers for Disease Control and Prevention recommends, or less than that, you're probably not an extreme athlete. Extreme athletes expend lots of energy breaking down and repairing and building muscles. Protein can give them the edge they need to speed along that process. [G] Vegans can benefit from protein supplements since they do not eat animal-based protein sources like meat, dairy, or eggs. And, for someone always on-the-go who may not have time for a meal, a protein snack bar can be a good option for occasional meal replacement. Also, individuals recovering from surgery or an injury can also benefit from extra protein. So, too, can older people. At around age 60, \"muscles really start to break down, \" says Kathryn Starr, an aging researcher at Duke University School of Medicine,\" and because of that, in addition to the fact that as we get older our body's ability to break down protein is reduced, the protein needs of an older adult actually increases.\" [H] In fact, along with her colleague Connie Bales, Starr recently conducted a small study that found that adding extra protein foods to the diet of obese older individuals who were trying to lose weight strengthened their muscles. Participants in the study were separated into two groups—one group was asked to eat {{30}} grams of protein per meal in the form of whole foods. That meant they were eating 90 grams of protein a day. The other group—the control group—was put on a typical low-calorie diet with about 50 to 60 grams of protein a day. [I] After six months, researchers found the high protein group had significantly improved their muscle function - almost twice as much as the control group. “They were able to walk faster, had improved balance, and were also able to get up out of a chair faster than the control group,” Starr says. All 67 participants were over 60 years of age, and both groups lost about the same amount of weight. Starr is now looking into whether high-protein diets also improve the quality of the muscle itself in seniors. She's using CT scans to measure muscle size and fat, and comparing seniors on a high-protein diet to those on regular diets. She says her findings should be available in a couple of months. [J]In the meantime, 70-year-old Corliss Keith, who was in the high protein group in Starr's latest study, says she feels a big difference. \"I feel excellent, \"she says, \"I feel like I have a different body, I have more energy, I'm stronger.” She says she is able to take Zumba exercise classes three times a week, work out on the treadmill and take long, brisk walks. Keith also lost more than 15 pounds. \" I'm a fashionable person, so now I'm back in my three-inch heels,” she says. [K]As people age, researcher Starr says muscle strength is key to helping them stay strong and continue living on their own in their own home. “I feel very much alive now,\"says Keith, \"I feel like I could stay by myself until I'm 100.” [L]But can people overdo protein? Pipitone says you do have to be careful. Too much protein can cause nausea, cramps, headaches, fatigue, and bloating. Dehydration is also a risk when you eat too much protein. Pipitone says if you increase protein, you also have to increase your fluid intake. “I always tell people to make sure they're drinking enough fluids,” which for the average person is 60 to 70 ounces a day, which translates into eight 8-ounce glasses of water or liquid per day. [M]There have been some indications that extra protein makes the kidneys work harder which could be problematic for individuals with a history of kidney disease and for them, the supplements may increase the risk of kidney stones, she says. [N]Bottom Line: if you think you need more protein in your diet, consider these questions: Are you are an extreme athlete; are you recovering from injury or surgery; or are you are 60 years or older? If so, adding high protein foods like eggs and meat products to your diet can be beneficial. And, if you're not sure, it is always a good idea to check with your primary care provide.",
+   "passage": "The number of devices you can talk to is multiplying—first it was your phone,then your car, and now you can tell your kitchen appliance what to do. But even without gadgets that understand our spoken commands, research suggests that, as bizarre as it sounds, under certain {{26}} , people regularly ascribe human traits to everyday objects. Sometimes we see things as human because we are {{27}} . In one experiment,people who reported feeling isolated were more likely than others to attribute {{28}} to various gadgets. In turn, feeling close to objects can {{29}} loneliness. When college students were reminded of a time they had been {{30}} in a social setting they compensated by exaggerating their number of friends—unless they were first given tasks that caused them to interact with their phone as if it had human qualities. The phone {{31}} stood in for real friends. At other times, we personify products on an effort to understand them. One study found that three in four respondents yelled at their computer. Further,the more their computer gave them problems, the more likely the respondents were to report that it had its own \"beliefs and {{32}} \". So how do people assigh traits to an object? In part, we rely on looks. On humans, wide faces are {{33}} with dominance. Similarly, people rated cars, clocks and watches with wide faces as more dominant-looking than narrowfaced ones,andpreferred them—especially in {{34}} situations. An analysis of car sales in Germany found that cars with grilles(护栅)that were up turned like smiles sold best. The purchasers saw this {{35}} as increasing a car's friendliness. A.alleviate B.apparently C.arrogant D.associated E.circumstances F.competitive G.conceded H.consciousness I.desires J.excluded K.feature L.lonely M.separate N.spectacularly O.warrant How Much Protein Do You Really Need? [A] The marketing is enticing: Get stronger muscles and healthier bodies with minimal effort by adding protein powder to your morning shake or juice drink. Or grab a protein bar at lunch or for a quick snack. Today, you can find protein supplements everywhere-online, at the pharmacy grocery store, or health food store. They come in powders, pills, and bars. With more than $12 billion in sales this year, the industry is booming and, according to the market research company, Grand View Research, is on track to sell billions more by 2025. But do we really need all this supplemental protein? It depends. There are pros, cons and some ho-hums to consider. [B] For starters, protein is critical for every cell in our body. It helps build nails, hair, bones, and muscles. It can also help you feel fuller longer than eating foods without protein. And, unlike nutrients that are found only in a few foods, protein is pretty much ubiquitous. \"The typical American diet is a lot higher in protein than a lot of us think, \"says registered dietitian Angela Pipitone with Johns Hopkins McKusick-Nathans Institute of Genetic Medicine. She says it's in foods many of us expect, such as beef, chicken, and other types of meat and dairy. But it's also in foods that may not come immediately to mind like vegetables, fruit, beans and grains. [C] The U.S. government's recommended daily allowance (RDA) for the average adult is 50 to 60 grams of protein a day. This may sound like a lot, but Pipitone says: “We get bits of protein here and there and that really adds up throughout the day. \"Take, for example, breakfast. If you ate two eggs topped with a little bit of cheese and an orange on the side, you already have 22 grams of protein. Each egg gives you 7 grams; the cheese gives you around 6 grams and the orange - about 2 grams. Add a lunch of chicken, rice, and broccoli, and you are already over the recommended 50 grams. \"You can get enough protein and meet the RDA before you even get to dinner, says Pipitone. [D]So if it's so easy to get your protein in food, why add more in the form of powders, snack bars or a boost at your local juice bar? No need to, says Pipitone because, in fact, most of us already get enough protein in our diet. “Whole foods are always the best option rather than adding supplements,” she says, noting the FDA does not regulate supplements as stringently as foods or drugs, so there could be less protein, more sugar, and some additives you wouldn’t expect, such as caffeine and even steroids. [E]If you are considering a supplement, read the list of ingredients, she says although this is not always foolproof. \"I’ve seen very expensive protein supplements that claim to be high quality but they might not really be beneficial for the average healthy adult,” she says. \"It could just be a waste of money.” [F]But there are certain situations that do warrant extra protein. \"Anytime you're in an anabolic state or building muscle,” Pipitone says, such as if you're an extreme endurance athlete, training for a marathon, or you're a body builder. If you're moderately exercising for 150 minutes a week, as the Centers for Disease Control and Prevention recommends, or less than that, you're probably not an extreme athlete. Extreme athletes expend lots of energy breaking down and repairing and building muscles. Protein can give them the edge they need to speed along that process. [G] Vegans can benefit from protein supplements since they do not eat animal-based protein sources like meat, dairy, or eggs. And, for someone always on-the-go who may not have time for a meal, a protein snack bar can be a good option for occasional meal replacement. Also, individuals recovering from surgery or an injury can also benefit from extra protein. So, too, can older people. At around age 60, \"muscles really start to break down, \" says Kathryn Starr, an aging researcher at Duke University School of Medicine,\" and because of that, in addition to the fact that as we get older our body's ability to break down protein is reduced, the protein needs of an older adult actually increases.\" [H] In fact, along with her colleague Connie Bales, Starr recently conducted a small study that found that adding extra protein foods to the diet of obese older individuals who were trying to lose weight strengthened their muscles. Participants in the study were separated into two groups—one group was asked to eat {{30}} grams of protein per meal in the form of whole foods. That meant they were eating 90 grams of protein a day. The other group—the control group—was put on a typical low-calorie diet with about 50 to 60 grams of protein a day. [I] After six months, researchers found the high protein group had significantly improved their muscle function - almost twice as much as the control group. “They were able to walk faster, had improved balance, and were also able to get up out of a chair faster than the control group,” Starr says. All 67 participants were over 60 years of age, and both groups lost about the same amount of weight. Starr is now looking into whether high-protein diets also improve the quality of the muscle itself in seniors. She's using CT scans to measure muscle size and fat, and comparing seniors on a high-protein diet to those on regular diets. She says her findings should be available in a couple of months. [J]In the meantime, 70-year-old Corliss Keith, who was in the high protein group in Starr's latest study, says she feels a big difference. \"I feel excellent, \"she says, \"I feel like I have a different body, I have more energy, I'm stronger.” She says she is able to take Zumba exercise classes three times a week, work out on the treadmill and take long, brisk walks. Keith also lost more than 15 pounds. \" I'm a fashionable person, so now I'm back in my three-inch heels,” she says. [K]As people age, researcher Starr says muscle strength is key to helping them stay strong and continue living on their own in their own home. “I feel very much alive now,\"says Keith, \"I feel like I could stay by myself until I'm 100.” [L]But can people overdo protein? Pipitone says you do have to be careful. Too much protein can cause nausea, cramps, headaches, fatigue, and bloating. Dehydration is also a risk when you eat too much protein. Pipitone says if you increase protein, you also have to increase your fluid intake. “I always tell people to make sure they're drinking enough fluids,” which for the average person is 60 to 70 ounces a day, which translates into eight 8-ounce glasses of water or liquid per day. [M]There have been some indications that extra protein makes the kidneys work harder which could be problematic for individuals with a history of kidney disease and for them, the supplements may increase the risk of kidney stones, she says. [N]Bottom Line: if you think you need more protein in your diet, consider these questions: Are you are an extreme athlete; are you recovering from injury or surgery; or are you are 60 years or older? If so, adding high protein foods like eggs and meat products to your diet can be beneficial. And, if you're not sure, it is always a good idea to check with your primary care provide.",
    "bank": [
     {
      "letter": "A",
@@ -25048,9 +25037,9 @@ window.CET6_PAPERS = [
       "stem": "What do many studies find about people's feelings and thoughts?",
       "options": [
        "They may not suggest how a person is going to behave.",
-       "They are in a way consistent with a person&#39;s mentality.",
+       "They are in a way consistent with a person's mentality.",
        "They may not find expression in interpersonal relations.",
-       "They are in line with a person&#39;s behavior no matter what."
+       "They are in line with a person's behavior no matter what."
       ],
       "answer": "A",
       "analysis": ""
@@ -25059,7 +25048,7 @@ window.CET6_PAPERS = [
       "no": 49,
       "stem": "How come many people don't do what they believe is good?",
       "options": [
-       "They can&#39;t afford the time.",
+       "They can't afford the time.",
        "They have no idea how to.",
        "They are hypocritical.",
        "They lack willpower."
@@ -25071,10 +25060,10 @@ window.CET6_PAPERS = [
       "no": 50,
       "stem": "What is proposed as a strategy to change attitude?",
       "options": [
-       "Changing things that require one&#39;s immediate attention.",
-       "Starting to act in a way that embodies one&#39;s aspirations.",
-       "Adjusting one&#39;s behavior gradually over a period of time.",
-       "Considering ways of reducing one&#39;s psychological burdens. Industrial fishing for krill(磷虾) in the unspoilt waters around Antarctica is threatening the future of one of the worlds last great wildernesses, according to a new report. The study by Greenpeace analysed the movements of krill fishing vessels in the region and found they were increasingly operating &quot;in the immediate vicinity of penguin colonies and whale-feeding grounds&quot;.It also highlights incidents of fishing boats being involved in groundings, oil spills and accidents, which posed a serious threat to the Antarctic ecosystem. The report, published on Tuesday, comes amid growing concern about the impact of fishing and climate change on the Antarctic. A global campaign has been launched to create a network of ocean sanctuaries to protect the seas in the region and Greenpeace is calling for an immediate halt to fishing in areas being considered for sanctuary status. Frida Bengtsson from Greenpeace's Protect the Antarctic campaign said:\"If the krill industry wants to show it's a responsible player, then it should be voluntarily getting out of any area which is being proposed as an ocean sanctuary, and should instead be backing the protection of these huge tracts of the Antarctic.\" A global campaign has been launched to turn a huge tract of Antarctic seas into ocean sanctuaries protecting wildlife and banning not just krill fishing, but all fishing. One was created in the Ross Sea in 2016, another reserve is being proposed in a vast area of the Weddell Sea, and a third sanctuary is under consideration in the area west of the Antarctic Peninsula--a key krill fishing area. The Commission for the Conservation of Antarctic Marine Living Resources(CCAMLR) manages the seas around Antarctica. It will decide on the Weddell Sea sanctuary proposal at a conference in Australia in October, although a decision on the peninsula sanctuary is not expected until later. Keith Reid, a science manager at CCAMLR, said that the organisation sought\"a balance between protection, conservation and sustainable fishing in the Southern Ocean. He said although more fishing was taking place nearer penguin colonies it was often happening later in the season when these colonies were empty. The creation of a system of marine protected areas is a key part of ongoing scientific and policy discussions in CCAMLR, \" he added.\"Our long-term operation in the region depends on a healthy and thriving Antarctic marine ecosystem, which is why we have always had an open dialogue with the environmental non-governmental organisations. We strongly intend to continue this dialogue, including talks with Greenpeace, to discuss improvements based on the latest scientific data. We are not the ones to decide on the establishment of marine protected areas, but we hope to contribute positivelly with our knowledge and experience."
+       "Changing things that require one's immediate attention.",
+       "Starting to act in a way that embodies one's aspirations.",
+       "Adjusting one's behavior gradually over a period of time.",
+       "Considering ways of reducing one's psychological burdens."
       ],
       "answer": "B",
       "analysis": ""
@@ -25215,7 +25204,7 @@ window.CET6_PAPERS = [
         "Her persistence",
         "Her experience",
         "Her competence",
-        "Her confidence Directions: Answer the questions 5 to 8 based on the following conversation."
+        "Her confidence"
        ],
        "answer": "A",
        "analysis": ""
@@ -25243,7 +25232,7 @@ window.CET6_PAPERS = [
        "options": [
         "All the roles are played by famous actors and actresses.",
         "It is based on the real-life experiences of some celebrities.",
-        "Its plots and events reveal a lot about Frankie&#39;s actual life.",
+        "Its plots and events reveal a lot about Frankie's actual life.",
         "It is written, directed, edite d and produced by Frankie himself."
        ],
        "answer": "D",
@@ -25268,7 +25257,7 @@ window.CET6_PAPERS = [
         "It has drawn criticisms from scientists.",
         "It has been showing for over a decade.",
         "It is a ridiculous piece of satire.",
-        "It is against common sense. Directions: Answer the questions 9 to 11 based on the following passage."
+        "It is against common sense."
        ],
        "answer": "B",
        "analysis": ""
@@ -25309,7 +25298,7 @@ window.CET6_PAPERS = [
         "It prevents us from worrying.",
         "It slows down our aging process.",
         "It enables us to accomplish more in life.",
-        "It provides us with more chances to learn. Directions: Answer the questions 12 to 15 based on the following passage."
+        "It provides us with more chances to learn."
        ],
        "answer": "A",
        "analysis": ""
@@ -25336,7 +25325,7 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "To find how happiness relates to daydreaming.",
-        "To observe how one&#39;s mind affects one&#39;s behavior.",
+        "To observe how one's mind affects one's behavior.",
         "To see why daydreaming impacts what one is doing.",
         "To study the relation between heal th and daydreaming."
        ],
@@ -25362,7 +25351,7 @@ window.CET6_PAPERS = [
         "Subjects with clear goals in mind outperformed those without clear goals.",
         "The difference in performance between the two groups was insignificant.",
         "Non-daydreamers were more focused on their tasks than daydreamers.",
-        "Daydreamers did better than non-daydreamers in task performance. Directions: Answer the questions 16 to 18 based on the following recording."
+        "Daydreamers did better than non-daydreamers in task performance."
        ],
        "answer": "D",
        "analysis": ""
@@ -25403,7 +25392,7 @@ window.CET6_PAPERS = [
         "Wood was harmonious with nature.",
         "Wooden buildings kept the cold out.",
         "Timber was abundant in Scandinavia.",
-        "The Vikings liked wooden strctures. Directions: Answer the questions 19 to 21 based on the following recording."
+        "The Vikings liked wooden strctures."
        ],
        "answer": "C",
        "analysis": ""
@@ -25441,10 +25430,10 @@ window.CET6_PAPERS = [
        "no": 21,
        "stem": "",
        "options": [
-        "Infants&#39;facial expressions.",
+        "Infants'facial expressions.",
         "Babies emotions.",
-        "Babies&#39; interaction with adult.",
-        "Infants&#39; behaviors. Directions: Answer the questions 22 to 25 based on the following recording."
+        "Babies' interaction with adult.",
+        "Infants' behaviors."
        ],
        "answer": "B",
        "analysis": ""
@@ -25458,7 +25447,7 @@ window.CET6_PAPERS = [
        "no": 22,
        "stem": "",
        "options": [
-        "It may harm the culture of today&#39;s workplace.",
+        "It may harm the culture of today's workplace.",
         "It may hinder individual career advancement.",
         "It may result in unwillingness to take risks.",
         "It may put too much pressure on team members."
@@ -25507,7 +25496,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) When considering risk factors associated with serious chronic diseases, we often think about health indicators such as cholesterol, blood pressure, and body weight. But poor diet and physical inactivity also each increase the risk of heart disease and have a role to play in the development of some cancers. Perhaps worse, the {{26}} effects of an unhealthy diet and insufficient exercise are not limited to your body, Recent research has also shown that {{27}} in a high-fat and high-sugar diet may have negative effects on your brain, causing learning and memory {{28}} . Studies have found obesity is associated with impairments in cognitive functioning, as {{29}} by a range of learning and memory tests, such as the ability to remember a list of words presented some minutes or hours earlier. There is also a growing body of evidence that diet-induced cognitive impairments can emerge {{30}} —within weeks or even days. For example, one study found healthy adults {{31}} to a high-fat diet for five days showed impaired attention, memory, and mood compared with a low-fat diet control group. Another study also found eating a high-fat and highsugar breakfast each day for as little as four days resulted in problems with learning and memory {{32}} to those observed in overweight and obese individuals. Body weight was not hugely different between the groups eating a healthy diet and those on high fat and sugar diets. So this shows negative {{33}} of poor dietary intake can occur even when body weight has not changed {{34}} . Thus, body weight is not always the best indicator of health and a thin person still needs to eat well and exercise {{35}} .",
+   "passage": "When considering risk factors associated with serious chronic diseases, we often think about health indicators such as cholesterol, blood pressure, and body weight. But poor diet and physical inactivity also each increase the risk of heart disease and have a role to play in the development of some cancers. Perhaps worse, the {{26}} effects of an unhealthy diet and insufficient exercise are not limited to your body, Recent research has also shown that {{27}} in a high-fat and high-sugar diet may have negative effects on your brain, causing learning and memory {{28}} . Studies have found obesity is associated with impairments in cognitive functioning, as {{29}} by a range of learning and memory tests, such as the ability to remember a list of words presented some minutes or hours earlier. There is also a growing body of evidence that diet-induced cognitive impairments can emerge {{30}} —within weeks or even days. For example, one study found healthy adults {{31}} to a high-fat diet for five days showed impaired attention, memory, and mood compared with a low-fat diet control group. Another study also found eating a high-fat and highsugar breakfast each day for as little as four days resulted in problems with learning and memory {{32}} to those observed in overweight and obese individuals. Body weight was not hugely different between the groups eating a healthy diet and those on high fat and sugar diets. So this shows negative {{33}} of poor dietary intake can occur even when body weight has not changed {{34}} . Thus, body weight is not always the best indicator of health and a thin person still needs to eat well and exercise {{35}} .",
    "bank": [
     {
      "letter": "A",
@@ -25778,7 +25767,7 @@ window.CET6_PAPERS = [
        "They may feel justified.",
        "They will tell bigger lies.",
        "They will become complacent.",
-       "They may mix lies and truths. Here's how the Pacific Northwest is preparing for “The Big One\". It's the mother of all disaster drills for what could be the worst disaster in American history. California has spent years preparing for \"The Big One\"—the inevitable earthquake that will undoubtedly unleash all kinds of havoc along the famous San Andreas fault (断层). But what if the fault that runs along the Pacific Northwest delivers a gigantic earthquake of its own? If the people of the Cascadia region have anything to do with it, they won't be caught unawares. The region is engaged in a multi-day earthquake-and-tsunami (海啸) drill involving around 20,000 people. The Cascadia Rising drill gives area residents and emergency responders a chance to practice what to do in case of a 9.0- magnitude earthquake and tsunami along one of the nation's dangerous—and underestimated—faults. The Cascadia Earthquake Zone is big enough to compete with San Andreas (it's been called the most dangerous fault in America), but it's much lesser known than its California cousin. Nearly 700 miles long, the earthquake zone is located by the North American Plate off the coast of Pacific British Columbia, Washington, Oregon and Northern California. Cascadia is what's known as a“megathrust\" fault. Megathrusts are created in earthquake zones—land plate boundaries where two plates converge. In the areas where one plate is beneath another, stress builds up over time. During a megathrust event, all of that stress releases and some of the world's most powerful earthquakes occur. Remember the 9.1 earthquake and tsunami in the Indian Ocean off Sumatra in 2004? It was caused by megathrust event as the India plate moved beneath the Burma micro-plate. The last time a major earthquake occurred along the Cascadia fault was in 1700, so officials worry that another event could occur any time. To prevent that event from becoming a catastrophe, first responders will join members of the public in rehearsals that involve communication, evacuation, search and rescue, and other scenarios. Thousands of casualties are expected if a 9.0 earthquake were to occur. Fist, the earthquake would shake metropolitan areas including Seattle and Portland. This could trigger a tsunami that would create havoc along the coast. Not all casualties can necessarily be prevented—but by coordinating across local, state, and even national borders, officials hope that the worst-case scenario can be averted. On the exercise’s website, officials explain that the report they prepare during this rehearsal will inform disaster management for years to come. For hundreds of thousands of Cascadia residents. “The Big One” isn’t a question of if, only when. And it’s never too early to get ready for the inevitable."
+       "They may mix lies and truths."
       ],
       "answer": "B",
       "analysis": ""
@@ -25805,7 +25794,7 @@ window.CET6_PAPERS = [
       "stem": "What is the purpose of the Cascadia Rising drill?",
       "options": [
        "To prepare people for a major earthquake and tsunami.",
-       "To increase residents&#39; awareness of imminent disasters.",
+       "To increase residents' awareness of imminent disasters.",
        "To teach people how to adapt to post-disaster life.",
        "To cope with the aftermath of a possible earthquake."
       ],
@@ -25918,7 +25907,7 @@ window.CET6_PAPERS = [
         "Start her own bakery.",
         "Improve her baking skill.",
         "Share her cooking experience.",
-        "Prepare for the wedding. Questions 5 to 8 are based on the recording you have just heard."
+        "Prepare for the wedding."
        ],
        "answer": "A",
        "analysis": ""
@@ -25971,7 +25960,7 @@ window.CET6_PAPERS = [
         "Those helpful for tapping their potential.",
         "Those conducive to improving their social skills.",
         "Those helpful for cultivating individual interests.",
-        "Those conducive to their academic studies. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Those conducive to their academic studies."
        ],
        "answer": "D",
        "analysis": ""
@@ -26012,7 +26001,7 @@ window.CET6_PAPERS = [
         "He was recognized as a genius in the world of sports.",
         "He competed in all major skiing events in the world.",
         "He won three gold medals in one Winter Olympics.",
-        "He broke three world skiing records in three years. Questions 12 to 15 are based on the passage you have just heard."
+        "He broke three world skiing records in three years."
        ],
        "answer": "C",
        "analysis": ""
@@ -26065,7 +26054,7 @@ window.CET6_PAPERS = [
         "They are closely connected.",
         "They function in a similar way.",
         "They are too complex to understand.",
-        "They reinforce each other constantly. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "They reinforce each other constantly."
        ],
        "answer": "A",
        "analysis": ""
@@ -26106,7 +26095,7 @@ window.CET6_PAPERS = [
         "It marks a breakthrough in behavioral science.",
         "It adopts a conventional approach to research.",
         "It supports a piece of conventional wisdom.",
-        "It gives rise to controversy among experts. Questions 19 to 21 are based on the recording you have just heard."
+        "It gives rise to controversy among experts."
        ],
        "answer": "C",
        "analysis": ""
@@ -26147,7 +26136,7 @@ window.CET6_PAPERS = [
         "Culture and upbringing.",
         "Wealth and social status.",
         "Peer pressure.",
-        "Media influence. Questions 22 to 25 are based on the recording you have just heard."
+        "Media influence."
        ],
        "answer": "A",
        "analysis": ""
@@ -26210,7 +26199,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Steel is valued for its reliability, but not when it gets cold. Most forms of steel {{26}} become brittle (脆的) at temperatures below about -25℃unless they are mixed with other metals. Now, though, a novel type of steel has been developed that resists {{27}} at much lower temperatures, while retaining its strength and toughness - without the need for expensive {{28}} . Steel's fragility at low temperatures first became a major concern during the Second World War. After German U-boats torpedoed (用鱼雷攻击) numerous British ships, a 2700-strong fleet of cheap-and-cheerful “Liberty ships” was introduced to replace the lost vessels, providing a lifeline for the {{29}} British. But the steel shells of hundreds of the ships {{30}} in the icy north Atlantic, and 12 broke in half and sank. Brittleness remains a problem when building steel structures in cold conditions, such as oil rigs in the Arctic. So scientists have {{31}} to find a solution by mixing it with expensive metals such as nickel. Yuuji Kimura and colleagues in Japan tried a more physical {{32}} Rather than adding other metals, they developed a complex mechanical process involving repeated heating and very severe mechanical deformation, known as tempforming. The resulting steel appears to achieve a combination of strength and toughness that is {{33}} to that of modem steels that are very rich in alloy content and, therefore, very expensive. Kimura's team intends to use its tempformed steel to make ultra-high strength parts, such as bolts. They hope to reduce both the number of {{34}} needed in a construction job and their weight —by replacing solid supports with {{35}} tubes, for example. This could reduce the amount of steel needed to make everything from automobiles to buildings and bridges.",
+   "passage": "You may not use any of the words in the bank more than once. Steel is valued for its reliability, but not when it gets cold. Most forms of steel {{26}} become brittle (脆的) at temperatures below about -25℃unless they are mixed with other metals. Now, though, a novel type of steel has been developed that resists {{27}} at much lower temperatures, while retaining its strength and toughness - without the need for expensive {{28}} . Steel's fragility at low temperatures first became a major concern during the Second World War. After German U-boats torpedoed (用鱼雷攻击) numerous British ships, a 2700-strong fleet of cheap-and-cheerful “Liberty ships” was introduced to replace the lost vessels, providing a lifeline for the {{29}} British. But the steel shells of hundreds of the ships {{30}} in the icy north Atlantic, and 12 broke in half and sank. Brittleness remains a problem when building steel structures in cold conditions, such as oil rigs in the Arctic. So scientists have {{31}} to find a solution by mixing it with expensive metals such as nickel. Yuuji Kimura and colleagues in Japan tried a more physical {{32}} Rather than adding other metals, they developed a complex mechanical process involving repeated heating and very severe mechanical deformation, known as tempforming. The resulting steel appears to achieve a combination of strength and toughness that is {{33}} to that of modem steels that are very rich in alloy content and, therefore, very expensive. Kimura's team intends to use its tempformed steel to make ultra-high strength parts, such as bolts. They hope to reduce both the number of {{34}} needed in a construction job and their weight —by replacing solid supports with {{35}} tubes, for example. This could reduce the amount of steel needed to make everything from automobiles to buildings and bridges.",
    "bank": [
     {
      "letter": "A",
@@ -26436,7 +26425,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One When I re-entered the full-time workforce a few years ago after a decade of solitary self-employment, there was one thing I was looking forward to the most: the opportunity to have work friends once again. It wasn’t until I entered the corporate world that I realized, for me at least, being friends with colleagues didn’t emerge as a priority at all. This is surprising when you consider the prevailing emphasis by scholars and trainers and managers on the importance of cultivating close interpersonal relationships at work. So much research has explored the way in which collegial ( 同事的) ties can help overcome a range of workplace issues affecting productivity and the quality of work output such as team-based conflict, jealousy, undermining, anger, and more. Perhaps my expectations of lunches, water-cooler gossip and caring, deep-and-meaningful conversations were a legacy of the last time I was in that kind of office environment. Whereas now, as I near the end of my fourth decade, I realize work can be fully functional and entirely fulfilling without needing to be best mates with the people sitting next to you. In an academic analysis just published in the profoundly-respected Journal of Management, researchers have looked at the concept of “indifferent relationships”. It’s a simple term that encapsulates ( 概括) the fact that relationships at work can reasonably be non-intimate, inconsequential, unimportant and even, dare I say it, disposable or substitutable. Indifferent relationships are neither positive nor negative. The limited research conducted thus far indicates they’re especially dominant among those who value independence over cooperation, and harmony over confrontation. Indifference is also the preferred option among those who are socially lazy. Maintaining relationships over the long term takes effort. For some of us, too much effort. As noted above, indifferent relationships may not always be the most helpful approach in resolving some of the issues that pop up at work. But there are nonetheless several empirically proven benefits. One of those is efficiency. Less time chatting and socializing means more time working and churning (产出). The other is self-esteem. As human beings, we’re primed to compare ourselves to each other in what is an anxiety-inducing phenomenon. Apparently, we look down on acquaintances more so than friends. Since the former is most common among those inclined towards indifferent relationships, their predominance can bolster individuals’ sense of self-worth. Ego aside, a third advantage is that the emotional neutrality of indifferent relationships has been found to enhance critical evaluation, to strengthen one’s focus on task resolution, and to gain greater access to valuable information. None of that might be as fun as after-work socializing but, hey, I’ll take it anyway.",
+    "passage": "When I re-entered the full-time workforce a few years ago after a decade of solitary self-employment, there was one thing I was looking forward to the most: the opportunity to have work friends once again. It wasn’t until I entered the corporate world that I realized, for me at least, being friends with colleagues didn’t emerge as a priority at all. This is surprising when you consider the prevailing emphasis by scholars and trainers and managers on the importance of cultivating close interpersonal relationships at work. So much research has explored the way in which collegial ( 同事的) ties can help overcome a range of workplace issues affecting productivity and the quality of work output such as team-based conflict, jealousy, undermining, anger, and more. Perhaps my expectations of lunches, water-cooler gossip and caring, deep-and-meaningful conversations were a legacy of the last time I was in that kind of office environment. Whereas now, as I near the end of my fourth decade, I realize work can be fully functional and entirely fulfilling without needing to be best mates with the people sitting next to you. In an academic analysis just published in the profoundly-respected Journal of Management, researchers have looked at the concept of “indifferent relationships”. It’s a simple term that encapsulates ( 概括) the fact that relationships at work can reasonably be non-intimate, inconsequential, unimportant and even, dare I say it, disposable or substitutable. Indifferent relationships are neither positive nor negative. The limited research conducted thus far indicates they’re especially dominant among those who value independence over cooperation, and harmony over confrontation. Indifference is also the preferred option among those who are socially lazy. Maintaining relationships over the long term takes effort. For some of us, too much effort. As noted above, indifferent relationships may not always be the most helpful approach in resolving some of the issues that pop up at work. But there are nonetheless several empirically proven benefits. One of those is efficiency. Less time chatting and socializing means more time working and churning (产出). The other is self-esteem. As human beings, we’re primed to compare ourselves to each other in what is an anxiety-inducing phenomenon. Apparently, we look down on acquaintances more so than friends. Since the former is most common among those inclined towards indifferent relationships, their predominance can bolster individuals’ sense of self-worth. Ego aside, a third advantage is that the emotional neutrality of indifferent relationships has been found to enhance critical evaluation, to strengthen one’s focus on task resolution, and to gain greater access to valuable information. None of that might be as fun as after-work socializing but, hey, I’ll take it anyway.",
     "questions": [
      {
       "no": 46,
@@ -26493,7 +26482,7 @@ window.CET6_PAPERS = [
        "They provide fun at Work.",
        "They help control emotions.",
        "They help resolve differences.",
-       "They improve Work efficiency. Passage Two"
+       "They improve Work efficiency."
       ],
       "answer": "D",
       "analysis": ""
@@ -26635,7 +26624,7 @@ window.CET6_PAPERS = [
         "She was influenced by the roles she played in the films.",
         "Her parents taught her to symbolize with the needy.",
         "She learned to volunteer when she was a child.",
-        "Her family benifited from other people’s help. Questions 5 to 8 are based on the recording you have just heard."
+        "Her family benifited from other people’s help."
        ],
        "answer": "D",
        "analysis": ""
@@ -26688,7 +26677,7 @@ window.CET6_PAPERS = [
         "By consulting their own department managers.",
         "By emailing questions to the man or the woman.",
         "By exploring various channels of communication.",
-        "By visiting the company’s own computer network. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A)，B)，C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "By visiting the company’s own computer network."
        ],
        "answer": "D",
        "analysis": ""
@@ -26729,7 +26718,7 @@ window.CET6_PAPERS = [
         "Schedule their flights around the animal visits.",
         "Photograph the therapy animals at the airport.",
         "Keep some animals for therapeutic purposes.",
-        "Bring their animals on board their plane. Questions 12 to 15 are based on the passage you have just heard."
+        "Bring their animals on board their plane."
        ],
        "answer": "A",
        "analysis": ""
@@ -26782,7 +26771,7 @@ window.CET6_PAPERS = [
         "His artistic taste is superb.",
         "His identity remains unclear.",
         "He was a collector of antiques.",
-        "He was a rich Italian merchant. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "He was a rich Italian merchant."
        ],
        "answer": "B",
        "analysis": ""
@@ -26823,7 +26812,7 @@ window.CET6_PAPERS = [
         "It requires mathematicians to work independently.",
         "It is faced with many unprecedented challenges.",
         "It lags behind other disciplines in collaboration.",
-        "It calls for more research funding to catch up. Questions 19 to 21 are based on the recording you have just heard."
+        "It calls for more research funding to catch up."
        ],
        "answer": "C",
        "analysis": ""
@@ -26864,7 +26853,7 @@ window.CET6_PAPERS = [
         "It might have been hotter than it is today.",
         "It might have been a cozy habitat for life.",
         "It used to have more water than Earth.",
-        "It used to be covered with rainforests. Questions 22 to 25 are based on the recording you have just heard."
+        "It used to be covered with rainforests."
        ],
        "answer": "B",
        "analysis": ""
@@ -26927,7 +26916,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. The dream of personalised flight is still vivid in the minds of many inventors, some developing cycle-powered craft, others {{26}} money into jetpacks (喷气飞行背包). However, the flying car has always remained the {{27}} symbol of personal transport freedom. Several companies around the world have produced {{28}} that can drive on roads and fly. Airbus has a futuristic modular (组件式的) concept involving a passenger capsule that can be {{29}} from the road-going chassis (底盘) and picked up by a helicopter-type machine. But all these concepts are massively expensive, require safety certification standards for road and air, need {{30}} controls, involve complex folding wings and propellers, and have to be flown from air-strips. So they are likely to remain rich people’s playthings rather than practical transport solutions for the masses. “A car that takes off from some London street and lands in another {{31}} street is unlikely to happen,” says Prof. Gray, a leading aeronautical engineer. “Sky taxis are much more likely.” But that won’t stop inventors from dreaming up new ways to fly and trying to persuade investors to back their sometimes {{32}} schemes. Civilian aviation is being disrupted, not by the age-old desires for speed, romanticism and {{33}} , but by the pressing need to respond to a changing climate. New electric engines coupled with artificial intelligence and {{34}} systems will contribute to a more efficient, integrated transport system that is less polluting and less noisy. That may sound simple, but as Prof. Gray says, “When I travel somewhere I like this notion that when I finish my journey I feel better than when I started it. That’s completely at {{35}} with how I feel today.” Now that would be progress.",
+   "passage": "You may not use any of the words in the bank more than once. The dream of personalised flight is still vivid in the minds of many inventors, some developing cycle-powered craft, others {{26}} money into jetpacks (喷气飞行背包). However, the flying car has always remained the {{27}} symbol of personal transport freedom. Several companies around the world have produced {{28}} that can drive on roads and fly. Airbus has a futuristic modular (组件式的) concept involving a passenger capsule that can be {{29}} from the road-going chassis (底盘) and picked up by a helicopter-type machine. But all these concepts are massively expensive, require safety certification standards for road and air, need {{30}} controls, involve complex folding wings and propellers, and have to be flown from air-strips. So they are likely to remain rich people’s playthings rather than practical transport solutions for the masses. “A car that takes off from some London street and lands in another {{31}} street is unlikely to happen,” says Prof. Gray, a leading aeronautical engineer. “Sky taxis are much more likely.” But that won’t stop inventors from dreaming up new ways to fly and trying to persuade investors to back their sometimes {{32}} schemes. Civilian aviation is being disrupted, not by the age-old desires for speed, romanticism and {{33}} , but by the pressing need to respond to a changing climate. New electric engines coupled with artificial intelligence and {{34}} systems will contribute to a more efficient, integrated transport system that is less polluting and less noisy. That may sound simple, but as Prof. Gray says, “When I travel somewhere I like this notion that when I finish my journey I feel better than when I started it. That’s completely at {{35}} with how I feel today.” Now that would be progress.",
    "bank": [
     {
      "letter": "A",
@@ -27161,7 +27150,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Effective Friday, Screen Actors Guild-American Federation of Television and Radio Artists (SAG-AFTRA) has declared a strike against 11 video game publishers over games that went into production after Feb. 17, 2015. The companies include some of the heavyweights of the industry, like Electronic Arts Productions, Insomniac Games, Activision and Disney. The strike comes in light of an unsuccessful 19 months of negotiations after the existing labor contract known as the Interactive Media Agreement expired in late 2014. overall, the strike is an effort to provide more secondary compensation along with other concerns, such as transparency upon hiring talent and on-set (制作中) safety precautions. The video gaming industry has ballooned in recent years. The Los Angeles Times reports that the industry is in the midst of an intense increase in cash flow. In 2015, gaming produced $23.5 billion in domestic revenue. But SAG-AFTRA says voice actors don’t receive residuals (追加酬金) for their gaming work. Instead, they receive a fixed rate, which is typically about $825 for a standard four-hour vocal session. So the voice actors are pushing for the idea of secondary compensation—a performance bonus every time a game sells 2 million copies or downloads, or reaches 2 million subscribers, with a cap at 8 million. “It’s a very small number of games that would trigger this secondary compensation issue,” said voice actor Crispin Freeman, who’s a member of the union’s negotiating committee. “This is an important aspect of what it means to be a freelance (从事自由职业的) performer, who isn’t regularly employed every single day working on projects.” Another major complaint from the actors is the secrecy of the industry. “I can’t imagine if there’s any other acting job in the world where you don’t know what show you’re in, when you’re hired,” says voice actor Keythe Farley, who chairs the SAG-AFTRA negotiating committee. “And yet that happens every day in the video game world,” Farley told reporters during a press conference Friday. “I was a main character in Fallout 4, a character by the name of Kellogg, and I never knew that I was doing vocal recording for that game throughout the year and a half.” Scott Witlin, the lawyer representing the video game companies, says voice actors “represent less than one tenth of 1 percent of the work that goes into making a video game.” So “even though they’re the top craftsmen in their field,” Witlin says, “if we pay them under a vastly different system than the people who do the 99.9 percent of the work, that’s going to create far more problems for the video game companies.”",
+    "passage": "Effective Friday, Screen Actors Guild-American Federation of Television and Radio Artists (SAG-AFTRA) has declared a strike against 11 video game publishers over games that went into production after Feb. 17, 2015. The companies include some of the heavyweights of the industry, like Electronic Arts Productions, Insomniac Games, Activision and Disney. The strike comes in light of an unsuccessful 19 months of negotiations after the existing labor contract known as the Interactive Media Agreement expired in late 2014. overall, the strike is an effort to provide more secondary compensation along with other concerns, such as transparency upon hiring talent and on-set (制作中) safety precautions. The video gaming industry has ballooned in recent years. The Los Angeles Times reports that the industry is in the midst of an intense increase in cash flow. In 2015, gaming produced $23.5 billion in domestic revenue. But SAG-AFTRA says voice actors don’t receive residuals (追加酬金) for their gaming work. Instead, they receive a fixed rate, which is typically about $825 for a standard four-hour vocal session. So the voice actors are pushing for the idea of secondary compensation—a performance bonus every time a game sells 2 million copies or downloads, or reaches 2 million subscribers, with a cap at 8 million. “It’s a very small number of games that would trigger this secondary compensation issue,” said voice actor Crispin Freeman, who’s a member of the union’s negotiating committee. “This is an important aspect of what it means to be a freelance (从事自由职业的) performer, who isn’t regularly employed every single day working on projects.” Another major complaint from the actors is the secrecy of the industry. “I can’t imagine if there’s any other acting job in the world where you don’t know what show you’re in, when you’re hired,” says voice actor Keythe Farley, who chairs the SAG-AFTRA negotiating committee. “And yet that happens every day in the video game world,” Farley told reporters during a press conference Friday. “I was a main character in Fallout 4, a character by the name of Kellogg, and I never knew that I was doing vocal recording for that game throughout the year and a half.” Scott Witlin, the lawyer representing the video game companies, says voice actors “represent less than one tenth of 1 percent of the work that goes into making a video game.” So “even though they’re the top craftsmen in their field,” Witlin says, “if we pay them under a vastly different system than the people who do the 99.9 percent of the work, that’s going to create far more problems for the video game companies.”",
     "questions": [
      {
       "no": 46,
@@ -27218,7 +27207,7 @@ window.CET6_PAPERS = [
        "Voice actors should have a pay raise if they prove to be top craftsmen.",
        "Changing the pay system would cause the industry more problems.",
        "Voice actors are mere craftsmen, not professional performers.",
-       "Paying voice actors on an hourly basis is in line with the law. Passage Two"
+       "Paying voice actors on an hourly basis is in line with the law."
       ],
       "answer": "B",
       "analysis": ""
@@ -27359,7 +27348,7 @@ window.CET6_PAPERS = [
         "Start her own bakery.",
         "Improve her baking skill.",
         "Share her cooking experience.",
-        "Prepare for the wedding. Questions 5 to 8 are based on the recording you have just heard."
+        "Prepare for the wedding."
        ],
        "answer": "A",
        "analysis": ""
@@ -27412,7 +27401,7 @@ window.CET6_PAPERS = [
         "Those helpful for tapping their potential.",
         "Those conducive to improving their social skills.",
         "Those helpful for cultivating individual interests.",
-        "Those conducive to their academic studies. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Those conducive to their academic studies."
        ],
        "answer": "D",
        "analysis": ""
@@ -27453,7 +27442,7 @@ window.CET6_PAPERS = [
         "He was recognized as a genius in the world of sports.",
         "He competed in all major skiing events in the world.",
         "He won three gold medals in one Winter Olympics.",
-        "He broke three world skiing records in three years. Questions 12 to 15 are based on the passage you have just heard."
+        "He broke three world skiing records in three years."
        ],
        "answer": "C",
        "analysis": ""
@@ -27506,7 +27495,7 @@ window.CET6_PAPERS = [
         "They are closely connected.",
         "They function in a similar way.",
         "They are too complex to understand.",
-        "They reinforce each other constantly. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "They reinforce each other constantly."
        ],
        "answer": "A",
        "analysis": ""
@@ -27547,7 +27536,7 @@ window.CET6_PAPERS = [
         "It marks a breakthrough in behavioral science.",
         "It adopts a conventional approach to research.",
         "It supports a piece of conventional wisdom.",
-        "It gives rise to controversy among experts. Questions 19 to 21 are based on the recording you have just heard."
+        "It gives rise to controversy among experts."
        ],
        "answer": "C",
        "analysis": ""
@@ -27588,7 +27577,7 @@ window.CET6_PAPERS = [
         "Culture and upbringing.",
         "Wealth and social status.",
         "Peer pressure.",
-        "Media influence. Questions 22 to 25 are based on the recording you have just heard."
+        "Media influence."
        ],
        "answer": "A",
        "analysis": ""
@@ -27651,7 +27640,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Pasta is no longer off the menu, after a new review of studies suggested that the carbohydrate can form part of a healthy diet, and even help people lose weight. For years, nutritionists have recommended that pasta be kept to a {{26}} , to cut calories, prevent fat build-up and stop blood sugar {{27}} up. The low-carbohydrate food movement gave birth to such diets as the Atkins, Paleo and Keto, which advised swapping foods like bread, pasta and potatoes for vegetables, fish and meat. More recently the trend of swapping spaghetti for vegetables has been {{28}} by clean-eating experts. But now a {{29}} review and analysis of {{30}} studies by Canadian researchers found that not only does pasta not cause weight gain, but three meals a week can help people drop more than half a kilogram over four months. The reviewers found that pasta had been unfairly demonized (妖魔 化) because it had been {{30}} in with other, more ft-promoting carbohydrates. “The study found that pasta didn’t {{31}} to weight gain or increase in body fat,” said lead author Dr John Sievenpiper. “In {{32}} the evidence, we can now say with some confidence that pasta does not have an {{33}} effect on body weigh outcomes when it is consumed as part of a healthy dietary pattern.” In fact, analysis actually showed a small weigh loss {{34}} to concerns. perhaps pasta can be part of a healthy diet Those involved in the {{35}} trials on average ate 3.3 servings of pasta a week instead of other carbohydrates, one serving equaling around half a cup. They lost around half a kilogram over an average follow-up of 12 weeks.",
+   "passage": "You may not use any of the words in the bank more than once. Pasta is no longer off the menu, after a new review of studies suggested that the carbohydrate can form part of a healthy diet, and even help people lose weight. For years, nutritionists have recommended that pasta be kept to a {{26}} , to cut calories, prevent fat build-up and stop blood sugar {{27}} up. The low-carbohydrate food movement gave birth to such diets as the Atkins, Paleo and Keto, which advised swapping foods like bread, pasta and potatoes for vegetables, fish and meat. More recently the trend of swapping spaghetti for vegetables has been {{28}} by clean-eating experts. But now a {{29}} review and analysis of {{30}} studies by Canadian researchers found that not only does pasta not cause weight gain, but three meals a week can help people drop more than half a kilogram over four months. The reviewers found that pasta had been unfairly demonized (妖魔 化) because it had been {{30}} in with other, more ft-promoting carbohydrates. “The study found that pasta didn’t {{31}} to weight gain or increase in body fat,” said lead author Dr John Sievenpiper. “In {{32}} the evidence, we can now say with some confidence that pasta does not have an {{33}} effect on body weigh outcomes when it is consumed as part of a healthy dietary pattern.” In fact, analysis actually showed a small weigh loss {{34}} to concerns. perhaps pasta can be part of a healthy diet Those involved in the {{35}} trials on average ate 3.3 servings of pasta a week instead of other carbohydrates, one serving equaling around half a cup. They lost around half a kilogram over an average follow-up of 12 weeks.",
    "bank": [
     {
      "letter": "A",
@@ -27885,7 +27874,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Professor Stephen Hawking has warned that the creation of powerful artificial intelligence (AI) will be “either the best, or the worst thing, ever to happen to humanity”, and praised the creation of an academic institute dedicated to researching the future of intelligence as “ crucial to the future of our civilisation and our species”. Hawking was speaking at the opening of the Leverhulme Centre for the Future of Intelligence (LCFI) at Cambridge University, a multi-disciplinary institute that will attempt to tackle some of the open-ended questions raised by the rapid pace of development in AI research. “We spend a great deal of time study in history,” Hawking said, “which, let’s face it, is mostly the history of stupidity. So it ; s a welcome change that people are studying instead the future of intelligence.” While the world-renowned physicist has often been cautious about AI, raising concerns that humanity could be the architect of its own destruction if it creates a super-intelligence with a will of its own, he was also quick to highlight the positives that AI research can bring. “The potential benefits of creating intelligence are huge,” he said. “We cannot predict what we might achieve when our own minds are amplified by AI.Perhaps with the tools of this new technological revolution, we will be able to undo some of the damage done to the natural world by the last one —industrialisation. And surely we will aim to finally eradicate disease and poverty. And every aspect of our lives will be transformed. In short, success in creating AI could be the biggest event in the history of our civilisation.” Huw Price, the centre’s academic director and the Bertrand Russell professor of philosophy at Cambridge University, where Hawking is also an academic, said that the centre came about partially as a result of the university’s Centre for Existential Risk. That institute examined a wider range of potential problems for humanity, while the LCFI has a narrow focus. AI pioneer Margaret Boden, professor of cognitive science at the University of Sussex, praised the progress of such discussions. As recently as 2009, she said, the topic wasn’t taken seriously, even among AI researchers. “AI is hugely exciting,” she said, “but it has limitations, which present grave dangers given uncritical use.” The academic community is not alone in warning about the potential dangers of AI as well as the potential benefits. A number of pioneers from the technology industry, most famously the entrepreneur Elon Musk, have also expressed their concerns about the damage that a super-intelligent AI could do to humanity.",
+    "passage": "Professor Stephen Hawking has warned that the creation of powerful artificial intelligence (AI) will be “either the best, or the worst thing, ever to happen to humanity”, and praised the creation of an academic institute dedicated to researching the future of intelligence as “ crucial to the future of our civilisation and our species”. Hawking was speaking at the opening of the Leverhulme Centre for the Future of Intelligence (LCFI) at Cambridge University, a multi-disciplinary institute that will attempt to tackle some of the open-ended questions raised by the rapid pace of development in AI research. “We spend a great deal of time study in history,” Hawking said, “which, let’s face it, is mostly the history of stupidity. So it ; s a welcome change that people are studying instead the future of intelligence.” While the world-renowned physicist has often been cautious about AI, raising concerns that humanity could be the architect of its own destruction if it creates a super-intelligence with a will of its own, he was also quick to highlight the positives that AI research can bring. “The potential benefits of creating intelligence are huge,” he said. “We cannot predict what we might achieve when our own minds are amplified by AI.Perhaps with the tools of this new technological revolution, we will be able to undo some of the damage done to the natural world by the last one —industrialisation. And surely we will aim to finally eradicate disease and poverty. And every aspect of our lives will be transformed. In short, success in creating AI could be the biggest event in the history of our civilisation.” Huw Price, the centre’s academic director and the Bertrand Russell professor of philosophy at Cambridge University, where Hawking is also an academic, said that the centre came about partially as a result of the university’s Centre for Existential Risk. That institute examined a wider range of potential problems for humanity, while the LCFI has a narrow focus. AI pioneer Margaret Boden, professor of cognitive science at the University of Sussex, praised the progress of such discussions. As recently as 2009, she said, the topic wasn’t taken seriously, even among AI researchers. “AI is hugely exciting,” she said, “but it has limitations, which present grave dangers given uncritical use.” The academic community is not alone in warning about the potential dangers of AI as well as the potential benefits. A number of pioneers from the technology industry, most famously the entrepreneur Elon Musk, have also expressed their concerns about the damage that a super-intelligent AI could do to humanity.",
     "questions": [
      {
       "no": 46,
@@ -27942,7 +27931,7 @@ window.CET6_PAPERS = [
        "They are much influenced by the academic community.",
        "They are most likely to benefit from AI development.",
        "They share the same concerns about AI as academics.",
-       "They believe they can keep AI under human control. Passage Two"
+       "They believe they can keep AI under human control."
       ],
       "answer": "C",
       "analysis": ""
@@ -28083,7 +28072,7 @@ window.CET6_PAPERS = [
         "It avoids detailing abstract concepts of physics.",
         "It contains a lot of thought-provoking questions.",
         "It demonstrates how they can become physicists.",
-        "It provides experiments they can do themselves. Questions 5 to 8 are based on the conversation you have just heard."
+        "It provides experiments they can do themselves."
        ],
        "answer": "",
        "analysis": ""
@@ -28136,7 +28125,7 @@ window.CET6_PAPERS = [
         "Improve his cumulative grade.",
         "Develop his reading ability.",
         "Stick to the topic assigned.",
-        "List the parameters first. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "List the parameters first."
        ],
        "answer": "C",
        "analysis": ""
@@ -28177,7 +28166,7 @@ window.CET6_PAPERS = [
         "Extinction of Arctic wildlife.",
         "Iceless summers in the Arctic.",
         "Emigration of indigenous people.",
-        "Better understanding of ecosystems. Questions 12 to 15 are based on the passage you have just heard."
+        "Better understanding of ecosystems."
        ],
        "answer": "",
        "analysis": ""
@@ -28230,7 +28219,7 @@ window.CET6_PAPERS = [
         "They are part of their nature.",
         "They are subject to change.",
         "They are related to culture.",
-        "They are beyond control. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "They are beyond control."
        ],
        "answer": "",
        "analysis": ""
@@ -28271,7 +28260,7 @@ window.CET6_PAPERS = [
         "It needs instructions throughout the process.",
         "It does poorly on frequent, high-volume tasks.",
         "It has to rely on huge amounts of previous data.",
-        "It is slow when it comes to tracking novel things. Questions 19 to 21 are based on the recording you have just heard."
+        "It is slow when it comes to tracking novel things."
        ],
        "answer": "",
        "analysis": ""
@@ -28312,7 +28301,7 @@ window.CET6_PAPERS = [
         "Build a thank for keeping calcium oxide.",
         "Find a new material for storing energy.",
         "Recover super-heated steam.",
-        "Collect carbon dioxide gas. Questions 22 to 25 are based on the recording you have just heard."
+        "Collect carbon dioxide gas."
        ],
        "answer": "B",
        "analysis": ""
@@ -28375,7 +28364,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. In what’s probably the craziest headline I’ve ever written, I’ve reported that {{26}} in livestock protection are happening with scientists painting eyes on the butts of cows. The experiment is based upon the idea that farmers who’re protecting their herd from lions would shoot and kill lions in an effort to protect their livestock. While this makes a lot of sense, it results in many lion deaths that {{27}} would have been unnecessary. Researchers in Australia have been {{28}} and testing a method of trickery to make lions think they are being watched by the painted eyes on cow butts. This idea is based on the principle that lions and other {{29}} are far less likely to attack when they feel they are being watched. As conservation areas become smaller, lions are increasingly coming into contact with human populations, which are expanding to the {{30}} of these protected areas. Efforts like painting eyes on cow butts may seem crazy at first, but they could make actual headway in the fight for conservation. “If the method works, it could provide farmers in Botswana—and {{31}} —with a low-cost, sustainable tool to protect their livestock, and a way to keep lions safe from being killed.” Lions are {{32}} ambush（埋伏）hunters, so when they feel their prey has {{33}} them, they usually give up on the hunt. Researchers are {{34}} testing their idea on a select herd of cattle. They have painted half of the cows with eyes and left the other half as normal. Through satellite tracking of both the herd and the lions in the area, they will be able to {{35}} if their psychological trickery will work to help keep farmers from shooting lions.",
+   "passage": "You may not use any of the words in the bank more than once. In what’s probably the craziest headline I’ve ever written, I’ve reported that {{26}} in livestock protection are happening with scientists painting eyes on the butts of cows. The experiment is based upon the idea that farmers who’re protecting their herd from lions would shoot and kill lions in an effort to protect their livestock. While this makes a lot of sense, it results in many lion deaths that {{27}} would have been unnecessary. Researchers in Australia have been {{28}} and testing a method of trickery to make lions think they are being watched by the painted eyes on cow butts. This idea is based on the principle that lions and other {{29}} are far less likely to attack when they feel they are being watched. As conservation areas become smaller, lions are increasingly coming into contact with human populations, which are expanding to the {{30}} of these protected areas. Efforts like painting eyes on cow butts may seem crazy at first, but they could make actual headway in the fight for conservation. “If the method works, it could provide farmers in Botswana—and {{31}} —with a low-cost, sustainable tool to protect their livestock, and a way to keep lions safe from being killed.” Lions are {{32}} ambush（埋伏）hunters, so when they feel their prey has {{33}} them, they usually give up on the hunt. Researchers are {{34}} testing their idea on a select herd of cattle. They have painted half of the cows with eyes and left the other half as normal. Through satellite tracking of both the herd and the lions in the area, they will be able to {{35}} if their psychological trickery will work to help keep farmers from shooting lions.",
    "bank": [
     {
      "letter": "A",
@@ -28601,7 +28590,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some question or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Children with attention problems in early childhood were 40% less likely to graduate from high school, says a new study from Duke University. The study included 386 kindergarteners from schools in the Fast Track Project, a multi-site clinical trial in the U.S. that in 1991 began tracking how children developed across their lives. With this study, researchers examined early academic attention and socio-emotional skills and how each contributed to academic success into young adulthood. They found that early attention skills were the most consistent predictor of academic success, and that likability by peers also had a modest effect on academic performance. By fifth grade, children with early attention difficulties had lower grades and reading achievement scores than their peers. As fifth-graders, children with early attention problems obtained average reading scores at least 3% lower than their contemporaries’ and grades at least 8% lower than those of their peers. This was after controlling for IQ, socio-economic status and academic skills at school entry. Although these may not seem like large effects, the impact of early attention problems continued throughout the children’s academic careers. Lower reading achievement scores and grades in fifth grade contributed to reduced grades in middle school and thereby contributed to a 40% lower high school graduation rate. “The children we identified as having attention difficulties were not diagnosed with attention deficit hyperactivity disorder（注意力缺乏多动症）（ADHD）, although some may have had the disorder. Our findings suggest that even more modest attention dean of Duke’s Trinity College of Arts & Sciences, whose research has focused on ADHD and interventions to improve academic performance in children with attention difficulties. Social acceptance by peers in early childhood also predicted grades in fifth grade. Children not as liked by their first-grade peers had slightly lower grades in fifth grade, while those with higher social acceptance had higher grades. “This study shows the importance of so-called ‘non-cognitive’ or soft skills in contributing to children’s positive peer relationships, which, in turn, contribute to their academic success,” said Kenneth Dodge, director of the Duke Center for Child and Family Policy. The results highlight the need to develop effective early interventions to help those with attention problems stay on track academically and for educators to encourage positive peer relationships, the researchers said. “We’re learning that student success requires a more comprehensive approach, one that incorporates not only academic skills but also social, self-regulatory and attention skills,” Dodge said. “If we neglect any of these areas, the child’s development lags. If we attend to these areas, a child’s success may reinforce itself with positive feedback loops.”",
+    "passage": "Children with attention problems in early childhood were 40% less likely to graduate from high school, says a new study from Duke University. The study included 386 kindergarteners from schools in the Fast Track Project, a multi-site clinical trial in the U.S. that in 1991 began tracking how children developed across their lives. With this study, researchers examined early academic attention and socio-emotional skills and how each contributed to academic success into young adulthood. They found that early attention skills were the most consistent predictor of academic success, and that likability by peers also had a modest effect on academic performance. By fifth grade, children with early attention difficulties had lower grades and reading achievement scores than their peers. As fifth-graders, children with early attention problems obtained average reading scores at least 3% lower than their contemporaries’ and grades at least 8% lower than those of their peers. This was after controlling for IQ, socio-economic status and academic skills at school entry. Although these may not seem like large effects, the impact of early attention problems continued throughout the children’s academic careers. Lower reading achievement scores and grades in fifth grade contributed to reduced grades in middle school and thereby contributed to a 40% lower high school graduation rate. “The children we identified as having attention difficulties were not diagnosed with attention deficit hyperactivity disorder（注意力缺乏多动症）（ADHD）, although some may have had the disorder. Our findings suggest that even more modest attention dean of Duke’s Trinity College of Arts & Sciences, whose research has focused on ADHD and interventions to improve academic performance in children with attention difficulties. Social acceptance by peers in early childhood also predicted grades in fifth grade. Children not as liked by their first-grade peers had slightly lower grades in fifth grade, while those with higher social acceptance had higher grades. “This study shows the importance of so-called ‘non-cognitive’ or soft skills in contributing to children’s positive peer relationships, which, in turn, contribute to their academic success,” said Kenneth Dodge, director of the Duke Center for Child and Family Policy. The results highlight the need to develop effective early interventions to help those with attention problems stay on track academically and for educators to encourage positive peer relationships, the researchers said. “We’re learning that student success requires a more comprehensive approach, one that incorporates not only academic skills but also social, self-regulatory and attention skills,” Dodge said. “If we neglect any of these areas, the child’s development lags. If we attend to these areas, a child’s success may reinforce itself with positive feedback loops.”",
     "questions": [
      {
       "no": 46,
@@ -28658,7 +28647,7 @@ window.CET6_PAPERS = [
        "Children’s success is related to their learning environment.",
        "School curriculum should cover a greater variety of subjects.",
        "Social skills are playing a key role in children’s development.",
-       "An all-round approach should be adopted in school education. Passage Two"
+       "An all-round approach should be adopted in school education."
       ],
       "answer": "",
       "analysis": ""
@@ -28800,7 +28789,7 @@ window.CET6_PAPERS = [
         "They are far from satisfactory.",
         "They are mostly taken by her mom.",
         "They make an impressive album.",
-        "They record her fond memories. Questions 5 to 8 are based on the conversation you have just heard."
+        "They record her fond memories."
        ],
        "answer": "",
        "analysis": ""
@@ -28853,7 +28842,7 @@ window.CET6_PAPERS = [
         "Matter and anti-matter are opposites of each other.",
         "Anti-matter allowed humans to come into existence.",
         "The universe formed due to a sufficient amount of matter.",
-        "Anti-matter exists in very high-temperature environments. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Anti-matter exists in very high-temperature environments."
        ],
        "answer": "C",
        "analysis": ""
@@ -28894,7 +28883,7 @@ window.CET6_PAPERS = [
         "British.",
         "Irish.",
         "Russian.",
-        "Australian. Questions 12 to 15 are based on the passage you have just heard."
+        "Australian."
        ],
        "answer": "",
        "analysis": ""
@@ -28947,7 +28936,7 @@ window.CET6_PAPERS = [
         "She designed lots of appropriate swimwear for women.",
         "She once successfully competed against men in swimming.",
         "She was the first woman to swim across the English Channel.",
-        "She was an advocate of women’s right to swim in public pools. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "She was an advocate of women’s right to swim in public pools."
        ],
        "answer": "C",
        "analysis": ""
@@ -28988,7 +28977,7 @@ window.CET6_PAPERS = [
         "It is not to be trusted at all.",
         "It does not sound economical.",
         "It may intrude into people’s privacy.",
-        "It may lead to overuse in court trials. Questions 19 to 21 are based on the recording you have just heard."
+        "It may lead to overuse in court trials."
        ],
        "answer": "A",
        "analysis": ""
@@ -29029,7 +29018,7 @@ window.CET6_PAPERS = [
         "They used different methods to collect and analyze data.",
         "They identified distinct patterns of language distribution.",
         "Their conclusions do not correspond to their original hypotheses.",
-        "There is no conclusive account for the cause of language diversity. Questions 22 to 25 are based on the recording you have just heard."
+        "There is no conclusive account for the cause of language diversity."
        ],
        "answer": "D",
        "analysis": ""
@@ -29092,7 +29081,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Surfing the Internet during class doesn't just steal focus from the educator; it also hurts students who're already struggling to {{26}} the material. A new study from Michigan State University, though, argues that all students—including high achievers—see a decline in performance when they browse the Internet during class for non-academic purposes. To measure the effects of Internet-based distractions during class, researchers {{27}} 500 students taking an introductory psychology class at Michigan State University. Researchers used ACT scores as a measure of intellectual {{28}} . Because previous research has shown that people with high intellectual abilities are better at {{29}} out distractions, researchers believed students with high ACT scores would not show a {{30}} decrease in performance due to their use of digital devices. But students who surfed the web during class did worse on their exams regardless of their ACT scores, suggesting that even the academically smartest students are harmed when they're distracted in class. College professors are increasingly {{31}} alarm bells about the effects smartphones, laptops, and tablets have on academic performance. One 2013 study of college students found that 80% of students use their phones or laptops during class, with the average student checking their digital device 11 times in a {{32}} class. A quarter of students report that their use of digital devices during class causes their grades to {{33}} . Professors sometimes implement policies designed to {{34}} students' use of digital devices, and some instructors even confiscate (没收) tablets and phones. In a world where people are increasingly dependent on their phones, though, such strategies often fail. One international study found that 84% of people say they couldn't go a day without their smartphones. Until students are able to {{35}} the pull of social networking, texting, and endlessly surfing the web, they may continue to struggle in their classes.",
+   "passage": "You may not use any of the words in the bank more than once. Surfing the Internet during class doesn't just steal focus from the educator; it also hurts students who're already struggling to {{26}} the material. A new study from Michigan State University, though, argues that all students—including high achievers—see a decline in performance when they browse the Internet during class for non-academic purposes. To measure the effects of Internet-based distractions during class, researchers {{27}} 500 students taking an introductory psychology class at Michigan State University. Researchers used ACT scores as a measure of intellectual {{28}} . Because previous research has shown that people with high intellectual abilities are better at {{29}} out distractions, researchers believed students with high ACT scores would not show a {{30}} decrease in performance due to their use of digital devices. But students who surfed the web during class did worse on their exams regardless of their ACT scores, suggesting that even the academically smartest students are harmed when they're distracted in class. College professors are increasingly {{31}} alarm bells about the effects smartphones, laptops, and tablets have on academic performance. One 2013 study of college students found that 80% of students use their phones or laptops during class, with the average student checking their digital device 11 times in a {{32}} class. A quarter of students report that their use of digital devices during class causes their grades to {{33}} . Professors sometimes implement policies designed to {{34}} students' use of digital devices, and some instructors even confiscate (没收) tablets and phones. In a world where people are increasingly dependent on their phones, though, such strategies often fail. One international study found that 84% of people say they couldn't go a day without their smartphones. Until students are able to {{35}} the pull of social networking, texting, and endlessly surfing the web, they may continue to struggle in their classes.",
    "bank": [
     {
      "letter": "A",
@@ -29326,7 +29315,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some question or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One While human achievements in mathematics continue to reach new levels of complexity, many of us who aren't mathematicians at heart (or engineers by trade) may struggle to remember the last time we used calculus (微积分). It’s a fact not lost on American educators, who amid rising math failure rates are debating how math can better meet the real-life needs of students. Should we change the way math is taught in schools, or eliminate some courses entirely? Andrew Hacker, Queens College political science professor, thinks that advanced algebra and other higher-level math should be cut from curricula in favor of courses with more routine usefulness, like statistics. “We hear on all sides that we're not teaching enough mathematics, and the Chinese are running rings around us,” Hacker says. “I'm suggesting we're teaching too much mathematics to too many people…not everybody has to know calculus. If you're going to become an aeronautical (航空的) engineer, fine. But most of us aren't.” Instead, Hacker is pushing for more courses like the one he teaches at Queens College： Numeracy 101. There, his students of “citizen statistics” learn to analyze public information like the federal budget and corporate reports. Such courses, Hacker argues, are a remedy for the numerical illiteracy of adults who have completed high-level math like algebra but are unable to calculate the price of, say, a carpet by area. Hacker's argument has met with opposition from other math educators who say what's needed is to help students develop a better relationship with math earlier, rather than teaching them less math altogether. Maria Droujkova is a founder of Natural Math, and has taught basic calculus concepts to 5-year-olds. For Droujkova, high-level math is important, and what it could use in American classrooms is an injection of childlike wonder. “Make mathematics more available,” Droujkova says. “Redesign it so it's more accessible to more kinds of people: young children, adults who worry about it, adults who may have had bad experiences.” Pamela Harris, a lecturer at the University of Texas at Austin, has a similar perspective. Harris says that American education is suffering from an epidemic of “fake math”—an emphasis on rote memorization (死记硬背) of formulas and steps, rather than an understanding of how math can influence the ways we see the world. Andrew Hacker, for the record, remains skeptical. “I'm going to leave it to those who are in mathematics to work out the ways to make their subject interesting and exciting so students want to take it,” Hacker says. “All that I ask is that alternatives be offered instead of putting all of us on the road to calculus.”",
+    "passage": "While human achievements in mathematics continue to reach new levels of complexity, many of us who aren't mathematicians at heart (or engineers by trade) may struggle to remember the last time we used calculus (微积分). It’s a fact not lost on American educators, who amid rising math failure rates are debating how math can better meet the real-life needs of students. Should we change the way math is taught in schools, or eliminate some courses entirely? Andrew Hacker, Queens College political science professor, thinks that advanced algebra and other higher-level math should be cut from curricula in favor of courses with more routine usefulness, like statistics. “We hear on all sides that we're not teaching enough mathematics, and the Chinese are running rings around us,” Hacker says. “I'm suggesting we're teaching too much mathematics to too many people…not everybody has to know calculus. If you're going to become an aeronautical (航空的) engineer, fine. But most of us aren't.” Instead, Hacker is pushing for more courses like the one he teaches at Queens College： Numeracy 101. There, his students of “citizen statistics” learn to analyze public information like the federal budget and corporate reports. Such courses, Hacker argues, are a remedy for the numerical illiteracy of adults who have completed high-level math like algebra but are unable to calculate the price of, say, a carpet by area. Hacker's argument has met with opposition from other math educators who say what's needed is to help students develop a better relationship with math earlier, rather than teaching them less math altogether. Maria Droujkova is a founder of Natural Math, and has taught basic calculus concepts to 5-year-olds. For Droujkova, high-level math is important, and what it could use in American classrooms is an injection of childlike wonder. “Make mathematics more available,” Droujkova says. “Redesign it so it's more accessible to more kinds of people: young children, adults who worry about it, adults who may have had bad experiences.” Pamela Harris, a lecturer at the University of Texas at Austin, has a similar perspective. Harris says that American education is suffering from an epidemic of “fake math”—an emphasis on rote memorization (死记硬背) of formulas and steps, rather than an understanding of how math can influence the ways we see the world. Andrew Hacker, for the record, remains skeptical. “I'm going to leave it to those who are in mathematics to work out the ways to make their subject interesting and exciting so students want to take it,” Hacker says. “All that I ask is that alternatives be offered instead of putting all of us on the road to calculus.”",
     "questions": [
      {
       "no": 46,
@@ -29383,7 +29372,7 @@ window.CET6_PAPERS = [
        "To enable learners to understand the world better.",
        "To help learners to tell fake math from real math.",
        "To broaden Americans' perspectives on math.",
-       "To exert influence on world development. Passage Two"
+       "To exert influence on world development."
       ],
       "answer": "",
       "analysis": ""
@@ -29524,7 +29513,7 @@ window.CET6_PAPERS = [
         "It avoids detailing abstract concepts of physics.",
         "It contains a lot of thought-provoking questions.",
         "It demonstrates how they can become physicists.",
-        "It provides experiments they can do themselves. Questions 5 to 8 are based on the conversation you have just heard."
+        "It provides experiments they can do themselves."
        ],
        "answer": "",
        "analysis": ""
@@ -29577,7 +29566,7 @@ window.CET6_PAPERS = [
         "Improve his cumulative grade.",
         "Develop his reading ability.",
         "Stick to the topic assigned.",
-        "List the parameters first. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "List the parameters first."
        ],
        "answer": "C",
        "analysis": ""
@@ -29618,7 +29607,7 @@ window.CET6_PAPERS = [
         "Extinction of Arctic wildlife.",
         "Iceless summers in the Arctic.",
         "Emigration of indigenous people.",
-        "Better understanding of ecosystems. Questions 12 to 15 are based on the passage you have just heard."
+        "Better understanding of ecosystems."
        ],
        "answer": "",
        "analysis": ""
@@ -29671,7 +29660,7 @@ window.CET6_PAPERS = [
         "They are part of their nature.",
         "They are subject to change.",
         "They are related to culture.",
-        "They are beyond control. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "They are beyond control."
        ],
        "answer": "",
        "analysis": ""
@@ -29712,7 +29701,7 @@ window.CET6_PAPERS = [
         "It needs instructions throughout the process.",
         "It does poorly on frequent, high-volume tasks.",
         "It has to rely on huge amounts of previous data.",
-        "It is slow when it comes to tracking novel things. Questions 19 to 21 are based on the recording you have just heard."
+        "It is slow when it comes to tracking novel things."
        ],
        "answer": "",
        "analysis": ""
@@ -29753,7 +29742,7 @@ window.CET6_PAPERS = [
         "Build a thank for keeping calcium oxide.",
         "Find a new material for storing energy.",
         "Recover super-heated steam.",
-        "Collect carbon dioxide gas. Questions 22 to 25 are based on the recording you have just heard."
+        "Collect carbon dioxide gas."
        ],
        "answer": "B",
        "analysis": ""
@@ -29816,7 +29805,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Just off the coast of Southern California sits Santa Cruz Island, where a magical creature called the island fox {{26}} . A decade ago, this island’s ecosystem was in {{27}} . Wild pigs attracted golden eagles from the mainland, and those flying {{28}} crashed the fox population. So the Nature Conservancy launched a {{29}} war against the pigs, complete with helicopters and sharp shooters. And it worked. Today, federal agencies are pulling the island fox from the Endangered Species List. It’s the fastest-ever recovery of a mammal, joining peers like the Louisiana black bear as glowing successes in the history of the Endangered Species Act. But the recovery of Santa Cruz Island isn’t just about the fox. The Nature Conservancy has {{30}} war on a multitude of invasive species here, from sheep to plants to the {{31}} Argentine ant. “Our philosophy with the island has always been, ‘OK, {{32}} the threats and let the island go back to what it was,’” says ecologist Christina Boser. And it appears to be working. Native plants are coming back, and the fox once again bounds about carefree. But keeping those foxes from harm will occupy Boser and her colleagues for years to come. You see, humans are still allowed on Santa Cruz Island, and they bring dogs. So Boser has to vaccinate her foxes against various diseases. “We’re obligated to keep a pulse on the population for at least five years after the foxes are delisted,” says Boser. That includes tagging the foxes and {{33}} their numbers to ensure nothing goes wrong. This is the story of the little fox that has come back, and the people who have {{34}} their lives to protecting it. This is the story of wildlife conservation in the age of mass {{35}} ",
+   "passage": "You may not use any of the words in the bank more than once. Just off the coast of Southern California sits Santa Cruz Island, where a magical creature called the island fox {{26}} . A decade ago, this island’s ecosystem was in {{27}} . Wild pigs attracted golden eagles from the mainland, and those flying {{28}} crashed the fox population. So the Nature Conservancy launched a {{29}} war against the pigs, complete with helicopters and sharp shooters. And it worked. Today, federal agencies are pulling the island fox from the Endangered Species List. It’s the fastest-ever recovery of a mammal, joining peers like the Louisiana black bear as glowing successes in the history of the Endangered Species Act. But the recovery of Santa Cruz Island isn’t just about the fox. The Nature Conservancy has {{30}} war on a multitude of invasive species here, from sheep to plants to the {{31}} Argentine ant. “Our philosophy with the island has always been, ‘OK, {{32}} the threats and let the island go back to what it was,’” says ecologist Christina Boser. And it appears to be working. Native plants are coming back, and the fox once again bounds about carefree. But keeping those foxes from harm will occupy Boser and her colleagues for years to come. You see, humans are still allowed on Santa Cruz Island, and they bring dogs. So Boser has to vaccinate her foxes against various diseases. “We’re obligated to keep a pulse on the population for at least five years after the foxes are delisted,” says Boser. That includes tagging the foxes and {{33}} their numbers to ensure nothing goes wrong. This is the story of the little fox that has come back, and the people who have {{34}} their lives to protecting it. This is the story of wildlife conservation in the age of mass {{35}}",
    "bank": [
     {
      "letter": "A",
@@ -30046,7 +30035,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some question or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Perhaps it is time for farmers to put their feet up now that robots are used to inspect crops, dig up weeds, and even have become shepherds, too. Commercial growing fields are astronomically huge and take thousands of man-hours to operate. One prime example is one of Australia’s most isolated cattle stations, Suplejack Downs in the Northern Territory, extending across 4,000 square kilometers, taking over 13 hours to reach by car from the nearest major town—Alice Springs. The extreme isolation of these massive farms leaves them often unattended, and monitored only once or twice a year, which means if the livestock falls ill or requires assistance, it can be a long time for farmers to discover. However, robots are coming to the rescue. Robots are currently under a two-year trial in Wales which will train “farmbots” to herd, monitor the health of livestock, and make sure there is enough pasture for them to graze on. The robots are equipped with many sensors to identify conditions of the environment, cattle and food, using thermal and vision sensors that detect changes in body temperature. “You’ve also got color, texture and shape sensors looking down at the ground to check pasture quality,” says Salah Sukkarieh of the University of Sydney, who will carry out trials on several farms in central New South Wales. During the trials, the robot algorithms (算法) and mechanics will be fine-tuned to make it better suited to ailing livestock and ensure it safely navigates around potential hazards including trees, mud, swamps, and hills. “We want to improve the quality of animal health and make it easier for farmers to maintain large landscapes where animals roam free,” says Sukkarieh. The robots are not limited to herding and monitoring livestock. They have been created to count individual fruit, inspect crops, and even pull weeds. Many robots are equipped with high-tech sensors and complex learning algorithms to avoid injuring humans as they work side by side. The robots also learn the most efficient and safest passages, and allow engineers and farmers to analyze and better optimize the attributes and tasks of the robot, as well as provide a live stream giving real-time feedback on exactly what is happening on the farms. Of course, some worry lies in replacing agricultural workers. However, it is farmers that are pushing for the advancements due to ever-increasing labor vacancies, making it difficult to maintain large-scale operations. The robots have provided major benefits to farmers in various ways, from hunting and pulling weeds to monitoring the condition of every single fruit. Future farms will likely experience a greater deal of autonomy as robots take up more and more farm work efficiently.",
+    "passage": "Perhaps it is time for farmers to put their feet up now that robots are used to inspect crops, dig up weeds, and even have become shepherds, too. Commercial growing fields are astronomically huge and take thousands of man-hours to operate. One prime example is one of Australia’s most isolated cattle stations, Suplejack Downs in the Northern Territory, extending across 4,000 square kilometers, taking over 13 hours to reach by car from the nearest major town—Alice Springs. The extreme isolation of these massive farms leaves them often unattended, and monitored only once or twice a year, which means if the livestock falls ill or requires assistance, it can be a long time for farmers to discover. However, robots are coming to the rescue. Robots are currently under a two-year trial in Wales which will train “farmbots” to herd, monitor the health of livestock, and make sure there is enough pasture for them to graze on. The robots are equipped with many sensors to identify conditions of the environment, cattle and food, using thermal and vision sensors that detect changes in body temperature. “You’ve also got color, texture and shape sensors looking down at the ground to check pasture quality,” says Salah Sukkarieh of the University of Sydney, who will carry out trials on several farms in central New South Wales. During the trials, the robot algorithms (算法) and mechanics will be fine-tuned to make it better suited to ailing livestock and ensure it safely navigates around potential hazards including trees, mud, swamps, and hills. “We want to improve the quality of animal health and make it easier for farmers to maintain large landscapes where animals roam free,” says Sukkarieh. The robots are not limited to herding and monitoring livestock. They have been created to count individual fruit, inspect crops, and even pull weeds. Many robots are equipped with high-tech sensors and complex learning algorithms to avoid injuring humans as they work side by side. The robots also learn the most efficient and safest passages, and allow engineers and farmers to analyze and better optimize the attributes and tasks of the robot, as well as provide a live stream giving real-time feedback on exactly what is happening on the farms. Of course, some worry lies in replacing agricultural workers. However, it is farmers that are pushing for the advancements due to ever-increasing labor vacancies, making it difficult to maintain large-scale operations. The robots have provided major benefits to farmers in various ways, from hunting and pulling weeds to monitoring the condition of every single fruit. Future farms will likely experience a greater deal of autonomy as robots take up more and more farm work efficiently.",
     "questions": [
      {
       "no": 46,
@@ -30103,7 +30092,7 @@ window.CET6_PAPERS = [
        "More and more automated.",
        "More and more productive.",
        "Larger and larger in scale.",
-       "Better and better in condition. Passage Two"
+       "Better and better in condition."
       ],
       "answer": "A",
       "analysis": ""
@@ -30244,7 +30233,7 @@ window.CET6_PAPERS = [
         "It does not go stale for two years.",
         "It takes no special skill to prepare.",
         "It comes from a special kind of pig.",
-        "It is a delicacy blended with bread. Questions 5 to 8 are based on the conversation you have just heard."
+        "It is a delicacy blended with bread."
        ],
        "answer": "",
        "analysis": ""
@@ -30297,7 +30286,7 @@ window.CET6_PAPERS = [
         "It is wine imported from California.",
         "It is less spicy than all other red wines.",
         "It is far more expensive than he expected.",
-        "It is Italy’s most famous type of red wine. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "It is Italy’s most famous type of red wine."
        ],
        "answer": "",
        "analysis": ""
@@ -30338,7 +30327,7 @@ window.CET6_PAPERS = [
         "Important battles fought in the Pacific War.",
         "Decoding of secret messages in war times.",
         "A military code that was never broken.",
-        "Navajo Indians’ contribution to code breaking. Questions 12 to 15 are based on the passage you have just heard."
+        "Navajo Indians’ contribution to code breaking."
        ],
        "answer": "",
        "analysis": ""
@@ -30391,7 +30380,7 @@ window.CET6_PAPERS = [
         "The rising demand in education and healthcare in the next 20 years.",
         "The disruption caused by technology in traditionally well-paid jobs.",
         "The tremendous changes new technology will bring to people’s lives.",
-        "The amazing amount of personal attention people would like to have. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "The amazing amount of personal attention people would like to have."
        ],
        "answer": "",
        "analysis": ""
@@ -30432,7 +30421,7 @@ window.CET6_PAPERS = [
         "To transport stones to block floods.",
         "To provide services for the stone pit.",
         "To link the various monument sites.",
-        "To connect the villages along the Nile. Questions 19 to 21 are based on the recording you have just heard."
+        "To connect the villages along the Nile."
        ],
        "answer": "",
        "analysis": ""
@@ -30473,7 +30462,7 @@ window.CET6_PAPERS = [
         "More and more patients ask for the treatment.",
         "Acupuncture techniques have been perfected.",
         "It doesn’t need the conventional medical tests.",
-        "It does not have any negative side effects. Questions 22 to 25 are based on the recording you have just heard."
+        "It does not have any negative side effects."
        ],
        "answer": "",
        "analysis": ""
@@ -30536,7 +30525,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. When Elon Musk says that his new priority is using artificial intelligence to build domestic robots, we should look forward to the day in admiration. Mr. Musk is a guy who gets things done. The founder of two tech companies, Tesla Motors and SpaceX, is bringing electric vehicles to mass market and {{26}} humans to live on other planets. This sounds like so much hot air, but the near $13 billion fortune this entrepreneur has {{27}} comes from practical achievements rather than hypothetical ones. A lot of clever people are {{28}} about artificial intelligence, fearing that robots will one day become so {{29}} that they’ll murder all of us. These fears are mostly {{30}} : as with hysteria about genetic modification, we humans are generally wise enough to manage these problems with speed and care. And just think of how wonderful it would be if you had a live-in robot. It could, {{31}} , be like having a babysitter and a nurse rolled into one--or, if that required {{32}} intelligence beyond the power of Mr. Musk’s imagined machine, at least someone to chop the carrots, wash the car and mow the lawn. Once purchased and trained, this would allow the {{33}} user to save money and time, freeing up {{34}} space in our busy lives to read a good book. That is why we welcome Mr. Musk’s latest {{35}} , and wish him well. As long as robots add to the sum of human happiness, reduce suffering, and create time to read world-class journalism, we should be their fans. Especially since journalism is one job robots will never do.",
+   "passage": "You may not use any of the words in the bank more than once. When Elon Musk says that his new priority is using artificial intelligence to build domestic robots, we should look forward to the day in admiration. Mr. Musk is a guy who gets things done. The founder of two tech companies, Tesla Motors and SpaceX, is bringing electric vehicles to mass market and {{26}} humans to live on other planets. This sounds like so much hot air, but the near $13 billion fortune this entrepreneur has {{27}} comes from practical achievements rather than hypothetical ones. A lot of clever people are {{28}} about artificial intelligence, fearing that robots will one day become so {{29}} that they’ll murder all of us. These fears are mostly {{30}} : as with hysteria about genetic modification, we humans are generally wise enough to manage these problems with speed and care. And just think of how wonderful it would be if you had a live-in robot. It could, {{31}} , be like having a babysitter and a nurse rolled into one--or, if that required {{32}} intelligence beyond the power of Mr. Musk’s imagined machine, at least someone to chop the carrots, wash the car and mow the lawn. Once purchased and trained, this would allow the {{33}} user to save money and time, freeing up {{34}} space in our busy lives to read a good book. That is why we welcome Mr. Musk’s latest {{35}} , and wish him well. As long as robots add to the sum of human happiness, reduce suffering, and create time to read world-class journalism, we should be their fans. Especially since journalism is one job robots will never do.",
    "bank": [
     {
      "letter": "A",
@@ -30684,7 +30673,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "H",
-     "text": ". So what about all that name recognition？Sure, many of my colleagues and competitors have more glamorous alma maters（母校）than I do. As a journalist, I have competed against NYU, Columbia, and Northeastern graduates for jobs. And yet, not a single interviewer has ever asked me about my 第3 页 educational background. In fact, almost every interview I’ve ever had was due to a connection—one that I’ve gained through pure determination, not a school brand."
+     "text": ". So what about all that name recognition？Sure, many of my colleagues and competitors have more glamorous alma maters（母校）than I do. As a journalist, I have competed against NYU, Columbia, and Northeastern graduates for jobs. And yet, not a single interviewer has ever asked me about my educational background. In fact, almost every interview I’ve ever had was due to a connection—one that I’ve gained through pure determination, not a school brand."
     },
     {
      "letter": "I",
@@ -30766,7 +30755,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions：There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre passage one Economically speaking，are we better off than we were ten years ago？Twenty years ago？ In their thirst for evidence on this issue，commentators seized on the recent report by the Census Bureau ， which found that average household income rose by 5.2% in 2015. Unfortunately，that conclusion puts too much weight on a useful，but flawed and incomplete， statistic. Among the more significant problems with the Census’s measure are that ： 1 ） it excludes taxes，transfers，and compensation like employer-provided health insurance；and 2）it is based on surveys rather than data. Even if precisely measured，income data exclude important determinants of economic well-being ，such as the hours of work needed to earn that income. While thinking about the question，we came across a recently published article by Charles Jones and Peter Klenow ，which proposes an interesting new measure of economic welfare. While by no means perfect，it is considerably more comprehensive than average income， taking into account not only growth in consumption per person but also changes in working time，life expectancy，and inequality. Moreover，it can be used to assess economic performance both across countries and over time. The Jones-Klenow method can be illustrated by a cross-country example. Suppose we want to compare the economic welfare of citizens of the U.S. and France in 2005. In 2005，as the authors observe，real consumption per person in France was only 60% as high as the U.S.，makiIn 2005，as the authors observe，real consumption per person in France was only 60% as high as the U.S.，making it appear that Americans were economically much better off than the French on average. However，that comparison omits other relevant factors：leisure time，life expectancy，and economic inequality. The French take longer vacations and retire earlier ， so typically work fewer hours ； they enjoy a higher life expectancy，presumably reflecting advantages with respect to health care，diet，lifestyle， and the like；and income and consumption are somewhat more equally distributed there than in the U.S. Because of these differences，comparing France’s consumption with the U.S.’s overstates the gap in economic welfare. Similar calculations can be used to compare the U.S. and other countries. For example，this calculation puts economic welfare in the United Kingdom at 97% of U.S. levels，but estimates Mexican well-being at 22%. The Jones-Klenow measure can also assess an economy’s performance over time. According to this measure，as of the early-to-mid-2000s，the U.S. had the highest economic welfare of any large country. Since 2007，economic welfare in the U.S. has continued to improve. However， the pace of improvement has slowed markedly. Methodologically，the lesson from the Jones-Klenow research is that economic welfare is multi-dimensional. Their approach is flexible enough that in principle other important quality-oflife changes could be incorporated—for example，decreases in total emissions of pollutants and declines in crime rates. 第5 页",
+    "passage": "Economically speaking，are we better off than we were ten years ago？Twenty years ago？ In their thirst for evidence on this issue，commentators seized on the recent report by the Census Bureau ， which found that average household income rose by 5.2% in 2015. Unfortunately，that conclusion puts too much weight on a useful，but flawed and incomplete， statistic. Among the more significant problems with the Census’s measure are that ： 1 ） it excludes taxes，transfers，and compensation like employer-provided health insurance；and 2）it is based on surveys rather than data. Even if precisely measured，income data exclude important determinants of economic well-being ，such as the hours of work needed to earn that income. While thinking about the question，we came across a recently published article by Charles Jones and Peter Klenow ，which proposes an interesting new measure of economic welfare. While by no means perfect，it is considerably more comprehensive than average income， taking into account not only growth in consumption per person but also changes in working time，life expectancy，and inequality. Moreover，it can be used to assess economic performance both across countries and over time. The Jones-Klenow method can be illustrated by a cross-country example. Suppose we want to compare the economic welfare of citizens of the U.S. and France in 2005. In 2005，as the authors observe，real consumption per person in France was only 60% as high as the U.S.，makiIn 2005，as the authors observe，real consumption per person in France was only 60% as high as the U.S.，making it appear that Americans were economically much better off than the French on average. However，that comparison omits other relevant factors：leisure time，life expectancy，and economic inequality. The French take longer vacations and retire earlier ， so typically work fewer hours ； they enjoy a higher life expectancy，presumably reflecting advantages with respect to health care，diet，lifestyle， and the like；and income and consumption are somewhat more equally distributed there than in the U.S. Because of these differences，comparing France’s consumption with the U.S.’s overstates the gap in economic welfare. Similar calculations can be used to compare the U.S. and other countries. For example，this calculation puts economic welfare in the United Kingdom at 97% of U.S. levels，but estimates Mexican well-being at 22%. The Jones-Klenow measure can also assess an economy’s performance over time. According to this measure，as of the early-to-mid-2000s，the U.S. had the highest economic welfare of any large country. Since 2007，economic welfare in the U.S. has continued to improve. However， the pace of improvement has slowed markedly. Methodologically，the lesson from the Jones-Klenow research is that economic welfare is multi-dimensional. Their approach is flexible enough that in principle other important quality-oflife changes could be incorporated—for example，decreases in total emissions of pollutants and declines in crime rates.",
     "questions": [
      {
       "no": 46,
@@ -30823,7 +30812,7 @@ window.CET6_PAPERS = [
        "It is much better than that of their European counterparts.",
        "It has been on the decline ever since the turn of the century.",
        "It has not improved as much as reported by the Census Bureau.",
-       "It has not been accurately assessed and reported since mid-2000s. Passage Two 第6 页"
+       "It has not been accurately assessed and reported since mid-2000s."
       ],
       "answer": "C",
       "analysis": ""
@@ -30864,7 +30853,7 @@ window.CET6_PAPERS = [
        "When they take decision shortcuts.",
        "When they help others to make decisions.",
        "When they have major decisions to make.",
-       "When they have advisers to tum to. 第7 页"
+       "When they have advisers to tum to."
       ],
       "answer": "B",
       "analysis": ""
@@ -30965,7 +30954,7 @@ window.CET6_PAPERS = [
         "They want to learn about rabbits.",
         "They like to bring in their children.",
         "They love the animals in her cafe.",
-        "They give her cafe favorite reviews. Questions 5 to 8 are based on the conversation you have just heard."
+        "They give her cafe favorite reviews."
        ],
        "answer": "C",
        "analysis": ""
@@ -31018,7 +31007,7 @@ window.CET6_PAPERS = [
         "They hardly ate vegetables.",
         "They seldom had junk food.",
         "They favored chocolate-coated sweets.",
-        "They like the food advertised on TV. 第2 页 Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "They like the food advertised on TV."
        ],
        "answer": "B",
        "analysis": ""
@@ -31059,7 +31048,7 @@ window.CET6_PAPERS = [
         "It carries about one fifth of the word' fresh water.",
         "It has numerous human settlements along its banks.",
         "It is second only to the Mississippi River in width.",
-        "It is as long as the Nile and the Yangtze combined. Questions 12 to 15 are based on the passage you have just heard."
+        "It is as long as the Nile and the Yangtze combined."
        ],
        "answer": "A",
        "analysis": ""
@@ -31112,7 +31101,7 @@ window.CET6_PAPERS = [
         "She started to follow the cultural norms.",
         "She came to enjoy doing everydaytasks.",
         "She learn to use more polite expressions.",
-        "She stopped using to-do lists and calendars. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "She stopped using to-do lists and calendars."
        ],
        "answer": "B",
        "analysis": ""
@@ -31152,8 +31141,8 @@ window.CET6_PAPERS = [
        "options": [
         "Only a few of them cause problems to native i",
         "They may turn to benefit the local environment",
-        "Few of them can survive in their new habitats. 第3 页",
-        "Only 10 percent of them can be naturalized. Questions 19 to 21 are based on the recording you have just heard."
+        "Few of them can survive in their new habitats.",
+        "Only 10 percent of them can be naturalized."
        ],
        "answer": "A",
        "analysis": ""
@@ -31194,7 +31183,7 @@ window.CET6_PAPERS = [
         "They are very easy to satisfy.",
         "They have a strong sense of worth.",
         "They trend to friendly and enthusiastic.",
-        "They have a break from 2:00 to 5:30 p.m. Questions 22 to 25 are based on the recording you have just heard."
+        "They have a break from 2:00 to 5:30 p.m."
        ],
        "answer": "D",
        "analysis": ""
@@ -31257,7 +31246,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Did Sarah Josepha Hale write “Mary 's Little Lamb,” the eternal nursery rhyme (儿歌) about a girl named Mary with a stubborn lamb? This is still dispute , but it’s clear that the woman {{26}} for writing it was one of America 's most fascinating {{27}} _. In honor of the poem 's publication on May 24，1830，here’s more about the {{28}} author 's life. Hale wasn’t just a writer, she was also a {{29}} social advocate, and she was particularly {{30}} _ with an ideal New England, which she associated with abundant Thanksgiving meals that she claimed had “a deep moral influence.” she began a nationwide {{31}} to have a national holiday declared that would bring families together while 第4 页 celebrating the {{32}} festivals. In 1863, after 17 years of advocacy including letters to five presidents，Hale got it. President Abraham Lincoln, during the Civil War, issued a {{33}} the holiday. setting aside the last Thursday in November for The true authorship of “Mary’s Little Lamb” is disputed.. According to New England Historical Society, Hale wrote only one part of the poem, but claimed authorship. Regardless of the author, it seems that the poem was {{34}} by a real event. When young Mary Sawyer was followed to school by a lamb in 1816, it caused some problems. A bystander named John Roulstone wrote a poem about the event, then, at some point, Hale herself seems to have helped write it. However, if a 1916 piece by her great-niece is to be trusted, Hale claimed for the her life that “Some other people pretended that someone else wrote the poem”. {{35}} of",
+   "passage": "You may not use any of the words in the bank more than once. Did Sarah Josepha Hale write “Mary 's Little Lamb,” the eternal nursery rhyme (儿歌) about a girl named Mary with a stubborn lamb? This is still dispute , but it’s clear that the woman {{26}} for writing it was one of America 's most fascinating {{27}} _. In honor of the poem 's publication on May 24，1830，here’s more about the {{28}} author 's life. Hale wasn’t just a writer, she was also a {{29}} social advocate, and she was particularly {{30}} _ with an ideal New England, which she associated with abundant Thanksgiving meals that she claimed had “a deep moral influence.” she began a nationwide {{31}} to have a national holiday declared that would bring families together while celebrating the {{32}} festivals. In 1863, after 17 years of advocacy including letters to five presidents，Hale got it. President Abraham Lincoln, during the Civil War, issued a {{33}} the holiday. setting aside the last Thursday in November for The true authorship of “Mary’s Little Lamb” is disputed.. According to New England Historical Society, Hale wrote only one part of the poem, but claimed authorship. Regardless of the author, it seems that the poem was {{34}} by a real event. When young Mary Sawyer was followed to school by a lamb in 1816, it caused some problems. A bystander named John Roulstone wrote a poem about the event, then, at some point, Hale herself seems to have helped write it. However, if a 1916 piece by her great-niece is to be trusted, Hale claimed for the her life that “Some other people pretended that someone else wrote the poem”. {{35}} of",
    "bank": [
     {
      "letter": "A",
@@ -31389,7 +31378,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "D",
-     "text": ". Farrant calls them resurrection plants (复苏植物) . During months without water under a harsh sun. They wither, shrink and contract until they look like a pile of dead gray leaves. But rainfall can revive them in a matter of hours. Her time-lapse (间歇性拍摄的) videos of the revivals look like someone playing a tape of the plant's death in reverse. 第5 页"
+     "text": ". Farrant calls them resurrection plants (复苏植物) . During months without water under a harsh sun. They wither, shrink and contract until they look like a pile of dead gray leaves. But rainfall can revive them in a matter of hours. Her time-lapse (间歇性拍摄的) videos of the revivals look like someone playing a tape of the plant's death in reverse."
     },
     {
      "letter": "E",
@@ -31417,7 +31406,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "K",
-     "text": ". Understanding the basic science first is key. There are good reasons why crop plants do not use dryness defenses already. For instance, there's a high energy cost in switching from a regular metabolism to an almost-no-water metabolism. It will also be necessary to understand what sort of yield farmers might expect and to establish the plant's safety.\"The yield is never going to be high,\"Farrant says, so these plants will be targeted not at Iowa farmers trying to squeeze more cash 第6 页 out of high-yield fields, but subsistence farmers who need help to survive a drought like the present one in South Africa.\"My vision is for the subsistence farmer,\" Farrant says.\"I'm targeting crops that are of African value. \"."
+     "text": ". Understanding the basic science first is key. There are good reasons why crop plants do not use dryness defenses already. For instance, there's a high energy cost in switching from a regular metabolism to an almost-no-water metabolism. It will also be necessary to understand what sort of yield farmers might expect and to establish the plant's safety.\"The yield is never going to be high,\"Farrant says, so these plants will be targeted not at Iowa farmers trying to squeeze more cash out of high-yield fields, but subsistence farmers who need help to survive a drought like the present one in South Africa.\"My vision is for the subsistence farmer,\" Farrant says.\"I'm targeting crops that are of African value. \"."
     }
    ],
    "questions": [
@@ -31475,7 +31464,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions：There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre passage one Human memory is notoriously unreliable. Even people with the sharpest facial-recognition skills can only remember so much. It's tough to quantify how good a person is at remembering. No one really knows how many different faces someone can recall, for example, but various estimates tend to hover in the thousands-based on the number of acquaintances a person might have. Machines aren't limited this way, Give the right computer a massive database of faces, and it can process what it sees-then recognize a face it's told to find-with remarkable speed and precision. This skill is what supports the enormous promise of facial-recognition software in the 2lst century. It's also what makes contemporary surveillance systems so scary. The thing is, machines still have limitations when it comes to facial recognition. And scientists are only just beginning to understand what those constraints are. To begin to figure out how computers are struggling, researchers at the University of Washington created a massive database of faces- they call it MegaFace- and tested a variety of facial-recognition algorithms (算法) as they scaled up in complexity. The idea was to test the machines on a database that included up to 1 million different images of nearly 700,000 different people-and not just a large database featuring a relatively small number of different faces, more consistent with what's been used in other research. As the databases grew, machine accuracy dipped across the board. Algorithms that were right 95% of the time when they were dealing with a 13, 000-image database, for example, were accurate about 70% of the time when confronted with 1 million images. That's still pretty good, says one of the researchers, Ira Kemelmacher-Shlizerman.\"Much better than we expected, \"she said. Machines also had difficulty adjusting for people who look a lot alike-either doppelgangers(长 相极相似的人),whom the machine would have trouble identifying as two separate people, or the same person who appeared in different photos at different ages or in different lighting, whom the 第7 页 machine would incorrectly view as separate people. \"Once we scale up, algorithms must be sensitive to tiny changes in identities and at the same time invariant to lighting, pose, age, \"Kemelmacher-Shlizerman said. The trouble is, for many of the researchers who'd like to design systems to address these challenges, massive datasets for experimentation just don't exist--at least, not in formats that are accessible to academic researchers.Training sets like the ones Google and Facebook have are private. There are no public databases that contain millions of faces. MegaFace's creators say it's the largest publicly available facial-recognition dataset out there. “An ultimate face recognition algorithm should perform with billions of people in a dataset, ”the researchers wrote.",
+    "passage": "Human memory is notoriously unreliable. Even people with the sharpest facial-recognition skills can only remember so much. It's tough to quantify how good a person is at remembering. No one really knows how many different faces someone can recall, for example, but various estimates tend to hover in the thousands-based on the number of acquaintances a person might have. Machines aren't limited this way, Give the right computer a massive database of faces, and it can process what it sees-then recognize a face it's told to find-with remarkable speed and precision. This skill is what supports the enormous promise of facial-recognition software in the 2lst century. It's also what makes contemporary surveillance systems so scary. The thing is, machines still have limitations when it comes to facial recognition. And scientists are only just beginning to understand what those constraints are. To begin to figure out how computers are struggling, researchers at the University of Washington created a massive database of faces- they call it MegaFace- and tested a variety of facial-recognition algorithms (算法) as they scaled up in complexity. The idea was to test the machines on a database that included up to 1 million different images of nearly 700,000 different people-and not just a large database featuring a relatively small number of different faces, more consistent with what's been used in other research. As the databases grew, machine accuracy dipped across the board. Algorithms that were right 95% of the time when they were dealing with a 13, 000-image database, for example, were accurate about 70% of the time when confronted with 1 million images. That's still pretty good, says one of the researchers, Ira Kemelmacher-Shlizerman.\"Much better than we expected, \"she said. Machines also had difficulty adjusting for people who look a lot alike-either doppelgangers(长 相极相似的人),whom the machine would have trouble identifying as two separate people, or the same person who appeared in different photos at different ages or in different lighting, whom the machine would incorrectly view as separate people. \"Once we scale up, algorithms must be sensitive to tiny changes in identities and at the same time invariant to lighting, pose, age, \"Kemelmacher-Shlizerman said. The trouble is, for many of the researchers who'd like to design systems to address these challenges, massive datasets for experimentation just don't exist--at least, not in formats that are accessible to academic researchers.Training sets like the ones Google and Facebook have are private. There are no public databases that contain millions of faces. MegaFace's creators say it's the largest publicly available facial-recognition dataset out there. “An ultimate face recognition algorithm should perform with billions of people in a dataset, ”the researchers wrote.",
     "questions": [
      {
       "no": 46,
@@ -31532,7 +31521,7 @@ window.CET6_PAPERS = [
        "No computer is yet able to handle huge datasets of human faces",
        "There do not exist public databases with sufficient face sampler",
        "There are no appropriate algorithms to process the face samples",
-       "They have trouble converting face datasets into the right format. Passage Two"
+       "They have trouble converting face datasets into the right format."
       ],
       "answer": "B",
       "analysis": ""
@@ -31540,7 +31529,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "There’re currently 21.5 million students in America, and many will be funding their college on borrowed money. Given that there's now over $1.3 trillion in student loans on the books, it's pretty clear that many students are far from sensible. The average student's debt upon graduation now 第8 页 approaches $40, 000, and as college becomes ever more expensive, calls to make it \"free\" are multiplying. Even Hillary Clinton says that when it comes to college, \"Costs won't be a barrier.\" But the only way college could be free is if the faculty and staff donated their time, the buildings required no maintenance, and campuses required no utilities. As long as it's impossible to produce something from nothing costs are absolutely a barrier. The actual question we debate is who should pay for people to go to college. If taxpayers are to bear the cost of forgiving student loans, shouldn't they have a say in how their money is used? At least taxpayers should be able to decide what students will study on the public dime. If we're going to force taxpayers to foot the bill for college degrees, students should only study those subjects that’re of greatest benefit to taxpayers. After all, students making their own choices in this respect is what caused the problem in the first place. We simply don't need more poetry, gender studies, or sociology majors. How do we know which subjects benefit society? Easy. Average starting salaries give a clear indication of what type of training society needs its new workers to have. Certainly, there're benefits to a college major beyond the job a student can perform. But if we're talking about the benefits to society, the only thing that matters is what the major enables the student to produce for society. And the value of what the student can produce is reflected in the wage employers are willing to pay the student to produce it. A low wage for elementary school teachers, however, doesn't mean elementary education isn’t important. It simply means there're too many elementary school teachers already. Meanwhile, there're few who're willing and able to perform jobs requiring a petroleum engineering major, so the value of one more of those people is very high So we can have taxpayers pick up students' tuition in exchange for dictating what those students will study. Or we can allow students both to choose their majors and pay for their education themselves. But in the end ,one of two things is true: Either a college major is worth its cost or it isn't. If yes, taxpayer financing isn't needed If not taxpayer financing isn't desirable. Either way, taxpayers have no business paying for students' college education.",
+    "passage": "There’re currently 21.5 million students in America, and many will be funding their college on borrowed money. Given that there's now over $1.3 trillion in student loans on the books, it's pretty clear that many students are far from sensible. The average student's debt upon graduation now approaches $40, 000, and as college becomes ever more expensive, calls to make it \"free\" are multiplying. Even Hillary Clinton says that when it comes to college, \"Costs won't be a barrier.\" But the only way college could be free is if the faculty and staff donated their time, the buildings required no maintenance, and campuses required no utilities. As long as it's impossible to produce something from nothing costs are absolutely a barrier. The actual question we debate is who should pay for people to go to college. If taxpayers are to bear the cost of forgiving student loans, shouldn't they have a say in how their money is used? At least taxpayers should be able to decide what students will study on the public dime. If we're going to force taxpayers to foot the bill for college degrees, students should only study those subjects that’re of greatest benefit to taxpayers. After all, students making their own choices in this respect is what caused the problem in the first place. We simply don't need more poetry, gender studies, or sociology majors. How do we know which subjects benefit society? Easy. Average starting salaries give a clear indication of what type of training society needs its new workers to have. Certainly, there're benefits to a college major beyond the job a student can perform. But if we're talking about the benefits to society, the only thing that matters is what the major enables the student to produce for society. And the value of what the student can produce is reflected in the wage employers are willing to pay the student to produce it. A low wage for elementary school teachers, however, doesn't mean elementary education isn’t important. It simply means there're too many elementary school teachers already. Meanwhile, there're few who're willing and able to perform jobs requiring a petroleum engineering major, so the value of one more of those people is very high So we can have taxpayers pick up students' tuition in exchange for dictating what those students will study. Or we can allow students both to choose their majors and pay for their education themselves. But in the end ,one of two things is true: Either a college major is worth its cost or it isn't. If yes, taxpayer financing isn't needed If not taxpayer financing isn't desirable. Either way, taxpayers have no business paying for students' college education.",
     "questions": [
      {
       "no": 51,
@@ -31585,7 +31574,7 @@ window.CET6_PAPERS = [
        "It is underestimated by profit-seeking employers.",
        "It is to be proved by what they can do on the job.",
        "It is well reflected in their average starting salary.",
-       "It is embodied in how they remove social barriers. 第9 页"
+       "It is embodied in how they remove social barriers."
       ],
       "answer": "C",
       "analysis": ""
@@ -31673,7 +31662,7 @@ window.CET6_PAPERS = [
         "It does not go stale for two years.",
         "It takes no special skill to prepare.",
         "It comes from a special kind of pig.",
-        "It is a delicacy blended with bread. Questions 5 to 8 are based on the conversation you have just heard."
+        "It is a delicacy blended with bread."
        ],
        "answer": "C",
        "analysis": ""
@@ -31726,7 +31715,7 @@ window.CET6_PAPERS = [
         "It is wine imported from California.",
         "It is less spicy than all other red wines.",
         "It is far more expensive than he expected.",
-        "It is Italy’s most famous type of red wine. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "It is Italy’s most famous type of red wine."
        ],
        "answer": "D",
        "analysis": ""
@@ -31767,7 +31756,7 @@ window.CET6_PAPERS = [
         "Important battles fought in the Pacific War.",
         "Decoding of secret messages in war times.",
         "A military code that was never broken.",
-        "Navajo Indians’ contribution to code breaking. Questions 12 to 15 are based on the passage you have just heard."
+        "Navajo Indians’ contribution to code breaking."
        ],
        "answer": "C",
        "analysis": ""
@@ -31820,7 +31809,7 @@ window.CET6_PAPERS = [
         "The rising demand in education and healthcare in the next 20 years.",
         "The disruption caused by technology in traditionally well-paid jobs.",
         "The tremendous changes new technology will bring to people’s lives.",
-        "The amazing amount of personal attention people would like to have. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "The amazing amount of personal attention people would like to have."
        ],
        "answer": "B",
        "analysis": ""
@@ -31861,7 +31850,7 @@ window.CET6_PAPERS = [
         "To transport stones to block floods.",
         "To provide services for the stone pit.",
         "To link the various monument sites.",
-        "To connect the villages along the Nile. Questions 19 to 21 are based on the recording you have just heard."
+        "To connect the villages along the Nile."
        ],
        "answer": "B",
        "analysis": ""
@@ -31902,7 +31891,7 @@ window.CET6_PAPERS = [
         "More and more patients ask for the treatment.",
         "Acupuncture techniques have been perfected.",
         "It doesn’t need the conventional medical tests.",
-        "It does not have any negative side effects. Questions 22 to 25 are based on the recording you have just heard."
+        "It does not have any negative side effects."
        ],
        "answer": "A",
        "analysis": ""
@@ -31965,7 +31954,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Scientists scanning and mapping the Giza pyramids say they’ve discovered that Great Pyramid of Giza is not exactly even. But really not by much. This pyramid is the oldest of the world’s Seven Wonders. The pyramid’s exact size has {{26}} experts for centuries, as the “more than 21 acres of hard, white casing stones “that originally covered it were {{27}} long ago. Reporting in the most recent issue of the newsletter “AERAGRAM,” which {{28}} the work or the Ancient Egypt Research Associates, engineer Glen Dash says his team used a new measuring approach that involved finding any surviving {{29}} , of the casing in order to determine where the original edge was. They found the east side of the pyramid to be a {{30}} of 5.5 inches shorter than the west side. The question that most {{31}} him, however, isn’t how the Egyptians who designed and built the pyramid got it wrong 4,500 years age, but how they got it so close to {{32}} . “We can only speculate as to how the Egyptians could have laid out these lines with such {{33}} using only the tools they had,” Dash writes. He says his {{34}} is that the Egyptians laid out their design on a grid, noting that the great pyramid is oriented only {{35}} away from the cardinal directions(its north-south axis runs 3 minutes 54 seconds west of due north, while its east-west axis runs 3 minutes 51 seconds north of due east)—an amount that’s “tiny, but similar,” archeologist Atlas Obscura points out.",
+   "passage": "You may not use any of the words in the bank more than once. Scientists scanning and mapping the Giza pyramids say they’ve discovered that Great Pyramid of Giza is not exactly even. But really not by much. This pyramid is the oldest of the world’s Seven Wonders. The pyramid’s exact size has {{26}} experts for centuries, as the “more than 21 acres of hard, white casing stones “that originally covered it were {{27}} long ago. Reporting in the most recent issue of the newsletter “AERAGRAM,” which {{28}} the work or the Ancient Egypt Research Associates, engineer Glen Dash says his team used a new measuring approach that involved finding any surviving {{29}} , of the casing in order to determine where the original edge was. They found the east side of the pyramid to be a {{30}} of 5.5 inches shorter than the west side. The question that most {{31}} him, however, isn’t how the Egyptians who designed and built the pyramid got it wrong 4,500 years age, but how they got it so close to {{32}} . “We can only speculate as to how the Egyptians could have laid out these lines with such {{33}} using only the tools they had,” Dash writes. He says his {{34}} is that the Egyptians laid out their design on a grid, noting that the great pyramid is oriented only {{35}} away from the cardinal directions(its north-south axis runs 3 minutes 54 seconds west of due north, while its east-west axis runs 3 minutes 51 seconds north of due east)—an amount that’s “tiny, but similar,” archeologist Atlas Obscura points out.",
    "bank": [
     {
      "letter": "A",
@@ -32187,7 +32176,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some question or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One The Ebro Delta, in Spain, famous as a battleground during the Spanish Civil War, is now the setting for a different contest, one that is pitting rice farmers against two enemies: the rice-eating giant apple snail, and rising sea levels. What happens here will have a bearing on the future of European rice production and the overall health of southern European wetlands. Located on the Mediterranean just two hours south of Barcelona, the Ebro Delta produces 120 million kilograms of rice a year, making it one of the continent’s most important rice-growing areas. As the sea creeps into these freshwater marshes, however, rising salinity （盐分）is hampering rice production. At the same time, this sea-water also kills off the greedy giant apple snail, an introduced pest that feeds on young rice plants. The most promising strategy has become to harness one foe against the other. The battle is currently being waged on land, in greenhouses at the University of Barcelona. Scientists working under the banner “Project Neurice” are seeking varieties of rice that can withstand the increasing salinity without losing the absorbency that makes European rice ideal for traditional Spanish and Italian dishes. “The project has two sides,” says Xavier Serrat, Neurice project manager and researcher at the University of Barcelona. “The short-term fight against the snail, and a mid- to long-term fight against climate change. But the snail has given the project greater urgency.” Originally from South America, the snails were accidentally introduced into the Ebro Delta by Global Aquatic Technologies, a company that raised the snails for fresh-water aquariums （水族馆）, but failed to prevent their escape. For now, the giant apple snail’s foothold in Europe is limited to the Ebro Delta. But the snail continues its march to new territory, says Serrat. “The question is not if it will reach other rice-growing areas of Europe, but when.” Over the next year and a half investigators will test the various strains of saline-tolerant rice they’ve concocted. In 2018, farmers will plant the varieties with the most promise in the Ebro Delta and Europe’s other two main rice-growing regions—along the Po in Italy, and France’s Rhône. A season in the field will help determine which, if any, of the varieties are ready for commercialization. As an EU-funded effort, the search for salt-tolerant varieties of rice is taking place in all three countries. Each team is crossbreeding a local European short-grain rice with a long-grain Asian variety that carries the salt-resistant gene. The scientists are breeding successive generations to arrive at varieties that incorporate salt tolerance but retain about 97 percent of the European rice genome （基因组）.",
+    "passage": "The Ebro Delta, in Spain, famous as a battleground during the Spanish Civil War, is now the setting for a different contest, one that is pitting rice farmers against two enemies: the rice-eating giant apple snail, and rising sea levels. What happens here will have a bearing on the future of European rice production and the overall health of southern European wetlands. Located on the Mediterranean just two hours south of Barcelona, the Ebro Delta produces 120 million kilograms of rice a year, making it one of the continent’s most important rice-growing areas. As the sea creeps into these freshwater marshes, however, rising salinity （盐分）is hampering rice production. At the same time, this sea-water also kills off the greedy giant apple snail, an introduced pest that feeds on young rice plants. The most promising strategy has become to harness one foe against the other. The battle is currently being waged on land, in greenhouses at the University of Barcelona. Scientists working under the banner “Project Neurice” are seeking varieties of rice that can withstand the increasing salinity without losing the absorbency that makes European rice ideal for traditional Spanish and Italian dishes. “The project has two sides,” says Xavier Serrat, Neurice project manager and researcher at the University of Barcelona. “The short-term fight against the snail, and a mid- to long-term fight against climate change. But the snail has given the project greater urgency.” Originally from South America, the snails were accidentally introduced into the Ebro Delta by Global Aquatic Technologies, a company that raised the snails for fresh-water aquariums （水族馆）, but failed to prevent their escape. For now, the giant apple snail’s foothold in Europe is limited to the Ebro Delta. But the snail continues its march to new territory, says Serrat. “The question is not if it will reach other rice-growing areas of Europe, but when.” Over the next year and a half investigators will test the various strains of saline-tolerant rice they’ve concocted. In 2018, farmers will plant the varieties with the most promise in the Ebro Delta and Europe’s other two main rice-growing regions—along the Po in Italy, and France’s Rhône. A season in the field will help determine which, if any, of the varieties are ready for commercialization. As an EU-funded effort, the search for salt-tolerant varieties of rice is taking place in all three countries. Each team is crossbreeding a local European short-grain rice with a long-grain Asian variety that carries the salt-resistant gene. The scientists are breeding successive generations to arrive at varieties that incorporate salt tolerance but retain about 97 percent of the European rice genome （基因组）.",
     "questions": [
      {
       "no": 46,
@@ -32244,7 +32233,7 @@ window.CET6_PAPERS = [
        "Cultivating ideal salt-resistant rice varieties.",
        "Increasing the absorbency of the Spanish rice.",
        "Introducing Spanish rice to the rest of Europe.",
-       "Popularizing the rice crossbreeding technology. Passage Two"
+       "Popularizing the rice crossbreeding technology."
       ],
       "answer": "A",
       "analysis": ""
@@ -32385,7 +32374,7 @@ window.CET6_PAPERS = [
         "The confusion over food expiration labels.",
         "The surplus resulting from overproduction.",
         "Americans' habit of buying food in bulk.",
-        "A lack of regulation on food consumption. Questions 5 to 8 are based on the conversation you have just heard."
+        "A lack of regulation on food consumption."
        ],
        "answer": "A",
        "analysis": ""
@@ -32438,7 +32427,7 @@ window.CET6_PAPERS = [
         "Refunding for goods returned.",
         "Free installing of appliances.",
         "Prolonged goods warranty.",
-        "Complimentary tailoring. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Complimentary tailoring."
        ],
        "answer": "D",
        "analysis": ""
@@ -32479,7 +32468,7 @@ window.CET6_PAPERS = [
         "In toy stores.",
         "In shopping malls.",
         "On the Internet.",
-        "At Barbie shops. Questions 12 to 15 are based on the passage you have just heard."
+        "At Barbie shops."
        ],
        "answer": "C",
        "analysis": ""
@@ -32532,7 +32521,7 @@ window.CET6_PAPERS = [
         "It accelerated the extinction of the Latin language.",
         "It standardized the publication of grammar books.",
         "It turned translation into a welcome profession.",
-        "It promoted the growth of national languages. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "It promoted the growth of national languages."
        ],
        "answer": "D",
        "analysis": ""
@@ -32573,7 +32562,7 @@ window.CET6_PAPERS = [
         "The qualifications you have.",
         "The pay you are going to get.",
         "The culture of your target company.",
-        "The work environment you will be in. Questions 19 to 22 are based on the recording you have just heard."
+        "The work environment you will be in."
        ],
        "answer": "A",
        "analysis": ""
@@ -32631,7 +32620,7 @@ window.CET6_PAPERS = [
         "They recite a principle.",
         "They take a solemn oath.",
         "They drink wine from the unity cup.",
-        "They call out their ancestors’ names. Questions 23 to 25 are based on the recording you have just heard."
+        "They call out their ancestors’ names."
        ],
        "answer": "A",
        "analysis": ""
@@ -32677,7 +32666,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Many European countries have been making the shift to electric vehicles and Germany has just stated that they plan to ban the sale of vehicles using gasoline and diesel as fuel by 2030. The country is also planning to reduce its carbon footprint by 80-95% by 2050, {{26}} a shift to green energy in the country. Effectively, the ban will include the registration of new cars in the country as they will not allow any gasoline {{27}} vehicle to be registered after 2030. Part of the reason this ban is being discussed and {{28}} is because energy officials see that they will not reach their emissions goals by 2050 if they do not {{29}} a large portion of vehicle emissions. The country is still {{30}} that it will meet its emissions goals, like reducing emissions by 40% by 2020, but the {{31}} of electric cars in the country has not occurred as fast as expected. Other efforts to increase the use of electric vehicles include plans to build over 1 million hybrid and electric car battery charging stations across the country. By 2030, Germany plans on having over 6 million charging stations {{32}} . According to the International Business Times, electric car sales are expected to increase as Volkswagen is still recovering from its emissions scandal. There are {{33}} around 155,000 registered hybrid and electric vehicles on German roads, dwarfed by the 45 million gasoline and diesel cars driving there now. As countries continue setting goals of reducing emissions, greater steps need to be taken to have a {{34}} effect on the surrounding environment. While the efforts are certainly not {{35}} , the results of such bans will likely only start to be seen by generations down the line, bettering the world for the future.",
+   "passage": "You may not use any of the words in the bank more than once. Many European countries have been making the shift to electric vehicles and Germany has just stated that they plan to ban the sale of vehicles using gasoline and diesel as fuel by 2030. The country is also planning to reduce its carbon footprint by 80-95% by 2050, {{26}} a shift to green energy in the country. Effectively, the ban will include the registration of new cars in the country as they will not allow any gasoline {{27}} vehicle to be registered after 2030. Part of the reason this ban is being discussed and {{28}} is because energy officials see that they will not reach their emissions goals by 2050 if they do not {{29}} a large portion of vehicle emissions. The country is still {{30}} that it will meet its emissions goals, like reducing emissions by 40% by 2020, but the {{31}} of electric cars in the country has not occurred as fast as expected. Other efforts to increase the use of electric vehicles include plans to build over 1 million hybrid and electric car battery charging stations across the country. By 2030, Germany plans on having over 6 million charging stations {{32}} . According to the International Business Times, electric car sales are expected to increase as Volkswagen is still recovering from its emissions scandal. There are {{33}} around 155,000 registered hybrid and electric vehicles on German roads, dwarfed by the 45 million gasoline and diesel cars driving there now. As countries continue setting goals of reducing emissions, greater steps need to be taken to have a {{34}} effect on the surrounding environment. While the efforts are certainly not {{35}} , the results of such bans will likely only start to be seen by generations down the line, bettering the world for the future.",
    "bank": [
     {
      "letter": "A",
@@ -32915,7 +32904,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One At the base of a mountain in Tanzania’s Gregory Rift, Lake Natron burns bright red, surrounded by the remains of animals that were unfortunate enough to fall into the salty water. Bats, swallows and more are chemically preserved in the pose in which they perished, sealed in the deposits of sodium carbonate in the water. The lake’s landscape is bizarre and deadly- and made even more so by the fact that it’s the place where nearly 75percent of the world’s flamingos(火烈鸟) are born. The water is so corrosive that it can burn the skin and eyes of unadapted animals. Flamingos, however, are the only species that actually makes life in the midst of all that death. Once every three or four years, when conditions are right, the lake is covered with the pink birds as they stop flight to breed. Three –quarters of the world’s flamingos fly over from other salt lakes in the Rift Valley and nest on salt- crystal islands that appear when the water is at specific level- too high and the birds can’t build their nests, too low and predators can more briskly across the lake bed and attack. When the water hits the right level. The baby birds are kept safe form predators by a corrosive ditch. “Flamingos have evolved very leathery skin on their legs so they can tolerate the salt water,” says David Harper, a professor at the University of Leicester. “ Humans cannot, and would die if their legs were exposed for any length of time.” So far this year, water levels have been too high for the flamingos to nest. Some fish, too, have had limited success vacationing at the lake as less salty lagoons ( 泻湖) form on the outer edges from hot springs flowing into Lake Natron. Three species of tilapia (罗非鱼) thrive there part-time. “Fish have a refuge in the streams and can expand into the lagoons when the lake is low and the lagoons are separate,” Harper said. “All the lagoons join when the lake is high and fish must retreat to their stream refuges or die.” Otherwise, no fish are able to survive in the naturally toxic lake. This unique ecosystem may soon be under pressure. The Tanzanian government has once again started mining the lake for soda ash, used for making chemicals, glass and detergents. Although the planned operation will be located more than 40 miles away, drawing the soda ash in through pipelines, conservationists worry it could still upset the natural water cycle and breeding grounds. For now, though, life prevails – even in a lake that kills almost everything it touches.",
+    "passage": "At the base of a mountain in Tanzania’s Gregory Rift, Lake Natron burns bright red, surrounded by the remains of animals that were unfortunate enough to fall into the salty water. Bats, swallows and more are chemically preserved in the pose in which they perished, sealed in the deposits of sodium carbonate in the water. The lake’s landscape is bizarre and deadly- and made even more so by the fact that it’s the place where nearly 75percent of the world’s flamingos(火烈鸟) are born. The water is so corrosive that it can burn the skin and eyes of unadapted animals. Flamingos, however, are the only species that actually makes life in the midst of all that death. Once every three or four years, when conditions are right, the lake is covered with the pink birds as they stop flight to breed. Three –quarters of the world’s flamingos fly over from other salt lakes in the Rift Valley and nest on salt- crystal islands that appear when the water is at specific level- too high and the birds can’t build their nests, too low and predators can more briskly across the lake bed and attack. When the water hits the right level. The baby birds are kept safe form predators by a corrosive ditch. “Flamingos have evolved very leathery skin on their legs so they can tolerate the salt water,” says David Harper, a professor at the University of Leicester. “ Humans cannot, and would die if their legs were exposed for any length of time.” So far this year, water levels have been too high for the flamingos to nest. Some fish, too, have had limited success vacationing at the lake as less salty lagoons ( 泻湖) form on the outer edges from hot springs flowing into Lake Natron. Three species of tilapia (罗非鱼) thrive there part-time. “Fish have a refuge in the streams and can expand into the lagoons when the lake is low and the lagoons are separate,” Harper said. “All the lagoons join when the lake is high and fish must retreat to their stream refuges or die.” Otherwise, no fish are able to survive in the naturally toxic lake. This unique ecosystem may soon be under pressure. The Tanzanian government has once again started mining the lake for soda ash, used for making chemicals, glass and detergents. Although the planned operation will be located more than 40 miles away, drawing the soda ash in through pipelines, conservationists worry it could still upset the natural water cycle and breeding grounds. For now, though, life prevails – even in a lake that kills almost everything it touches.",
     "questions": [
      {
       "no": 46,
@@ -32972,7 +32961,7 @@ window.CET6_PAPERS = [
        "The accelerated extinction of flamingos.",
        "The change of flamingos’ migration route.",
        "The overmining of Lake Natron’s soda ash.",
-       "The disruption of Lake Natron’s ecosystem. Passage Two"
+       "The disruption of Lake Natron’s ecosystem."
       ],
       "answer": "D",
       "analysis": ""
@@ -33114,7 +33103,7 @@ window.CET6_PAPERS = [
         "He read exactly what was written in his notes.",
         "He kept forgetting what he was going to say.",
         "He made an embarrassing remark.",
-        "He was too nervous to speak up. Questions 5 to 8 are based on the conversation you have just heard."
+        "He was too nervous to speak up."
        ],
        "answer": "C",
        "analysis": ""
@@ -33167,7 +33156,7 @@ window.CET6_PAPERS = [
         "Restructuring the whole company.",
         "Employing more forwarding agents.",
         "Promoting cooperation with Jayal Motors.",
-        "Exporting their motorbikes to Indonesia. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B) ,C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Exporting their motorbikes to Indonesia."
        ],
        "answer": "D",
        "analysis": ""
@@ -33208,7 +33197,7 @@ window.CET6_PAPERS = [
         "Get up late.",
         "Sleep 8 hours a day.",
         "Exercise more.",
-        "Go to bed earlier. Questions 12 to 15 are based on the passage you have just heard."
+        "Go to bed earlier."
        ],
        "answer": "D",
        "analysis": ""
@@ -33261,7 +33250,7 @@ window.CET6_PAPERS = [
         "They constitute 17% of Hollywood movie characters.",
         "They are most underrepresented across TV and film.",
         "They contribute little to the U.S. film industry.",
-        "They account for 8.5% of the U.S. population. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B) ,C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through centre. Questions 16 to 18 are based on the recording you have just heard."
+        "They account for 8.5% of the U.S. population."
        ],
        "answer": "B",
        "analysis": ""
@@ -33302,7 +33291,7 @@ window.CET6_PAPERS = [
         "When their children grow up and leave home.",
         "When they have saved enough for retirement.",
         "When their family move to a different place.",
-        "When they have found better-paying jobs. Questions 19 to 22 are based on the recording you have just heard."
+        "When they have found better-paying jobs."
        ],
        "answer": "A",
        "analysis": ""
@@ -33360,7 +33349,7 @@ window.CET6_PAPERS = [
         "They impact people more or less in the same way.",
         "Some people are more sensitive to them than others.",
         "A positive stereotype may help one achieve better results.",
-        "A negative stereotype sticks while a positive one does not. Questions 23 to 25 are based on the recording you have just heard."
+        "A negative stereotype sticks while a positive one does not."
        ],
        "answer": "C",
        "analysis": ""
@@ -33406,7 +33395,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. The Pacific island nation of Palau has become home to the sixth largest marine world. The new marine reserve, now the largest in the Pacific, will {{26}} no fishing or mining. Palau also established the world’s first shark sanctuary in 2009. The tiny island nation has set aside 500,000 square kilometres-80 percent -of its maritime {{27}} , for full protection, That’s the highest percentage of an {{28}} economic zone devoted to marine conservation by any country in the world. The remaining 20 percent of the Palau seas will be reserved for local fishing by individuals and smallscale {{29}} fishing businesses with limited exports. “Island {{30}} have been among the hardest hit by the threats facing the ocean,” said President. Tommy Remengesau Jr. in a statement. “Creating this sanctuary is a bold move that the people of Palau recognise as {{31}} to our survival. We want to lead the way in restoring the health of the ocean for future generation.” Palau has only been an {{32}} nation for twenty years and has a strong history of environmental protection. It is home to one of the world’s finest marine ecosystems, with more than 1,300 species of fish and 700 species of coral. Senator Hokkons Baules, lead {{33}} of the Palau National Marine Sanctuary Act, said the sanctuary will “help build a {{34}} future for the Palauan people by honoring the conservation traditions of our past”. These include the centuries-old custom of “bul”, where leaders would call a temporary stop to fishing for key species in order to give fish {{35}} an opportunity to replenish(补充).",
+   "passage": "You may not use any of the words in the bank more than once. The Pacific island nation of Palau has become home to the sixth largest marine world. The new marine reserve, now the largest in the Pacific, will {{26}} no fishing or mining. Palau also established the world’s first shark sanctuary in 2009. The tiny island nation has set aside 500,000 square kilometres-80 percent -of its maritime {{27}} , for full protection, That’s the highest percentage of an {{28}} economic zone devoted to marine conservation by any country in the world. The remaining 20 percent of the Palau seas will be reserved for local fishing by individuals and smallscale {{29}} fishing businesses with limited exports. “Island {{30}} have been among the hardest hit by the threats facing the ocean,” said President. Tommy Remengesau Jr. in a statement. “Creating this sanctuary is a bold move that the people of Palau recognise as {{31}} to our survival. We want to lead the way in restoring the health of the ocean for future generation.” Palau has only been an {{32}} nation for twenty years and has a strong history of environmental protection. It is home to one of the world’s finest marine ecosystems, with more than 1,300 species of fish and 700 species of coral. Senator Hokkons Baules, lead {{33}} of the Palau National Marine Sanctuary Act, said the sanctuary will “help build a {{34}} future for the Palauan people by honoring the conservation traditions of our past”. These include the centuries-old custom of “bul”, where leaders would call a temporary stop to fishing for key species in order to give fish {{35}} an opportunity to replenish(补充).",
    "bank": [
     {
      "letter": "A",
@@ -33644,7 +33633,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One In the beginning of the movie l, Robot, a robot has to decide whom to save after two cars plunge into the water-Del Spooner or a child. Even though Spooner screams “Save her Save her!” the robot rescues him because it calculates that he has a 45 percent chance of survival compared to Sarah's 11 percent. The robot's decision and its calculated approach raise an important question: would humans make the same choice? And which choice would we want our robotic counterparts to make? Isaac Asimov evaded the whole notion of morality in devising his three laws of robotics, which hold that 1. Robots cannot harm humans or allow humans to come to harm; 2. Robots must obey humans, except where the order would conflict with law 1; and 3. Robots must act in self-preservation, unless doing so conflicts with laws 1 or 2. These laws are programmed into Asimov's robots-they don' t have to think, judge, or value. They don't have to like humans or believe that hurting them is wrong or bad. They simply don't do it. The robot who rescues Spooner’s life in I, Robot follows Asimov's zeroth law: robots cannot harm humanity(as opposed to individual humans)or allow humanity to come to harm--an expansion of the first law that allows robots to determine what's in the greater good. Under the first law, a robot could not harm a dangerous gunman, but under the zeroth law, a robot could kill the gunman to save others. Whether it's possible to program a robot with safeguards such as Asimov's laws is debatable A word such as \"harm\" is vague (what about emotional harm? Is replacing a human employ harm?) , and abstract concepts present coding problems. The robots in Asimov's fiction expose complications and loopholes in the three laws, and even when the laws work, robots still have to assess situation. Assessing situations can be complicated. A robot has to identify the players, conditions, and possible outcomes for various scenarios, It’s doubtful that a computer program can do that-at least, not without some undesirable results. A roboticist at the Bristol Robotics Laboratory programmed a robot to save human proxies(替身) called \"H-bots\" from danger. When one H-bot headed for danger, the robot successfully pushed it out of the way. But when two H-bots became imperiled, the robot choked 42 percent of the time, unable to decide which to save and letting them both \"die. \"The experiment highlights the importance of morality: without it, how can a robot decide whom to save or what's best for humanity, especially if it can't calculate survival odds?",
+    "passage": "In the beginning of the movie l, Robot, a robot has to decide whom to save after two cars plunge into the water-Del Spooner or a child. Even though Spooner screams “Save her Save her!” the robot rescues him because it calculates that he has a 45 percent chance of survival compared to Sarah's 11 percent. The robot's decision and its calculated approach raise an important question: would humans make the same choice? And which choice would we want our robotic counterparts to make? Isaac Asimov evaded the whole notion of morality in devising his three laws of robotics, which hold that 1. Robots cannot harm humans or allow humans to come to harm; 2. Robots must obey humans, except where the order would conflict with law 1; and 3. Robots must act in self-preservation, unless doing so conflicts with laws 1 or 2. These laws are programmed into Asimov's robots-they don' t have to think, judge, or value. They don't have to like humans or believe that hurting them is wrong or bad. They simply don't do it. The robot who rescues Spooner’s life in I, Robot follows Asimov's zeroth law: robots cannot harm humanity(as opposed to individual humans)or allow humanity to come to harm--an expansion of the first law that allows robots to determine what's in the greater good. Under the first law, a robot could not harm a dangerous gunman, but under the zeroth law, a robot could kill the gunman to save others. Whether it's possible to program a robot with safeguards such as Asimov's laws is debatable A word such as \"harm\" is vague (what about emotional harm? Is replacing a human employ harm?) , and abstract concepts present coding problems. The robots in Asimov's fiction expose complications and loopholes in the three laws, and even when the laws work, robots still have to assess situation. Assessing situations can be complicated. A robot has to identify the players, conditions, and possible outcomes for various scenarios, It’s doubtful that a computer program can do that-at least, not without some undesirable results. A roboticist at the Bristol Robotics Laboratory programmed a robot to save human proxies(替身) called \"H-bots\" from danger. When one H-bot headed for danger, the robot successfully pushed it out of the way. But when two H-bots became imperiled, the robot choked 42 percent of the time, unable to decide which to save and letting them both \"die. \"The experiment highlights the importance of morality: without it, how can a robot decide whom to save or what's best for humanity, especially if it can't calculate survival odds?",
     "questions": [
      {
       "no": 46,
@@ -33701,7 +33690,7 @@ window.CET6_PAPERS = [
        "Robots can be made as intelligent as human beings some day.",
        "Robots can have moral issues encoded into their program.",
        "Robots can have trouble making decisions in complex scenarios.",
-       "Robots can be programmed to perceive potential perils. Passage Two Questions 51to 55 are based on the following passage. Our world now moves so fast that we seldom stop to see just how far we have come in just a few years. The latest iPhone 6s,for example, has a dual-core processor and fits nicely into your pocket. By comparison, you would expect to find a technological specification like this on your standard laptop in an office anywhere in the world. It’s no wonder shat new applications for the Internet of Things are moving ahead fast when almost every new device we buy has a plug on the end of it or a wireless connection to the internet. Soon, our current smartphone lifestyle will expand to create our own smart home lifestyle too. All researches agree that close to 25 billion devices, things and sensors will be connected by 2020 which incidentally is also the moment that Millennials(千禧一代) are expected to make up 75 percent of our overall workforce, and the fully connected home. become a reality for large numbers of people worldwide. However, this is just the tip of the proverbial iceberg as smart buildings and even cities increasingly become the norm as leaders and business owners begin to wake up to the massive savings that technology can deliver through connected sensors and new forms of automation coupled with intelligent energy and facilities management. Online security cameras, intelligent lighting and a wealth of sensors that control both temperature and air quality are offering an unprecedented level of control, efficiency, and improvements to what were once classed necessary costs when running a business or managing a large building. We can expect that the ever-growing list of devices, systems and environments remain connected, always online and talking to each other. The big benefit will not only be in the housing of this enormous and rapidly growing amount of data, but will also be in the ability to run real time data analytics to extract actionable and ongoing knowledge. The biggest and most exciting challenge of this technology is how to creatively leverage this ever-growing amount of data to deliver cost savings, improvements and tangible benefits to both businesses and citizens of these smart cities. The good news is that most of this technology is already invented. Let's face it, it wasn't too long ago that the idea of working from anywhere and at anytime was some form of a distant utopian(乌托邦式的) dream, and yet now we can perform almost any office-based task from any location in the world as long as we have access to the internet. It's time to wake up to the fact that making smart buildings, cities and homes will dramatically improve our qua lity of life in the years ahead."
+       "Robots can be programmed to perceive potential perils."
       ],
       "answer": "C",
       "analysis": ""
@@ -33709,7 +33698,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Passage Two Questions 51to 55 are based on the following passage. Our world now moves so fast that we seldom stop to see just how far we have come in just a few years. The latest iPhone 6s,for example, has a dual-core processor and fits nicely into your pocket. By comparison, you would expect to find a technological specification like this on your standard laptop in an office anywhere in the world. It’s no wonder shat new applications for the Internet of Things are moving ahead fast when almost every new device we buy has a plug on the end of it or a wireless connection to the internet. Soon, our current smartphone lifestyle will expand to create our own smart home lifestyle too. All researches agree that close to 25 billion devices, things and sensors will be connected by 2020 which incidentally is also the moment that Millennials(千禧一代) are expected to make up 75 percent of our overall workforce, and the fully connected home. become a reality for large numbers of people worldwide. However, this is just the tip of the proverbial iceberg as smart buildings and even cities increasingly become the norm as leaders and business owners begin to wake up to the massive savings that technology can deliver through connected sensors and new forms of automation coupled with intelligent energy and facilities management. Online security cameras, intelligent lighting and a wealth of sensors that control both temperature and air quality are offering an unprecedented level of control, efficiency, and improvements to what were once classed necessary costs when running a business or managing a large building. We can expect that the ever-growing list of devices, systems and environments remain connected, always online and talking to each other. The big benefit will not only be in the housing of this enormous and rapidly growing amount of data, but will also be in the ability to run real time data analytics to extract actionable and ongoing knowledge. The biggest and most exciting challenge of this technology is how to creatively leverage this ever-growing amount of data to deliver cost savings, improvements and tangible benefits to both businesses and citizens of these smart cities. The good news is that most of this technology is already invented. Let's face it, it wasn't too long ago that the idea of working from anywhere and at anytime was some form of a distant utopian(乌托邦式的) dream, and yet now we can perform almost any office-based task from any location in the world as long as we have access to the internet. It's time to wake up to the fact that making smart buildings, cities and homes will dramatically improve our qua lity of life in the years ahead.",
+    "passage": "Our world now moves so fast that we seldom stop to see just how far we have come in just a few years. The latest iPhone 6s,for example, has a dual-core processor and fits nicely into your pocket. By comparison, you would expect to find a technological specification like this on your standard laptop in an office anywhere in the world. It’s no wonder shat new applications for the Internet of Things are moving ahead fast when almost every new device we buy has a plug on the end of it or a wireless connection to the internet. Soon, our current smartphone lifestyle will expand to create our own smart home lifestyle too. All researches agree that close to 25 billion devices, things and sensors will be connected by 2020 which incidentally is also the moment that Millennials(千禧一代) are expected to make up 75 percent of our overall workforce, and the fully connected home. become a reality for large numbers of people worldwide. However, this is just the tip of the proverbial iceberg as smart buildings and even cities increasingly become the norm as leaders and business owners begin to wake up to the massive savings that technology can deliver through connected sensors and new forms of automation coupled with intelligent energy and facilities management. Online security cameras, intelligent lighting and a wealth of sensors that control both temperature and air quality are offering an unprecedented level of control, efficiency, and improvements to what were once classed necessary costs when running a business or managing a large building. We can expect that the ever-growing list of devices, systems and environments remain connected, always online and talking to each other. The big benefit will not only be in the housing of this enormous and rapidly growing amount of data, but will also be in the ability to run real time data analytics to extract actionable and ongoing knowledge. The biggest and most exciting challenge of this technology is how to creatively leverage this ever-growing amount of data to deliver cost savings, improvements and tangible benefits to both businesses and citizens of these smart cities. The good news is that most of this technology is already invented. Let's face it, it wasn't too long ago that the idea of working from anywhere and at anytime was some form of a distant utopian(乌托邦式的) dream, and yet now we can perform almost any office-based task from any location in the world as long as we have access to the internet. It's time to wake up to the fact that making smart buildings, cities and homes will dramatically improve our qua lity of life in the years ahead.",
     "questions": [
      {
       "no": 51,
@@ -33842,7 +33831,7 @@ window.CET6_PAPERS = [
         "The confusion over food expiration labels.",
         "The surplus resulting from overproduction.",
         "Americans' habit of buying food in bulk.",
-        "A lack of regulation on food consumption. Questions 5 to 8 are based on the conversation you have just heard."
+        "A lack of regulation on food consumption."
        ],
        "answer": "A",
        "analysis": ""
@@ -33895,7 +33884,7 @@ window.CET6_PAPERS = [
         "Refunding for goods returned.",
         "Free installing of appliances.",
         "Prolonged goods warranty.",
-        "Complimentary tailoring. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Complimentary tailoring."
        ],
        "answer": "D",
        "analysis": ""
@@ -33936,7 +33925,7 @@ window.CET6_PAPERS = [
         "In toy stores.",
         "In shopping malls.",
         "On the Internet.",
-        "At Barbie shops. Questions 12 to 15 are based on the passage you have just heard."
+        "At Barbie shops."
        ],
        "answer": "C",
        "analysis": ""
@@ -33989,7 +33978,7 @@ window.CET6_PAPERS = [
         "It accelerated the extinction of the Latin language.",
         "It standardized the publication of grammar books.",
         "It turned translation into a welcome profession.",
-        "It promoted the growth of national languages. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "It promoted the growth of national languages."
        ],
        "answer": "D",
        "analysis": ""
@@ -34030,7 +34019,7 @@ window.CET6_PAPERS = [
         "The qualifications you have.",
         "The pay you are going to get.",
         "The culture of your target company.",
-        "The work environment you will be in. Questions 19 to 22 are based on the recording you have just heard."
+        "The work environment you will be in."
        ],
        "answer": "A",
        "analysis": ""
@@ -34088,7 +34077,7 @@ window.CET6_PAPERS = [
         "They recite a principle.",
         "They take a solemn oath.",
         "They drink wine from the unity cup.",
-        "They call out their ancestors’ names. Questions 23 to 25 are based on the recording you have just heard."
+        "They call out their ancestors’ names."
        ],
        "answer": "A",
        "analysis": ""
@@ -34134,7 +34123,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. In the past 12 months, Nigeria has suffered from a shrinking economy, a sliding currency, and a prolonged fuel shortage. Now, Africa’s largest economy is facing a food crisis as major tomato fields have been destroyed by an insect, leading to a nationwide shortage and escalating prices. The insect, Tutaabsoluta, has destroyed 80% of farms in Kaduna, Nigeria's largest tomato producing state, leading the government there to declare a state of {{26}} .The insect, also known as the tomato leaf miner, devastates crops by {{27}} on fruits and digging into and moving through stalks. It {{28}} incredibly quickly, breeding up to 12 generations per year if conditions are favorable. It is believed to have {{29}} in South America in the early 1900s, and later spread to Europe before crossing over to sub-Saharan Africa. In Nigeria, where tomatoes are a staple of local diets, the insect's effects are devastating. Retail prices for a {{30}} of tomatoes at local markets have risen from $0. 50 to $2.50. Farmers are reporting steep losses and a new $20 million tomato-paste factory has {{31}} production due to the shortages. Given the moth's ability also to attack crops like pepper and potatoes, Audu Ogbeh, Nigeria's minister of agriculture, has warned that the pest may “create serious problems for food {{32}} ” in the country. Ogbeh says experts are investigating how to control the pest’s damage and prevent its spread,which has gone largely {{33}} until now. Despite being the continent's second-largest producer of tomatoes, Nigeria is {{34}} on $1 billion worth of tomato-paste imports every year. as around 75% of the local harvest goes to waste thanks to a lack of proper storage facilities. A further {{35}} in local supplies is yet another unwelcome setback to the industry.",
+   "passage": "You may not use any of the words in the bank more than once. In the past 12 months, Nigeria has suffered from a shrinking economy, a sliding currency, and a prolonged fuel shortage. Now, Africa’s largest economy is facing a food crisis as major tomato fields have been destroyed by an insect, leading to a nationwide shortage and escalating prices. The insect, Tutaabsoluta, has destroyed 80% of farms in Kaduna, Nigeria's largest tomato producing state, leading the government there to declare a state of {{26}} .The insect, also known as the tomato leaf miner, devastates crops by {{27}} on fruits and digging into and moving through stalks. It {{28}} incredibly quickly, breeding up to 12 generations per year if conditions are favorable. It is believed to have {{29}} in South America in the early 1900s, and later spread to Europe before crossing over to sub-Saharan Africa. In Nigeria, where tomatoes are a staple of local diets, the insect's effects are devastating. Retail prices for a {{30}} of tomatoes at local markets have risen from $0. 50 to $2.50. Farmers are reporting steep losses and a new $20 million tomato-paste factory has {{31}} production due to the shortages. Given the moth's ability also to attack crops like pepper and potatoes, Audu Ogbeh, Nigeria's minister of agriculture, has warned that the pest may “create serious problems for food {{32}} ” in the country. Ogbeh says experts are investigating how to control the pest’s damage and prevent its spread,which has gone largely {{33}} until now. Despite being the continent's second-largest producer of tomatoes, Nigeria is {{34}} on $1 billion worth of tomato-paste imports every year. as around 75% of the local harvest goes to waste thanks to a lack of proper storage facilities. A further {{35}} in local supplies is yet another unwelcome setback to the industry.",
    "bank": [
     {
      "letter": "A",
@@ -34368,7 +34357,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some question or unfinished statements. For each of them there are four choices marked A), B), C)and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One You may have heard that Coca-Cola once contained an ingredient capable of sparking particular devotion in consumers: cocaine. The cocaine. The “coca” in the name referred to the extracts of coca leaf that the drink's originator, chemist John Pemberton, mixed with his sugary syrup( 浆汁). At the time, coca leaf extract mixed with wine was a common tonic( 滋补品), and Pemberton's sweet brew was a way to get around local laws prohibiting the sale of alcohol. But the other half of the name represents another ingredient, less infamous(名声不好的), perhaps, but also strangely potent: the kola nut. In West Africa, people have long chewed kola nuts as stimulants, because they contain caffeine that also occurs naturally in tea, coffee ,and chocolate .They also have heart stimulants . Historian Paul Lovejoy relates that the cultivation of kola nuts in West Africa is hundreds of years old. The leafy, spreading trees were planted on graves and as part of traditional rituals. Even though the nuts, which need to stay moist, can be somewhat delicate to transport, traders carried them hundreds of miles throughout the forests and grasslands. Europeans did not know of them until the 1500s when Portuguese ships arrived on the coast of what is now Sierra Leone. And while the Portuguese took part in the trade, ferrying nuts down the coast along with other goods, by 1620, when English explorer Richard Jobson made his way up the Gambia, the nuts were still peculiar to his eyes. By the late 19th century, kola nuts were being shipped by the tonne to Europe and the US. Many made their way into medicines, intended as a kind of energy boost. One such popular medicinal drink was Vin Mariani, a French product consisting of coca extract mixed with red wine. It was created by a French chemist, Angelo Mariani, in 1863. So when Pemberton created his drink, it represented an ongoing trend. When cocaine eventually fell from grace as a beverage ingredient, kola-extract colas became popular. The first year it was available, Coca-Cola averaged nine servings a day across all the Atlanta soda fountains where it was sold. As it grew more popular, the company sold rights to bottle the soda, so it could travel easily. Today about 1. 9 billion Cokes are purchased daily. It's become so iconic that attempts to change its taste in 1985- sweetening it in a move projected to boost sales proved disastrous, with widespread anger from consumers. \"Coca-Cola Classic\" returned to store shelves just three months after the \"New Coke\" was released. These days, the Coca-Cola recipe is a closely guarded secret. But it's said to no longer contain kola nut extract, relying instead on artificial imitations to achieve the flavour.",
+    "passage": "You may have heard that Coca-Cola once contained an ingredient capable of sparking particular devotion in consumers: cocaine. The cocaine. The “coca” in the name referred to the extracts of coca leaf that the drink's originator, chemist John Pemberton, mixed with his sugary syrup( 浆汁). At the time, coca leaf extract mixed with wine was a common tonic( 滋补品), and Pemberton's sweet brew was a way to get around local laws prohibiting the sale of alcohol. But the other half of the name represents another ingredient, less infamous(名声不好的), perhaps, but also strangely potent: the kola nut. In West Africa, people have long chewed kola nuts as stimulants, because they contain caffeine that also occurs naturally in tea, coffee ,and chocolate .They also have heart stimulants . Historian Paul Lovejoy relates that the cultivation of kola nuts in West Africa is hundreds of years old. The leafy, spreading trees were planted on graves and as part of traditional rituals. Even though the nuts, which need to stay moist, can be somewhat delicate to transport, traders carried them hundreds of miles throughout the forests and grasslands. Europeans did not know of them until the 1500s when Portuguese ships arrived on the coast of what is now Sierra Leone. And while the Portuguese took part in the trade, ferrying nuts down the coast along with other goods, by 1620, when English explorer Richard Jobson made his way up the Gambia, the nuts were still peculiar to his eyes. By the late 19th century, kola nuts were being shipped by the tonne to Europe and the US. Many made their way into medicines, intended as a kind of energy boost. One such popular medicinal drink was Vin Mariani, a French product consisting of coca extract mixed with red wine. It was created by a French chemist, Angelo Mariani, in 1863. So when Pemberton created his drink, it represented an ongoing trend. When cocaine eventually fell from grace as a beverage ingredient, kola-extract colas became popular. The first year it was available, Coca-Cola averaged nine servings a day across all the Atlanta soda fountains where it was sold. As it grew more popular, the company sold rights to bottle the soda, so it could travel easily. Today about 1. 9 billion Cokes are purchased daily. It's become so iconic that attempts to change its taste in 1985- sweetening it in a move projected to boost sales proved disastrous, with widespread anger from consumers. \"Coca-Cola Classic\" returned to store shelves just three months after the \"New Coke\" was released. These days, the Coca-Cola recipe is a closely guarded secret. But it's said to no longer contain kola nut extract, relying instead on artificial imitations to achieve the flavour.",
     "questions": [
      {
       "no": 46,
@@ -34425,7 +34414,7 @@ window.CET6_PAPERS = [
        "The evolution of Coca-Cola.",
        "The medicinal value of Coca-Cola.",
        "The success story of Coca-Cola.",
-       "The business strategy of Coca-Cola. Passage Two"
+       "The business strategy of Coca-Cola."
       ],
       "answer": "A",
       "analysis": ""
@@ -34565,7 +34554,7 @@ window.CET6_PAPERS = [
         "Writing a book is just like watching a football match.",
         "Writers actually work every bit as hard as footballers.",
         "He likes watching a football match after finishing a book.",
-        "Unlike a football match, there is no end to writing a book. Questions 5 to 8 are based on the conversation you have just heard."
+        "Unlike a football match, there is no end to writing a book."
        ],
        "answer": "D",
        "analysis": ""
@@ -34618,7 +34607,7 @@ window.CET6_PAPERS = [
         "Coaches lack the incentive to graduate them.",
         "College degrees do not count much to them.",
         "They have little interest in academic work.",
-        "Schools do not deem it a serious problem. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question ，you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions9 to 12 are based on the passage you have just heard."
+        "Schools do not deem it a serious problem."
        ],
        "answer": "A",
        "analysis": ""
@@ -34676,7 +34665,7 @@ window.CET6_PAPERS = [
         "Better quality of consumer goods",
         "Higher employment and wages.",
         "Greater varieties of commodities.",
-        "People having more leisure time. Questions 13 to 15 are based on the passage you have just heard."
+        "People having more leisure time."
        ],
        "answer": "B",
        "analysis": ""
@@ -34712,7 +34701,7 @@ window.CET6_PAPERS = [
         "Facilities.",
         "Expertise.",
         "Money.",
-        "Publicity. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B)，C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to18 are based on the recording you have just heard."
+        "Publicity."
        ],
        "answer": "A",
        "analysis": ""
@@ -34753,7 +34742,7 @@ window.CET6_PAPERS = [
         "His thirst for knowledge.",
         "His eagerness to find a job.",
         "His contempt for authority.",
-        "His potential for leadership. Questions 19 to 22 are based on the recording you have just heard."
+        "His potential for leadership."
        ],
        "answer": "A",
        "analysis": ""
@@ -34811,7 +34800,7 @@ window.CET6_PAPERS = [
         "Discover when you can learn best.",
         "Change your time of study daily.",
         "Give yourself a double bonus afterwards.",
-        "Follow the example of a marathon runner. Questions 23 to 25 are based on the recording you have just heard."
+        "Follow the example of a marathon runner."
        ],
        "answer": "A",
        "analysis": ""
@@ -34857,7 +34846,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Half of your brain stays alert and prepared for danger when you sleep in a new place, a study has revealed. This phenomenon is often ( {{26}} )_______to as the “first-night-effect”. Researchers from Brown University found that a network in the left hemisphere of the brain “remained more active” than the network in the right side of the brain. Playing sounds into the right ears (stimulating the left hemisphere) of ( {{27}} )_______ was more likely to wake them up than if the noises were played into their left ears. It was ( {{28}} )_______ observed that the left side of the brain was more active during deep sleep. When the researchers repeated the laboratory experiment on the second and third nights they found the left hemisphere could not be stimulated in the same way during deep sleep. The researchers explained that the study demonstrated when we are in a ( {{29}} )_______ environment the brain partly remains alert so that humans can defend themselves against any ( {{30}} ) _______ danger. The researchers believe this is the first time that the “first-night-effect” of different brain states has been ( {{31}} )_______ in humans. It isn’t, however, the first time it has ever been seen. Some animal( {{32}} )_______ also display this phenomenon. For example, dolphins, as well as other ( {{33}} )_______ animals, shut down one hemisphere of the brain when they go to sleep. A previous study noted that dolphins always ( {{34}} )_______ control their breathing. Without keeping the brain active while sleeping,they would probably drown. But, as the human study suggests, another reason for dolphins keeping their eyes open during sleep is that they can look out for ( {{35}} )_______ while asleep. It also keeps their physiological processes working.",
+   "passage": "You may not use any of the words in the bank more than once. Half of your brain stays alert and prepared for danger when you sleep in a new place, a study has revealed. This phenomenon is often ( {{26}} )_______to as the “first-night-effect”. Researchers from Brown University found that a network in the left hemisphere of the brain “remained more active” than the network in the right side of the brain. Playing sounds into the right ears (stimulating the left hemisphere) of ( {{27}} )_______ was more likely to wake them up than if the noises were played into their left ears. It was ( {{28}} )_______ observed that the left side of the brain was more active during deep sleep. When the researchers repeated the laboratory experiment on the second and third nights they found the left hemisphere could not be stimulated in the same way during deep sleep. The researchers explained that the study demonstrated when we are in a ( {{29}} )_______ environment the brain partly remains alert so that humans can defend themselves against any ( {{30}} ) _______ danger. The researchers believe this is the first time that the “first-night-effect” of different brain states has been ( {{31}} )_______ in humans. It isn’t, however, the first time it has ever been seen. Some animal( {{32}} )_______ also display this phenomenon. For example, dolphins, as well as other ( {{33}} )_______ animals, shut down one hemisphere of the brain when they go to sleep. A previous study noted that dolphins always ( {{34}} )_______ control their breathing. Without keeping the brain active while sleeping,they would probably drown. But, as the human study suggests, another reason for dolphins keeping their eyes open during sleep is that they can look out for ( {{35}} )_______ while asleep. It also keeps their physiological processes working.",
    "bank": [
     {
      "letter": "A",
@@ -35079,7 +35068,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 44,
-     "statement": "Some math training programs primarily focus on raising students ’ math scores. 41. Some intensive summer programs are very expensive but most of them provide scholarships. Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2with a single line through the centre. Passage One Questions 46 to 50 are based on the following passage. We live today indebted to McCardell, Cashin, Hawes, Wilkins, and Maxwell, and other women who liberated American fashion from the confines of Parisian design. Independence came in tying, wrapping, storing, harmonizing, and rationalizing that wardrobe. These designers established the modem dress code, letting play suits and other active wear outfits suffice for casual clothing, allowing pants to enter the wardrobe, and prizing rationalism and versatility in dress, in contradiction to dressing for an occasion or allotment of the day. Fashion in America was logical and answerable to the will of the women who wore it. Implicitly or explicitly, American fashion addressed a democracy, whereas traditional Paris-based fashion was prescriptive and imposed on women, willing or not. In an earlier time, American fashion had also followed the dictates of Paris, or even copied and pirated specific French designs. Designer sportswear was not modeled on that of Europe, as “modem art” would later be; it was genuinely invented and developed in America. Its designers were not high-end with supplementary lines. The design objective and the business commitment were to sportswear, and the distinctive traits were problem-solving ingenuity and realistic lifestyle applications. Ease of care was most important: summer dresses and outfits, in particular, were chiefly cotton, readily capable of being washed and pressed at home. Closings were simple, practical, and accessible, as the modem woman depended on no personal maid to dress her. American designers prized resourcefulness and the freedom of women who wore the clothing. Many have argued that the women designers of this time were able to project their own clothing values into a new style. Of course, much of this argument in the 1930s-40s was advanced because there was little or no experience in justifying（月艮装）on the basis of utility. If Paris was cast aside, the tradition of beauty was also to some degree slighted. Designer sportswear would have to be verified by a standard other than that of pure beauty; the emulation of a designer’s life in designer sportswear was a crude version of this relationship. The consumer was ultimately to be mentioned as well, especially by the likes of Dorothy Shaver, who could point to the sales figures at Lord & Taylor. Could utility alone justify the new ideas of the American designers? Fashion is often regarded as a pursuit of beauty, and some cherished fashion’s trivial relationship to the fine arts. What the designers of American sportswear proved was that fashion is a genuine design art, answering to the demanding needs of service. Of course these practical, insightful designers have determined the course of late twentieth-century fashion. They were the pioneers of gender equity, in their useful, adaptable clothing, which was both made for the masses and capable of self-expression. 46. What contribution did the women designers make to American fashion? A) They made some improvements on the traditional Parisian design. B) They formulated a dress code with distinctive American features. C) They came up with a brand new set of design procedures. D) They made originality a top priority in their fashion design. 47. What do we learn about American designer sportswear? A) It imitated the European model. B) It laid emphasis on woman’s beauty. C) It represented genuine American art. D) It was a completely new invention. 48. What characterized American designer sportswear? A) Pursuit of beauty. B) Decorative closings. C) Ease of care. D) Fabric quality. 49. What occurred in the design of women’s apparel in America during the 1930s-40s? A) A shift of emphasis from beauty to utility. B) The emulation of traditional Parisian design. C) A search for balance between tradition and novelty. D) The involvement of more women in fashion design. 50. What do we learn about designers of American sportswear? A) They catered to the taste of the younger generation. B) They radically changed people’s concept of beauty. C) They advocated equity between men and women. D) They became rivals of their Parisian counterparts. Passage Two Questions 51 to 55 are based on the following passage. Massive rubbish dumps and sprawling landfills constitute one of the more uncomfortable impacts that humans have on wildlife. They have led some birds to give up on migration. Instead of flying thousands of miles in search of food, they make the waste sites their winter feeding grounds. Researchers in Germany used miniature GPS tags to track the migrations of 70 white storks from different sites across Europe and Asia during the first five months of their lives. While many birds travelled along well-known routes to warmer climates, others stopped short and spent the winter on landfills, feeding on food waste, and the multitudes of insects that thrive on the dumps. In the short-term, the birds seem to benefit from overwintering( 过冬) on rubbish dumps. Andrea Flack of the Max Planck Institute found that birds following traditional migration routes were more likely to die than German storks that flew only as far as northern Morocco, and spent the winter there on rubbish dumps. “For the birds it’s a very convenient way to get food. There are huge clusters of organic waste they can feed on,” said Flack. The meals are not particularly appetising, or even safe. Much of the waste is discarded rotten meat, mixed in with other human debris such as plastic bags and old toys. “It’s very risky. The birds can easily eat pieces of plastic or rubber bands and they can die,” said Flack. “And we don’t know about the long-term consequences. They might eat something toxic and damage their health. We cannot estimate that yet.” The scientists tracked white storks from different colonies in Europe and Africa. The Russian, Greek and Polish storks flew as far as South Africa, while those from Spain, Tunisia and Germany flew only as far as the Sahel. Landfill sites on the Iberian peninsula have long attracted local white storks, but all of the Spanish birds tagged in the study flew across the Sahara desert to the western Sahel. Writing in the journal, the scientists describe how the storks from Germany were clearly affected by the presence of waste sites, with four out of six birds that survived for at least five months overwintering on rubbish dumps in northern Morocco, instead of migrating to the Sahel. Flack said it was too early to know whether the benefits of plentiful food outweighed the risks of feeding on landfills. But that’s not the only uncertainty. Migrating birds affect ecosystems both at home and at their winter destinations, and disrupting the traditional routes could have unexpected side effects. White storks feed on（螳虫）and other insects that can become pests if their numbers get out of hand. “They provide a useful service,” said Flack. 51. What is the impact of rubbish dumps on wildlife? A) They have forced white storks to search for safer winter shelters. B) They have seriously polluted the places where birds spend winter. C) They have accelerated the reproduction of some harmful insects. D) They have changed the previous migration habits of certain birds. 52.What do we learn about birds following the traditional migration routes? A) They can multiply at an accelerating rate. B) They can better pull through the winter. C) They help humans kill harmful insects. D) They are more likely to be at risk of dying. 53. What does Andrea Flack say about the birds overwintering on rubbish dumps? A) They may end up staying there permanently. B) They may eat something harmful. C) They may evolve new feeding habits. D) They may have trouble getting adequate food. 54. What can be inferred about the Spanish birds tagged in the study? A) They gradually lose the habit of migrating in winter. B) They prefer rubbish dumps far away to those at home. C) They are not attracted to the rubbish dumps on their migration routes. D) They join the storks form Germany on rubbish dumps in Morocco. 55. What is scientists，other concern about white storks feeding on landfills? A) The potential harm to the ecosystem. B) The genetic change in the stork species. C) The spread of epidemics to their homeland. D) The damaging effect on bio-diversity. Part IV",
+     "statement": "Some math training programs primarily focus on raising students' math scores.",
      "answer": "M"
     },
     {
@@ -35092,7 +35081,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "41. Some intensive summer programs are very expensive but most of them provide scholarships. Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2with a single line through the centre. Passage One We live today indebted to McCardell, Cashin, Hawes, Wilkins, and Maxwell, and other women who liberated American fashion from the confines of Parisian design. Independence came in tying, wrapping, storing, harmonizing, and rationalizing that wardrobe. These designers established the modem dress code, letting play suits and other active wear outfits suffice for casual clothing, allowing pants to enter the wardrobe, and prizing rationalism and versatility in dress, in contradiction to dressing for an occasion or allotment of the day. Fashion in America was logical and answerable to the will of the women who wore it. Implicitly or explicitly, American fashion addressed a democracy, whereas traditional Paris-based fashion was prescriptive and imposed on women, willing or not. In an earlier time, American fashion had also followed the dictates of Paris, or even copied and pirated specific French designs. Designer sportswear was not modeled on that of Europe, as “modem art” would later be; it was genuinely invented and developed in America. Its designers were not high-end with supplementary lines. The design objective and the business commitment were to sportswear, and the distinctive traits were problem-solving ingenuity and realistic lifestyle applications. Ease of care was most important: summer dresses and outfits, in particular, were chiefly cotton, readily capable of being washed and pressed at home. Closings were simple, practical, and accessible, as the modem woman depended on no personal maid to dress her. American designers prized resourcefulness and the freedom of women who wore the clothing. Many have argued that the women designers of this time were able to project their own clothing values into a new style. Of course, much of this argument in the 1930s-40s was advanced because there was little or no experience in justifying（月艮装）on the basis of utility. If Paris was cast aside, the tradition of beauty was also to some degree slighted. Designer sportswear would have to be verified by a standard other than that of pure beauty; the emulation of a designer’s life in designer sportswear was a crude version of this relationship. The consumer was ultimately to be mentioned as well, especially by the likes of Dorothy Shaver, who could point to the sales figures at Lord & Taylor. Could utility alone justify the new ideas of the American designers? Fashion is often regarded as a pursuit of beauty, and some cherished fashion’s trivial relationship to the fine arts. What the designers of American sportswear proved was that fashion is a genuine design art, answering to the demanding needs of service. Of course these practical, insightful designers have determined the course of late twentieth-century fashion. They were the pioneers of gender equity, in their useful, adaptable clothing, which was both made for the masses and capable of self-expression.",
+    "passage": "We live today indebted to McCardell, Cashin, Hawes, Wilkins, and Maxwell, and other women who liberated American fashion from the confines of Parisian design. Independence came in tying, wrapping, storing, harmonizing, and rationalizing that wardrobe. These designers established the modem dress code, letting play suits and other active wear outfits suffice for casual clothing, allowing pants to enter the wardrobe, and prizing rationalism and versatility in dress, in contradiction to dressing for an occasion or allotment of the day. Fashion in America was logical and answerable to the will of the women who wore it. Implicitly or explicitly, American fashion addressed a democracy, whereas traditional Paris-based fashion was prescriptive and imposed on women, willing or not. In an earlier time, American fashion had also followed the dictates of Paris, or even copied and pirated specific French designs. Designer sportswear was not modeled on that of Europe, as “modem art” would later be; it was genuinely invented and developed in America. Its designers were not high-end with supplementary lines. The design objective and the business commitment were to sportswear, and the distinctive traits were problem-solving ingenuity and realistic lifestyle applications. Ease of care was most important: summer dresses and outfits, in particular, were chiefly cotton, readily capable of being washed and pressed at home. Closings were simple, practical, and accessible, as the modem woman depended on no personal maid to dress her. American designers prized resourcefulness and the freedom of women who wore the clothing. Many have argued that the women designers of this time were able to project their own clothing values into a new style. Of course, much of this argument in the 1930s-40s was advanced because there was little or no experience in justifying（月艮装）on the basis of utility. If Paris was cast aside, the tradition of beauty was also to some degree slighted. Designer sportswear would have to be verified by a standard other than that of pure beauty; the emulation of a designer’s life in designer sportswear was a crude version of this relationship. The consumer was ultimately to be mentioned as well, especially by the likes of Dorothy Shaver, who could point to the sales figures at Lord & Taylor. Could utility alone justify the new ideas of the American designers? Fashion is often regarded as a pursuit of beauty, and some cherished fashion’s trivial relationship to the fine arts. What the designers of American sportswear proved was that fashion is a genuine design art, answering to the demanding needs of service. Of course these practical, insightful designers have determined the course of late twentieth-century fashion. They were the pioneers of gender equity, in their useful, adaptable clothing, which was both made for the masses and capable of self-expression.",
     "questions": [
      {
       "no": 46,
@@ -35149,7 +35138,7 @@ window.CET6_PAPERS = [
        "They catered to the taste of the younger generation.",
        "They radically changed people’s concept of beauty.",
        "They advocated equity between men and women.",
-       "They became rivals of their Parisian counterparts. Passage Two"
+       "They became rivals of their Parisian counterparts."
       ],
       "answer": "C",
       "analysis": ""
@@ -35291,7 +35280,7 @@ window.CET6_PAPERS = [
         "They can win recognition of their work.",
         "They can better balance work and life.",
         "They can hop from job to job easily.",
-        "They can take on more than one job. Questions 5 to 8 are based on the conversation you have just heard."
+        "They can take on more than one job."
        ],
        "answer": "B",
        "analysis": ""
@@ -35344,7 +35333,7 @@ window.CET6_PAPERS = [
         "Tourists use wooden paths to reach their hotels in the morning.",
         "It attracts large numbers of tourists from home and abroad.",
         "People cannot get around without using boats.",
-        "Its waterways are being increasingly polluted. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question ，you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions9 to 12 are based on the passage you have just heard."
+        "Its waterways are being increasingly polluted."
        ],
        "answer": "A",
        "analysis": ""
@@ -35402,7 +35391,7 @@ window.CET6_PAPERS = [
         "She won her first jury trial.",
         "She wore a designer dress.",
         "She presented moving pictures.",
-        "She did not speak loud enough. Questions 13 to 15 are based on the passage you have just heard."
+        "She did not speak loud enough."
        ],
        "answer": "A",
        "analysis": ""
@@ -35438,7 +35427,7 @@ window.CET6_PAPERS = [
         "Fiber may bring more benefits to women than men.",
         "Fiber may improve the function of heart muscles.",
         "Fiber may make blood circulation more smooth.",
-        "Fiber may help to reduce hormones in the body. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B)，C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to18 are based on the recording you have just heard."
+        "Fiber may help to reduce hormones in the body."
        ],
        "answer": "D",
        "analysis": ""
@@ -35479,7 +35468,7 @@ window.CET6_PAPERS = [
         "They researched the impact of mobile phones on young people.",
         "They spent a week studying their own purchasing behaviour.",
         "They conducted a thorough research on advertising.",
-        "They analysed their family budgets over the years. Questions 19 to 22 are based on the recording you have just heard."
+        "They analysed their family budgets over the years."
        ],
        "answer": "B",
        "analysis": ""
@@ -35537,7 +35526,7 @@ window.CET6_PAPERS = [
         "By drawing money week by week.",
         "By putting money into envelopes.",
         "By limiting their day-to-day spending.",
-        "By refusing to buy anything on credit. Questions 23 to 25 are based on the recording you have just heard."
+        "By refusing to buy anything on credit."
        ],
        "answer": "A",
        "analysis": ""
@@ -35583,7 +35572,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Let’s all stop judging people who talk to themselves. New research says that those who can’t seem to keep their inner monologues (独白）in are actually more likely to stay on task, remain ( {{26}} )_______better and show improved perception capabilities. Not bad, really, for some extra muttering. According to a series of experiments published in the Quarterly Journal of Experimental Psychology by professors Gary Lupyan and Daniel Swignley, the act of using verbal clues to ( {{27}} )_______mental pictures helps people function quicker. In one experiment, they showed pictures of various objects to twenty ( {{28}} )_______; and asked them to find just one of those, a banana. Half were ( {{29}} )_______to repeat out loud what they were looking for and the other half kept their lips ( {{30}} )_______Those who talked to themselves found the banana slightly faster than those who didn’t, the researchers say. In other experiments, Lupyan and Swignley found that( {{31}} )_______the name of a common product when on the hunt for it helped quicken someone’s pace ，but talking about uncommon items showed no advantage and slowed you down. Common research has long held that talking themselves through a task helps children learn, although doing so when you’ve ( {{32}} )_______matured is not a great sign of ( {{33}} )_______. The two professors hope to refute that idea, ( {{34}} )_______that just as when kids walk themselves through a process, adults can benefit from using language not just to communicate, but also to help “augment thinking”. Of course, you are still encouraged to keep the talking at library tones and, whatever you do, keep the information you share simple, like a grocery list. At any ( {{35}} )_______，there’s still such a thing as too much information.",
+   "passage": "You may not use any of the words in the bank more than once. Let’s all stop judging people who talk to themselves. New research says that those who can’t seem to keep their inner monologues (独白）in are actually more likely to stay on task, remain ( {{26}} )_______better and show improved perception capabilities. Not bad, really, for some extra muttering. According to a series of experiments published in the Quarterly Journal of Experimental Psychology by professors Gary Lupyan and Daniel Swignley, the act of using verbal clues to ( {{27}} )_______mental pictures helps people function quicker. In one experiment, they showed pictures of various objects to twenty ( {{28}} )_______; and asked them to find just one of those, a banana. Half were ( {{29}} )_______to repeat out loud what they were looking for and the other half kept their lips ( {{30}} )_______Those who talked to themselves found the banana slightly faster than those who didn’t, the researchers say. In other experiments, Lupyan and Swignley found that( {{31}} )_______the name of a common product when on the hunt for it helped quicken someone’s pace ，but talking about uncommon items showed no advantage and slowed you down. Common research has long held that talking themselves through a task helps children learn, although doing so when you’ve ( {{32}} )_______matured is not a great sign of ( {{33}} )_______. The two professors hope to refute that idea, ( {{34}} )_______that just as when kids walk themselves through a process, adults can benefit from using language not just to communicate, but also to help “augment thinking”. Of course, you are still encouraged to keep the talking at library tones and, whatever you do, keep the information you share simple, like a grocery list. At any ( {{35}} )_______，there’s still such a thing as too much information.",
    "bank": [
     {
      "letter": "A",
@@ -35825,7 +35814,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Tennessee’s technical and community colleges will not outsource (夕卜包） management of their facilities to a private company, a decision one leader said was bolstered by an analysis of spending at each campus. In an email sent Monday to college presidents in the Tennessee Board of Regents system, outgoing Chancellor John Morgan said an internal analysis showed that each campus’ spending on facilities management fell well below the industry standards identified by the state. Morgan said those findings — which included data from the system’s 13 community colleges, 27 technical colleges and six universities — were part of the decision not to move forward with Governor Bill Haslam’s proposal to privatize management of state buildings in an effort to save money. “While these numbers are still being validated by the state, we feel any adjustments they might suggest will be immaterial,” Morgan wrote to the presidents. “System institutions are operating very efficiently based on this analysis, raising the question of the value of pursuing a broad scale outsourcing initiative.” Workers，advocates have criticized Haslam’s plan, saying it would mean some campus workers would lose their jobs or benefits. Haslam has said colleges would be free to opt in or out of the outsourcing plan, which has not been finalized. Morgan notified the Haslam administration of his decision to opt out in a letter sent last week. That letter, which includes several concerns Morgan has with the plan, was originally obtained by The Commercial Appeal in Memphis. In an email statement from the state’s Office of Customer Focused Government, which is examining the possibility of outsourcing, spokeswoman Michelle R. Martin said officials were still working to analyze the data from the Board of Regents. Data on management expenses at the college system and in other state departments will be part of a “business justification” the state will use as officials deliberate the specifics of an outsourcing plan. “The state’s facilities management project team is still in the process of developing its business justification and expects to have that completed and available to the public at the end of February,Martin said. “At this time there is nothing to take action on since the analysis has yet to be completed.” Morgan’s comments on outsourcing mark the second time this month that he has come out against one of Haslam’s plans for higher education in Tennessee. Morgan said last week that he would retire at the end of January because of the governor’s proposal to split off six universities of the Board of Regents system and create separate governing boards for each of them. In his resignation letter, Morgan called the reorganization “unworkable.”",
+    "passage": "Tennessee’s technical and community colleges will not outsource (夕卜包） management of their facilities to a private company, a decision one leader said was bolstered by an analysis of spending at each campus. In an email sent Monday to college presidents in the Tennessee Board of Regents system, outgoing Chancellor John Morgan said an internal analysis showed that each campus’ spending on facilities management fell well below the industry standards identified by the state. Morgan said those findings — which included data from the system’s 13 community colleges, 27 technical colleges and six universities — were part of the decision not to move forward with Governor Bill Haslam’s proposal to privatize management of state buildings in an effort to save money. “While these numbers are still being validated by the state, we feel any adjustments they might suggest will be immaterial,” Morgan wrote to the presidents. “System institutions are operating very efficiently based on this analysis, raising the question of the value of pursuing a broad scale outsourcing initiative.” Workers，advocates have criticized Haslam’s plan, saying it would mean some campus workers would lose their jobs or benefits. Haslam has said colleges would be free to opt in or out of the outsourcing plan, which has not been finalized. Morgan notified the Haslam administration of his decision to opt out in a letter sent last week. That letter, which includes several concerns Morgan has with the plan, was originally obtained by The Commercial Appeal in Memphis. In an email statement from the state’s Office of Customer Focused Government, which is examining the possibility of outsourcing, spokeswoman Michelle R. Martin said officials were still working to analyze the data from the Board of Regents. Data on management expenses at the college system and in other state departments will be part of a “business justification” the state will use as officials deliberate the specifics of an outsourcing plan. “The state’s facilities management project team is still in the process of developing its business justification and expects to have that completed and available to the public at the end of February,Martin said. “At this time there is nothing to take action on since the analysis has yet to be completed.” Morgan’s comments on outsourcing mark the second time this month that he has come out against one of Haslam’s plans for higher education in Tennessee. Morgan said last week that he would retire at the end of January because of the governor’s proposal to split off six universities of the Board of Regents system and create separate governing boards for each of them. In his resignation letter, Morgan called the reorganization “unworkable.”",
     "questions": [
      {
       "no": 46,
@@ -35882,7 +35871,7 @@ window.CET6_PAPERS = [
        "He had lost confidence in the Tennessee state government.",
        "He disagreed with the governor on higher education policies.",
        "He thought the state’s outsourcing proposal was simply unworkable.",
-       "He opposed the governor’s plan to reconstruct the college board system. Passage Two"
+       "He opposed the governor’s plan to reconstruct the college board system."
       ],
       "answer": "D",
       "analysis": ""
@@ -36023,7 +36012,7 @@ window.CET6_PAPERS = [
         "Writing a book is just like watching a football match.",
         "Writers actually work every bit as hard as footballers.",
         "He likes watching a football match after finishing a book.",
-        "Unlike a football match, there is no end to writing a book. Questions 5 to 8 are based on the conversation you have just heard."
+        "Unlike a football match, there is no end to writing a book."
        ],
        "answer": "D",
        "analysis": ""
@@ -36076,7 +36065,7 @@ window.CET6_PAPERS = [
         "Coaches lack the incentive to graduate them.",
         "College degrees do not count much to them.",
         "They have little interest in academic work.",
-        "Schools do not deem it a serious problem. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question ，you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions9 to 12 are based on the passage you have just heard."
+        "Schools do not deem it a serious problem."
        ],
        "answer": "A",
        "analysis": ""
@@ -36134,7 +36123,7 @@ window.CET6_PAPERS = [
         "Better quality of consumer goods",
         "Higher employment and wages.",
         "Greater varieties of commodities.",
-        "People having more leisure time. Questions 13 to 15 are based on the passage you have just heard."
+        "People having more leisure time."
        ],
        "answer": "B",
        "analysis": ""
@@ -36170,7 +36159,7 @@ window.CET6_PAPERS = [
         "Facilities.",
         "Expertise.",
         "Money.",
-        "Publicity. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B)，C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to18 are based on the recording you have just heard."
+        "Publicity."
        ],
        "answer": "A",
        "analysis": ""
@@ -36211,7 +36200,7 @@ window.CET6_PAPERS = [
         "His thirst for knowledge.",
         "His eagerness to find a job.",
         "His contempt for authority.",
-        "His potential for leadership. Questions 19 to 22 are based on the recording you have just heard."
+        "His potential for leadership."
        ],
        "answer": "A",
        "analysis": ""
@@ -36269,7 +36258,7 @@ window.CET6_PAPERS = [
         "Discover when you can learn best.",
         "Change your time of study daily.",
         "Give yourself a double bonus afterwards.",
-        "Follow the example of a marathon runner. Questions 23 to 25 are based on the recording you have just heard."
+        "Follow the example of a marathon runner."
        ],
        "answer": "A",
        "analysis": ""
@@ -36315,7 +36304,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. After becoming president of Purdue University in 2013, Mitch Daniels asked the faculty to prove that their students have actually achieved one of higher education’s most important goals: critical thinking skills. Two years before, a nationwide study of college graduates had shown that more than a third had made no ( {{26}} )_______ gains in such mental abilities during their school years. Mr. Daniels needed to( {{27}} )_______ the high cost of attending Purdue to its students and their families. After all, the percentage of Americans who say a college degree is “very important” has fallen ( {{28}} )_______ in the last 5-6 years. Purdue now has a pilot test to assess students’ critical thinking skills. Yet like many college teachers around the U.S., the faculty remain ( {{29}} )_______ that their work as educators can be measured by a“learning ( {{30}} )_______ ” such as a graduate’s ability to investigate and reason. However, the professors need not worry so much. The results of a recent experiment showed that professors can use ( {{31}} )_______ metrics to measure how well students do in three key areas: critical thinking, written communication, and quantitative literacy. Despite the success of the experiment, the actual results are worrisome, and mostly ( {{32}} )_______ earlier studies. The organizers of the experiment concluded that far fewer students were achieving at high levels on critical thinking than they were doing for written communication or quantitative literacy. And that conclusion is based only on students nearing graduation. American universities, despite their global ( {{33}} )_______ for excellence in teaching, have only begun to demonstrate what they can produce in real-world learning. Knowledge-based degrees are still important,but employers are ( {{34}} )_______ advanced thinking skills from college graduates. If the intellectual worth of a college degree can be ( {{35}} )_______ measured, more people will seek higher education—and come out better thinkers.",
+   "passage": "You may not use any of the words in the bank more than once. After becoming president of Purdue University in 2013, Mitch Daniels asked the faculty to prove that their students have actually achieved one of higher education’s most important goals: critical thinking skills. Two years before, a nationwide study of college graduates had shown that more than a third had made no ( {{26}} )_______ gains in such mental abilities during their school years. Mr. Daniels needed to( {{27}} )_______ the high cost of attending Purdue to its students and their families. After all, the percentage of Americans who say a college degree is “very important” has fallen ( {{28}} )_______ in the last 5-6 years. Purdue now has a pilot test to assess students’ critical thinking skills. Yet like many college teachers around the U.S., the faculty remain ( {{29}} )_______ that their work as educators can be measured by a“learning ( {{30}} )_______ ” such as a graduate’s ability to investigate and reason. However, the professors need not worry so much. The results of a recent experiment showed that professors can use ( {{31}} )_______ metrics to measure how well students do in three key areas: critical thinking, written communication, and quantitative literacy. Despite the success of the experiment, the actual results are worrisome, and mostly ( {{32}} )_______ earlier studies. The organizers of the experiment concluded that far fewer students were achieving at high levels on critical thinking than they were doing for written communication or quantitative literacy. And that conclusion is based only on students nearing graduation. American universities, despite their global ( {{33}} )_______ for excellence in teaching, have only begun to demonstrate what they can produce in real-world learning. Knowledge-based degrees are still important,but employers are ( {{34}} )_______ advanced thinking skills from college graduates. If the intellectual worth of a college degree can be ( {{35}} )_______ measured, more people will seek higher education—and come out better thinkers.",
    "bank": [
     {
      "letter": "A",
@@ -36549,7 +36538,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2with a single line through the centre. Passage One Open data sharers are still in the minority in many fields. Although many researchers broadly agree that public access to raw data would accelerate science, most are reluctant to post the results of their own labors online. Some communities have agreed to share online—geneticists, for example, post DNA sequences at the GenBank repository ( 库) ，and astronomers are accustomed to accessing images of galaxies and stars from, say, the Sloan Digital Sky Survey, a telescope that has observed some 500 million objects—but these remain the exception, not the rule. Historically, scientists have objected to sharing for many reasons: it is a lot of work; until recently, good databases did not exist; grant funders were not pushing for sharing; it has been difficult to agree on standards for formatting data; and there is no agreed way to assign credit for data. But the barriers are disappearing, in part because journals and funding agencies worldwide are encouraging scientists to make their data public. Last year, the Royal Society in London said in its report that scientists need to “shift away from a research culture where data is viewed as a private preserve”. Funding agencies note that data paid for with public money should be public information and the scientific community is recognizing that data can now be shared digitally in ways that were not possible before. To match the growing demand, services are springing up to make it easier to publish research products online and enable other researchers to discover and cite them. Although calls to share data often concentrate on the moral advantages of sharing, the practice is not purely altruistic (利他的).Researchers who share get plenty of personal benefits, including more connections with colleagues, improved visibility and increased citations. The most successful sharers— those whose data are downloaded and cited the most often—get noticed, and their work gets used. For example, one of the most popular data sets on multidisciplinary repository Dryad is about wood density around the world; it has been downloaded 5,700 times. Co-author Amy Zanne thinks that users probably range from climate-change researchers wanting to estimate how much carbon is stored in biomass, to foresters looking for information on different grades of timber. “I’d much prefer to have my data used by the maximum number of people to ask their own questions,” she says. “It，s important to allow readers and reviewers to see exactly how you arrive at your results. Publishing data and code allows your science to be reproducible.” Even people whose data are less popular can benefit. By making the effort to organize and label files so others can understand them, scientists become more organized and better disciplined themselves, thus avoiding confusion later on.",
+    "passage": "Open data sharers are still in the minority in many fields. Although many researchers broadly agree that public access to raw data would accelerate science, most are reluctant to post the results of their own labors online. Some communities have agreed to share online—geneticists, for example, post DNA sequences at the GenBank repository ( 库) ，and astronomers are accustomed to accessing images of galaxies and stars from, say, the Sloan Digital Sky Survey, a telescope that has observed some 500 million objects—but these remain the exception, not the rule. Historically, scientists have objected to sharing for many reasons: it is a lot of work; until recently, good databases did not exist; grant funders were not pushing for sharing; it has been difficult to agree on standards for formatting data; and there is no agreed way to assign credit for data. But the barriers are disappearing, in part because journals and funding agencies worldwide are encouraging scientists to make their data public. Last year, the Royal Society in London said in its report that scientists need to “shift away from a research culture where data is viewed as a private preserve”. Funding agencies note that data paid for with public money should be public information and the scientific community is recognizing that data can now be shared digitally in ways that were not possible before. To match the growing demand, services are springing up to make it easier to publish research products online and enable other researchers to discover and cite them. Although calls to share data often concentrate on the moral advantages of sharing, the practice is not purely altruistic (利他的).Researchers who share get plenty of personal benefits, including more connections with colleagues, improved visibility and increased citations. The most successful sharers— those whose data are downloaded and cited the most often—get noticed, and their work gets used. For example, one of the most popular data sets on multidisciplinary repository Dryad is about wood density around the world; it has been downloaded 5,700 times. Co-author Amy Zanne thinks that users probably range from climate-change researchers wanting to estimate how much carbon is stored in biomass, to foresters looking for information on different grades of timber. “I’d much prefer to have my data used by the maximum number of people to ask their own questions,” she says. “It，s important to allow readers and reviewers to see exactly how you arrive at your results. Publishing data and code allows your science to be reproducible.” Even people whose data are less popular can benefit. By making the effort to organize and label files so others can understand them, scientists become more organized and better disciplined themselves, thus avoiding confusion later on.",
     "questions": [
      {
       "no": 46,
@@ -36606,7 +36595,7 @@ window.CET6_PAPERS = [
        "is becoming increasingly popular",
        "benefits sharers and users alike",
        "makes researchers successful",
-       "saves both money and labor Passage Two"
+       "saves both money and labor"
       ],
       "answer": "B",
       "analysis": ""
@@ -36747,7 +36736,7 @@ window.CET6_PAPERS = [
         "Plan well in advance.",
         "Adopt new technology.",
         "Carry out more research on it.",
-        "Cut down energy consumption. Questions 5 to 8 are based on the conversation you have just heard."
+        "Cut down energy consumption."
        ],
        "answer": "A",
        "analysis": ""
@@ -36800,7 +36789,7 @@ window.CET6_PAPERS = [
         "People who love what they do care little about money.",
         "Being passionate about work can make one wealthy.",
         "Putting time and effort into fun things is profitable.",
-        "People in need of money work hard automatically. Section B Directions：In this section , you will hear two passages. At the end of each passage , you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question , you must choose the best answer from the four choices marked A ), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 12 are based on the passage you have just heard."
+        "People in need of money work hard automatically."
        ],
        "answer": "B",
        "analysis": ""
@@ -36858,7 +36847,7 @@ window.CET6_PAPERS = [
         "By killing the attacking bears.",
         "By sheltering them in a cave.",
         "By lifting them well above the ground.",
-        "By taking them to the top of a mountain. Questions 13 to 15 are based on the passage you have just heard."
+        "By taking them to the top of a mountain."
        ],
        "answer": "C",
        "analysis": ""
@@ -36894,7 +36883,7 @@ window.CET6_PAPERS = [
         "Small daily savings can make a big difference in one's life.",
         "A vacation will be affordable if one saves 20 dollars a week.",
         "Retirement savings should come first in one's family budgeting.",
-        "A good way to socialize is to have daily lunch with one's colleagues. Section C Directions：In this section , you will hear three recordings o f lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a questions ,you m list choose the best answer from the four choices marked A ), B ) , C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "A good way to socialize is to have daily lunch with one's colleagues."
        ],
        "answer": "A",
        "analysis": ""
@@ -36935,7 +36924,7 @@ window.CET6_PAPERS = [
         "They lessen our burdens.",
         "They narrow our focus.",
         "They prolong our lives.",
-        "They expand our mind. Questions 19 to 22 are based on the recording you have just heard."
+        "They expand our mind."
        ],
        "answer": "D",
        "analysis": ""
@@ -36993,7 +36982,7 @@ window.CET6_PAPERS = [
         "It is the latest model of a 3D printer.",
         "It is a plastic widely used in 3D printing.",
         "It marks a breakthrough in printing material.",
-        "It gives fashion designers room for imagination. Questions 23 to 25 are based on the recording you have just heard."
+        "It gives fashion designers room for imagination."
        ],
        "answer": "C",
        "analysis": ""
@@ -37039,7 +37028,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the. centre. You may not use any of the words in the bank more than once. The tree people in the Lord of the Rings — the Ents — can get around by walking. But for real trees, it's harder to uproot. Because they're literally rooted into the ground, they are unable to leave and go {{26}} . When a tree first starts growing in a certain area, it's likely that the {{27}} envelope — the temperature, humidity, rainfall patterns and so on — suits it. Otherwise, it would be unable to grow from a seedling. But as it {{28}} , these conditions may change and the area around it may no longer be suitable for its {{29}} . When that happens, many trees like walnuts, oaks and pines, rely {{30}} on so-called \"scatter hoarders,\" such as birds, to move their seeds to new localities. Many birds like to store food for the winter, which they {{31}} retrieve. When the birds forget to retrieve their food — and they do sometimes — a seedling has a chance to grow. The bird Clark's nutcracker, for example, hides up to 100,000 seeds per year, up to {{30}} kilometers away from the seed source, and has a very close symbiotic (共生的) relationship with several pine species, most {{32}} the white bark pine. As trees outgrow their ideal {{33}} in the face of climate change, these flying ecosystem engineers could be a big help in {{34}} trees. It's a solution for us — getting birds to do the work is cheap and effective — and it could give {{35}} oaks and pines the option to truly \"make like a tree and leave.",
+   "passage": "The tree people in the Lord of the Rings — the Ents — can get around by walking. But for real trees, it's harder to uproot. Because they're literally rooted into the ground, they are unable to leave and go {{26}} . When a tree first starts growing in a certain area, it's likely that the {{27}} envelope — the temperature, humidity, rainfall patterns and so on — suits it. Otherwise, it would be unable to grow from a seedling. But as it {{28}} , these conditions may change and the area around it may no longer be suitable for its {{29}} . When that happens, many trees like walnuts, oaks and pines, rely {{30}} on so-called \"scatter hoarders,\" such as birds, to move their seeds to new localities. Many birds like to store food for the winter, which they {{31}} retrieve. When the birds forget to retrieve their food — and they do sometimes — a seedling has a chance to grow. The bird Clark's nutcracker, for example, hides up to 100,000 seeds per year, up to {{30}} kilometers away from the seed source, and has a very close symbiotic (共生的) relationship with several pine species, most {{32}} the white bark pine. As trees outgrow their ideal {{33}} in the face of climate change, these flying ecosystem engineers could be a big help in {{34}} trees. It's a solution for us — getting birds to do the work is cheap and effective — and it could give {{35}} oaks and pines the option to truly \"make like a tree and leave.",
    "bank": [
     {
      "letter": "A",
@@ -37265,7 +37254,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A ) , B ), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Dr. Donald Sadoway at MIT started his own battery company with the hope of changing the world's energy future. It's a dramatic endorsement for a technology most people think about only when their smartphone goes dark. But Sadoway isn't alone in trumpeting energy storage as a missing link to a cleaner, more efficient, and more equitable energy future. Scientists and engineers have long believed in the promise of batteries to change the world. Advanced batteries are moving out of specialized markets and creeping into the mainstream, signaling a tipping point for forward-looking technolpgies such as electric cars and rooftop solar panels. The ubiquitous (无所不在的)battery has already come a long way, of course. For better or worse, batteries make possible our mobile-first lifestyles, our screen culture, our increasingly globalized world. Still, as impressive as all this is, it may be trivial compared with what comes next. Having already enabled a communications revolution, the battery is now poised to transform just about everything else. The wireless age is expanding to include not just our phones, tablets, and laptops, but also our cars, homes, and even whole communities. In emerging economies, rural communities are bypassing the wires and wooden poles that spread power. Instead, some in Africa and Asia are seeing their first lightbulbs illuminated by the power of sunlight stored in batteries. Today, energy storage is a $ 33 billion global industry that generates nearly 100 gigawatt-hours of electricity per year. By the end of the decade, it's expected to be worth over $ 50 billion and generate 160 gigawatt-hours, enough to attract the attention of major companies that might not otherwise be interested in a decidedly pedestrian technology. Even utility companies, which have long viewed batteries and alternative forms of energy as a threat, are learning to embrace the technologies as enabling rather than disrupting. Today's battery breakthroughs come as the world looks to expand modern energy access to the billion or so people without it, while also cutting back on fuels that warm the planet. Those simultaneous challenges appear less overwhelming with increasingly better answers to a centuries-old question：how to make power portable. To be sure, the battery still has a long way to go before the nightly recharge completely replaces the weekly trip to the gas station. A battery-powered world comes with its own risks, too. What happens to the centralized electric grid, which took decades and billions of dollars to build, as more and more people become \"prosumers,\" who produce and consume their own energy onsite? No one knows which — if any — battery technology will ultimately dominate, but one thing remains clear. The future of energy is in how we store it.",
+    "passage": "Dr. Donald Sadoway at MIT started his own battery company with the hope of changing the world's energy future. It's a dramatic endorsement for a technology most people think about only when their smartphone goes dark. But Sadoway isn't alone in trumpeting energy storage as a missing link to a cleaner, more efficient, and more equitable energy future. Scientists and engineers have long believed in the promise of batteries to change the world. Advanced batteries are moving out of specialized markets and creeping into the mainstream, signaling a tipping point for forward-looking technolpgies such as electric cars and rooftop solar panels. The ubiquitous (无所不在的)battery has already come a long way, of course. For better or worse, batteries make possible our mobile-first lifestyles, our screen culture, our increasingly globalized world. Still, as impressive as all this is, it may be trivial compared with what comes next. Having already enabled a communications revolution, the battery is now poised to transform just about everything else. The wireless age is expanding to include not just our phones, tablets, and laptops, but also our cars, homes, and even whole communities. In emerging economies, rural communities are bypassing the wires and wooden poles that spread power. Instead, some in Africa and Asia are seeing their first lightbulbs illuminated by the power of sunlight stored in batteries. Today, energy storage is a $ 33 billion global industry that generates nearly 100 gigawatt-hours of electricity per year. By the end of the decade, it's expected to be worth over $ 50 billion and generate 160 gigawatt-hours, enough to attract the attention of major companies that might not otherwise be interested in a decidedly pedestrian technology. Even utility companies, which have long viewed batteries and alternative forms of energy as a threat, are learning to embrace the technologies as enabling rather than disrupting. Today's battery breakthroughs come as the world looks to expand modern energy access to the billion or so people without it, while also cutting back on fuels that warm the planet. Those simultaneous challenges appear less overwhelming with increasingly better answers to a centuries-old question：how to make power portable. To be sure, the battery still has a long way to go before the nightly recharge completely replaces the weekly trip to the gas station. A battery-powered world comes with its own risks, too. What happens to the centralized electric grid, which took decades and billions of dollars to build, as more and more people become \"prosumers,\" who produce and consume their own energy onsite? No one knows which — if any — battery technology will ultimately dominate, but one thing remains clear. The future of energy is in how we store it.",
     "questions": [
      {
       "no": 46,
@@ -37322,7 +37311,7 @@ window.CET6_PAPERS = [
        "It might become a thing of the past.",
        "It might turn out to be a \"prosumer\".",
        "It will be easier to operate and maintain.",
-       "It will have to be completely transformed. Passage Two"
+       "It will have to be completely transformed."
       ],
       "answer": "A",
       "analysis": ""
@@ -37463,7 +37452,7 @@ window.CET6_PAPERS = [
         "It was full of excitement.",
         "It was rather disappointing.",
         "It was a risky experience.",
-        "It was really extraordinary. Questions 5 to 8 are based on the conversation you have just heard."
+        "It was really extraordinary."
        ],
        "answer": "B",
        "analysis": ""
@@ -37516,7 +37505,7 @@ window.CET6_PAPERS = [
         "To maintain friendly relationships with other shops.",
         "To avoid being put out of business in competition.",
         "To attract more customers in the neighborhood.",
-        "To follow the custom of the local shopkeepers. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once.After you hear a question, you must choose the best answer from the four choices marked A, B, C and D. Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 12 are based on the passage you have just heard."
+        "To follow the custom of the local shopkeepers."
        ],
        "answer": "A",
        "analysis": ""
@@ -37574,7 +37563,7 @@ window.CET6_PAPERS = [
         "The effects of the changing climate on Arctic seabirds.",
         "The harm Arctic seabirds may cause to humans.",
         "The diminishing colonies for Arctic seabirds.",
-        "The threats humans pose to Arctic seabirds, Questions 13 to 15 are based on the passage you have just heard."
+        "The threats humans pose to Arctic seabirds,"
        ],
        "answer": "B",
        "analysis": ""
@@ -37610,7 +37599,7 @@ window.CET6_PAPERS = [
         "They cherish their life more than ever.",
         "Their minds fall before their bodies do.",
         "Their quality of life deteriorates rapidly.",
-        "They care more about their physical health. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A, B, C and D Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "They care more about their physical health."
        ],
        "answer": "B",
        "analysis": ""
@@ -37651,7 +37640,7 @@ window.CET6_PAPERS = [
         "Whether it is true love without commitment.",
         "Which of them is considered most important.",
         "How the relationship is to be defined if any one is missing.",
-        "When the absence of any one doesn't affect the relationship. Questions 19 to 22 are based on the recording you have just heard."
+        "When the absence of any one doesn't affect the relationship."
        ],
        "answer": "C",
        "analysis": ""
@@ -37709,7 +37698,7 @@ window.CET6_PAPERS = [
         "Social workers' job options and responsibilities.",
         "Ways for social workers to meet people's needs.",
         "The importance of training for social workers.",
-        "The promotion of social workers' social status. Questions 23 to 25 are based on the recording you have just heard."
+        "The promotion of social workers' social status."
        ],
        "answer": "A",
        "analysis": ""
@@ -37755,7 +37744,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Small communities, with their distinctive character — where life is stable and intensely human— are disappearing. Some have {{26}} from the face of the earth, others are dying slowly, but all have {{27}} changes as they have come into contact with an {{28}} machine civilization. The merging of diverse peoples into a common mass has produced tension among members of the minorities and the majority alike. The Old Order Amish, who arrived on American shores in colonial times, have {{29}} in the modern world in distinctive, small communities. They have resisted the homogenization {{30}} more successfully than others. In planting and harvest time one can see their bearded men working the fields with horses and their women hanging out the laundry in neat rows to dry. Many American people have seen Amish families, with the men wearing broad-brimmed black hats and the women in long dresses. In railway or bus {{31}} Although the Amish have lived with {{32}} America for over two and a half centuries, they have moderated its influence on their personal lives, their families communities, and their values. The Amish are often {{33}} by other Americans to be relics of the past who live a simple, inflexible life dedicated to inconvenient out-dated customs. They are seen as abandoning both modern {{34}} and the American dream of success and progress. But most people have no quarrel with the Amish for doing things the old-fashioned way. Their conscientious objection was tolerated in wartime, for after all, they are good farmers who {{35}} the virtues of work and thrift.",
+   "passage": "You may not use any of the words in the bank more than once. Small communities, with their distinctive character — where life is stable and intensely human— are disappearing. Some have {{26}} from the face of the earth, others are dying slowly, but all have {{27}} changes as they have come into contact with an {{28}} machine civilization. The merging of diverse peoples into a common mass has produced tension among members of the minorities and the majority alike. The Old Order Amish, who arrived on American shores in colonial times, have {{29}} in the modern world in distinctive, small communities. They have resisted the homogenization {{30}} more successfully than others. In planting and harvest time one can see their bearded men working the fields with horses and their women hanging out the laundry in neat rows to dry. Many American people have seen Amish families, with the men wearing broad-brimmed black hats and the women in long dresses. In railway or bus {{31}} Although the Amish have lived with {{32}} America for over two and a half centuries, they have moderated its influence on their personal lives, their families communities, and their values. The Amish are often {{33}} by other Americans to be relics of the past who live a simple, inflexible life dedicated to inconvenient out-dated customs. They are seen as abandoning both modern {{34}} and the American dream of success and progress. But most people have no quarrel with the Amish for doing things the old-fashioned way. Their conscientious objection was tolerated in wartime, for after all, they are good farmers who {{35}} the virtues of work and thrift.",
    "bank": [
     {
      "letter": "A",
@@ -37997,7 +37986,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A）, B）, C）and D）. You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Any veteran nicotine addict will testify that fancy packaging plays no role in the decision to keep smoking. So, it is argued, stripping cartons of their branding will trigger no mass movement to quit. But that isn't why the government — under pressure from cancer charities, health workers and the Labour party — has agreed to legislate for standardised packaging. The theory is that smoking should be stripped of any appeal to discourage new generations from starting in the first place. Plain packaging would be another step in the reclassification of cigarettes from inviting consumer products to narcotics(麻醉剂). Naturally, the tobacco industry is violently opposed. No business likes to admit that it sells addictive poison as a lifestyle choice. That is why government has historically intervened, banning advertising, imposing health warnings and punitive (惩罚性的)duties. This approach has led over time to a fall in smoking with numbers having roughly halved since the 1970s. Evidence from Australia suggests plain packaging pushes society further along that road. Since tobacco is one of the biggest causes of premature death in the UK, a measure that tames the habit even by a fraction is worth trying. So why has it taken so long? The Department of Health declared its intention to consider the move in November 2010 and consulted through 2012. But the plan was suspended in July 2013. It did not escape notice that a lobbying firm set up by Lynton Crosby, David Cameron's election campaign director, had previously acted for Philip Morris International, (The prime minister denied there was a connection between his new adviser,s outside interests and the change in legislative programme.) In November 2013, after an unnecessary round of additional consultation, health minister Jane Ellison said the government was minded to proceed after all. Now we are told Members of Parliament (MPs) will have a free vote before parliament is dissolved in March. Parliament has in fact already authorised the government to tame the tobacco trade. MPs voted overwhelmingly in favour of Labour amendments to the children and families bill last February that included the power to regulate for plain packaging. With sufficient will in Downing Street this would have been done already. But strength of will is the missing ingredient where Mr. Cameron and public health are concerned. His attitude to state intervention has looked confused ever since his bizarre 2006 lament ( 叹惜)that chocolate oranges placed seductively at supermarket check-outs fueled obesity. The government has moved reluctantly into a sensible public health policy, but with such obvious over-cautiousness that any political credit due belongs to the opposition. Without sustained external pressure it seems certain Mr. Cameron would still be hooked on the interests of big tobacco companies.",
+    "passage": "Any veteran nicotine addict will testify that fancy packaging plays no role in the decision to keep smoking. So, it is argued, stripping cartons of their branding will trigger no mass movement to quit. But that isn't why the government — under pressure from cancer charities, health workers and the Labour party — has agreed to legislate for standardised packaging. The theory is that smoking should be stripped of any appeal to discourage new generations from starting in the first place. Plain packaging would be another step in the reclassification of cigarettes from inviting consumer products to narcotics(麻醉剂). Naturally, the tobacco industry is violently opposed. No business likes to admit that it sells addictive poison as a lifestyle choice. That is why government has historically intervened, banning advertising, imposing health warnings and punitive (惩罚性的)duties. This approach has led over time to a fall in smoking with numbers having roughly halved since the 1970s. Evidence from Australia suggests plain packaging pushes society further along that road. Since tobacco is one of the biggest causes of premature death in the UK, a measure that tames the habit even by a fraction is worth trying. So why has it taken so long? The Department of Health declared its intention to consider the move in November 2010 and consulted through 2012. But the plan was suspended in July 2013. It did not escape notice that a lobbying firm set up by Lynton Crosby, David Cameron's election campaign director, had previously acted for Philip Morris International, (The prime minister denied there was a connection between his new adviser,s outside interests and the change in legislative programme.) In November 2013, after an unnecessary round of additional consultation, health minister Jane Ellison said the government was minded to proceed after all. Now we are told Members of Parliament (MPs) will have a free vote before parliament is dissolved in March. Parliament has in fact already authorised the government to tame the tobacco trade. MPs voted overwhelmingly in favour of Labour amendments to the children and families bill last February that included the power to regulate for plain packaging. With sufficient will in Downing Street this would have been done already. But strength of will is the missing ingredient where Mr. Cameron and public health are concerned. His attitude to state intervention has looked confused ever since his bizarre 2006 lament ( 叹惜)that chocolate oranges placed seductively at supermarket check-outs fueled obesity. The government has moved reluctantly into a sensible public health policy, but with such obvious over-cautiousness that any political credit due belongs to the opposition. Without sustained external pressure it seems certain Mr. Cameron would still be hooked on the interests of big tobacco companies.",
     "questions": [
      {
       "no": 46,
@@ -38054,7 +38043,7 @@ window.CET6_PAPERS = [
        "They fueled a lot of controversy.",
        "They attracted a lot of smokers.",
        "They made more British people obese.",
-       "They had certain ingredients missing. Passage Two Questions 51 to 55 are based on the following passage. What a waste of money! In return for an average o£ f 44,000 of debt, students get ah average of only 14 hours of lecture and tutorial time a week in Britain. Annual fees have risen from£l,000 to £9,000 in the last decade, but contact time at university has barely risen at all. And graduating doesn't even provide any guarantee of a decent job； six in ten graduates today are in non-graduate jobs. No wonder it has become fashionable to denounce many universities as little more than elaborate con-tricks (耳扇术).There's a lot for students to complain about； the repayment threshold for paying back loans will be frozen for five years, meaning that lower-paid graduates have to start repaying their loans ；and maintenance grants have been replaced by loans, meaning that students from poorer backgrounds face higher debt than those with wealthier parents. Yet it still pays to go to university. If going to university doesn't work out, students pay very little — if any — of their tuition fees back；you only start repaying when you are earning £21,000 a year. Almost half of graduates — those who go on to earn less — will have a portion of their debt written off. It's not just the lectures and tutorials that are important. Education is the sum of what students teach each other in between lectures and seminars. Students do not merely benefit while at university； studies show they go on to be healthier and happier than non-graduates, and also far more likely to vote. Whatever your talents, it is extraordinarily difficult to get a leading job in most fields without having been to university. Recruiters circle elite universities like vultures (兀鹰).Many top firms will not even look at applications from those who lack a 2.1, i. e., an upper-second class degree, from an elite university. Students at university also meet those likely to be in leading jobs in the future, forming contacts for life. This might not be right, but school-leavers who fail to acknowledge as much risk making the wrong decision about going to university. Perhaps the reason why so many universities offer their students so little is they know studying at a top university remains a brilliant investment even if you don't learn anything. Studying at university will only become less attractive if employers shift their focus aWay from where someone went to university — and there is no sign of that happening anytime soon. School-leavers may moan, but they have little choice but to embrace university and the student debt that comes with it."
+       "They had certain ingredients missing."
       ],
       "answer": "C",
       "analysis": ""
@@ -38062,7 +38051,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Passage Two Questions 51 to 55 are based on the following passage. What a waste of money! In return for an average o£ f 44,000 of debt, students get ah average of only 14 hours of lecture and tutorial time a week in Britain. Annual fees have risen from£l,000 to £9,000 in the last decade, but contact time at university has barely risen at all. And graduating doesn't even provide any guarantee of a decent job； six in ten graduates today are in non-graduate jobs. No wonder it has become fashionable to denounce many universities as little more than elaborate con-tricks (耳扇术).There's a lot for students to complain about； the repayment threshold for paying back loans will be frozen for five years, meaning that lower-paid graduates have to start repaying their loans ；and maintenance grants have been replaced by loans, meaning that students from poorer backgrounds face higher debt than those with wealthier parents. Yet it still pays to go to university. If going to university doesn't work out, students pay very little — if any — of their tuition fees back；you only start repaying when you are earning £21,000 a year. Almost half of graduates — those who go on to earn less — will have a portion of their debt written off. It's not just the lectures and tutorials that are important. Education is the sum of what students teach each other in between lectures and seminars. Students do not merely benefit while at university； studies show they go on to be healthier and happier than non-graduates, and also far more likely to vote. Whatever your talents, it is extraordinarily difficult to get a leading job in most fields without having been to university. Recruiters circle elite universities like vultures (兀鹰).Many top firms will not even look at applications from those who lack a 2.1, i. e., an upper-second class degree, from an elite university. Students at university also meet those likely to be in leading jobs in the future, forming contacts for life. This might not be right, but school-leavers who fail to acknowledge as much risk making the wrong decision about going to university. Perhaps the reason why so many universities offer their students so little is they know studying at a top university remains a brilliant investment even if you don't learn anything. Studying at university will only become less attractive if employers shift their focus aWay from where someone went to university — and there is no sign of that happening anytime soon. School-leavers may moan, but they have little choice but to embrace university and the student debt that comes with it.",
+    "passage": "What a waste of money! In return for an average o£ f 44,000 of debt, students get ah average of only 14 hours of lecture and tutorial time a week in Britain. Annual fees have risen from£l,000 to £9,000 in the last decade, but contact time at university has barely risen at all. And graduating doesn't even provide any guarantee of a decent job； six in ten graduates today are in non-graduate jobs. No wonder it has become fashionable to denounce many universities as little more than elaborate con-tricks (耳扇术).There's a lot for students to complain about； the repayment threshold for paying back loans will be frozen for five years, meaning that lower-paid graduates have to start repaying their loans ；and maintenance grants have been replaced by loans, meaning that students from poorer backgrounds face higher debt than those with wealthier parents. Yet it still pays to go to university. If going to university doesn't work out, students pay very little — if any — of their tuition fees back；you only start repaying when you are earning £21,000 a year. Almost half of graduates — those who go on to earn less — will have a portion of their debt written off. It's not just the lectures and tutorials that are important. Education is the sum of what students teach each other in between lectures and seminars. Students do not merely benefit while at university； studies show they go on to be healthier and happier than non-graduates, and also far more likely to vote. Whatever your talents, it is extraordinarily difficult to get a leading job in most fields without having been to university. Recruiters circle elite universities like vultures (兀鹰).Many top firms will not even look at applications from those who lack a 2.1, i. e., an upper-second class degree, from an elite university. Students at university also meet those likely to be in leading jobs in the future, forming contacts for life. This might not be right, but school-leavers who fail to acknowledge as much risk making the wrong decision about going to university. Perhaps the reason why so many universities offer their students so little is they know studying at a top university remains a brilliant investment even if you don't learn anything. Studying at university will only become less attractive if employers shift their focus aWay from where someone went to university — and there is no sign of that happening anytime soon. School-leavers may moan, but they have little choice but to embrace university and the student debt that comes with it.",
     "questions": [
      {
       "no": 51,
@@ -38195,7 +38184,7 @@ window.CET6_PAPERS = [
         "Plan well in advance.",
         "Adopt new technology.",
         "Carry out more research on it.",
-        "Cut down energy consumption. Questions 5 to 8 are based on the conversation you have just heard."
+        "Cut down energy consumption."
        ],
        "answer": "A",
        "analysis": ""
@@ -38248,7 +38237,7 @@ window.CET6_PAPERS = [
         "People who love what they do care little about money.",
         "Being passionate about work can make one wealthy.",
         "Putting time and effort into fun things is profitable.",
-        "People in need of money work hard automatically. Section B Directions：In this section , you will hear two passages. At the end of each passage , you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question , you must choose the best answer from the four choices marked A ), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 12 are based on the passage you have just heard."
+        "People in need of money work hard automatically."
        ],
        "answer": "B",
        "analysis": ""
@@ -38306,7 +38295,7 @@ window.CET6_PAPERS = [
         "By killing the attacking bears.",
         "By sheltering them in a cave.",
         "By lifting them well above the ground.",
-        "By taking them to the top of a mountain. Questions 13 to 15 are based on the passage you have just heard."
+        "By taking them to the top of a mountain."
        ],
        "answer": "C",
        "analysis": ""
@@ -38342,7 +38331,7 @@ window.CET6_PAPERS = [
         "Small daily savings can make a big difference in one's life.",
         "A vacation will be affordable if one saves 20 dollars a week.",
         "Retirement savings should come first in one's family budgeting.",
-        "A good way to socialize is to have daily lunch with one's colleagues. Section C Directions：In this section , you will hear three recordings o f lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a questions ,you m list choose the best answer from the four choices marked A ), B ) , C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "A good way to socialize is to have daily lunch with one's colleagues."
        ],
        "answer": "A",
        "analysis": ""
@@ -38383,7 +38372,7 @@ window.CET6_PAPERS = [
         "They lessen our burdens.",
         "They narrow our focus.",
         "They prolong our lives.",
-        "They expand our mind. Questions 19 to 22 are based on the recording you have just heard."
+        "They expand our mind."
        ],
        "answer": "D",
        "analysis": ""
@@ -38441,7 +38430,7 @@ window.CET6_PAPERS = [
         "It is the latest model of a 3D printer.",
         "It is a plastic widely used in 3D printing.",
         "It marks a breakthrough in printing material.",
-        "It gives fashion designers room for imagination. Questions 23 to 25 are based on the recording you have just heard."
+        "It gives fashion designers room for imagination."
        ],
        "answer": "C",
        "analysis": ""
@@ -38487,7 +38476,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through, the centre. You may not use any of the words in the bank more than once. It is important that scientists be seen as normal people asking and answering important questions. Good, sound science depends on {{26}} , experiments and reasoned methodologies. It requires a willingness to ask new questions and try new approaches. It requires one to take risks and experience failures. But good science also requires {{27}} understanding, clear explanation and concise presentation. Our country needs more scientists who are willing to step out in the public {{28}} and offer their opinions on important matters. We need more scientists who can explain what they are doing in language that is {{29}} and understandable to the public. Those of us who are not scientists should also be prepared to support public engagement by scientists, and to {{30}} scientific knowledge into our public communications. Too many people in this country,' including some among our elected leadership, still do not understand how science works or why robust, long-range investments in research vitally matter. In the 1960s, the United States {{31}} nearly 17% of discretionary (可酌情支配的) spending to research and development, {{32}} decades of economic growth. By 2008, the figure had fallen into the single {{33}} This occurs at a time when other nations have made significant gains in their own research capabilities. At the University of California (UC), we {{34}} ourselves not only on the quality of our research, but also on its contribution to improving our world. To {{35}} the development of science from the lab bench to the market place, UC is investing our own money in our own good ideas.",
+   "passage": "It is important that scientists be seen as normal people asking and answering important questions. Good, sound science depends on {{26}} , experiments and reasoned methodologies. It requires a willingness to ask new questions and try new approaches. It requires one to take risks and experience failures. But good science also requires {{27}} understanding, clear explanation and concise presentation. Our country needs more scientists who are willing to step out in the public {{28}} and offer their opinions on important matters. We need more scientists who can explain what they are doing in language that is {{29}} and understandable to the public. Those of us who are not scientists should also be prepared to support public engagement by scientists, and to {{30}} scientific knowledge into our public communications. Too many people in this country,' including some among our elected leadership, still do not understand how science works or why robust, long-range investments in research vitally matter. In the 1960s, the United States {{31}} nearly 17% of discretionary (可酌情支配的) spending to research and development, {{32}} decades of economic growth. By 2008, the figure had fallen into the single {{33}} This occurs at a time when other nations have made significant gains in their own research capabilities. At the University of California (UC), we {{34}} ourselves not only on the quality of our research, but also on its contribution to improving our world. To {{35}} the development of science from the lab bench to the market place, UC is investing our own money in our own good ideas.",
    "bank": [
     {
      "letter": "A",
@@ -38709,7 +38698,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A ) , B ), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One The Paris climate agreement finalised in December last year heralded a new era for climate action. For the first time, the world's nations agreed to keep global warming “well below” 2°C. This is vital for climate-vulnerable nations. Fewer than 4% of countries are responsible for more than half of the world's greenhouse gas emissions. In a study published in Nature Scientific Reports , we reveal just how deep this injustice runs. Developed nations such as Australia, the United States. Canada, and European countries are essentially climate \"free-riders\"：causing the majority of the problems through high greenhouse gas emissions, while incurring few of the costs such as climate change's impact on food and water. In other words, a few countries are benefiting enormously from the consumption of fossil fuels, while at the same time contributing disproportionately to the global burden of climate change. On the flip side, there are many“forced riders”, who are suffering from the climate change impacts despite having scarcely contributed to the problem. Many of the world's most climate-vulnerable countries, the majority of which are African or small island states, produce a very small quantity of emissions. This is much like a non-smoker getting cancer from secondhand smoke, while the heavy smoker is fortunate enough to smoke in good health. The Pairs agreement has been widely hailed as a positive step forward in addressing climate change for all, although the details on addressing \"climate justice\" can be best described as sketchy. The goal of keeping global temperature rise u “well below” 2°C is commendable but the emissions-reduction pledges submitted by countries leading up to the Pairs talks are very unlikely to deliver on this. More than $ 100 billion in funding has been put on the table for supporting developing nations to reduce emissions. However, the agreement specifies that there is no formal distinction between developed and developing nations in their responsibility to cut emissions, effectively ignoring historical emissions. There is also very little detail on who will provide the funds or, importantly, who is responsible for their provision. Securing these funds, and establishing who is responsible for raising them will also be vital for the future of climate- vulnerable countries. The most climate-vulnerable countries in the world have contributed very little to creating the global disease from which they now suffer the most. There must urgently be a meaningful mobilisation of the policies outlined in the agreement if we are to achieve national emission reductions while helping the most vulnerable countries adapt to climate change. And it is clearly up to the current generation of leaders from high-emitting nations to decide whether they want to be remembered as climate change tyrants or pioneers.",
+    "passage": "The Paris climate agreement finalised in December last year heralded a new era for climate action. For the first time, the world's nations agreed to keep global warming “well below” 2°C. This is vital for climate-vulnerable nations. Fewer than 4% of countries are responsible for more than half of the world's greenhouse gas emissions. In a study published in Nature Scientific Reports , we reveal just how deep this injustice runs. Developed nations such as Australia, the United States. Canada, and European countries are essentially climate \"free-riders\"：causing the majority of the problems through high greenhouse gas emissions, while incurring few of the costs such as climate change's impact on food and water. In other words, a few countries are benefiting enormously from the consumption of fossil fuels, while at the same time contributing disproportionately to the global burden of climate change. On the flip side, there are many“forced riders”, who are suffering from the climate change impacts despite having scarcely contributed to the problem. Many of the world's most climate-vulnerable countries, the majority of which are African or small island states, produce a very small quantity of emissions. This is much like a non-smoker getting cancer from secondhand smoke, while the heavy smoker is fortunate enough to smoke in good health. The Pairs agreement has been widely hailed as a positive step forward in addressing climate change for all, although the details on addressing \"climate justice\" can be best described as sketchy. The goal of keeping global temperature rise u “well below” 2°C is commendable but the emissions-reduction pledges submitted by countries leading up to the Pairs talks are very unlikely to deliver on this. More than $ 100 billion in funding has been put on the table for supporting developing nations to reduce emissions. However, the agreement specifies that there is no formal distinction between developed and developing nations in their responsibility to cut emissions, effectively ignoring historical emissions. There is also very little detail on who will provide the funds or, importantly, who is responsible for their provision. Securing these funds, and establishing who is responsible for raising them will also be vital for the future of climate- vulnerable countries. The most climate-vulnerable countries in the world have contributed very little to creating the global disease from which they now suffer the most. There must urgently be a meaningful mobilisation of the policies outlined in the agreement if we are to achieve national emission reductions while helping the most vulnerable countries adapt to climate change. And it is clearly up to the current generation of leaders from high-emitting nations to decide whether they want to be remembered as climate change tyrants or pioneers.",
     "questions": [
      {
       "no": 46,
@@ -38766,7 +38755,7 @@ window.CET6_PAPERS = [
        "Encouraging high-emitting nations to take the initiative.",
        "Calling on all the nations concerned to make joint efforts.",
        "Pushing the current world leaders to come to a consensus",
-       "Putting in effect the policies in the agreement at once. Passage Two"
+       "Putting in effect the policies in the agreement at once."
       ],
       "answer": "D",
       "analysis": ""
@@ -38906,7 +38895,7 @@ window.CET6_PAPERS = [
         "The lack of promotion opportunity.",
         "Checking charts and tables.",
         "Designing questionnaires.",
-        "The persistent intensity. Questions 5 to 8 are based on the conversation you have just heard."
+        "The persistent intensity."
        ],
        "answer": "B",
        "analysis": ""
@@ -38959,7 +38948,7 @@ window.CET6_PAPERS = [
         "University systems vary from country to country.",
         "Efficiency is essential to university management.",
         "It is hard to say which is better, a public university or a private one.",
-        "Many private universities in the U.S. are actually large bureaucracies. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Many private universities in the U.S. are actually large bureaucracies."
        ],
        "answer": "C",
        "analysis": ""
@@ -39000,7 +38989,7 @@ window.CET6_PAPERS = [
         "Employees and companies cooperate to pull through the economic crisis.",
         "Government and companies join hands to create jobs for the unemployed.",
         "Employees work shorter hours to avoid layoffs.",
-        "Team work will be encouraged in companies. Questions 12 to 15 are based on the passage you have just heard."
+        "Team work will be encouraged in companies."
        ],
        "answer": "C",
        "analysis": ""
@@ -39053,7 +39042,7 @@ window.CET6_PAPERS = [
         "They have often proved to be as helpful as doing mental exercise.",
         "Taking them with other medications might entail unnecessary risks.",
         "Their effect lasts only a short time.",
-        "Many have benefited from them. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "Many have benefited from them."
        ],
        "answer": "B",
        "analysis": ""
@@ -39094,7 +39083,7 @@ window.CET6_PAPERS = [
         "How preventive action can reduce the loss of life.",
         "How courageous Cubans are in face of disasters.",
         "How Cubans suffer from tropical storms.",
-        "How destructive tropical storms can be. Questions 19 to 22are based on the recording you have just heard."
+        "How destructive tropical storms can be."
        ],
        "answer": "A",
        "analysis": ""
@@ -39152,7 +39141,7 @@ window.CET6_PAPERS = [
         "It won't help the American economy to turn around.",
         "It won't do any good to the major commercial banks.",
         "It will win the approval of the Obama administration.",
-        "It will be necessary if the economy starts to shrink again. Questions 23 to 25 are based on the recording you have just heard."
+        "It will be necessary if the economy starts to shrink again."
        ],
        "answer": "D",
        "analysis": ""
@@ -39188,7 +39177,7 @@ window.CET6_PAPERS = [
         "Ignoring the signs and symptoms of aging.",
         "Adopting an optimistic attitude towards life.",
         "Endeavoring to give up unhealthy lifestyles.",
-        "Seeking advice from doctors from time to time. Part ID"
+        "Seeking advice from doctors from time to time."
        ],
        "answer": "C",
        "analysis": ""
@@ -39198,7 +39187,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Let’s say you love roller-skating. Just the thought of {{26}} on your roller-skates brings a smile to your face. You also know that roller-skating is excellent exercise. You have a {{27}} attitude toward it. This description of roller-skating {{28}} the three components of an attitude: affect, cognition, and behavior. You love the activity; ifs great fun. These feelings {{29}} the affective or emotional component; they are an important ingredient in attitudes. The knowledge we have about the object constitutes the cognitive component of an attitude. You understand the health {{30}} that the activity can bring. Finally, attitudes have a behavioral component. Our attitudes {{31}} us to go outside to enjoy roller-skating. Now, we don't want to leave you with the {{32}} that these three components always work together {{33}} . They don't; sometimes they clash. For example, Let’s say you love pizza (affective component); however, you have high cholesterol and understand (knowledge component) that eating pizza may be bad for your health. Which behavior will your attitude result in, eating pizza or {{34}} it? The answer depends on which component happens to be stronger. If you are walking past a pizza restaurant at lunchtime, your emotions and feelings probably will be stronger than your knowledge that pizza may not be the best food for your health. In that instance, you have pizza for lunch. If you are at home trying to decide where to go for dinner, however, the knowledge component may {{35}} , and you decide to go where you can eat a healthier meal.",
+   "passage": "You may not use any of the words in the bank more than once. Let’s say you love roller-skating. Just the thought of {{26}} on your roller-skates brings a smile to your face. You also know that roller-skating is excellent exercise. You have a {{27}} attitude toward it. This description of roller-skating {{28}} the three components of an attitude: affect, cognition, and behavior. You love the activity; ifs great fun. These feelings {{29}} the affective or emotional component; they are an important ingredient in attitudes. The knowledge we have about the object constitutes the cognitive component of an attitude. You understand the health {{30}} that the activity can bring. Finally, attitudes have a behavioral component. Our attitudes {{31}} us to go outside to enjoy roller-skating. Now, we don't want to leave you with the {{32}} that these three components always work together {{33}} . They don't; sometimes they clash. For example, Let’s say you love pizza (affective component); however, you have high cholesterol and understand (knowledge component) that eating pizza may be bad for your health. Which behavior will your attitude result in, eating pizza or {{34}} it? The answer depends on which component happens to be stronger. If you are walking past a pizza restaurant at lunchtime, your emotions and feelings probably will be stronger than your knowledge that pizza may not be the best food for your health. In that instance, you have pizza for lunch. If you are at home trying to decide where to go for dinner, however, the knowledge component may {{35}} , and you decide to go where you can eat a healthier meal.",
    "bank": [
     {
      "letter": "A",
@@ -39420,7 +39409,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Manufacturers of products that claim to be environmentally friendly will face tighter rules on how they are advertised to consumers under changes proposed by the Federal Trade Commission. The commission's revised \"Green Guides\" warn marketers against using labels that make broad claims, like \"eco-friendly\". Marketers must qualify their claims on the product packaging and limit them to a specific benefit, such as how much of the product is recycled. \"This is really about trying to cut through the confusion that consumers have when they are buying a product and that businesses have when they are selling a product,” said Jon Leibowitz, chairman of the commission. The revisions come at a time when green marketing is on the rise. According to a new study, the number of advertisements with green messages in mainstream magazines has risen since 1987, and peaked in 2008 at 10.4%. In 2009, the number dropped to 9%. But while the number of advertisements may have dipped, there has been a rapid spread of eco-labeling. There are both good and bad players in the eco-labeling game. In the last five years or so, there has been an explosion of green claims and environmental claims. It is clear that consumers don't always know what they are getting. A handful of lawsuits have been filed in recent years against companies accused of using misleading environmental labels. In 2008 and 2009, class-action lawsuits (集 体诉讼)were filed against SC Johnson for using \"Greenlist\" labels on its cleaning products. The lawsuits said that the label was misleading because it gave the impression that the products had been certified by a third party when the certification was the company's own. \"We are very proud of our accomplishments under the Greenlist system and we believe that we will prevail in these cases,\" Christopher Beard, director of public affairs for SC Johnson, said, while acknowledging that “this has been an area that is difficult to navigate”. Companies have also taken it upon themselves to contest each other's green claims. David Mallen, associate director of the Council of Better Business Bureau, said in the last two years the organization had seen an increase in the number of claims companies were bringing against each other for false or misleading environmental product claims. \"About once a week, I have a client that will bring up a new certification I've never even heard of and I'm in this industry,\" said Kevin Wilhelm, chief executive officer of Sustainable Business Consulting. t4Ifs kind of a Wild West, anybody can claim themselves to be green.,, Mr. Wilhelm said the excess of labels made it difficult for businesses and consumers to know which labels they should pay attention to.",
+    "passage": "Manufacturers of products that claim to be environmentally friendly will face tighter rules on how they are advertised to consumers under changes proposed by the Federal Trade Commission. The commission's revised \"Green Guides\" warn marketers against using labels that make broad claims, like \"eco-friendly\". Marketers must qualify their claims on the product packaging and limit them to a specific benefit, such as how much of the product is recycled. \"This is really about trying to cut through the confusion that consumers have when they are buying a product and that businesses have when they are selling a product,” said Jon Leibowitz, chairman of the commission. The revisions come at a time when green marketing is on the rise. According to a new study, the number of advertisements with green messages in mainstream magazines has risen since 1987, and peaked in 2008 at 10.4%. In 2009, the number dropped to 9%. But while the number of advertisements may have dipped, there has been a rapid spread of eco-labeling. There are both good and bad players in the eco-labeling game. In the last five years or so, there has been an explosion of green claims and environmental claims. It is clear that consumers don't always know what they are getting. A handful of lawsuits have been filed in recent years against companies accused of using misleading environmental labels. In 2008 and 2009, class-action lawsuits (集 体诉讼)were filed against SC Johnson for using \"Greenlist\" labels on its cleaning products. The lawsuits said that the label was misleading because it gave the impression that the products had been certified by a third party when the certification was the company's own. \"We are very proud of our accomplishments under the Greenlist system and we believe that we will prevail in these cases,\" Christopher Beard, director of public affairs for SC Johnson, said, while acknowledging that “this has been an area that is difficult to navigate”. Companies have also taken it upon themselves to contest each other's green claims. David Mallen, associate director of the Council of Better Business Bureau, said in the last two years the organization had seen an increase in the number of claims companies were bringing against each other for false or misleading environmental product claims. \"About once a week, I have a client that will bring up a new certification I've never even heard of and I'm in this industry,\" said Kevin Wilhelm, chief executive officer of Sustainable Business Consulting. t4Ifs kind of a Wild West, anybody can claim themselves to be green.,, Mr. Wilhelm said the excess of labels made it difficult for businesses and consumers to know which labels they should pay attention to.",
     "questions": [
      {
       "no": 46,
@@ -39477,7 +39466,7 @@ window.CET6_PAPERS = [
        "Businesses compete to produce green products.-",
        "Each business acts its own way in green labeling.",
        "Consumers grow wild with products labeled green.",
-       "Anything produced in the West can be labeled green. Passage Two"
+       "Anything produced in the West can be labeled green."
       ],
       "answer": "B",
       "analysis": ""
@@ -39618,7 +39607,7 @@ window.CET6_PAPERS = [
         "Possible bankruptcy.",
         "Unforeseen difficulties.",
         "Conflicts within the company.",
-        "Imitation by one's competitors. Questions 5 to 8 are based on the conversation you have just heard."
+        "Imitation by one's competitors."
        ],
        "answer": "D",
        "analysis": ""
@@ -39671,7 +39660,7 @@ window.CET6_PAPERS = [
         "It requires a much larger vocabulary.",
         "It attaches more importance to accuracy.",
         "It is more stressful than simultaneous interpreting.",
-        "It puts one's long-term memory under more stress. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet I with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "It puts one's long-term memory under more stress."
        ],
        "answer": "C",
        "analysis": ""
@@ -39712,7 +39701,7 @@ window.CET6_PAPERS = [
         "Change their sleep patterns to adapt to their newborn babies5.",
         "Sleep in the same room but not in the same bed as their babies.",
         "Sleep in the same house but not in the same room as their babies.",
-        "Take precautions to reduce the risk of sudden infant death syndrome. Questions 12 to 15 are based on the passage you have just heard."
+        "Take precautions to reduce the risk of sudden infant death syndrome."
        ],
        "answer": "B",
        "analysis": ""
@@ -39765,7 +39754,7 @@ window.CET6_PAPERS = [
         "It is being utilised to teach native languages.",
         "It tells traditional stories during family time.",
         "It speeds up the extinction of native languages.",
-        "It is widely used in language immersion schools. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D), Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "It is widely used in language immersion schools."
        ],
        "answer": "C",
        "analysis": ""
@@ -39806,7 +39795,7 @@ window.CET6_PAPERS = [
         "To offer them loans they need to start their own businesses.",
         "To allow them to postpone their monthly mortgage payments.",
         "To create more jobs by encouraging private investments in local companies.",
-        "To encourage big businesses to hire back workers with government subsidies. Questions 19 to 22 are based on the recording you have just heard."
+        "To encourage big businesses to hire back workers with government subsidies."
        ],
        "answer": "C",
        "analysis": ""
@@ -39864,7 +39853,7 @@ window.CET6_PAPERS = [
         "It will do a lot of harm to mankind.",
         "There is no easy way to understand it.",
         "It will advance nuclear technology.",
-        "There is no easy technological solution to it. Questions 23 to 25 are based on the recording you have just heard."
+        "There is no easy technological solution to it."
        ],
        "answer": "D",
        "analysis": ""
@@ -39910,7 +39899,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. The robotics revolution is set to bring humans face to face with an old fear—man-made creations as smart and capable as we are but without a moral compass. As robots take on ever more complex roles, the question naturally {{26}} : Who will be responsible when they do something wrong? Manufacturers? Users? Software writers? The answer depends on the robot. Robots already save us time, money and energy. In the future, they will improve our health care, social welfare and standard of living. The {{27}} of computational power and engineering advances will {{28}} enable lower-cost in-home care for the disabled, {{29}} use of driverless cars that may reduce drunk- and distracted-driving accidents and countless home and service-industry uses for robots, from street cleaning to food preparation. But there are {{30}} to be problems. Robot cars will crash. A drone ( 遥控飞行 器)operator will {{31}} someone's privacy. A robotic lawn mower will run over a neighbor's cat. Juries sympathetic to the {{32}} of machines will punish entrepreneurs with company-crushing {{33}} and damages. What should governments do to protect people while {{34}} space for innovation? Big, complicated systems on which much public safety depends, like driverless cars, should be built, {{35}} and sold by manufacturers who take responsibility for ensuring safety and are liable for accidents. Governments should set safety requirements and then let insurers price the risk of the robots based on the manufacturer's driving record, not the passenger's.",
+   "passage": "You may not use any of the words in the bank more than once. The robotics revolution is set to bring humans face to face with an old fear—man-made creations as smart and capable as we are but without a moral compass. As robots take on ever more complex roles, the question naturally {{26}} : Who will be responsible when they do something wrong? Manufacturers? Users? Software writers? The answer depends on the robot. Robots already save us time, money and energy. In the future, they will improve our health care, social welfare and standard of living. The {{27}} of computational power and engineering advances will {{28}} enable lower-cost in-home care for the disabled, {{29}} use of driverless cars that may reduce drunk- and distracted-driving accidents and countless home and service-industry uses for robots, from street cleaning to food preparation. But there are {{30}} to be problems. Robot cars will crash. A drone ( 遥控飞行 器)operator will {{31}} someone's privacy. A robotic lawn mower will run over a neighbor's cat. Juries sympathetic to the {{32}} of machines will punish entrepreneurs with company-crushing {{33}} and damages. What should governments do to protect people while {{34}} space for innovation? Big, complicated systems on which much public safety depends, like driverless cars, should be built, {{35}} and sold by manufacturers who take responsibility for ensuring safety and are liable for accidents. Governments should set safety requirements and then let insurers price the risk of the robots based on the manufacturer's driving record, not the passenger's.",
    "bank": [
     {
      "letter": "A",
@@ -40152,7 +40141,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is folio-wed by some questions or unfinished statements. For each of them there are four choices marked A）, B）, C）and D）. You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the centre. Passage One Facing water shortages and escalating fertilizer costs, farmers in developing countries are using raw sewage（下水道污水）to irrigate and fertilize nearly 49 million acres of cropland, according to a new report— and it may not be a bad thing. While the practice carries serious health risks for many, those dangers are outweighed by the social and economic gains for poor urban farmers and consumers who need affordable food. \"There is a large potential for waste water agriculture to both help and hurt great numbers of urban consumers,5, said Liqa Raschid-Sally, who led the study. The report focused on poor urban areas, where farms in or near cities supply relatively inexpensive food. Most of these operations draw irrigation water from local rivers or lakes. Unlike developed cities, however, these areas lack advanced water-treatment facilities, and rivers effectively become sewers （下水道）. When this water is used for agricultural irrigation, farmers risk absorbing disease-causing bacteria, as do consumers who eat the produce raw and unwashed. Nearly 2.2 million people die each year because of diarrhea-related （与腹泻相关的） diseases, according to_ WHO statistics. More than 80% of those cases can be attributed to contact with contaminated water and a lack of proper'sanitation. But Pay Drechsel, an environmental scientist, argues that the social and economic benefits of using untreated human waste to grow food outweigh the health risks. Those dangers can be addressed with farmer and consumer education, he said, while the free water and nutrients from human waste can help urban farmers in developing countries to escape poverty. Agriculture is a water-intensive business, accounting for nearly 70% of global fresh water consumption. In poor, dry regions, untreated waste water is the only viable irrigation source to keep farmers in business. In some cases, water is so scarce that farmers break open sewage pipes transporting waste to local rivers. Irrigation is the primary agricultural use of human waste in the developing world. But frequently untreated human waste harvested from lavatories is delivered to farms and spread as fertilizer. In most cases, the human waste is used on grain crops, which are eventually cooked, minimizing the risk of transmitting water-borne diseases. With fertilizer prices jumping nearly 50% per metric ton over the last year in some places, human waste is an attractive, and often necessary, alternative. In cases where sewage mud is used, expensive chemical fertilizer use can be avoided. The mud contains the same critical nutrients. \"Overly strict standards often James Bartram, a WHO water-health expert, said. We need to accept that fact across much of the planet, so waste with little or no treatment will be used in agriculture for good reason.\"",
+    "passage": "Facing water shortages and escalating fertilizer costs, farmers in developing countries are using raw sewage（下水道污水）to irrigate and fertilize nearly 49 million acres of cropland, according to a new report— and it may not be a bad thing. While the practice carries serious health risks for many, those dangers are outweighed by the social and economic gains for poor urban farmers and consumers who need affordable food. \"There is a large potential for waste water agriculture to both help and hurt great numbers of urban consumers,5, said Liqa Raschid-Sally, who led the study. The report focused on poor urban areas, where farms in or near cities supply relatively inexpensive food. Most of these operations draw irrigation water from local rivers or lakes. Unlike developed cities, however, these areas lack advanced water-treatment facilities, and rivers effectively become sewers （下水道）. When this water is used for agricultural irrigation, farmers risk absorbing disease-causing bacteria, as do consumers who eat the produce raw and unwashed. Nearly 2.2 million people die each year because of diarrhea-related （与腹泻相关的） diseases, according to_ WHO statistics. More than 80% of those cases can be attributed to contact with contaminated water and a lack of proper'sanitation. But Pay Drechsel, an environmental scientist, argues that the social and economic benefits of using untreated human waste to grow food outweigh the health risks. Those dangers can be addressed with farmer and consumer education, he said, while the free water and nutrients from human waste can help urban farmers in developing countries to escape poverty. Agriculture is a water-intensive business, accounting for nearly 70% of global fresh water consumption. In poor, dry regions, untreated waste water is the only viable irrigation source to keep farmers in business. In some cases, water is so scarce that farmers break open sewage pipes transporting waste to local rivers. Irrigation is the primary agricultural use of human waste in the developing world. But frequently untreated human waste harvested from lavatories is delivered to farms and spread as fertilizer. In most cases, the human waste is used on grain crops, which are eventually cooked, minimizing the risk of transmitting water-borne diseases. With fertilizer prices jumping nearly 50% per metric ton over the last year in some places, human waste is an attractive, and often necessary, alternative. In cases where sewage mud is used, expensive chemical fertilizer use can be avoided. The mud contains the same critical nutrients. \"Overly strict standards often James Bartram, a WHO water-health expert, said. We need to accept that fact across much of the planet, so waste with little or no treatment will be used in agriculture for good reason.\"",
     "questions": [
      {
       "no": 46,
@@ -40209,7 +40198,7 @@ window.CET6_PAPERS = [
        "He echoes Pay DrechseFs opinion on the issue.",
        "He challenges Liqa Raschid-Sally's conclusion.",
        "He thinks it the only way out of the current food crisis.",
-       "He deems it indispensable for combating global poverty. Passage Two"
+       "He deems it indispensable for combating global poverty."
       ],
       "answer": "A",
       "analysis": ""
@@ -40350,7 +40339,7 @@ window.CET6_PAPERS = [
         "The lack of promotion opportunity.",
         "Checking charts and tables.",
         "Designing questionnaires.",
-        "The persistent intensity. Questions 5 to 8 are based on the conversation you have just heard."
+        "The persistent intensity."
        ],
        "answer": "B",
        "analysis": ""
@@ -40403,7 +40392,7 @@ window.CET6_PAPERS = [
         "University systems vary from country to country.",
         "Efficiency is essential to university management.",
         "It is hard to say which is better, a public university or a private one.",
-        "Many private universities in the U.S. are actually large bureaucracies. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
+        "Many private universities in the U.S. are actually large bureaucracies."
        ],
        "answer": "C",
        "analysis": ""
@@ -40444,7 +40433,7 @@ window.CET6_PAPERS = [
         "Employees and companies cooperate to pull through the economic crisis.",
         "Government and companies join hands to create jobs for the unemployed.",
         "Employees work shorter hours to avoid layoffs.",
-        "Team work will be encouraged in companies. Questions 12 to 15 are based on the passage you have just heard."
+        "Team work will be encouraged in companies."
        ],
        "answer": "C",
        "analysis": ""
@@ -40497,7 +40486,7 @@ window.CET6_PAPERS = [
         "They have often proved to be as helpful as doing mental exercise.",
         "Taking them with other medications might entail unnecessary risks.",
         "Their effect lasts only a short time.",
-        "Many have benefited from them. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C) and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
+        "Many have benefited from them."
        ],
        "answer": "B",
        "analysis": ""
@@ -40538,7 +40527,7 @@ window.CET6_PAPERS = [
         "How preventive action can reduce the loss of life.",
         "How courageous Cubans are in face of disasters.",
         "How Cubans suffer from tropical storms.",
-        "How destructive tropical storms can be. Questions 19 to 22are based on the recording you have just heard."
+        "How destructive tropical storms can be."
        ],
        "answer": "A",
        "analysis": ""
@@ -40596,7 +40585,7 @@ window.CET6_PAPERS = [
         "It won't help the American economy to turn around.",
         "It won't do any good to the major commercial banks.",
         "It will win the approval of the Obama administration.",
-        "It will be necessary if the economy starts to shrink again. Questions 23 to 25 are based on the recording you have just heard."
+        "It will be necessary if the economy starts to shrink again."
        ],
        "answer": "D",
        "analysis": ""
@@ -40632,7 +40621,7 @@ window.CET6_PAPERS = [
         "Ignoring the signs and symptoms of aging.",
         "Adopting an optimistic attitude towards life.",
         "Endeavoring to give up unhealthy lifestyles.",
-        "Seeking advice from doctors from time to time. Part ID"
+        "Seeking advice from doctors from time to time."
        ],
        "answer": "C",
        "analysis": ""
@@ -40642,7 +40631,7 @@ window.CET6_PAPERS = [
    ]
   },
   "banked": {
-   "passage": "Reading Comprehension (40 minutes) Section A with a single line through the centre. You may not use any of the words in the bank more than once. Pursuing a career is an essential part of adolescent development. \"The adolescent becomes an adult when he {{26}} a real job.\" To cognitive researchers like Piaget, adulthood meant the beginning of an {{27}} . Piaget argued that once adolescents enter the world of work, their newly acquired ability to form hypoth-eses allows them to create representations that are too ideal. The {{28}} of such ideals, without the tempering of the reality of a job or profession, rapidly leads adolescents to become {{29}} of the non-idealistic world and to press for reform in a characteristically adolescent way. Piaget said: \"True adaptation to society comes {{30}} when the adolescent reformer attempts to put his ideas to work.\" Of course, youthful idealism is often courageous, and no one likes to give up dreams. Perhaps, taken {{31}} out of context, Piaget’s statement seems harsh. What he was {{32}} . however, is the way reality can modify idealistic views. Some people refer to such modification as maturity. Piaget argued that attaining and accepting a vocation is one of the best ways to modify idealized views and to mature. As careers and vocations become less available during times of {{33}} , adolescents may be especially hard hit. Such difficult economic times may leave many adolescents {{34}} about their roles in society. For this reason, community interventions and government job programs that offer summer and vacation work are not only economically {{35}} but also help to stimulate the adolescent's sense of worth.",
+   "passage": "You may not use any of the words in the bank more than once. Pursuing a career is an essential part of adolescent development. \"The adolescent becomes an adult when he {{26}} a real job.\" To cognitive researchers like Piaget, adulthood meant the beginning of an {{27}} . Piaget argued that once adolescents enter the world of work, their newly acquired ability to form hypoth-eses allows them to create representations that are too ideal. The {{28}} of such ideals, without the tempering of the reality of a job or profession, rapidly leads adolescents to become {{29}} of the non-idealistic world and to press for reform in a characteristically adolescent way. Piaget said: \"True adaptation to society comes {{30}} when the adolescent reformer attempts to put his ideas to work.\" Of course, youthful idealism is often courageous, and no one likes to give up dreams. Perhaps, taken {{31}} out of context, Piaget’s statement seems harsh. What he was {{32}} . however, is the way reality can modify idealistic views. Some people refer to such modification as maturity. Piaget argued that attaining and accepting a vocation is one of the best ways to modify idealized views and to mature. As careers and vocations become less available during times of {{33}} , adolescents may be especially hard hit. Such difficult economic times may leave many adolescents {{34}} about their roles in society. For this reason, community interventions and government job programs that offer summer and vacation work are not only economically {{35}} but also help to stimulate the adolescent's sense of worth.",
    "bank": [
     {
      "letter": "A",
@@ -40876,7 +40865,7 @@ window.CET6_PAPERS = [
   },
   "careful": [
    {
-    "passage": "Section C Directions: There are 2 passages in this section. Each passage is followed by some questions or unfinished statements. For each of them there are four choices marked A), B), C) and D). You should decide on the best choice and mark the corresponding letter on Answer Sheet 2 with a single line through the center. Passage One Interactive television advertising, which allows viewers to use their remote controls to click on advertisements, has been pushed for years：Nearly a decade ago it was predicted that viewers of “Friends\", a popular situation comedy, would soon be able to purchase a sweater like Jennifer Aniston's with a few taps on their remote control. \"It's been the year of interactive television advertising for the last ten or twelve years,\" says Colin Dixon of a digital-media consultancy. So the news that Cablevision, an American cable company, was rolling out interactive advertisements to all its customers on October 6th was greeted with some skepticism. During commercials, an overlay will appear at the bottom of the screen, prompting viewers to press a button to request a free sample or order a catalogue. Cablevision hopes to allow customers to buy things with their remote controls early next year. Television advertising could do with a boost. Spending fell by 10% in the first half of the year. The popularization of digital video recorders has caused advertisers to worry that their commercials will be skipped. Some are turning to the Internet, which is cheaper and offers concrete measurements like click-through rates—specially important at a time when marketing budgets are tight. With the launch of interactive advertising, \"many of the dollars that went to the Internet will come back to the TV,\" says David Kline of Cablevision. Or so the industry hopes. In theory, interactive advertising can engage viewers in a way that 30-second spots do not. Unilever recently ran interactive campaign for its Axe deodorant^ 臭剂)， which kept viewers engaged for more than three minutes on average. The amount spent on interactive advertising on television is still small. Magna, an advertising agency, reckons it will be worth about $138 million this year. That falls far short of the billions of dollars people once expected it to generate. But DirecTV, Comcast and Time Warner Cable have all invested in it. A new effort led by Canoe Ventures, a coalition of leading cable providers, aims to make interactive advertising available across America later this year. BrightLine iTV, which designs and sells interactive ads, says interest has surged: it expects its revenues almost to triple this year. BSkyB, Britain's biggest satellite-television service, already provides 9 million customers with interactive ads. Yet there are doubts whether people watching television, a \"lean back\" medium, crave interaction. Click- through rates have been high so far (around 3-4%, compared with less than 0.3% online), but that may be a result of the novelty. Interactive ads and viewers might not go well together.",
+    "passage": "with a single line through the center. Passage One Interactive television advertising, which allows viewers to use their remote controls to click on advertisements, has been pushed for years：Nearly a decade ago it was predicted that viewers of “Friends\", a popular situation comedy, would soon be able to purchase a sweater like Jennifer Aniston's with a few taps on their remote control. \"It's been the year of interactive television advertising for the last ten or twelve years,\" says Colin Dixon of a digital-media consultancy. So the news that Cablevision, an American cable company, was rolling out interactive advertisements to all its customers on October 6th was greeted with some skepticism. During commercials, an overlay will appear at the bottom of the screen, prompting viewers to press a button to request a free sample or order a catalogue. Cablevision hopes to allow customers to buy things with their remote controls early next year. Television advertising could do with a boost. Spending fell by 10% in the first half of the year. The popularization of digital video recorders has caused advertisers to worry that their commercials will be skipped. Some are turning to the Internet, which is cheaper and offers concrete measurements like click-through rates—specially important at a time when marketing budgets are tight. With the launch of interactive advertising, \"many of the dollars that went to the Internet will come back to the TV,\" says David Kline of Cablevision. Or so the industry hopes. In theory, interactive advertising can engage viewers in a way that 30-second spots do not. Unilever recently ran interactive campaign for its Axe deodorant^ 臭剂)， which kept viewers engaged for more than three minutes on average. The amount spent on interactive advertising on television is still small. Magna, an advertising agency, reckons it will be worth about $138 million this year. That falls far short of the billions of dollars people once expected it to generate. But DirecTV, Comcast and Time Warner Cable have all invested in it. A new effort led by Canoe Ventures, a coalition of leading cable providers, aims to make interactive advertising available across America later this year. BrightLine iTV, which designs and sells interactive ads, says interest has surged: it expects its revenues almost to triple this year. BSkyB, Britain's biggest satellite-television service, already provides 9 million customers with interactive ads. Yet there are doubts whether people watching television, a \"lean back\" medium, crave interaction. Click- through rates have been high so far (around 3-4%, compared with less than 0.3% online), but that may be a result of the novelty. Interactive ads and viewers might not go well together.",
     "questions": [
      {
       "no": 46,
@@ -40933,7 +40922,7 @@ window.CET6_PAPERS = [
        "They may be due to the novel way of advertising.",
        "They signify the popularity of interactive advertising.",
        "They point to the growing curiosity of TV viewers.",
-       "They indicate the future direction of media reform. Passage Two"
+       "They indicate the future direction of media reform."
       ],
       "answer": "A",
       "analysis": ""
