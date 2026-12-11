@@ -1,7 +1,7 @@
 window.CET6_PAPERS = [
  {
   "writing": {
-   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence given in quotes. You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.\n【说明】本题要求写的主题是「大学生应为未来的职业生涯做好更充分的准备」，原卷引号内英文句子在扫描件中缺失，可对照纸质原卷抄写。",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"As requirements for job applications are getting increasingly higher, college students ought to be better prepared for their future career.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -145,8 +145,8 @@ window.CET6_PAPERS = [
        "options": [
         "They show preserved, and sometimes enhanced, creativity.",
         "They frequently suffer from disorderly crowded memories. Questions 12 to15 arebased on the passageyou have just heard.",
-        "",
-        ""
+        "They can rely on their accumulated wisdom in an emergency.",
+        "They may well be served by forgetting their prior knowledge."
        ],
        "answer": "A",
        "analysis": ""
@@ -483,6 +483,10 @@ window.CET6_PAPERS = [
      "text": "Whyistheresuchamisconception?In2006theUnitedNationsFoodandAgriculture Organization（FAO）published'a study titled“Livestock's Long Shadow,”which received widespread international attention.It stated that livestock produced a staggering18 percent of theworld'sgreenhousegasemissions.The agencydrewastartlingconclusion thatlivestockwas doingmore toharm the climate than all modes of transportation combined.This latter claim was wrong，andhassince.been correctedbyHenningStenfeld,the report'ssenior author. studytheclimateimpact'oflivestock，but.adifferentmethodwhentheyanalyzedtransportation. For livestock,they considered every factor associated with producing meat.This included emissions from fertilizer production，converting land from forests to pastures，growing feed, and direct emissions from animals(manure as well as expelling of gasfrom the stomach）from birthtodeath."
     },
     {
+     "letter": "F",
+     "text": "The problem was that analysts from the FAO used a comprehensive life-cycle assessment to study the climate impact of livestock, but a different method when they analyzed transportation. For livestock, they considered every factor associated with producing meat. This included emissions from fertilizer production, converting land from forests to pastures, growing feed, and direct emissions from animals (manure as well as expelling of gas from the stomach) from birth to death."
+    },
+    {
      "letter": "G",
      "text": "However,when they looked at transportation's carbonfootprint,they ignored impacts on the climate from manufacturing vehicle materials andparts，assembling vehicles and maintaining roads,bridges and airports. Instead, they only considered the exhaust smoke emitted by finished cars, trucks, trains and planes. As a result, the FAO's comparison of greenhouse gas"
     },
@@ -699,10 +703,10 @@ window.CET6_PAPERS = [
       "no": 55,
       "stem": "",
       "options": [
-       "",
-       "",
-       "",
-       ""
+       "Ignoring biases against women in the workplace.",
+       "Giving birth to children and taking care of them.",
+       "Failing to mandate breaks for childbirth and care.",
+       "Lacking resources to address biological problems."
       ],
       "answer": "",
       "analysis": ""
@@ -720,7 +724,7 @@ window.CET6_PAPERS = [
   "title": "2025年6月大学英语六级真题（第3套）",
   "audio": "assets/audio/2025-06-3.mp3",
   "source": "2025.06英语六级真题第3套.pdf",
-  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：第3篇阅读文章、第55题、听力第11题选项。可对照原卷练习。",
+  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：第3篇阅读文章。可对照原卷练习。",
   "answerNote": "缺答案10题[36, 37, 38, 39, 40, 41, 42, 43, 44, 55]",
   "answerCount": 45,
   "totalCount": 55,
@@ -755,7 +759,7 @@ window.CET6_PAPERS = [
         "Both Rachel and Peter came across as respectful and professional.",
         "Rachel scored moderatelyhigher grades thanPeter at school.",
         "Both Rachel andPeter excelled in their academic pursuit.",
-        ""
+        "Peter appeared slightly stronger than Rachel physically."
        ],
        "answer": "B",
        "analysis": ""
@@ -849,7 +853,7 @@ window.CET6_PAPERS = [
         "They could readily recognize their owner simplyby looking.",
         "They could understand theimplications ofhuman commands.",
         "They could be domesticated to act as our companions.",
-        ""
+        "They could follow pointing gestures without training."
        ],
        "answer": "D",
        "analysis": ""
@@ -890,7 +894,7 @@ window.CET6_PAPERS = [
         "The temperature inside it varies from place to place.",
         "Proper placement facilitates access to food products.",
         "Its different shelves are designed for different purposes.",
-        ""
+        "The space in an average fridge changes from top to bottom."
        ],
        "answer": "A",
        "analysis": ""
@@ -1049,7 +1053,7 @@ window.CET6_PAPERS = [
         "Wefeel we are always falling behind others.",
         "We have to adapt to the ever-changing goal.",
         "There are various misconceptions about goal setting.",
-        ""
+        "There are always problems with the goal originally set."
        ],
        "answer": "B",
        "analysis": ""
@@ -1242,8 +1246,16 @@ window.CET6_PAPERS = [
      "text": "A more recent advocate of thoughtful and productive solitude is Susan Cain,author of Quiet: The Power of Introverts in aWorld That Can't Stop Talking and founder of Quiet Revolution,a company that promotes quiet and introvert-friendly workplaces.“These days，we tend to believe that creativity emerges from a decidedly unreserved socialising process,but in fact it requires sustained attention and deep focus,”\" she says. “Also,humans are such absorbent social beings that when we surround ourselves with others,we automatically take in their opinions and aesthetics.To truly chart our own path orvision,we have to be willing toisolate ourselves，at least for some period of time.\" can be adaptive and maladaptive, depending on how extreme they get,” Feist says. A disorder 6.7 couldpoint to anirrationalneglectof socialrelations..But creative unsociabilityis afarcryfrom this. In fact, Feist says,“there's a real danger with people who are never alone.\" It's hard to examine one's own thoughts，feelings and motives,to be self-aware,andfullyrelaxed unless you have occasional solitude.In addition,introverts tend to have fewer but stronger"
     },
     {
+     "letter": "N",
+     "text": "Still, the line between useful solitude and dangerous isolation can be blurry. “Almost anything can be adaptive and maladaptive, depending on how extreme they get,” Feist says. A disorder has to do with dysfunction. If someone stops caring about people and cuts off all contact, this could point to an irrational neglect of social relations. But creative unsociability is a far cry from this. In fact, Feist says, “there’s a real danger with people who are never alone.” It’s hard to examine one’s own thoughts, feelings and motives, to be self-aware, and fully relaxed unless you have occasional solitude. In addition, introverts tend to have fewer but stronger friendships—which has been linked to greater happiness."
+    },
+    {
      "letter": "O",
      "text": "As with many things,quality reigns over quantity. Nurturing a few solid relationships without feeling the need to constantly populate your life with endless chatting ultimately may be better foryou. P） Thus, if your personality tends toward unsociability,you shouldn't feel the need to change. Of choosingsolituderatherthanbeingforcedintoit,youhaveatleast afewgoodfriends andyour solitude is good foryour well-being or productivity，there's nopoint agonising over how to fit a squarepersonalityintoaroundhole."
+    },
+    {
+     "letter": "P",
+     "text": "Thus, if your personality tends toward unsociability, you shouldn’t feel the need to change. Of course, that comes with qualifications. But as long as you have regular social contact, you are choosing solitude rather than being forced into it, you have at least a few good friends and your solitude is good for your well-being or productivity, there’s no point agonising over how to fit a square personality into a round hole."
     }
    ],
    "questions": [
@@ -1355,10 +1367,10 @@ window.CET6_PAPERS = [
       "no": 50,
       "stem": "",
       "options": [
-       "",
-       "",
-       "",
-       ""
+       "Take the experience as a mere game.",
+       "Apply promptly what they learn to their jobs.",
+       "Develop a deep level of understanding.",
+       "Strive to connect closely with their leaders."
       ],
       "answer": "",
       "analysis": ""
@@ -1444,8 +1456,7 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案7题[36, 39, 40, 41, 42, 44, 45]",
   "answerCount": 47,
   "totalCount": 55,
-  "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第50题、听力第2、9、12、24题选项。可对照原卷练习。"
+  "gradeable": true
  },
  {
   "writing": {
@@ -1593,8 +1604,8 @@ window.CET6_PAPERS = [
        "options": [
         "They show preserved, and sometimes enhanced, creativity.",
         "They frequently suffer from disorderly crowded memories. Questions 12 to15 arebased on the passageyou have just heard.",
-        "",
-        ""
+        "They can rely on their accumulated wisdom in an emergency.",
+        "They may well be served by forgetting their prior knowledge."
        ],
        "answer": "A",
        "analysis": ""
@@ -2167,8 +2178,7 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案9题[1, 36, 37, 39, 40, 41, 42, 43]",
   "answerCount": 46,
   "totalCount": 55,
-  "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：听力第11题选项。可对照原卷练习。"
+  "gradeable": true
  },
  {
   "writing": {
@@ -13654,7 +13664,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Nowadays more and more students are becoming increasingly aware of the importance of developing digital skills.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least且Q words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Nowadays more and more students are becoming increasingly aware of the importance of developing digital skills.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -13784,10 +13794,10 @@ window.CET6_PAPERS = [
        "no": 10,
        "stem": "",
        "options": [
-        "",
-        "",
-        "",
-        ""
+        "Inform children of the family's financial situation.",
+        "Shift children's attention to interesting activities.",
+        "Involve children in making purchasing decisions.",
+        "Help children understand advertising's intent."
        ],
        "answer": "",
        "analysis": ""
@@ -13796,10 +13806,10 @@ window.CET6_PAPERS = [
        "no": 11,
        "stem": "",
        "options": [
-        "",
-        "",
-        "",
-        ""
+        "Their limited cognitive ability.",
+        "Their strong natural curiosity.",
+        "Their admiration for celebrities.",
+        "Their lack of social experience."
        ],
        "answer": "",
        "analysis": ""
@@ -14370,8 +14380,7 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案1题[23]",
   "answerCount": 52,
   "totalCount": 55,
-  "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第10、11题。可对照原卷练习。"
+  "gradeable": true
  },
  {
   "writing": {
@@ -16810,10 +16819,10 @@ window.CET6_PAPERS = [
        "no": 23,
        "stem": "",
        "options": [
-        "",
-        "",
-        "",
-        ""
+        "The expansion of farmland in developing countries.",
+        "The research on crop rotation in developing countries.",
+        "The cooperation of the world's agricultural scientists.",
+        "The improvement of agricultural infrastructure."
        ],
        "answer": "",
        "analysis": ""
@@ -17224,8 +17233,7 @@ window.CET6_PAPERS = [
   "answerNote": "缺答案13题[33, 34, 35, 36, 37, 38, 39, 40]",
   "answerCount": 41,
   "totalCount": 55,
-  "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第23题。可对照原卷练习。"
+  "gradeable": true
  },
  {
   "writing": {
@@ -19230,10 +19238,10 @@ window.CET6_PAPERS = [
       "no": 47,
       "stem": "",
       "options": [
-       "",
-       "",
-       "",
-       ""
+       "Its result was questionable.",
+       "Its implication was positive.",
+       "Its influence was rather negligible.",
+       "Its conclusions were enlightening."
       ],
       "answer": "",
       "analysis": ""
@@ -19336,10 +19344,10 @@ window.CET6_PAPERS = [
       "no": 54,
       "stem": "",
       "options": [
-       "",
-       "",
-       "",
-       ""
+       "They don't seem to care about the social cost of tourism.",
+       "They don't seem to mind paying for additional services.",
+       "They deem travel an important part of their life.",
+       "They subject the effects of tourism to scrutiny."
       ],
       "answer": "",
       "analysis": ""
@@ -19361,7 +19369,7 @@ window.CET6_PAPERS = [
   "answerCount": 48,
   "totalCount": 55,
   "gradeable": true,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第3篇阅读文章、第47、54题。可对照原卷练习。"
+  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第3篇阅读文章。可对照原卷练习。"
  },
  {
   "writing": {
@@ -21539,7 +21547,7 @@ window.CET6_PAPERS = [
         "She can spread her academic ideas ona weekly TV show.",
         "Her research findings are widely acclaimed in the world."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -21551,7 +21559,7 @@ window.CET6_PAPERS = [
         "Overseeing two research groups at Oxford.",
         "Science education and scientific research."
        ],
-       "answer": "C",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -21563,7 +21571,7 @@ window.CET6_PAPERS = [
         "Abroaderkmowledgeofrelatedfields.",
         "A closer relationship with young people."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -21575,7 +21583,7 @@ window.CET6_PAPERS = [
         "Bybuilding upon previous discoveries.",
         "By utilizing morepowerful computers. Questions5to8arebased on the conversation youhave just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -21592,7 +21600,7 @@ window.CET6_PAPERS = [
         "They have cultural connotations.",
         "They cannot be easily explained."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -21604,7 +21612,7 @@ window.CET6_PAPERS = [
         "She dreamed of a plane crash.",
         "It was postponed to the following day."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -21616,7 +21624,7 @@ window.CET6_PAPERS = [
         "They usuallyresultfrompeople'sunpleasantmemories.",
         "They can have an impact as great as rational thinking."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -21628,7 +21636,7 @@ window.CET6_PAPERS = [
         "They reflect their complicated emotions.",
         "They are often related to irrational feelings. 2020.9/1（第1套） SectionB singlelinethroughthecentre."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -21645,31 +21653,31 @@ window.CET6_PAPERS = [
         "Robots.",
         "Satellites."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
        "no": 10,
        "stem": "",
        "options": [
-        "",
-        "",
-        "",
-        ""
+        "It may be freezing fast beneath the glacier.",
+        "It may have micro-organisms living in it.",
+        "It may have certain rare minerals in it.",
+        "It may be as deep as four kilometers."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
        "no": 11,
        "stem": "",
        "options": [
-        "",
-        "",
-        "",
-        ""
+        "Help understand life in freezing conditions.",
+        "Help find new sources of fresh water.",
+        "Provide information about other planets.",
+        "Shed light on possible life in outer space."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -21684,9 +21692,9 @@ window.CET6_PAPERS = [
         "He found there had been little research on their language.",
         "He was trying to preserve the languages of the Indian tribes.",
         "His contact with a social worker had greatly aroused his interest in the tribe.",
-        ""
+        "His meeting with Gonzalez had made him eager to learn more about the tribe."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -21698,7 +21706,7 @@ window.CET6_PAPERS = [
         "He recommended one of his best friends as an interpreter.",
         "He acted as an intermediary between Copeland and the villagers."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -21710,7 +21718,7 @@ window.CET6_PAPERS = [
         "Laborious.",
         "Tedious."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -21722,7 +21730,7 @@ window.CET6_PAPERS = [
         "Their readiness to adapt to technology.",
         "Theirbelief in creatingwealthfor themselves. SectionC Directions：Inthissection,youwillhearthreerecordingsof lecturesortalksfollowed by three orfour questions.The recordings will be played only once.After you heara question,you must choose the best answer from the four choices marked A),B),C）and D).Then mark the corresponding letter on Answer Sheet1 witha single line through the centre. Questions16to18arebasedon therecordingyouhavejustheard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -21739,7 +21747,7 @@ window.CET6_PAPERS = [
         "They willfeel proud of being pioneers.",
         "They will feel somewhat encouraged."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -21751,7 +21759,7 @@ window.CET6_PAPERS = [
         "One who acts in the interests of the oppressed.",
         "One who rebels against the existing social order."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -21763,7 +21771,7 @@ window.CET6_PAPERS = [
         "They served as a driving force for progress.",
         "They did more harm than good to humanity. Questions19to21arebasedon therecordingyouhavejustheard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -21780,7 +21788,7 @@ window.CET6_PAPERS = [
         "Few of us can remain unaware ofwhat happens around us.",
         "It is important for us to keep in touch with our own world. 2020.9/2（第1套）"
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -21792,7 +21800,7 @@ window.CET6_PAPERS = [
         "Try tofind a more excitingjob somewhere else.",
         "Recognise the negative impact of his coworkers."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -21804,7 +21812,7 @@ window.CET6_PAPERS = [
         "They suffer a great deal from ill health.",
         "Theyhelppeople solve mental problems. Questions22to 25arebased on therecordingyou havejustheard."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -21821,7 +21829,7 @@ window.CET6_PAPERS = [
         "Itsrealvalueis open tointerpretation.",
         "Its importance is often over-estimated."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -21833,7 +21841,7 @@ window.CET6_PAPERS = [
         "Itis awell-protectedgovernmentsecret.",
         "It is a subject of study by many forgers."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -21845,7 +21853,7 @@ window.CET6_PAPERS = [
         "It predicted their valuewould increase.",
         "They were more difficult to counterfeit."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -21857,7 +21865,7 @@ window.CET6_PAPERS = [
         "A gold standard for American currency.",
         "A steady appreciation of the U.S. dollar."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -21931,52 +21939,52 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "C",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "H",
      "analysis": ""
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
      "no": 29,
-     "answer": "",
+     "answer": "M",
      "analysis": ""
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     },
     {
      "no": 31,
-     "answer": "",
+     "answer": "O",
      "analysis": ""
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "I",
      "analysis": ""
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "K",
      "analysis": ""
     }
    ]
@@ -21985,95 +21993,115 @@ window.CET6_PAPERS = [
    "paragraphs": [
     {
      "letter": "A",
-     "text": "After years of big promises,telemedicine is finally living up to its potential. Driven by faster internet connections，ubiquitous（无处不在的）smartphones and changing insurance standards，more health thedeliveryofhealthcare. ） consulting with each other electronically—sometimes to make split-second decisions on heart attacks and strokes.Patients，meanwhile，are using new devices to relay their blood pressure,heart rate and other vital signs to their doctors so they can manage chronic conditions at home. Telemedicine also allows for better care in places where medical expertise is hard to come by.Five to 10 times a day,Doctors Without Borders relays questions about tough cases from its physicians in Niger,South Sudan and elsewhere to its network of 280 experts around the world,and back again via internet."
+     "text": "After years of big promises, telemedicine is finally living up to its potential. Driven by faster internet connections, ubiquitous smartphones and changing insurance standards, more health providers are turning to electronic communications to do their jobs-and it's dramatically changing the delivery of healthcare."
+    },
+    {
+     "letter": "B",
+     "text": "Doctors are linking up with patients by phone, email and webcam. They're also consulting with each other electronically-sometimes to make split-second decisions on heart attacks and strokes. Patients, meanwhile, are using new devices to relay their blood pressure, heart rate and other vital signs to their doctors so they can manage chronic conditions at home. Telemedicine also allows for better care in places where medical expertise is hard to come by. Five to 10 times a day, Doctors Without Borders relays questions about tough cases from its physicians in Niger, South Sudan and elsewhere to its network of 280 experts around the world, and back again via internet."
     },
     {
      "letter": "C",
-     "text": "As a measure of how rapidly telemedicine is spreading,consider: More than 15 million Americans Association, a trade group, which expects those numbers to grow by 30% this year. of those who haven't used it, 42% said they preferred in-person doctor visits. In a poll of 1 500 appropriatelyreimbursed（补偿）. 2020.9/2（第2套） services. Telemedicine's future will depend on how——and whether—regulators,providers,payers and patients can address these challenges.Here's a closer look at some of these issues:"
+     "text": "As a measure of how rapidly telemedicine is spreading, consider: More than 15 million Americans received some kind of medical care remotely last year, according to the American Telemedicine Association, a trade group, which expects those numbers to grow by 30% this year."
+    },
+    {
+     "letter": "D",
+     "text": "None of this is to say that telemedicine has found its way into all corners of medicine. A recent survey of 500 tech-savvy consumers found that 39% hadn't heard of telemedicine, and of those who haven't used it, 42% said they preferred in-person doctor visits. In a poll of 1 500 family physicians, only 15% had used it in their practices-but 90% said they would if it were appropriately reimbursed."
+    },
+    {
+     "letter": "E",
+     "text": "What's more, for all the rapid growth, significant questions and challenges remain. Rules defining and regulating telemedicine differ widely from state to state. Physicians groups are issuing different guidelines about what care they consider appropriate to deliver and in what form."
+    },
+    {
+     "letter": "F",
+     "text": "Some critics also question whether the quality of care is keeping up with the rapid expansion of telemedicine. And there's the question of what services physicians should be paid for: Insurance coverage varies from health plan to health plan, and a big federal plan covers only a narrow range of services. Telemedicine's future will depend on how-and whether-regulators, providers, payers and patients can address these challenges. Here's a closer look at some of these issues:"
     },
     {
      "letter": "G",
-     "text": "Do patients trade quality for convenience? The fastest-growing services in telemedicine connect consumers with clinicians they've never met for a phone, video or email visit—on-demand,24/7. Typically,these are for nonemergency issues such as colds,flu,ear-aches and skin rashes,and they cost around $45, compared with approximately $100 at a doctor's office，$160 at an urgentcare clinic or $750 and up at an emergency room."
+     "text": "Do patients trade quality for convenience? The fastest-growing services in telemedicine connect consumers with clinicians they've never met for a phone, video or email visit-on-demand, 24/7. Typically, these are for nonemergency issues such as colds, flu, ear-aches and skin rashes, and they cost around $45, compared with approximately $100 at a doctor's office, $160 at an urgent-care clinic or $750 and up at an emergency room."
     },
     {
      "letter": "H",
-     "text": "Many health plans and employers have rushed to offer the services and promote them as a convenient wayfor plan members to get medical care without leaving home or work.Nearly threequarters of large employers will offer virtual doctor visits as a benefit to employees this year,，up from 48% last year.Web companies such as Teladoc and American Well are expected to host some"
+     "text": "Many health plans and employers have rushed to offer the services and promote them as a convenient way for plan members to get medical care without leaving home or work. Nearly three-quarters of large employers will offer virtual doctor visits as a benefit to employees this year, up from 48% last year. Web companies such as Teladoc and American Well are expected to host some 1.2 million such virtual doctor visits this year, up 20% from last year, according to the American Telemedicine Association."
     },
     {
      "letter": "I",
-     "text": "2 million such virtual doctor visits this year, up 20% from last year, according to the American TelemedicineAssociation."
+     "text": "But critics worry that such services may be sacrificing quality for convenience. Consulting a random doctor patients will never meet, they say, further fragments the health-care system, and even minor issues such as upper respiratory infections can't be thoroughly evaluated by a doctor who can't listen to your heart or feel your swollen glands. In a recent study, researchers posing as patients with skin problems sought help from 16 telemedicine sites-with unsettling results. In 62 encounters, fewer than one-third disclosed clinicians' credential or let patients choose; only 32% discussed potential side effects of prescribed medications. Several sites misdiagnosed serious conditions, largely because they failed to ask basic follow-up questions, the researchers said. \"Telemedicine holds enormous promise, but these sites are just not ready for prime time,\" says Jack Resneck, the study's lead author."
     },
     {
      "letter": "J",
-     "text": "The American Telemedicine Association and other organizationshave started accreditation（鉴定） programs to identify top-quality telemedicine sites.The American MedicalAssociation this month approved new ethical guidelines for telemedicine,calling for participating doctors to recognize the limitations of such services and ensure that they have sufficientinformation tomake clinical recommendations. care visits,insurers havebeenfarless wiling topayfortelemedicine when doctors use phone,email or video to consult with existing patients about continuing issues.“It's very hard to get paid unless Cleveland Clinic.Some 32 states have passed“parity”（等同的）laws requiring private insurers to reimburse doctors for services delivered remotely if the same service would be covered in person, though not necessarily at the same rate orfrequency.Medicare lagsfurther behind.The federal health plan for the elderly covers a small number of telemedicine services—only forbeneficiaries in rural areas and only when the services are received in a hospital, doctor's office or clinic."
+     "text": "The American Telemedicine Association and other organizations have started accreditation programs to identify top-quality telemedicine sites. The American Medical Association this month approved new ethical guidelines for telemedicine, calling for participating doctors to recognize the limitations of such services and ensure that they have sufficient information to make clinical recommendations."
+    },
+    {
+     "letter": "K",
+     "text": "Who pays for the services? While employers and health plans have been eager to cover virtual urgent-care visits, insurers have been far less willing to pay for telemedicine when doctors use phone, email or video to consult with existing patients about continuing issues. \"It's very hard to get paid unless you physically see the patient,\" says Peter Rasmussen, medical director of distance health at the Cleveland Clinic. Some 32 states have passed \"parity\" laws requiring private insurers to reimburse doctors for services delivered remotely if the same service would be covered in person, though not necessarily at the same rate or frequency. Medicare lags further behind. The federal health plan for the elderly covers a small number of telemedicine services-only for beneficiaries in rural areas and only when the services are received in a hospital, doctor's office or clinic."
     },
     {
      "letter": "L",
-     "text": "Bills to expand Medicare coverage of telemedicine have bipartisan（两党的） support in Congress. Opponents worry that such expansion would be costly for taxpayers,but advocates say it would save money in the longrun."
+     "text": "Bills to expand Medicare coverage of telemedicine have bipartisan support in Congress. Opponents worry that such expansion would be costly for taxpayers, but advocates say it would save money in the long run."
     },
     {
      "letter": "M",
-     "text": "Experts saymore hospitals are likely to invest in telemedicine systems as they move away from feefor-service payments and into managed-care-type contracts that give them a setfee toprovide care"
+     "text": "Experts say more hospitals are likely to invest in telemedicine systems as they move away from fee-for-service payments and into managed-care-type contracts that give them a set fee to provide care for patients and allow them to keep any savings they achieve."
     },
     {
      "letter": "N",
-     "text": "Is the state-by-state regulatory system outdated?Historically，regulation of medicine has been left to 2020.9/3（第2套） individual states. But some industry members contend that having 50 different sets of rules, licensing fees and even definitions of “medical practice”makes less sense in the era of telemedicine and is hampering its growth. Currently,doctors must have a valid license in the state where the patient is located to provide medical care,which means virtual-visit companies can match users only with locally licensed clinicians. It also causes administrative hassles（麻烦）for world-class medical centers that attract patients from across the country. At the Mayo Clinic, doctors who treat out-ofstatepatients canfollow upwith themviaphone，email orwebchats when they return home，but they problem,the doctor has to be licensed in that state to discuss it.If not, the patient should talk to his"
+     "text": "Is the state-by-state regulatory system outdated? Historically, regulation of medicine has been left to individual states. But some industry members contend that having 50 different sets of rules, licensing fees and even definitions of \"medical practice\" makes less sense in the era of telemedicine and is hampering its growth. Currently, doctors must have a valid license in the state where the patient is located to provide medical care, which means virtual-visit companies can match users only with locally licensed clinicians. It also causes administrative hassles for world-class medical centers that attract patients from across the country. At the Mayo Clinic, doctors who treat out-of-state patients can follow up with them via phone, email or web chats when they return home, but they can only discuss the conditions they treated in person. \"If the patient wants to talk about a new problem, the doctor has to be licensed in that state to discuss it. If not, the patient should talk to his primary-care physician about it,\" says Steve Ommen, who runs Mayo's Connected Care program."
     },
     {
      "letter": "O",
-     "text": "To date,17 states have joined a compact that will allow a doctor licensed in one member state to quickly obtain a license in another.While welcoming the move, some telemedicine advocates would prefer states to automatically honor one another's licenses,as they do with drivers' licenses. But states aren't likely to surrender control of medical practice,and most are considering new regulations. This year,more than 200 telemedicine-related bills have been introduced in 42 states, manyregardingwhat services Medicaidwill cover and whether payers should reimbursefor remote patient monitoring.“A lot of states are still trying to define telemedicine,” says Lisa Robbin, chief advocacyofficerfortheFederationofStateMedicalBoards."
+     "text": "To date, 17 states have joined a compact that will allow a doctor licensed in one member state to quickly obtain a license in another. While welcoming the move, some telemedicine advocates would prefer states to automatically honor one another's licenses, as they do with drivers' licenses. But states aren't likely to surrender control of medical practice, and most are considering new regulations. This year, more than 200 telemedicine-related bills have been introduced in 42 states, many regarding what services Medicaid will cover and whether payers should reimburse for remote patient monitoring. \"A lot of states are still trying to define telemedicine,\" says Lisa Robin, chief advocacy officer for the Federation of State Medical Boards."
     }
    ],
    "questions": [
     {
      "no": 36,
      "statement": "An overwhelming majority of family physicians are willing to use telemedicine if they are duly paid.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 37,
      "statement": "Many employers are eager to provide telemedicine service asabenefit to their employees because of itsconvenience.",
-     "answer": ""
+     "answer": "H"
     },
     {
      "no": 38,
      "statement": "Different states have markedly differentregulationsfor telemedicine.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 39,
      "statement": "Withtelemedicine,patients inregions short of professional medical service are able toreceive better medical care.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 40,
      "statement": "Unlike employers and health plans，insurers havebeen ratherreluctant topayfor some telemedicine services.",
-     "answer": ""
+     "answer": "K"
     },
     {
      "no": 41,
      "statement": "Some supporters of telemedicine hope states will accept each other's medical practice licenses as valid.",
-     "answer": ""
+     "answer": "O"
     },
     {
      "no": 42,
      "statement": "The fastest growing area for telemedicine services is for lesser health problems.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 43,
      "statement": "As telemedicine spreads quickly，some of its opponents doubt whether its service quality can be guaranteed.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 44,
      "statement": "The results obtained by researchers who pretended to be patients seeking help from telemedicine providers are disturbing.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 45,
      "statement": "Some people argue that the fact that different states have different regulations concerming medical services hinders the development of telemedicine.",
-     "answer": ""
+     "answer": "N"
     }
    ]
   },
@@ -22085,12 +22113,12 @@ window.CET6_PAPERS = [
       "no": 46,
       "stem": "What do we learn from the passage about Glamour magazine readers?",
       "options": [
-       "They are intriguedby the exoticromance inDanielle Steel'snovels.",
-       "They are amazed by thenumber of books writtenby DanielleSteel.",
-       "",
-       "They arehighly motivated by Danielle Steel's unusualproductivity."
+       "They are intrigued by the exotic romance in Danielle Steel's novels.",
+       "They are amazed by the number of books written by Danielle Steel.",
+       "They are deeply impressed by Danielle Steel's daily work schedule.",
+       "They are highly motivated by Danielle Steel's unusual productivity."
       ],
-      "answer": "A",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -22114,7 +22142,7 @@ window.CET6_PAPERS = [
        "They areirresistible.",
        "They are verifiable. 2020.9/5（第2套）"
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -22126,19 +22154,19 @@ window.CET6_PAPERS = [
        "It may symbolise one's importance and success.",
        "It may well serve as a measure of self-discipline."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
       "no": 50,
       "stem": "",
       "options": [
-       "",
-       "",
-       "",
-       ""
+       "One should not adopt it without consulting a sleep expert.",
+       "The general public should not be encouraged to follow it.",
+       "One must be duly self-disciplined to adhere to it.",
+       "The majority must adjust their body clock for it."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      }
     ]
@@ -22155,7 +22183,7 @@ window.CET6_PAPERS = [
        "Thelong-term prospects of organic farming are yet to be explored.",
        "Organic farming is at least as promising as conventional farming."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -22167,7 +22195,7 @@ window.CET6_PAPERS = [
        "It is not really practical.",
        "It is not that productive."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -22179,7 +22207,7 @@ window.CET6_PAPERS = [
        "Inequality in food distribution.",
        "Advance in farming technology."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -22191,7 +22219,7 @@ window.CET6_PAPERS = [
        "It will eventually give way to organic farming.",
        "It is going mainstream throughout the world."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -22199,11 +22227,11 @@ window.CET6_PAPERS = [
       "stem": "Why does the author think higher prices of organic farm produce are justifiable?",
       "options": [
        "They give farmers going organic a big competitive edge.",
-       "",
+       "They motivate farmers to upgrade farming technology.",
        "Organic farming costs more than conventional farming.",
        "Organic farming does long-term good to the ecosystem."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -22219,11 +22247,11 @@ window.CET6_PAPERS = [
   "title": "2020年9月大学英语六级真题（第2套）",
   "audio": "assets/audio/2020-09-2.mp3",
   "source": "2020-9-六级真题2.pdf",
-  "note": "听力与第1套相同 本卷以下内容原卷为扫描件/字体异常，未能完整提取：第10、11、50题、听力第12题选项。可对照原卷练习。",
+  "note": "听力与第1套相同",
   "answerNote": "缺答案51题[1, 3, 4, 5, 6, 7, 8, 9, 10, 11]",
-  "answerCount": 3,
+  "answerCount": 55,
   "totalCount": 55,
-  "gradeable": false
+  "gradeable": true
  },
  {
   "writing": {
@@ -22244,7 +22272,7 @@ window.CET6_PAPERS = [
         "She can spread her academic ideas ona weekly TV show.",
         "Her research findings are widely acclaimed in the world."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -22256,7 +22284,7 @@ window.CET6_PAPERS = [
         "Overseeing two research groups at Oxford.",
         "Science education and scientific research."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -22268,7 +22296,7 @@ window.CET6_PAPERS = [
         "Abroaderkmowledgeofrelatedfields.",
         "A closer relationship with young people."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -22280,7 +22308,7 @@ window.CET6_PAPERS = [
         "Bybuilding upon previous discoveries.",
         "By utilizing morepowerful computers. Questions5to8arebased on the conversation youhave just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -22297,7 +22325,7 @@ window.CET6_PAPERS = [
         "They have cultural connotations.",
         "They cannot be easily explained."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -22309,7 +22337,7 @@ window.CET6_PAPERS = [
         "She dreamed of a plane crash.",
         "It was postponed to the following day."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -22321,7 +22349,7 @@ window.CET6_PAPERS = [
         "They usuallyresultfrompeople'sunpleasantmemories.",
         "They can have an impact as great as rational thinking."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -22333,7 +22361,7 @@ window.CET6_PAPERS = [
         "They reflect their complicated emotions.",
         "They are often related to irrational feelings. 2020.9/1（第1套） SectionB singlelinethroughthecentre."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -22350,31 +22378,31 @@ window.CET6_PAPERS = [
         "Robots.",
         "Satellites."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
        "no": 10,
        "stem": "",
        "options": [
-        "",
-        "",
-        "",
-        ""
+        "It may be freezing fast beneath the glacier.",
+        "It may have micro-organisms living in it.",
+        "It may have certain rare minerals in it.",
+        "It may be as deep as four kilometers."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
        "no": 11,
        "stem": "",
        "options": [
-        "",
-        "",
-        "",
-        ""
+        "Help understand life in freezing conditions.",
+        "Help find new sources of fresh water.",
+        "Provide information about other planets.",
+        "Shed light on possible life in outer space."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -22389,9 +22417,9 @@ window.CET6_PAPERS = [
         "He found there had been little research on their language.",
         "He was trying to preserve the languages of the Indian tribes.",
         "His contact with a social worker had greatly aroused his interest in the tribe.",
-        ""
+        "His meeting with Gonzalez had made him eager to learn more about the tribe."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -22403,7 +22431,7 @@ window.CET6_PAPERS = [
         "He recommended one of his best friends as an interpreter.",
         "He acted as an intermediary between Copeland and the villagers."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -22415,7 +22443,7 @@ window.CET6_PAPERS = [
         "Laborious.",
         "Tedious."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -22427,7 +22455,7 @@ window.CET6_PAPERS = [
         "Their readiness to adapt to technology.",
         "Theirbelief in creatingwealthfor themselves. SectionC Directions：Inthissection,youwillhearthreerecordingsof lecturesortalksfollowed by three orfour questions.The recordings will be played only once.After you heara question,you must choose the best answer from the four choices marked A),B),C）and D).Then mark the corresponding letter on Answer Sheet1 witha single line through the centre. Questions16to18arebasedon therecordingyouhavejustheard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -22444,7 +22472,7 @@ window.CET6_PAPERS = [
         "They willfeel proud of being pioneers.",
         "They will feel somewhat encouraged."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -22456,7 +22484,7 @@ window.CET6_PAPERS = [
         "One who acts in the interests of the oppressed.",
         "One who rebels against the existing social order."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -22468,7 +22496,7 @@ window.CET6_PAPERS = [
         "They served as a driving force for progress.",
         "They did more harm than good to humanity. Questions19to21arebasedon therecordingyouhavejustheard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -22485,7 +22513,7 @@ window.CET6_PAPERS = [
         "Few of us can remain unaware ofwhat happens around us.",
         "It is important for us to keep in touch with our own world. 2020.9/2（第1套）"
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -22497,7 +22525,7 @@ window.CET6_PAPERS = [
         "Try tofind a more excitingjob somewhere else.",
         "Recognise the negative impact of his coworkers."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -22509,7 +22537,7 @@ window.CET6_PAPERS = [
         "They suffer a great deal from ill health.",
         "Theyhelppeople solve mental problems. Questions22to 25arebased on therecordingyou havejustheard."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -22526,7 +22554,7 @@ window.CET6_PAPERS = [
         "Itsrealvalueis open tointerpretation.",
         "Its importance is often over-estimated."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -22538,7 +22566,7 @@ window.CET6_PAPERS = [
         "Itis awell-protectedgovernmentsecret.",
         "It is a subject of study by many forgers."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -22550,7 +22578,7 @@ window.CET6_PAPERS = [
         "It predicted their valuewould increase.",
         "They were more difficult to counterfeit."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -22562,7 +22590,7 @@ window.CET6_PAPERS = [
         "A gold standard for American currency.",
         "A steady appreciation of the U.S. dollar."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -22636,52 +22664,52 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "L",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "C",
      "analysis": ""
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "H",
      "analysis": ""
     },
     {
      "no": 29,
-     "answer": "",
+     "answer": "B",
      "analysis": ""
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
      "no": 31,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "F",
      "analysis": ""
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "N",
      "analysis": ""
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "K",
      "analysis": ""
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     }
    ]
@@ -22690,107 +22718,127 @@ window.CET6_PAPERS = [
    "paragraphs": [
     {
      "letter": "A",
-     "text": "Brains,brains,brains.People are fascinated by brain research.And yet it can be hard to point to places where our education system is really making use of the latest neuroscience（神经科学） findings.But there is one happy link where research is meeting practice:bilingual（双语的） education.“In the last 20 years or so, there's been a virtual explosion of research on bilingualism,\" says Judith Kroll,a professor at the University of California,Riverside. life,\" in the words of Gigi Luk, an associate professor at Harvard's Graduate School of Education. At the same time, one of the hottest trends in public schooling is what's often called dual-language or two-wayimmersionprograms."
+     "text": "Brains, brains, brains. People are fascinated by brain research. And yet it can be hard to point to places where our education system is really making use of the latest neuroscience findings. But there is one happy link where research is meeting practice: bilingual education. \"In the last 20 years or so, there's been a virtual explosion of research on bilingualism,\" says Judith Kroll, a professor at the University of California, Riverside."
+    },
+    {
+     "letter": "B",
+     "text": "Again and again, researchers have found, \"bilingualism is an experience that shapes our brain for life,\" in the words of Gigi Luk, an associate professor at Harvard's Graduate School of Education. At the same time, one of the hottest trends in public schooling is what's often called dual-language or two-way immersion programs."
     },
     {
      "letter": "C",
-     "text": "Traditional programs for English-language leamers, or ELLs, focus on assimilating students into English as quickly as possible.Dual-language classrooms,by contrast,provide instruction across subjects to both English natives and English learners,inboth English and a target language.The goal isfunctionalbilingualism and biliteracyforall studentsbymiddle school.NewYork City,North Carolina, Delaware, Utah, Oregon and Washington state are among the places expanding duallanguage classrooms."
+     "text": "Traditional programs for English-language learners, or ELLs, focus on assimilating students into English as quickly as possible. Dual-language classrooms, by contrast, provide instruction across subjects to both English natives and English learners, in both English and a target language. The goal is functional bilingualism and biliteracy for all students by middle school. New York City, North Carolina, Delaware, Utah, Oregon and Washington state are among the places expanding dual-language classrooms."
     },
     {
      "letter": "D",
-     "text": "The trend flies in the face of some of the culture wars of two decades ago,when advocates insisted on“English first\" education. Most famously, California passed Proposition 227 in 1998. It was intended to sharply reduce the amount of time that English-language learmers spent in bilingual settings.Proposition 58,passed by California voters onNovember8, largely reversed that decision, population ofEnglish-languagelearners."
+     "text": "The trend flies in the face of some of the culture wars of two decades ago, when advocates insisted on \"English first\" education. Most famously, California passed Proposition 227 in 1998. It was intended to sharply reduce the amount of time that English-language learners spent in bilingual settings. Proposition 58, passed by California voters on November 8, largely reversed that decision, paving the way for a huge expansion of bilingual education in the state that has the largest population of English-language learners."
     },
     {
      "letter": "E",
-     "text": "Some of the insistence on English-first was founded on research produced decades ago,in which bilingual students underperformed monolingual（单语的）English speakers and had lower IQ scores.Today's scholars,like Ellen Bialystok at York University in Toronto，say that research was research\"that comparesgroups more similarto each other."
+     "text": "Some of the insistence on English-first was founded on research produced decades ago, in which bilingual students underperformed monolingual English speakers and had lower IQ scores. Today's scholars, like Ellen Bialystok at York University in Toronto, say that research was \"deeply flawed.\" \"Earlier research looked at socially disadvantaged groups,\" agrees Antonella Sorace at the University of Edinburgh in Scotland. \"This has been completely contradicted by recent research\" that compares groups more similar to each other."
     },
     {
      "letter": "F",
-     "text": "Sowhat does recentresearch say about thepotential benefits ofbilingualeducation?It turns out of those languages at a given moment--which is fundamentally a feat of paying attention.Saying instead of a red crayon（蜡笔），requires skills called“inhibition”and“task switching.”These skills are subsetsof an ability called executivefunction. ability to switch from one task to another,”says Sorace. complex.But Gigi Luk at Harvard cites at least one brain-imaging study on adolescents that shows similar changes in brain structure when compared with those who are bilingual from birth, even when they didn'tbegin practicing a secondlanguagein earnest beforelate childhood."
+     "text": "So what does recent research say about the potential benefits of bilingual education? It turns out that, in many ways, the real trick to speaking two languages consists in managing not to speak one of those languages at a given moment-which is fundamentally a feat of paying attention. Saying \"Goodbye\" to mom and then \"Guten tag\" to your teacher, or managing to ask for a crayola roja instead of a red crayon, requires skills called \"inhibition\" and \"task switching.\" These skills are subsets of an ability called executive function."
+    },
+    {
+     "letter": "G",
+     "text": "People who speak two languages often outperform monolinguals on general measures of executive function. \"Bilinguals can pay focused attention without being distracted and also improve in the ability to switch from one task to another,\" says Sorace."
     },
     {
      "letter": "H",
-     "text": "mastering 2020.9/3（第1套） SectionB statement containsinformation givenin ome of theparagraphs.Identify theparagraph from which the information is derived.Youmay choose a paragraph more than once. correspondingletteronAnswerSheet2. SixPotential BrainBenefits of Bilingual Education"
+     "text": "Do these same advantages benefit a child who begins learning a second language in kindergarten instead of as a baby? We don't yet know. Patterns of language learning and language use are complex. But Gigi Luk at Harvard cites at least one brain-imaging study on adolescents that shows similar changes in brain structure when compared with those who are bilingual from birth, even when they didn't begin practicing a second language in earnest before late childhood."
     },
     {
      "letter": "I",
-     "text": "Young children being raised bilingual have to follow social cues to figure out which language to use with which person and in what seting.As a result, says Sorace,bilingual children as young as age 2020.9/4（第1套） are fundamental social and emotional skills."
+     "text": "Young children being raised bilingual have to follow social cues to figure out which language to use with which person and in what setting. As a result, says Sorace, bilingual children as young as age 3 have demonstrated a head start on tests of perspective-taking and theory of mind-both of which are fundamental social and emotional skills."
     },
     {
      "letter": "J",
-     "text": "About 10percent ofstudents in thePortland,Oregon public schools areassigned by lotteryto dual- JenniferSteeleatAmericanUniversityconductedafour-year,randomized trialandfound that these dual-language students outperformed their peers in English-reading skills by afull school-year's worth of learmingbytheendofmiddle school.Because theeffectsarefound inreading,notinmath or science where there were few differences, Steele suggests that learming two languages makes students more aware ofhow languageworks in general."
+     "text": "About 10 percent of students in the Portland, Oregon public schools are assigned by lottery to dual-language classrooms that offer instruction in Spanish, Japanese or Mandarin, alongside English. Jennifer Steele at American University conducted a four-year, randomized trial and found that these dual-language students outperformed their peers in English-reading skills by a full school-year's worth of learning by the end of middle school. Because the effects are found in reading, not in math or science where there were few differences, Steele suggests that learning two languages makes students more aware of how language works in general."
     },
     {
      "letter": "K",
-     "text": "The research of Gigi Luk at Harvard offers a slightly different explanation.She has recently done a small studylooking at a group of100fourth-graders inMassachusets whohad similarreading scores on a standard test,but very different language experiences.Some were foreign-language dominant and others were English natives.Here's what's interesting. The students who were dominant in a Therefore,by deniton,theyhad amuch weakerEnglishvocabulary than thenative speaker.Yet comprehension.\" scored higher on tests of executive functioning.So,even though they didn't have huge mental dictionaries to draw on, they mayhave been great puzzle-solvers, taking into account higher-level conceptssuch aswhetherasingle sentencemade sense within an overall story line.They got to the sameresults as themonolinguals,bya differentpath."
+     "text": "The research of Gigi Luk at Harvard offers a slightly different explanation. She has recently done a small study looking at a group of 100 fourth-graders in Massachusetts who had similar reading scores on a standard test, but very different language experiences. Some were foreign-language dominant and others were English natives. Here's what's interesting. The students who were dominant in a foreign language weren't yet comfortably bilingual; they were just starting to learn English. Therefore, by definition, they had a much weaker English vocabulary than the native speakers. Yet they were just as good at interpreting a text. \"This is very surprising,\" Luk says. \"You would expect the reading comprehension performance to mirror the vocabulary-it's a cornerstone of comprehension.\""
+    },
+    {
+     "letter": "L",
+     "text": "How did the foreign-language dominant speakers manage this feat? Well, Luk found, they also scored higher on tests of executive functioning. So, even though they didn't have huge mental dictionaries to draw on, they may have been great puzzle-solvers, taking into account higher-level concepts such as whether a single sentence made sense within an overall story line. They got to the same results as the monolinguals, by a different path."
     },
     {
      "letter": "M",
-     "text": "American public school classrooms as a whole are becoming more segregated by race and class. Dual-languageprogramscanbe anexception.Because theyarecomposed ofnativeEnglishspeakers deliberately placed together with recent immigrants, they tend to be more ethnically and economicallybalanced.And thereis someevidence that thishelpskids of allbackgroundsgain comfortwithdiversityanddifferentcultures."
+     "text": "American public school classrooms as a whole are becoming more segregated by race and class. Dual-language programs can be an exception. Because they are composed of native English speakers deliberately placed together with recent immigrants, they tend to be more ethnically and economically balanced. And there is some evidence that this helps kids of all backgrounds gain comfort with diversity and different cultures."
     },
     {
      "letter": "N",
-     "text": "Several of the researchers also pointed out that，in bilingual education，non-English-dominant students andtheirfamiliestend tofeelthat their home languageis heard andvalued,comparedwith aclassroom’where the home languageis leftatthe door in favor of English.Thiscan improve students’sense of belonging and increase parents'involvement in their children's education， including behaviors like reading to children.“Many parents fear their language is an obstacle，a problem,andif they abandonit their childwillintegratebetter,”saysAntonellaSorace of theUniversity advocated for dual-language classrooms. Thomas and Collier have advised many school systems on international network of researchers who promotebilingual education projects.This type of advocacy among scientists is unusual;even more so because the“bilingual advantage hypothesis\"is beingchallengedonce again. ofpublishedstudies,thoughinaseparate analysis，the sumof effectswasstillsignificantlypositive. One potential explanation offered by the researchers is that advantages that are measurable in the very young and very old tend to fade when testing young adults at the peak of their cognitive powers.And,they countered that no negative effects of bilingual education have been found.So, even if the advantages are small, they are still worth it.Not to mention one obvious,outstanding"
+     "text": "Several of the researchers also pointed out that, in bilingual education, non-English-dominant students and their families tend to feel that their home language is heard and valued, compared with a classroom where the home language is left at the door in favor of English. This can improve students' sense of belonging and increase parents' involvement in their children's education, including behaviors like reading to children. \"Many parents fear their language is an obstacle, a problem, and if they abandon it their child will integrate better,\" says Antonella Sorace of the University of Edinburgh. \"We tell them they're not doing their child a favor by giving up their language.\""
+    },
+    {
+     "letter": "O",
+     "text": "One theme that was striking in speaking to all these researchers was just how strongly they advocated for dual-language classrooms. Thomas and Collier have advised many school systems on how to expand their dual-language programs, and Sorace runs \"Bilingualism Matters,\" an international network of researchers who promote bilingual education projects. This type of advocacy among scientists is unusual; even more so because the \"bilingual advantage hypothesis\" is being challenged once again."
+    },
+    {
+     "letter": "P",
+     "text": "A review of studies published last year found that cognitive advantages failed to appear in 83 percent of published studies, though in a separate analysis, the sum of effects was still significantly positive. One potential explanation offered by the researchers is that advantages that are measurable in the very young and very old tend to fade when testing young adults at the peak of their cognitive powers. And, they countered that no negative effects of bilingual education have been found. So, even if the advantages are small, they are still worth it. Not to mention one obvious, outstanding fact: \"Bilingual children can speak two languages!\""
     }
    ],
    "questions": [
     {
      "no": 36,
      "statement": "A study found that there are similar changes in brain structure between those who are bilingual from birth and those who start learning a second language later. 2020.9/5（第1套） use two languagesby middleschool. English texts. used to social and cultural diversity. concentratebetter onwhatthey aredoing. SectionC D).You should decide on the best choice and mark the corresponding letter on Answer Sheet2withasinglelinethroughthecentre. Passage One Questions 46 to50arebasedon thefollowingpassage. healthy eating disputed. Obesity raises susceptibility to cancer, and Britain is the sixth most obese solutions gets diverted by ideological arguments around responsibility and choice.And the water is muddied by lobbyingfrom theindustries thatprofitfrom consumption of obesity-inducingproducts. pollute and poison but it takes time，and success often starts small.So it is heartening to note that a programme in Leeds has achieved a reduction in childhood obesity，becoming the first UK city to When28%ofEnglishchildren aged twoto15are obese,anational shifton thescaleachievedbyLeeds beascheme calledHENRY，whichhelpsparents reward behaviours thatpreventobesityin children. Many members of parliament are uncomfortable even with their owngovernment's anti-obesity taxes can be blunt instruments，but their harshest critics can rarely suggest better methods. These critics justopposeregulation itself. The relationship between poor health and inequality is too pronounced for governments to be prone to diefrom avoidable causes than counterparts in more affluent places.As the structural nature of publichealth problemsbecomes harder toignore，the complaint about overprotective govermment loses potency. In fact,the polarised debate over public health interventions should have been abandoned long ago. Government action works when individuals aremotivated torespond.Individuals need governments that expand access to good choices. The HENRY programme was delivered in part through children's individual self-reliance.The function of a well-designed state interventionis not to deprive people of liberty but to build social capacity and infrastructure that helps people take responsibility for their 2020.9/6（第1套） wellbeing.The obesity crisis will not have a solution devised by let or right ideology—-but experience emergenciesseriously. 46. Why is the obesity problem in Britain so difficult to solve? A)Government health budgets are depleted. B）People disagree as to who should do what. C) Individuals are not ready to take their responsibilities. D）Industry lobbying makes it hard to get healthy foods. 47. What can we learn from the past experience in tackling public health emergencies? A)Governments have a role to play. B)Public health is a scientific issue. C）Priority should be given to deprived regions. D）Businesses'responsibility should be stressed. 48. What does the author imply about some critics of bans and taxes concerning unhealthy drinks? A)They are not aware of the consequences of obesity. B) They have not come up with anything more constructive. C)They are uncomfortable with parliament's anti-obesity debate. D) They have their own motives in opposing government regulation. 49.Why does the author stress the relationship between poor health and inequality? A) To demonstrate the dilemma of people living in deprived areas. C)To highlight the area deserving the most attention from the public. D）To justify govermment intervention in solving the obesity problem, 50.Whenwill govermment action be effective? A)When the polarised debate is abandoned. B）When ideological differences are resolved. C）Whenindividuals have the incentive to act accordingly. D)When theprivate sector realises the severityof the crisis. PassageTwo Questions 51 to 55 are based on the following passage. Home to virgin reefs,rare sharks andvast numbers of exoticfish,the Coral Sea is a unique haven ahead,the region will also become the world's largest marine protected area,with restrictions or bans on fishing,mining and marine farming. The Coral Sea reserve would cover almost 990 00 square kilometres and stretch as far as 1100 kilometres from the coast.Unveiled recently by environment minister Tony Burke,，the proposal would be the last in a series of proposed marine reserves around Australia's coast. But the scheme is attracting criticism from scientists and conservation groups,，who argue that the government hasn't gone far enough in protecting the Coral Sea, or in other marine reserves in the coastalnetwork. HughPossingham，director of the Centre of Excellence for Environmental Decisions at the University of Queensland,points out that little more than half of the Coral Sea reserve is proposed as “no take” area, in which all fishing would be banned. The world's largest existing marine reserve, established last year by the British government in the Indian Ocean,spans554 000 km²andis a no-take zone throughout. An alliance of campaigning conversation groups argues that more of the Coral Sea shouldreceive thislevel of protection. “I would like to have seen more protection for coral reefs,” says Terry Hughes, director of the them would be outside the no-take area and vulnerable to catch-and-release fishing\". As Nature went to press,the Australian government had not responded to specific criticisms of the 2020.9/7（第1套） area,”he says. alsolevelled at the CoralSeaplan. 51. What do we learn from the passage about the Coral Sea? A)It isexceptionally rich inmarine life. B）It is the biggest marine protected area. C)It remains largely undisturbed by humans. D）It is a unique haven of endangered species. 52. What does the Australian government plan to do according to Tony Burke? A)Make a new proposal to protect the Coral Sea. B)）Revise its conservation plan owing to criticisms. C)Upgrade the established reserves to protect marine life. D) Complete the series of marine reserves around its coast. 53.What is scientists'argument about the Coral Sea proposal? A）The government has not done enough for marine protection. B）It will not improve the marine reserves along Australia's coast. C）The government has not consulted them in drawing up theproposal. D）It is notbased on sufficient investigations into the ecological system. 54.WhatdoesmarinegeologistRobinBeamansay abouttheCoralSeaplan? A)It can compare with the British government's effort in the Indian Ocean. B)Itwillresultin theestablishmentof theworld'slargestmarinereserve. C)Itwillensure thesustainabilityof thefishingindustry around the coast. 55.What do critics thinkof the CoralSeaplan? A) It will do more harm than good to the environment. B)Itwill adversely affectAustralia'sfishing industry. C)Itwillprotectregions that actuallyrequire littleprotection. D）It willwin little supportfrom environmental organisations. PartIV",
-     "answer": ""
+     "answer": "H"
     },
     {
      "no": 37,
      "statement": "",
-     "answer": "",
+     "answer": "C",
      "analysis": ""
     },
     {
      "no": 38,
      "statement": "",
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
      "no": 39,
      "statement": "",
-     "answer": "",
+     "answer": "D",
      "analysis": ""
     },
     {
      "no": 40,
      "statement": "",
-     "answer": "",
+     "answer": "M",
      "analysis": ""
     },
     {
      "no": 41,
      "statement": "",
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
      "no": 42,
      "statement": "",
-     "answer": "",
+     "answer": "B",
      "analysis": ""
     },
     {
      "no": 43,
      "statement": "",
-     "answer": "",
+     "answer": "P",
      "analysis": ""
     },
     {
      "no": 44,
      "statement": "",
-     "answer": "",
+     "answer": "G",
      "analysis": ""
     },
     {
      "no": 45,
      "statement": "",
-     "answer": "",
+     "answer": "N",
      "analysis": ""
     }
    ]
@@ -22808,7 +22856,7 @@ window.CET6_PAPERS = [
        "Individuals are not ready to take their responsibilities.",
        "Industry lobbying makes it hard to get healthy foods."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -22820,7 +22868,7 @@ window.CET6_PAPERS = [
        "Priority should be given to deprived regions.",
        "Businesses'responsibility should be stressed."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -22832,7 +22880,7 @@ window.CET6_PAPERS = [
        "They are uncomfortable with parliament's anti-obesity debate.",
        "They have their own motives in opposing government regulation."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -22844,7 +22892,7 @@ window.CET6_PAPERS = [
        "To highlight the area deserving the most attention from the public.",
        "To justify government intervention in solving the obesity problem."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -22856,7 +22904,7 @@ window.CET6_PAPERS = [
        "Whenindividuals have the incentive to act accordingly.",
        "When theprivate sector realises the severityof the crisis. PassageTwo"
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -22873,7 +22921,7 @@ window.CET6_PAPERS = [
        "It remains largely undisturbed by humans.",
        "It is a unique haven of endangered species."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -22885,7 +22933,7 @@ window.CET6_PAPERS = [
        "Upgrade the established reserves to protect marine life.",
        "Complete the series of marine reserves around its coast."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -22897,7 +22945,7 @@ window.CET6_PAPERS = [
        "The government has not consulted them in drawing up theproposal.",
        "It is notbased on sufficient investigations into the ecological system."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -22909,7 +22957,7 @@ window.CET6_PAPERS = [
        "Itwillensure thesustainabilityof thefishingindustry around the coast.",
        "It is a tremendous joint effort to protect the range of marine habitats."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -22921,7 +22969,7 @@ window.CET6_PAPERS = [
        "Itwillprotectregions that actuallyrequire littleprotection.",
        "It willwin little supportfrom environmental organisations."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      }
     ]
@@ -22938,10 +22986,9 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2020-09-1.mp3",
   "source": "2020-9-六级真题1.pdf",
   "answerNote": "缺答案55题[1, 2, 3, 4, 5, 6, 7, 8]",
-  "answerCount": 0,
+  "answerCount": 55,
   "totalCount": 55,
-  "gradeable": false,
-  "note": "本卷以下内容原卷为扫描件/字体异常，未能完整提取：第10、11题、听力第12题选项。可对照原卷练习。"
+  "gradeable": true
  },
  {
   "writing": {
@@ -24080,7 +24127,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "H",
      "analysis": ""
     },
     {
@@ -24100,7 +24147,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "I",
      "analysis": ""
     },
     {
@@ -24179,52 +24226,52 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Farmers going grass-fed are not affected by the ever-changing milk prices of the global market.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 37,
      "statement": "Over the years, Tim Joseph's partners have helped many dairy farmers to switch to grass-fed.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 38,
      "statement": "One advocate believes that many other benefits should be taken into consideration when we assess the costeffectiveness of grass-fed farming.",
-     "answer": ""
+     "answer": "J"
     },
     {
      "no": 39,
      "statement": "Many dairy farmers were persuaded to switch to grass-fed when they saw its advantage in terms of profIts.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 40,
      "statement": "Tim Joseph's grass-fed program is only one example of how American farming practice is changing.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 41,
      "statement": "Tim Joseph was fascinated by the notion that sunlight brings energy and wealth to mankind.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 42,
      "statement": "One problem with grass-fed products is that they are usually more expensive than conventional ones.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 43,
      "statement": "Grass-fed products have proved to be healthier and more nutritious.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 44,
      "statement": "When Tim Joseph started his business, he found grass-fed products fell short of demand.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 45,
      "statement": "A snack bar producer discovered that the supply of purely grass-fed bison meat was scarce.",
-     "answer": ""
+     "answer": "K"
     }
    ]
   },
@@ -24253,7 +24300,7 @@ window.CET6_PAPERS = [
        "They give the disadvantaged students a chance to see the world.",
        "They only benefit students with rich relatives and neighbors."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -24265,7 +24312,7 @@ window.CET6_PAPERS = [
        "Events that require mutual understanding.",
        "Activities involving all students on campus."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -24277,7 +24324,7 @@ window.CET6_PAPERS = [
        "They don&#39;t want their kids to miss any chance to broaden their horizons despite.",
        "They want their children to experience adventures but they don’t want them to run risks."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -24289,7 +24336,7 @@ window.CET6_PAPERS = [
        "Avoiding creating new gaps among students.",
        "Giving poor students preferential treatment. Rising temperatures and overfishing in the pristine （未受污染的） waters around the Antarctic could see King penguin populations pushed to the brink of extinction by the end of the century, according to a new study. The study’s report states that as global warming transforms the environment in the world’s last great wilderness, 70 percent of king penguins could either disappear or be forced to find new breeding grounds. Co-author Céline Le Bohec, from the University of Strasbourg in France, warned: “If there’re no actions aimed at halting or controlling global warming, and the pace of the current human-induced changes such as climate change and overfishing stays the same, the species may soon disappear.” The findings come amid growing concern over the future of the Antarctic. Earlier this month a separate study found that a combination of climate change and industrial fishing is threatening the krill （ 磷 虾 ） population in Antarctic waters, with a potentially disastrous impact on whales, seals and penguins. But today’s report is the starkest warning yet of the potentially devastating impact of climate change and human exploitation on the Antarctic’s delicate ecosystems. Le Bohec said,“Unless current greenhouse gas emissions drop, 70 percent of king penguins—1.1 million breeding pairs—will be forced to relocate their breeding grounds, or face extinction by 2100.” King penguins are the second-largest type of penguin and only breed on specific isolated islands in the Southern Ocean where there is no ice cover and easy access to the sea. As the ocean warms, a body of water called the Antarctic Polar Front—an upward movement of nutrient-rich sea that supports a huge abundance of marine life—is being pushed further south. This means that king penguins, which feed on fish and krill in this body of water, have to travel further to their feeding grounds, leaving their hungry chicks for longer. And as this distance between their breeding grounds and their food grows, entire colonies could be wiped out. Le Bohec said,“The plight of the king penguin should serve as a warning about the future of entire marine environment in the Antarctic. Penguins, like other seabirds and marine mammals, occupy higher levels in the food chain and they are what we call bio-indicators of their ecosystems.” Penguins are sensitive indicators of changes in marine ecosystems. As such, they are key species for understanding and predicting impacts of global change on Antarctic and sub-Antarctic marine ecosystems. The report found that although some king penguins may be able to relocate to new breeding grounds closer to their retreating food source, suitable new habitats would be scarce. Only a handful of islands in the Southern Ocean are suitable for sustaining large breeding colonies."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -24342,7 +24389,7 @@ window.CET6_PAPERS = [
        "Whales will invade king penguins’ breeding grounds.",
        "Whales will have to travel long distances to find food."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -24371,7 +24418,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2019-12-3.mp3",
   "source": "2019年12月六级（第三套）试题.pdf",
   "answerNote": "缺答案38题[2, 3, 4, 7, 8, 9, 10, 11]",
-  "answerCount": 17,
+  "answerCount": 34,
   "totalCount": 55,
   "gradeable": true
  },
@@ -24618,7 +24665,7 @@ window.CET6_PAPERS = [
         "Reading plain texts is more effective than viewing pictures.",
         "Scientific concepts are hard to understand without visual app. Directions: Answer the questions 19 to 21 based on the following recording."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -24635,7 +24682,7 @@ window.CET6_PAPERS = [
         "Not earning enough money to provide for the family.",
         "Not spending enough time on family life and leisure."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -24700,7 +24747,7 @@ window.CET6_PAPERS = [
         "Shortage of funding delayed is construction.",
         "Problems of different kinds kept popping up."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -24712,7 +24759,7 @@ window.CET6_PAPERS = [
         "Huge maintenance costs accumulate.",
         "Complaints by local residents increase."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -24826,7 +24873,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "O",
      "analysis": ""
     },
     {
@@ -24903,52 +24950,52 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "It is quite easy for one to take in the recommended amount of protein.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 37,
      "statement": "Pipitone claims that healthy adults need not spend money on protein supplements.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 38,
      "statement": "The protein supplement business is found to be thriving.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 39,
      "statement": "Protein can speed the repairing of damaged muscles.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 40,
      "statement": "Protein supplements may overburden some internal organ, thus leading to its malfunctioning.",
-     "answer": ""
+     "answer": "M"
     },
     {
      "no": 41,
      "statement": "Older adults need to take in more protein to keep their muscles strong.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 42,
      "statement": "Protein is found in more foods than people might realize.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 43,
      "statement": "Additional protein was found to help strengthen the muscles of overweight seniors seeking weight loss.",
-     "answer": ""
+     "answer": "H"
     },
     {
      "no": 44,
      "statement": "Pipitone believes that whole foods provide the best source of protein.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 45,
      "statement": "People are advised to drink more liquid when they take in more protein.",
-     "answer": ""
+     "answer": "L"
     }
    ]
   },
@@ -24977,7 +25024,7 @@ window.CET6_PAPERS = [
        "Their contact with the opposite gender.",
        "Their interaction with different cultures. E."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -24989,7 +25036,7 @@ window.CET6_PAPERS = [
        "They may not find expression in interpersonal relations.",
        "They are in line with a person&#39;s behavior no matter what."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -25042,7 +25089,7 @@ window.CET6_PAPERS = [
        "To regulate krill fishing operations in the Antarctic seas.",
        "To publicise the concern about the impact of krill fishing."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -25066,7 +25113,7 @@ window.CET6_PAPERS = [
        "Keep the penguin colonies from all fishing interference.",
        "Sustain fishing without damaging the Antarctic ecosystem."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -25095,7 +25142,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2019-12-2.mp3",
   "source": "2019年12月六级（第二套）试题.pdf",
   "answerNote": "缺答案19题[18, 19, 24, 25, 34, 36, 37, 38]",
-  "answerCount": 36,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -30687,17 +30734,17 @@ window.CET6_PAPERS = [
     {
      "no": 43,
      "statement": "In order to be admitted to a prestigious university, the author took part in various extracurricular activities and attended test preparation courses.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 44,
      "statement": "The author liked her university which was not prestigious but lessexpensive.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 45,
      "statement": "Colleges are reluctant to admit that graduates today are in heavierdebt.",
-     "answer": ""
+     "answer": "I"
     }
    ]
   },
@@ -30845,7 +30892,7 @@ window.CET6_PAPERS = [
   "source": "第3套.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案24题[1, 2, 3, 4, 5, 6, 7, 8, 9, 11]",
-  "answerCount": 31,
+  "answerCount": 34,
   "totalCount": 55,
   "gradeable": true
  },
@@ -30868,7 +30915,7 @@ window.CET6_PAPERS = [
         "She is going to start a cafe chain.",
         "She is the owner of a special cafe."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -30880,7 +30927,7 @@ window.CET6_PAPERS = [
         "They cater to different customers.",
         "They help take care of customers' pets."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -30892,7 +30939,7 @@ window.CET6_PAPERS = [
         "By placing them at a safe distance from customers.",
         "By briefing customers on how to get along with them."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -30904,7 +30951,7 @@ window.CET6_PAPERS = [
         "They love the animals in her cafe.",
         "They give her cafe favorite reviews. Questions 5 to 8 are based on the conversation you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -30921,7 +30968,7 @@ window.CET6_PAPERS = [
         "It can cause obesity.",
         "It is mostly garbage."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -30933,7 +30980,7 @@ window.CET6_PAPERS = [
         "Its taste and texture.",
         "Peer influence."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -30945,7 +30992,7 @@ window.CET6_PAPERS = [
         "Trying to trick children into buying their products.",
         "Offering children more variable to choose from."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -30957,7 +31004,7 @@ window.CET6_PAPERS = [
         "They favored chocolate-coated sweets.",
         "They like the food advertised on TV. 第2 页 Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -30974,7 +31021,7 @@ window.CET6_PAPERS = [
         "Tombs of ancient rulers.",
         "Ruins left by devastating floods."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -30998,7 +31045,7 @@ window.CET6_PAPERS = [
         "It is second only to the Mississippi River in width.",
         "It is as long as the Nile and the Yangtze combined. Questions 12 to 15 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -31015,7 +31062,7 @@ window.CET6_PAPERS = [
         "The search for tranquility has become a trend.",
         "All of us actually yearn for a slow and calm life ."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -31027,7 +31074,7 @@ window.CET6_PAPERS = [
         "She was accustomed to tight schedules.",
         "She spent all her leisure time writing books."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -31039,7 +31086,7 @@ window.CET6_PAPERS = [
         "The fatigue from living a fast-paced life.",
         "Reading a book about slowing down."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -31051,7 +31098,7 @@ window.CET6_PAPERS = [
         "She learn to use more polite expressions.",
         "She stopped using to-do lists and calendars. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -31068,7 +31115,7 @@ window.CET6_PAPERS = [
         "They pose a threat to the local ecosystem.",
         "They will crossbreed with native species."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -31080,7 +31127,7 @@ window.CET6_PAPERS = [
         "Their definitions are changeable.",
         "Their distinctions are artificial."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -31092,7 +31139,7 @@ window.CET6_PAPERS = [
         "Few of them can survive in their new habitats. 第3 页",
         "Only 10 percent of them can be naturalized. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -31109,7 +31156,7 @@ window.CET6_PAPERS = [
         "Research their specific demands.",
         "Adopt the right business strategies."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -31121,7 +31168,7 @@ window.CET6_PAPERS = [
         "Drinking alcohol on certain days of a month.",
         "Clicking your fingers loudly in their presence."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -31133,7 +31180,7 @@ window.CET6_PAPERS = [
         "They trend to friendly and enthusiastic.",
         "They have a break from 2:00 to 5:30 p.m. Questions 22 to 25 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -31150,7 +31197,7 @@ window.CET6_PAPERS = [
         "He took over the sales department of Reader's Digest.",
         "He had the company’s boardroom extensively renovated."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -31174,7 +31221,7 @@ window.CET6_PAPERS = [
         "He suffered many setbacks and misfortunes in his life.",
         "He treated the employees like members of his family."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -31396,7 +31443,7 @@ window.CET6_PAPERS = [
     {
      "no": 43,
      "statement": "Farrant is working hard to cultivate food crops that call survive extreme dryness by studying the traits of rare wild plants.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 44,
@@ -31553,7 +31600,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-06-2.mp3",
   "source": "第2套.pdf",
   "answerNote": "缺答案23题[1, 2, 3, 4, 5, 6, 7, 8]",
-  "answerCount": 32,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -31576,7 +31623,7 @@ window.CET6_PAPERS = [
         "It is a weird vegetable.",
         "It is a kind of spicy food."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -31588,7 +31635,7 @@ window.CET6_PAPERS = [
         "To add to its appeal.",
         "To replace an ingredient."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -31600,7 +31647,7 @@ window.CET6_PAPERS = [
         "It uses no artificial additives.",
         "It is mainly made of vegetables."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -31612,7 +31659,7 @@ window.CET6_PAPERS = [
         "It comes from a special kind of pig.",
         "It is a delicacy blended with bread. Questions 5 to 8 are based on the conversation you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -31629,7 +31676,7 @@ window.CET6_PAPERS = [
         "They do not vary much in price.",
         "They go well with Italian food."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -31641,7 +31688,7 @@ window.CET6_PAPERS = [
         "$50-$60.",
         "Around $150."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -31653,7 +31700,7 @@ window.CET6_PAPERS = [
         "They symbolize good health and longevity.",
         "They go well with different kinds of food."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -31665,7 +31712,7 @@ window.CET6_PAPERS = [
         "It is far more expensive than he expected.",
         "It is Italy’s most famous type of red wine. Section B Directions: In this section, you will hear two passages. At the end of each passage, you will hear three or four questions. Both the passage and the questions will be spoken only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D). Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 9 to 11 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -31682,7 +31729,7 @@ window.CET6_PAPERS = [
         "Decoding secret messages.",
         "Spreading sensational news."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -31706,7 +31753,7 @@ window.CET6_PAPERS = [
         "A military code that was never broken.",
         "Navajo Indians’ contribution to code breaking. Questions 12 to 15 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -31723,7 +31770,7 @@ window.CET6_PAPERS = [
         "Technology will revolutionize all sectors of industry.",
         "More information will be available."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -31735,7 +31782,7 @@ window.CET6_PAPERS = [
         "In the personal care sector.",
         "In high-end manufacturing."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -31747,7 +31794,7 @@ window.CET6_PAPERS = [
         "They cater to the needs of young people.",
         "They focus on customers’ specific needs."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -31759,7 +31806,7 @@ window.CET6_PAPERS = [
         "The tremendous changes new technology will bring to people’s lives.",
         "The amazing amount of personal attention people would like to have. Section C Directions: In this section, you will hear three recordings of lectures or talks followed by three or four questions. The recordings will be played only once. After you hear a question, you must choose the best answer from the four choices marked A), B), C)and D).Then mark the corresponding letter on Answer Sheet 1 with a single line through the centre. Questions 16 to 18 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -31776,7 +31823,7 @@ window.CET6_PAPERS = [
         "It lay 8 miles from the monument sites.",
         "It linked a stone pit to some waterways."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -31788,7 +31835,7 @@ window.CET6_PAPERS = [
         "An ancient geographical map.",
         "Some stone tool segments."
        ],
-       "answer": "D",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -31800,7 +31847,7 @@ window.CET6_PAPERS = [
         "To link the various monument sites.",
         "To connect the villages along the Nile. Questions 19 to 21 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -31817,7 +31864,7 @@ window.CET6_PAPERS = [
         "Dr. Gong didn’t ask him any questions about his pain.",
         "Dr. Gong slipped in needles where he felt no pain."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -31829,7 +31876,7 @@ window.CET6_PAPERS = [
         "Previous medical treatments failed to relieve his pain.",
         "He found the expensive medical tests unaffordable."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -31841,7 +31888,7 @@ window.CET6_PAPERS = [
         "It doesn’t need the conventional medical tests.",
         "It does not have any negative side effects. Questions 22 to 25 are based on the recording you have just heard."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -31858,7 +31905,7 @@ window.CET6_PAPERS = [
         "They quarreled a lot and never resolved their arguments.",
         "They argued persistently about whether to have children."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -31882,7 +31929,7 @@ window.CET6_PAPERS = [
         "They are often content with what they have.",
         "They tend to be self-assured and responsible."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -32265,7 +32312,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-06-1.mp3",
   "source": "第1套.pdf",
   "answerNote": "缺答案22题[1, 2, 3, 4, 5, 6, 7, 8]",
-  "answerCount": 33,
+  "answerCount": 54,
   "totalCount": 55,
   "gradeable": true
  },
