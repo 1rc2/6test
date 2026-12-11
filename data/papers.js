@@ -541,7 +541,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 39,
-     "statement": "",
+     "statement": "Environmentalists try hard to make people consume less meat to combat climate change.",
      "answer": "A",
      "analysis": ""
     },
@@ -583,7 +583,7 @@ window.CET6_PAPERS = [
     "questions": [
      {
       "no": 46,
-      "stem": "",
+      "stem": "What gives rise to our worry about careers apart from money?",
       "options": [
        "Fear of being judged in a snobbish manner.",
        "The prospect of facing fault-finding managers.",
@@ -701,7 +701,7 @@ window.CET6_PAPERS = [
     "questions": [
      {
       "no": 55,
-      "stem": "",
+      "stem": "What prevents women from achieving parity with men in the final analysis?",
       "options": [
        "Ignoring biases against women in the workplace.",
        "Giving birth to children and taking care of them.",
@@ -1365,7 +1365,7 @@ window.CET6_PAPERS = [
      },
      {
       "no": 50,
-      "stem": "",
+      "stem": "What should participants do in a simulation to reap the greatest benefits possible?",
       "options": [
        "Take the experience as a mere game.",
        "Apply promptly what they learn to their jobs.",
@@ -1986,7 +1986,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 37,
-     "statement": "",
+     "statement": "According to advocates of libraries as community builders, librarians are not doing their job well if they do not change their communities.",
      "answer": "C",
      "analysis": ""
     },
@@ -2007,7 +2007,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 41,
-     "statement": "",
+     "statement": "Various programs organized by public libraries for children and adolescents help narrow the gap between students from varying economic backgrounds.",
      "answer": "L",
      "analysis": ""
     },
@@ -2039,7 +2039,7 @@ window.CET6_PAPERS = [
     "questions": [
      {
       "no": 46,
-      "stem": "",
+      "stem": "What does the U.S. secretary of education say in his open letter?",
       "options": [
        "It is of vital importance to respond promptly to the school absence crisis.",
        "The academic performance of chronically absent students is deplorable.",
@@ -17754,7 +17754,7 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 36,
-     "statement": "",
+     "statement": "There is an ongoing debate among the public as to whether the images of deceased celebrities should be recreated.",
      "answer": "G",
      "analysis": ""
     },
@@ -19240,7 +19240,7 @@ window.CET6_PAPERS = [
      },
      {
       "no": 47,
-      "stem": "",
+      "stem": "What does the author think of the recent research?",
       "options": [
        "Its result was questionable.",
        "Its implication was positive.",
@@ -19346,7 +19346,7 @@ window.CET6_PAPERS = [
     "questions": [
      {
       "no": 54,
-      "stem": "",
+      "stem": "What does the author say about Western tourists?",
       "options": [
        "They don't seem to care about the social cost of tourism.",
        "They don't seem to mind paying for additional services.",
@@ -22175,7 +22175,7 @@ window.CET6_PAPERS = [
      },
      {
       "no": 50,
-      "stem": "",
+      "stem": "How does Dr. Sophie Bostock look at the 20-hour daily work schedule?",
       "options": [
        "One should not adopt it without consulting a sleep expert.",
        "The general public should not be encouraged to follow it.",
@@ -22805,55 +22805,55 @@ window.CET6_PAPERS = [
     },
     {
      "no": 37,
-     "statement": "",
+     "statement": "Unlike traditional monolingual programs, bilingual classrooms aim at developing students' ability to use two languages by middle school.",
      "answer": "C",
      "analysis": ""
     },
     {
      "no": 38,
-     "statement": "",
+     "statement": "A study showed that dual-language students did significantly better than their peers in reading English texts.",
      "answer": "J",
      "analysis": ""
     },
     {
      "no": 39,
-     "statement": "",
+     "statement": "About twenty years ago, bilingual practice was strongly discouraged, especially in California.",
      "answer": "D",
      "analysis": ""
     },
     {
      "no": 40,
-     "statement": "",
+     "statement": "Ethnically and economically balanced bilingual classrooms are found to be helpful for kids to get used to social and cultural diversity.",
      "answer": "M",
      "analysis": ""
     },
     {
      "no": 41,
-     "statement": "",
+     "statement": "Researchers now claim that earlier research on bilingual education was seriously flawed.",
      "answer": "E",
      "analysis": ""
     },
     {
      "no": 42,
-     "statement": "",
+     "statement": "According to a researcher, dual-language experiences exert a lifelong influence on one's brain.",
      "answer": "B",
      "analysis": ""
     },
     {
      "no": 43,
-     "statement": "",
+     "statement": "Advocates of bilingual education argued that it produces positive effects though they may be limited.",
      "answer": "P",
      "analysis": ""
     },
     {
      "no": 44,
-     "statement": "",
+     "statement": "Bilingual speakers often do better than monolinguals in completing certain tasks because they can concentrate better on what they are doing.",
      "answer": "G",
      "analysis": ""
     },
     {
      "no": 45,
-     "statement": "",
+     "statement": "When their native language is used, parents can become more involved in their children's education.",
      "answer": "N",
      "analysis": ""
     }
@@ -35084,7 +35084,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 45,
-     "statement": "",
+     "statement": "Some intensive summer programs are very expensive but most of them provide scholarships.",
      "answer": "H",
      "analysis": ""
     }
