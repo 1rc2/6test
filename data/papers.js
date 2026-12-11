@@ -334,7 +334,7 @@ window.CET6_PAPERS = [
         "Stick to its own way of showing courtesy to strangers.",
         "Follow the examples set byParis and NewYork City.",
         "Learnfrom theworld'smajor cities inpromoting tourism.",
-        "Take pride in its history and adhere to its cultural tradition. Part ⅢI"
+        "Take pride in its history and adhere to its cultural tradition."
        ],
        "answer": "B",
        "analysis": ""
@@ -806,7 +806,7 @@ window.CET6_PAPERS = [
        "stem": "",
        "options": [
         "Something reflecting the social norms.",
-        "）Something meeting public expectations.",
+        "Something meeting public expectations.",
         "Something slightly absurd.",
         "Something a bit ambiguous."
        ],
@@ -1061,7 +1061,7 @@ window.CET6_PAPERS = [
         "Anoticeable change in thenumber ofgoals toachieve.",
         "Measuring always against the gap rather than the gain.",
         "Measuringwherewe've come from instead of measuring against the goal.",
-        "A proper conception of what we fail to notice in trying to achieve our goals. Part IⅢI"
+        "A proper conception of what we fail to notice in trying to achieve our goals."
        ],
        "answer": "C",
        "analysis": ""
@@ -1373,7 +1373,7 @@ window.CET6_PAPERS = [
       "stem": "What does the passage say is the more recent thinking of economic growth?",
       "options": [
        "It should be made sustainable.",
-       "）It is vital to the future of humanity.",
+       "It is vital to the future of humanity.",
        "It should be governments’chief concern.",
        "Itisanindicatorofgovernmentperformance."
       ],
@@ -1782,7 +1782,7 @@ window.CET6_PAPERS = [
         "Stick to its own way of showing courtesy to strangers.",
         "Follow the examples set byParis and NewYork City.",
         "Learnfrom theworld'smajor cities inpromoting tourism.",
-        "Take pride in its history and adhere to its cultural tradition. Part ⅢI"
+        "Take pride in its history and adhere to its cultural tradition."
        ],
        "answer": "B",
        "analysis": ""
@@ -2146,7 +2146,7 @@ window.CET6_PAPERS = [
        "They provide theseworkers with job stability and a good salary.",
        "They exploit these workers’passion to benefit themselves.",
        "Theylevel the.playingfield for theseworkers toreach their goals.",
-       "They encourage these workers to realize their aspirations. Part IV."
+       "They encourage these workers to realize their aspirations."
       ],
       "answer": "B",
       "analysis": ""
@@ -4666,7 +4666,7 @@ window.CET6_PAPERS = [
         "By coming to see how disruptive such problems have got to be.",
         "By realising that we all can do our own bit in such endeavours.",
         "By becoming aware that we are part of a bigger world.",
-        "By making joint efforts resolutely and persistently. Part Ⅲ"
+        "By making joint efforts resolutely and persistently."
        ],
        "answer": "C",
        "analysis": ""
@@ -5028,7 +5028,7 @@ window.CET6_PAPERS = [
        "Highlight which aspects of a task are relevant and which are not to learning a skill.",
        "Use the principle of variability in teaching seemingly unrelated skills in education.",
        "Arouse people's interest in variability and stimulate more research on the topic.",
-       "Apply the principle of variability to such fields of study as the immune system. PartIV"
+       "Apply the principle of variability to such fields of study as the immune system."
       ],
       "answer": "C",
       "analysis": ""
@@ -5386,7 +5386,7 @@ window.CET6_PAPERS = [
         "The root cause for misinterpretations of scientific findings",
         "The difficulty in understanding what's actually happening.",
         "The steps to be taken in arriving at any conclusion with certainty.",
-        "The necessity of continually re-examining and challenging findings. Part Ⅲ"
+        "The necessity of continually re-examining and challenging findings."
        ],
        "answer": "D",
        "analysis": ""
@@ -5740,7 +5740,7 @@ window.CET6_PAPERS = [
        "Alter our perceptions of ourselves.",
        "Compare various job opportunities.",
        "Look into newly emerging sectors",
-       "Exercise self-discipline consciously. Part IV"
+       "Exercise self-discipline consciously."
       ],
       "answer": "A",
       "analysis": ""
@@ -6097,7 +6097,7 @@ window.CET6_PAPERS = [
         "By coming to see how disruptive such problems have got to be.",
         "By realising that we all can do our own bit in such endeavours.",
         "By becoming aware that we are part of a bigger world.",
-        "By making joint efforts resolutely and persistently. Part Ⅲ"
+        "By making joint efforts resolutely and persistently."
        ],
        "answer": "C",
        "analysis": ""
@@ -6463,7 +6463,7 @@ window.CET6_PAPERS = [
        "Its grid infrastructure's capacityhas fallen behind its development of greenenergy",
        "Its overabundance of green energy has forced power plants to suspend operation during daytime.",
        "Its industrial south is used to running factories on conventional energy supplies",
-       "Its renewable energy supplies areunstable both at night and during the day PartIV"
+       "Its renewable energy supplies areunstable both at night and during the day"
       ],
       "answer": "A",
       "analysis": ""
@@ -6821,7 +6821,7 @@ window.CET6_PAPERS = [
         "The context of a bank balance.",
         "Britain's economy as a whole.",
         "The specific degree a student earns.",
-        "Britain's defective educational system. Part I"
+        "Britain's defective educational system."
        ],
        "answer": "",
        "analysis": ""
@@ -7175,7 +7175,7 @@ window.CET6_PAPERS = [
        "More people would recognise spiders'unique status in the ecosystem.",
        "People would show greater enthusiasm for spiders than for butterflies.",
        "There would be sufficient corridors for spiders to move along.",
-       "There would be more people appreciating spiders' splendour. Part IV"
+       "There would be more people appreciating spiders' splendour."
       ],
       "answer": "",
       "analysis": ""
@@ -7534,7 +7534,7 @@ window.CET6_PAPERS = [
         "Spreading exciting news around us far and wide.",
         "Vacuuming up depressing or enraging stories.",
         "Calculating dangerous risks to our survival.",
-        "Paying attention to negative information. Part Ⅲ"
+        "Paying attention to negative information."
        ],
        "answer": "D",
        "analysis": ""
@@ -7892,7 +7892,7 @@ window.CET6_PAPERS = [
        "It is characteristic of humans to be competitive.",
        "Americans are uniquely opposed to cooperation.",
        "Competition is relatively more prevalent in Western societies.",
-       "People's attitude towards competition is actually culture-bound. Part IV"
+       "People's attitude towards competition is actually culture-bound."
       ],
       "answer": "A",
       "analysis": ""
@@ -8250,7 +8250,7 @@ window.CET6_PAPERS = [
         "The context of a bank balance.",
         "Britain's economy as a whole.",
         "The specific degree a student earns.",
-        "Britain's defective educational system. Part I"
+        "Britain's defective educational system."
        ],
        "answer": "",
        "analysis": ""
@@ -8600,7 +8600,7 @@ window.CET6_PAPERS = [
        "Strike a balance between male and female editors.",
        "Increase women's employment in senior positions.",
        "Enlarge the body of female academics.",
-       "Implement overall structural reforms. Part IV"
+       "Implement overall structural reforms."
       ],
       "answer": "D",
       "analysis": ""
@@ -8958,7 +8958,7 @@ window.CET6_PAPERS = [
         "Allow employees to have a flexible work schedule.",
         "Encourage employees to be friends with colleagues.",
         "Help employees balance work and family responsibilities.",
-        "Organize activities to nourish friendships outside of work. Part III"
+        "Organize activities to nourish friendships outside of work."
        ],
        "answer": "A",
        "analysis": ""
@@ -9679,7 +9679,7 @@ window.CET6_PAPERS = [
         "Ho humans settled down on the Arabian Peninsula.",
         "When modern humans started to disperse out of Africa.",
         "What path modern humans took to migrate out of Africa.",
-        "Why fresh water is so important for human survival. Part III"
+        "Why fresh water is so important for human survival."
        ],
        "answer": "C",
        "analysis": ""
@@ -10387,7 +10387,7 @@ window.CET6_PAPERS = [
         "Allow employees to have a flexible work schedule.",
         "Encourage employees to be friends with colleagues.",
         "Help employees balance work and family responsibilities.",
-        "Organize activities to nourish friendships outside of work. Part III"
+        "Organize activities to nourish friendships outside of work."
        ],
        "answer": "A",
        "analysis": ""
@@ -11461,7 +11461,7 @@ window.CET6_PAPERS = [
        "Research methods are being updated.",
        "It is getting more and more intricate.",
        "It is attracting more public attention.",
-       "Remarkable progress is being made. Part IV Translation (30 minutes) Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2. 徐霞客是中国明代的著名地理学家。他花费了三十多年的时间游遍了大半个中国。他主要靠徒步 跋涉，寻访了许多荒远偏僻的地区。他把自己的见闻和考察结果详细记录下来，为后人留下了珍贵的 考察资料。他通过对许多河流的实地调查，纠正了文献中关于水源的错误。他还详细地描述了地形、 气候等因素对植物的影响，生动地描绘了各地的名胜古迹和风土人情。他的考察记录由后人整理成了 《徐霞客游记》，在国内外产生了广泛的影响。 9 ■ 2023年3 月六级真题（第一套）• 大学英语六级考试2023年3 月真题（第二套） Part I Writing (30 minutes) Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence People are now increasingly aware of the challenges in making a decision when faced with too many choices. You can make comments, cite examples or use your personal experiences to develop your essay. You should -write at least 150 words but no more than 200 words. Part IV Translation （30 minutes） Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2. 郑和是中国历史上最杰出的航海家，在航海、外交、军事等诸多领域都表现出非凡的智慧和卓越 的才能。他曾七次率领庞大的船队远航，访问了西太平洋和印度洋的许多国家和地区，加深了中国同 东南亚、东非的相互了解。 郑和下西洋对中外的经济和文化交流起到了十分积极的推进作用，也为维护区域和平做出了巨大 贡献。为了永远铭记郑和及其丰功伟绩，7 月1 1 日，即郑和首次率船队远航启程的日子，被定为中国 的航海节。 • 2023年3 月六级真题（第二套）• 大学英语六级考试2023年3 月真题（第三套） Part I Writing (30 minutes) Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “People are now increasingly aware of the \"digital gap' or challenges the elderly face in a digital world.\" You can make comments, give explanations, or cite examples to develop your essay. You should write at least 150 words but no more than 200 words. Part IV"
+       "Remarkable progress is being made."
       ],
       "answer": "",
       "analysis": ""
@@ -13987,7 +13987,7 @@ window.CET6_PAPERS = [
         "Sociable people were immune to all distractions.",
         "Shy quiet people were most adversely impacted.",
         "Less outgoing people were more affected by silence",
-        "Confident people were unaffected by high-arousal music 2022年9月英语六级真题第1套第3页共11页一 Part III"
+        "Confident people were unaffected by high-arousal music 2022年9月英语六级真题第1套第3页共11页一"
        ],
        "answer": "B",
        "analysis": ""
@@ -14349,7 +14349,7 @@ window.CET6_PAPERS = [
        "Show interest in local customs and lifestyles.",
        "Seek possibilities to invest in local companies.",
        "Use the services provided by local businesses.",
-       "Give favorable comments about their services. Part IV Translation (30 minutes) Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2. 贴叠坚(Spring Festival couplets) 是中国人欢度春节的一个重要习俗。春联由一对诗句 和四字横把(horizontal scroll) 组成，诗句和横批用金色或黑色写在红纸上，红色代表幸运， 全色代表财富。春联贴在大门左右两侧和门框上方。春联的诗句体现中国传统诗词的特点， 两句诗的字数相同、 内容相关。横批凸显春联的主题，更是锦上添花。春联以简洁的文字 描绘生动的形象，抒发美好的愿望。当家家户户贴春联时，人们就会意识到春节已经正式拉 开序幕。 2022年9月英语六级真题第1套第 11页共11页一 2022年09月大学英语六级考试真题（第2套） Part I Writing (30 minutes) Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Today more and more people begin to realize the pleasures and joys of real-world social interaction.\" You can make comments, cite examples or use your personal experiences to develop your essay. You should write at leastJJ.Q_words but no more than 2.QQ_words. Part IV Translation (30 minutes) Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2. 自古以来，印章在中国就是身份的凭证和权力的象征。印章不仅具有实用性， 而且也 是一种艺木形式，是一l1集书法与雕刻于一体的古老艺木， 经常被看作与书画并列的独立 艺木品。印章从材料的选择、制作的工艺到字体的设计，都具有极其丰富的美学表现。其 他国家的艺术家通常在其绘画作品上签名， 而中国艺木家则往往在其书画作品上盖上印章 代替签名。这样，印章也就成为作品的组成部分，是体现作品独特性的一种方式。 2022年6月英语六级真题第2套第1页共1页 2022年09月大学英语六级考试真题（第3套） Part I Writing (30 minutes) Directions: For this p a rt, you are allowed 30 minutes to write an essay that begins with the sentence \"It is now widely accepted that mutual trust and openness is the key to promoting cooperation.\" You can make comments,cite examples or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words Part IV"
+       "Give favorable comments about their services."
       ],
       "answer": "C",
       "analysis": ""
@@ -14708,7 +14708,7 @@ window.CET6_PAPERS = [
         "They do not resist novel lifestyles.",
         "They do not try to keep up with others.",
         "They do not care what they have acquired.",
-        "They do not pressure themselves to get rich. 2022年6 月英语六级真题第1 套第3 页共1 0 页b y :新一文化 Part III"
+        "They do not pressure themselves to get rich. 2022年6 月英语六级真题第1 套第3 页共1 0 页b y :新一文化"
        ],
        "answer": "D",
        "analysis": ""
@@ -15058,7 +15058,7 @@ window.CET6_PAPERS = [
        "Explain complex concepts scientifically.",
        "Make appropriate use of scientific terms.",
        "Take courses in public speaking.",
-       "Develop communication skills. Part IV"
+       "Develop communication skills."
       ],
       "answer": "D",
       "analysis": ""
@@ -15417,7 +15417,7 @@ window.CET6_PAPERS = [
         "They do not resist novel lifestyles.",
         "They do not try to keep up with others.",
         "They do not care what they have acquired.",
-        "They do not pressure themselves to get rich. 2022年6 月英语六级真题第1 套第3 页共1 0 页b y :新一文化 Part III"
+        "They do not pressure themselves to get rich. 2022年6 月英语六级真题第1 套第3 页共1 0 页b y :新一文化"
        ],
        "answer": "D",
        "analysis": ""
@@ -15767,7 +15767,7 @@ window.CET6_PAPERS = [
        "Multiple perspectives stimulate people's interest in exploring the unknown.",
        "Individuals can enhance their overall capabilities by interacting with others.",
        "Individuals should think freely to break from the restrictions of common sense.",
-       "Collaborative efforts can overcome individuals limitations in scientific inquiry. Part IV"
+       "Collaborative efforts can overcome individuals limitations in scientific inquiry."
       ],
       "answer": "D",
       "analysis": ""
@@ -16125,7 +16125,7 @@ window.CET6_PAPERS = [
         "Ability to shoulder new responsibilities.",
         "Experience of performing multiple roles.",
         "Readiness to work to flexible schedules.",
-        "Skills to communicate with colleagues. Part III"
+        "Skills to communicate with colleagues."
        ],
        "answer": "A",
        "analysis": ""
@@ -16479,7 +16479,7 @@ window.CET6_PAPERS = [
        "Take measures to lower the cost of food products.",
        "Exercise caution about the use of absence claims.",
        "Welcome new innovations in food processing.",
-       "Promote efficiency and increase food variety. Part Ⅳ"
+       "Promote efficiency and increase food variety."
       ],
       "answer": "B",
       "analysis": ""
@@ -16837,7 +16837,7 @@ window.CET6_PAPERS = [
         "Rapid transition to become a food exporter.",
         "Substantial funding in agricultural research",
         "Quick rise to become a leading grain producer.",
-        "Assumption of humanitarian responsibilities. Part III"
+        "Assumption of humanitarian responsibilities."
        ],
        "answer": "B",
        "analysis": ""
@@ -17203,7 +17203,7 @@ window.CET6_PAPERS = [
        "There is sufficient reason to generalize about a country’s population.",
        "The majority of people are still constrained by their national identity.",
        "It is arguable that the country should be regarded as the unit of authority.",
-       "Nationality is less useful than socio-economic status as an indicator of one’s values. Part Ⅳ"
+       "Nationality is less useful than socio-economic status as an indicator of one’s values."
       ],
       "answer": "D",
       "analysis": ""
@@ -19698,7 +19698,7 @@ window.CET6_PAPERS = [
         "Teenagers are much more sensitive.",
         "Teenagers are much more sentimental.",
         "Teenagers’ memories are more lasting.",
-        "Teenagers’ emotions are more intense. Part I["
+        "Teenagers’ emotions are more intense."
        ],
        "answer": "",
        "analysis": ""
@@ -20064,7 +20064,7 @@ window.CET6_PAPERS = [
        "Focus entirely on culturally-based entities rather than genetically-based ones.",
        "Place more stress on animal traditions than on their physical conservation.",
        "Conserve animal species in a novel and all-round way.",
-       "Explore the cultures of species , before they vanish. Part IV"
+       "Explore the cultures of species , before they vanish."
       ],
       "answer": "C",
       "analysis": ""
@@ -21131,7 +21131,7 @@ window.CET6_PAPERS = [
         "Teenagers are much more sensitive.",
         "Teenagers are much more sentimental.",
         "Teenagers’ memories are more lasting.",
-        "Teenagers’ emotions are more intense. Part I["
+        "Teenagers’ emotions are more intense."
        ],
        "answer": "",
        "analysis": ""
@@ -21522,7 +21522,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "Directions: For this part,you are alowed 30 minutes to write an essay on the saging Wealth of the mindistheonlytruewealth.Youshouldwriteatleast150wordsbutnomorethan 200 words. Part ⅡI",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the saying \"Wealth of the mind is the only true wealth.\" You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -22201,7 +22201,7 @@ window.CET6_PAPERS = [
        "They give farmers going organic a big competitive edge.",
        "",
        "Organic farming costs more than conventional farming.",
-       "Organic farming does long-term good to the ecosystem. Part IV"
+       "Organic farming does long-term good to the ecosystem."
       ],
       "answer": "",
       "analysis": ""
@@ -22227,7 +22227,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "Directions: For this part,you are allowed 30 minutes to write an essay on the saying What isworth doingisworthdoing well.You should write at least150 words but no more than200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay on the saying \"What is worth doing is worth doing well.\" You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -22881,7 +22881,7 @@ window.CET6_PAPERS = [
       "stem": "What does the Australian government plan to do according to Tony Burke?",
       "options": [
        "Make a new proposal to protect the Coral Sea.",
-       "）Revise its conservation plan owing to criticisms.",
+       "Revise its conservation plan owing to criticisms.",
        "Upgrade the established reserves to protect marine life.",
        "Complete the series of marine reserves around its coast."
       ],
@@ -22919,7 +22919,7 @@ window.CET6_PAPERS = [
        "It will do more harm than good to the environment.",
        "Itwill adversely affectAustralia'sfishing industry.",
        "Itwillprotectregions that actuallyrequire littleprotection.",
-       "It willwin little supportfrom environmental organisations. PartIV"
+       "It willwin little supportfrom environmental organisations."
       ],
       "answer": "",
       "analysis": ""
@@ -23278,7 +23278,7 @@ window.CET6_PAPERS = [
         "Leave their younger generations alone.",
         "Avoid being a burden to their children.",
         "Stay healthy by engaging in joyful activities.",
-        "View things from their children\" s perspective. Part Ⅲ"
+        "View things from their children\" s perspective."
        ],
        "answer": "",
        "analysis": ""
@@ -23636,7 +23636,7 @@ window.CET6_PAPERS = [
        "Effective protection of animal habitats.",
        "Strict control over urban development.",
        "Coordinated efforts of hunters and environmentalists.",
-       "A compromise between development and animal protection. Part Ⅳ"
+       "A compromise between development and animal protection."
       ],
       "answer": "C",
       "analysis": ""
@@ -23994,7 +23994,7 @@ window.CET6_PAPERS = [
         "It may cause lots of arguments in a team.",
         "It may prevent making a timely decision.",
         "It may give rise to a lot of unnecessary expenses.",
-        "It may deprive a team of business opportunities. Part III"
+        "It may deprive a team of business opportunities."
        ],
        "answer": "",
        "analysis": ""
@@ -24352,7 +24352,7 @@ window.CET6_PAPERS = [
        "The king penguins there are reluctant to leave for new breeding grounds.",
        "Its conversation is key to the sustainable propagation of Antarctic species.",
        "It is most likely to become the ultimate retreat for species like the king penguin.",
-       "Only a few of its islands can serve as huge breeding grounds for king penguins. Part IV"
+       "Only a few of its islands can serve as huge breeding grounds for king penguins."
       ],
       "answer": "D",
       "analysis": ""
@@ -24710,7 +24710,7 @@ window.CET6_PAPERS = [
         "Tourism industry in Berlin suffers.",
         "All kinds of equipment gets rusted.",
         "Huge maintenance costs accumulate.",
-        "Complaints by local residents increase. Part III"
+        "Complaints by local residents increase."
        ],
        "answer": "",
        "analysis": ""
@@ -25076,7 +25076,7 @@ window.CET6_PAPERS = [
        "A coordinator in policy discussions.",
        "An authority on big data analysis.",
        "A provider of the needed expertise.",
-       "An initiator of marine sanctuaries. Part IV"
+       "An initiator of marine sanctuaries."
       ],
       "answer": "C",
       "analysis": ""
@@ -25434,7 +25434,7 @@ window.CET6_PAPERS = [
         "It may cause lots of arguments in a team.",
         "It may prevent making a timely decision.",
         "It may give rise to a lot of unnecessary expenses.",
-        "It may deprive a team of business opportunities. Part III"
+        "It may deprive a team of business opportunities."
        ],
        "answer": "B",
        "analysis": ""
@@ -25780,7 +25780,7 @@ window.CET6_PAPERS = [
        "Whether it will occur remains to be seen.",
        "How it will arrive is too early to predict.",
        "Its occurrence is just a matter of time.",
-       "It keeps haunting Cascadia residents. Part IV"
+       "It keeps haunting Cascadia residents."
       ],
       "answer": "C",
       "analysis": ""
@@ -26137,7 +26137,7 @@ window.CET6_PAPERS = [
         "Their genetic makeup began to change.",
         "Their communities began to grow steadily.",
         "Their children began to mix with each other.",
-        "Their pace of evolution began to quicken. Part Ⅲ"
+        "Their pace of evolution began to quicken."
        ],
        "answer": "A",
        "analysis": ""
@@ -26495,7 +26495,7 @@ window.CET6_PAPERS = [
        "By constantly outsmarting computers.",
        "By adopting a long-term perspective.",
        "By rationally compromising with AI.",
-       "By providing value with our creativity. Part Ⅳ"
+       "By providing value with our creativity."
       ],
       "answer": "D",
       "analysis": ""
@@ -26854,7 +26854,7 @@ window.CET6_PAPERS = [
         "It has made remarkable progress in the past few decades.",
         "It has not yet explored the cross-cultural aspect of sleep.",
         "It has not yet produced anything conclusive.",
-        "It has attached attention all over the world. Part Ⅲ"
+        "It has attached attention all over the world."
        ],
        "answer": "B",
        "analysis": ""
@@ -27220,7 +27220,7 @@ window.CET6_PAPERS = [
        "Recycle used space vehicles before they turn into debris.",
        "Develop technology to address the space debris problem.",
        "Limit the amount of debris entering space.",
-       "Cooperate closely to retrieve space debris. Part Ⅳ"
+       "Cooperate closely to retrieve space debris."
       ],
       "answer": "B",
       "analysis": ""
@@ -27578,7 +27578,7 @@ window.CET6_PAPERS = [
         "Their genetic makeup began to change.",
         "Their communities began to grow steadily.",
         "Their children began to mix with each other.",
-        "Their pace of evolution began to quicken. Part Ⅲ"
+        "Their pace of evolution began to quicken."
        ],
        "answer": "A",
        "analysis": ""
@@ -27944,7 +27944,7 @@ window.CET6_PAPERS = [
        "Most of them are interested in using the Sentab.",
        "They are quite at ease with high-tech products.",
        "They have much in common with seniors elsewhere.",
-       "Most of them enjoy a longer life than average people. Part Ⅳ"
+       "Most of them enjoy a longer life than average people."
       ],
       "answer": "B",
       "analysis": ""
@@ -28302,7 +28302,7 @@ window.CET6_PAPERS = [
         "They are unable to pay for health services.",
         "They have long been discriminated against.",
         "They are vulnerable to illnesses and diseases.",
-        "They have contributed a great deal to society. Part III"
+        "They have contributed a great deal to society."
        ],
        "answer": "B",
        "analysis": ""
@@ -28660,7 +28660,7 @@ window.CET6_PAPERS = [
        "They are going through a period of painful transition.",
        "They are increasingly focused on real-life situations.",
        "They are conducted in a more rigorous manner.",
-       "They are mainly targeted towards undergraduates. Part IV"
+       "They are mainly targeted towards undergraduates."
       ],
       "answer": "",
       "analysis": ""
@@ -29019,7 +29019,7 @@ window.CET6_PAPERS = [
         "Reduce the administrative costs.",
         "Adopt effective business models.",
         "Hire part-time employees only.",
-        "Make use of the latest technology. Part III"
+        "Make use of the latest technology."
        ],
        "answer": "C",
        "analysis": ""
@@ -29385,7 +29385,7 @@ window.CET6_PAPERS = [
        "Doctors and surgeons will soon be laid off.",
        "The robotics industry will soon take off.",
        "Robots will not make nurses redundant.",
-       "Collaboration will not replace competition. Part IV Translation (30 minutes) Directions: For this part, you are allowed 30 minutes to translate a passage from Chinese into English. You should write your answer on Answer Sheet 2. 中国越来越重视公共图书馆，并鼓励人们充分加以利用。新近公布的统计数字表明，中国的公共图书馆数量在 逐年增长。许多图书馆通过翻新和扩建，为读者创造了更为安静、舒适的环境。大型公共图书馆不仅提供种类繁多 的参考资料，而且定期举办讲座、展览等活动。近年来，也出现了许多数字图书馆，从而节省了存放图书所需的空 间。一些图书馆还推出了自助服务系统，使读者借书还书更加方便，进一步满足了读者的需求。"
+       "Collaboration will not replace competition."
       ],
       "answer": "",
       "analysis": ""
@@ -29743,7 +29743,7 @@ window.CET6_PAPERS = [
         "They are unable to pay for health services.",
         "They have long been discriminated against.",
         "They are vulnerable to illnesses and diseases.",
-        "They have contributed a great deal to society. Part III"
+        "They have contributed a great deal to society."
        ],
        "answer": "B",
        "analysis": ""
@@ -30105,7 +30105,7 @@ window.CET6_PAPERS = [
        "Give training to science journalists.",
        "Stimulate public interest in science.",
        "Seek timely assistance from the media.",
-       "Improve their communication skills. Part IV"
+       "Improve their communication skills."
       ],
       "answer": "",
       "analysis": ""
@@ -30463,7 +30463,7 @@ window.CET6_PAPERS = [
         "They enjoy making friends.",
         "They tend to be well adjusted.",
         "They are least likely to take initiative.",
-        "They usually have successful marriages. Part III"
+        "They usually have successful marriages."
        ],
        "answer": "B",
        "analysis": ""
@@ -30825,7 +30825,7 @@ window.CET6_PAPERS = [
        "It is vital for one to reach the goal desired.",
        "It is likely to entail serious consequences.",
        "It will enable people to be more creative.",
-       "It will more often than not end in regret. Part IV"
+       "It will more often than not end in regret."
       ],
       "answer": "A",
       "analysis": ""
@@ -31184,7 +31184,7 @@ window.CET6_PAPERS = [
         "It carried many more advertisements.",
         "George Grune joined it as an ad salesman.",
         "Several hundred of its employees got fired.",
-        "Its subscriptions increased considerably. Part III"
+        "Its subscriptions increased considerably."
        ],
        "answer": "C",
        "analysis": ""
@@ -31534,7 +31534,7 @@ window.CET6_PAPERS = [
        "Students should think care fully whether to go to college",
        "Taxpayers should only finance the most gifted students.",
        "The worth of a college education is open to debate.",
-       "College students should fund their own education.. Part I"
+       "College students should fund their own education.."
       ],
       "answer": "D",
       "analysis": ""
@@ -31892,7 +31892,7 @@ window.CET6_PAPERS = [
         "They enjoy making friends.",
         "They tend to be well adjusted.",
         "They are least likely to take initiative.",
-        "They usually have successful marriages. Part III"
+        "They usually have successful marriages."
        ],
        "answer": "B",
        "analysis": ""
@@ -32246,7 +32246,7 @@ window.CET6_PAPERS = [
        "It is better to make plans before taking photos.",
        "Mental photos can be as beautiful as snapshots.",
        "Photographers can derive great joy from the click of the camera.",
-       "Even the very thought of taking a photo can have a positive effect. Part IV"
+       "Even the very thought of taking a photo can have a positive effect."
       ],
       "answer": "D",
       "analysis": ""
@@ -32604,7 +32604,7 @@ window.CET6_PAPERS = [
         "They care much about their health.",
         "They eat foods with little fat.",
         "They use little oil in cooking.",
-        "They have lower mortality rates. Part III"
+        "They have lower mortality rates."
        ],
        "answer": "D",
        "analysis": ""
@@ -32970,7 +32970,7 @@ window.CET6_PAPERS = [
        "Schedule our time properly for efficiency.",
        "Plan our weekends in a meaningful way.",
        "Plan time to relax however busy we are.",
-       "Avoid appearing busy when we are not. Part IV"
+       "Avoid appearing busy when we are not."
       ],
       "answer": "C",
       "analysis": ""
@@ -33329,7 +33329,7 @@ window.CET6_PAPERS = [
         "Tell their children to treat medicines with respect.",
         "Keep medicines out of the reach of their children.",
         "Make sure their children use quality medicines.",
-        "Ask their children to use legitimate medicines. Part III"
+        "Ask their children to use legitimate medicines."
        ],
        "answer": "A",
        "analysis": ""
@@ -33695,7 +33695,7 @@ window.CET6_PAPERS = [
        "It is feasible with a connection to the internet.",
        "It will thrive in smart buildings, cities and homes.",
        "It is still a distant utopian dream for ordinary workers.",
-       "It will deliver tangible benefits to both boss and worker. Part IV"
+       "It will deliver tangible benefits to both boss and worker."
       ],
       "answer": "A",
       "analysis": ""
@@ -34053,7 +34053,7 @@ window.CET6_PAPERS = [
         "They care much about their health.",
         "They eat foods with little fat.",
         "They use little oil in cooking.",
-        "They have lower mortality rates. Part III"
+        "They have lower mortality rates."
        ],
        "answer": "D",
        "analysis": ""
@@ -34419,7 +34419,7 @@ window.CET6_PAPERS = [
        "More chances for promotion.",
        "Healthier living environment.",
        "Greater cultural diversity.",
-       "Better job opportunities. Part IV"
+       "Better job opportunities."
       ],
       "answer": "D",
       "analysis": ""
@@ -34776,7 +34776,7 @@ window.CET6_PAPERS = [
         "They have no access to health care, let alone entertainment or recreation.",
         "Their income is less than 50% of the national average family income.",
         "They work extra hours to have their basic needs met.",
-        "Their children cannot afford to go to private schools. Part Ⅲ"
+        "Their children cannot afford to go to private schools."
        ],
        "answer": "B",
        "analysis": ""
@@ -35143,7 +35143,7 @@ window.CET6_PAPERS = [
        "The potential harm to the ecosystem.",
        "The genetic change in the stork species.",
        "The spread of epidemics to their homeland.",
-       "The damaging effect on bio-diversity. Part IV"
+       "The damaging effect on bio-diversity."
       ],
       "answer": "A",
       "analysis": ""
@@ -35502,7 +35502,7 @@ window.CET6_PAPERS = [
         "It is beginning to attract postgraduates’ attention.",
         "It is neglected in many of the developing countries.",
         "It is becoming a subject of interdisciplinary research.",
-        "It is essential to the well being of all species on earth. Part Ⅲ"
+        "It is essential to the well being of all species on earth."
        ],
        "answer": "D",
        "analysis": ""
@@ -35868,7 +35868,7 @@ window.CET6_PAPERS = [
        "There appeared more and more Roman-style buildings.",
        "Many aristocrats began to move into Roman-style villas.",
        "Aristocrats’ country houses all had Roman-style gardens.",
-       "Italian architects were hired to design houses and gardens. Part IV"
+       "Italian architects were hired to design houses and gardens."
       ],
       "answer": "A",
       "analysis": ""
@@ -36226,7 +36226,7 @@ window.CET6_PAPERS = [
         "They have no access to health care, let alone entertainment or recreation.",
         "Their income is less than 50% of the national average family income.",
         "They work extra hours to have their basic needs met.",
-        "Their children cannot afford to go to private schools. Part Ⅲ"
+        "Their children cannot afford to go to private schools."
        ],
        "answer": "B",
        "analysis": ""
@@ -36592,7 +36592,7 @@ window.CET6_PAPERS = [
        "Sales dropped sharply in its physical stores.",
        "Its retail sales exceeded those of T.J. Maxx.",
        "It helped Bluemercury establish its position worldwide.",
-       "It filled its stores with abundant supply of merchandise. Part IV"
+       "It filled its stores with abundant supply of merchandise."
       ],
       "answer": "A",
       "analysis": ""
@@ -36949,7 +36949,7 @@ window.CET6_PAPERS = [
         "Cooperation with big companies.",
         "Sharing of costs with each other.",
         "Recruiting more qualified staff.",
-        "In-service training of IT personnel. Part III"
+        "In-service training of IT personnel."
        ],
        "answer": "B",
        "analysis": ""
@@ -37307,7 +37307,7 @@ window.CET6_PAPERS = [
        "Clinging to racism prolongs inequity and discrimination.",
        "Physiological disparities are quite striking among races.",
        "Doing away with racial discrimination is challenging.",
-       "Racial terms are still useful in certain fields of study. Part IV"
+       "Racial terms are still useful in certain fields of study."
       ],
       "answer": "D",
       "analysis": ""
@@ -37665,7 +37665,7 @@ window.CET6_PAPERS = [
         "Do what they advocate in public.",
         "Always place kids' interest first.",
         "Pay attention to their image before children.",
-        "Message positive behaviors at all times. Part III"
+        "Message positive behaviors at all times."
        ],
        "answer": "D",
        "analysis": ""
@@ -38031,7 +38031,7 @@ window.CET6_PAPERS = [
        "It is natural for students to make complaints about university education.",
        "Few students are willing to bear the burden of debt incurred at university.",
        "University education is becoming attractive to students who can afford it.",
-       "The prestige of the university influences employers' recruitment decisions. Part IV"
+       "The prestige of the university influences employers' recruitment decisions."
       ],
       "answer": "D",
       "analysis": ""
@@ -38389,7 +38389,7 @@ window.CET6_PAPERS = [
         "Cooperation with big companies.",
         "Sharing of costs with each other.",
         "Recruiting more qualified staff.",
-        "In-service training of IT personnel. Part III"
+        "In-service training of IT personnel."
        ],
        "answer": "B",
        "analysis": ""
@@ -38743,7 +38743,7 @@ window.CET6_PAPERS = [
        "It offers a new treatment for psychological problems among teenagers.",
        "It provides new early-warning signals for identifying teens in trouble.",
        "It may have found an ideal way to handle teenagers with behavioral problems.",
-       "It sheds new light on how unhealthy behaviors trigger mental health problems. Part IV"
+       "It sheds new light on how unhealthy behaviors trigger mental health problems."
       ],
       "answer": "B",
       "analysis": ""
@@ -39454,7 +39454,7 @@ window.CET6_PAPERS = [
        "It protects incompetent teachers at the expense of students.",
        "It underestimates students5 ability to tell good teachers from poor ones.",
        "It makes students feel that they are discriminated against in many ways.",
-       "It totally ignores students' initiative in the learning process. Part IV"
+       "It totally ignores students' initiative in the learning process."
       ],
       "answer": "A",
       "analysis": ""
@@ -39812,7 +39812,7 @@ window.CET6_PAPERS = [
         "Self-control can be improved through education.",
         "Self-control can improve one's financial situation.",
         "Self-control problems may be detected early in children.",
-        "Self-control problems will diminish as one grows up. Part III"
+        "Self-control problems will diminish as one grows up."
        ],
        "answer": "A",
        "analysis": ""
@@ -40178,7 +40178,7 @@ window.CET6_PAPERS = [
        "It represents the rapid technological advance in people's daily life.",
        "Many of its central features are no different from those of the 1920s.",
        "It has been transformed beyond recognition.",
-       "Many of its functions have changed greatly. Part IV"
+       "Many of its functions have changed greatly."
       ],
       "answer": "B",
       "analysis": ""
@@ -40902,7 +40902,7 @@ window.CET6_PAPERS = [
        "To testify to the experts, analysis of America's problems.",
        "To offer a feasible solution to the structural unemployment.",
        "To show the urgent need for the government to take action.",
-       "To alert American workers to the urgency for adaptation. Part IV"
+       "To alert American workers to the urgency for adaptation."
       ],
       "answer": "C",
       "analysis": ""
