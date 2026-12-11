@@ -496,7 +496,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "I",
-     "text": "Many people continue to think that avoiding meat as infrequently as once a week will make a significant difference to the climate.But according to one recent study，even if Americans eliminatedall animalproteinfrom their diets,.theywouldreducegreenhousegasemissions by only 2.6percent.According to our research at the University of California,Davis,if the practice of Meatless Monday were 'tobe adopted by all Americans,we'd see a reduction.of only 0.5 percent. 6.3"
+     "text": "Many people continue to think that avoiding meat as infrequently as once a week will make a significant difference to the climate.But according to one recent study，even if Americans eliminatedall animalproteinfrom their diets,.theywouldreducegreenhousegasemissions by only 2.6percent.According to our research at the University of California,Davis,if the practice of Meatless Monday were 'tobe adopted by all Americans,we'd see a reduction.of only 0.5 percent."
     },
     {
      "letter": "J",
@@ -520,7 +520,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "O",
-     "text": "Climate change demands urgent attention,and'thelivestock industryhas a large overall environmental footprint that affects air,water and land.These,combined with a rapidly rising world population，give us plenty of compelling reasons to continue to work for greater efficienciesin animal agriculture.I believethe place tostart iswith science-basedfacts. 6.4"
+     "text": "Climate change demands urgent attention,and'thelivestock industryhas a large overall environmental footprint that affects air,water and land.These,combined with a rapidly rising world population，give us plenty of compelling reasons to continue to work for greater efficienciesin animal agriculture.I believethe place tostart iswith science-basedfacts."
     }
    ],
    "questions": [
@@ -4093,7 +4093,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "E",
-     "text": "Forgotten crops hold key answers. By investing in neglected local plants, countries can reduce their reliance on imported crops and their carbon-heavy supply chains. Bringing back the variety of crops humans once ate also boosts food security at a time warming climates threaten existing crops. On top of that forgotten crops are among the most climate-resilient (具有气候韧'性 的)and nutritious, argues Azam-Ali. His summary is plain： 44Dietary diversification is critical to the future of humanity. n"
+     "text": "Forgotten crops hold key answers. By investing in neglected local plants, countries can reduce their reliance on imported crops and their carbon-heavy supply chains. Bringing back the variety of crops humans once ate also boosts food security at a time warming climates threaten existing crops. On top of that forgotten crops are among the most climate-resilient (具有气候韧'性 的)and nutritious, argues Azam-Ali. His summary is plain： 44Dietary diversification is critical to the future of humanity."
     },
     {
      "letter": "F",
@@ -11994,7 +11994,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "K",
-     "text": "The orchestra also continues to offer $ 25 annual memberships to Philadelphia students, who can buy rush tickets to every concert on the schedule. \"Students line up for the concerts they want, and we get roughly 300 or 350 kids a night coming to these. They take any of the open seats available, 5 minutes before the concert starts,w Vulgamore said. \"It's like the running of the bulls, that energy when the doors open.w"
+     "text": "The orchestra also continues to offer $ 25 annual memberships to Philadelphia students, who can buy rush tickets to every concert on the schedule. \"Students line up for the concerts they want, and we get roughly 300 or 350 kids a night coming to these. They take any of the open seats available, 5 minutes before the concert starts,w Vulgamore said. \"It's like the running of the bulls, that energy when the doors open."
     },
     {
      "letter": "L",
@@ -12006,7 +12006,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "N",
-     "text": "Back in February, Terauds wrote on his blog about how going to classical performances can be intimidating. Certain people “think they have to dress up,“ he wrote. \"They think they have to know something about the music before they go. And, Fm sure, sitting in a seat, trembling in fear that this might be the wrong time to applaud, is also one of the factors. w"
+     "text": "Back in February, Terauds wrote on his blog about how going to classical performances can be intimidating. Certain people “think they have to dress up,“ he wrote. \"They think they have to know something about the music before they go. And, Fm sure, sitting in a seat, trembling in fear that this might be the wrong time to applaud, is also one of the factors."
     },
     {
      "letter": "O",
@@ -12133,7 +12133,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "Scientists have created by accident an enzyme ( 酶) that breaks down plastic drinks bottles. The breakthrough could help solve the global plastic pollution crisis by enabling for the first time the full recycling of bottles. The new research was spurred by the discovery in 2016 of the first bacterium that had naturally evolved to eat plastic at a waste dump in Japan. Scientists have now revealed the detailed structure of the crucial enzyme produced by the bug. An international team then adjusted the enzyme to see how it had evolved, but tests showed they had accidentally made the molecule even better at breaking down the plastic used for drinks bottles. \"What actually turned out was we improved the enzyme, which was a bit of a shock,“ said head researcher Prof. McGeehan, at the University of Portsmouth, UK. Currently, the enzyme takes a few days to start breaking down the plastic, far faster than the centuries it takes in the oceans, but the researchers are optimistic this can be speeded up even further and become a viable large-scale process. “What we are hoping to do is use this enzyme to turn this plastic back into its original components, so we can literally recycle it back to plastic,“ said McGeehan. \"It means we won't need to dig up any more oil and, fundamentally, it should reduce the amount of plastic in the environment.n About 1 million plastic bottles are sold each minute around the globe and, with just 14% recycled, many end up in the oceans where they have polluted even the remotest parts, harming marine life and potentially people who eat seafood. wPlastic is incredibly resistant to degradation, said McGeehan. \"It is one of these wonder materials that has been made a little bit too well. Currently those bottles that are recycled can only be turned into opaque fibres for clothing or carpets, while the new enzyme indicates a way to recycle old clear plastic bottles back into new clear plastic bottles. “You are always up against the fact oil is cheap, so plastic is cheap,“ said McGeehan. \"It is so easy for manufacturers to generate more of that stuff, rather than even try to recycle, but I believe there is a public interest here： perception is changing so much that companies are starting to look at how they can properly recycle these bottles.w Prof. Adisa Azapagic, at the University of Manchester in the UK, agreed the enzyme could be useful but added： ”A full life-cycle assessment would be needed to ensure that the technology does not solve one environmental problem- waste- at the expense of others, including additional greenhouse gas emissions.w",
+    "passage": "Scientists have created by accident an enzyme ( 酶) that breaks down plastic drinks bottles. The breakthrough could help solve the global plastic pollution crisis by enabling for the first time the full recycling of bottles. The new research was spurred by the discovery in 2016 of the first bacterium that had naturally evolved to eat plastic at a waste dump in Japan. Scientists have now revealed the detailed structure of the crucial enzyme produced by the bug. An international team then adjusted the enzyme to see how it had evolved, but tests showed they had accidentally made the molecule even better at breaking down the plastic used for drinks bottles. \"What actually turned out was we improved the enzyme, which was a bit of a shock,“ said head researcher Prof. McGeehan, at the University of Portsmouth, UK. Currently, the enzyme takes a few days to start breaking down the plastic, far faster than the centuries it takes in the oceans, but the researchers are optimistic this can be speeded up even further and become a viable large-scale process. “What we are hoping to do is use this enzyme to turn this plastic back into its original components, so we can literally recycle it back to plastic,“ said McGeehan. \"It means we won't need to dig up any more oil and, fundamentally, it should reduce the amount of plastic in the environment.n About 1 million plastic bottles are sold each minute around the globe and, with just 14% recycled, many end up in the oceans where they have polluted even the remotest parts, harming marine life and potentially people who eat seafood. wPlastic is incredibly resistant to degradation, said McGeehan. \"It is one of these wonder materials that has been made a little bit too well. Currently those bottles that are recycled can only be turned into opaque fibres for clothing or carpets, while the new enzyme indicates a way to recycle old clear plastic bottles back into new clear plastic bottles. “You are always up against the fact oil is cheap, so plastic is cheap,“ said McGeehan. \"It is so easy for manufacturers to generate more of that stuff, rather than even try to recycle, but I believe there is a public interest here： perception is changing so much that companies are starting to look at how they can properly recycle these bottles.w Prof. Adisa Azapagic, at the University of Manchester in the UK, agreed the enzyme could be useful but added： ”A full life-cycle assessment would be needed to ensure that the technology does not solve one environmental problem- waste- at the expense of others, including additional greenhouse gas emissions.",
     "questions": [
      {
       "no": 51,
@@ -12215,7 +12215,7 @@ window.CET6_PAPERS = [
  },
  {
   "writing": {
-   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence u In an era o f information explosion, it is vitally important to develop the ability to think critically and make rational choices. M You can make statements, give reasons, or cite examples to develop your essay. You should write at least 150 words but no more than 200 words.",
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"In an era of information explosion, it is vitally important to develop the ability to think critically and make rational choices.\" You can make statements, give reasons, or cite examples to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
   },
   "listening": {
@@ -12698,11 +12698,11 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "F",
-     "text": "Although the children's reactions were somewhat expected, the new study did contain an unexpected finding： Many of the surveyed children revealed that their parents also expressed fear or disgust of the same animals. In fact these parental emotions were strong enough to overwhelm any positive experiences the children might have gained from direct experiences in nature. As Soga and his coauthors wrote in their paper, “Our results suggest that there is likely a feedback loop in which an increase in people who have negative attitudes towards nature in one generation will lead to a further increase in people with similar attitudes in the next generation.v"
+     "text": "Although the children's reactions were somewhat expected, the new study did contain an unexpected finding： Many of the surveyed children revealed that their parents also expressed fear or disgust of the same animals. In fact these parental emotions were strong enough to overwhelm any positive experiences the children might have gained from direct experiences in nature. As Soga and his coauthors wrote in their paper, “Our results suggest that there is likely a feedback loop in which an increase in people who have negative attitudes towards nature in one generation will lead to a further increase in people with similar attitudes in the next generation."
     },
     {
      "letter": "G",
-     "text": "And that's possibly the greater threat posed by extinction of experience. Soga suggests the generational loss- a condition previously dubbed environmental generational amnesia (遗忘)- could chip away at our societal ability to preserve what we're losing. \"I believe that increased biophobia is a major, but invisible, threat to global biodiversity,v Soga says. \"As the number of children who have biophobia increases, public interest and support for biodiversity conservation will gradually decline. Although many conservation biologists still consider that preventing the loss of wildlife habitat is the most important way to conserve biodiversity, I think preventing increased biophobia is also important for conservation.w"
+     "text": "And that's possibly the greater threat posed by extinction of experience. Soga suggests the generational loss- a condition previously dubbed environmental generational amnesia (遗忘)- could chip away at our societal ability to preserve what we're losing. \"I believe that increased biophobia is a major, but invisible, threat to global biodiversity,v Soga says. \"As the number of children who have biophobia increases, public interest and support for biodiversity conservation will gradually decline. Although many conservation biologists still consider that preventing the loss of wildlife habitat is the most important way to conserve biodiversity, I think preventing increased biophobia is also important for conservation."
     },
     {
      "letter": "H",
@@ -12730,7 +12730,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "N",
-     "text": "“It is true that any interaction with nature is better than none, but I don't want people to be satisfied with any small bit of grass and trees,“ Lev says. \"We have been in this cycle of environmental generational amnesia for a long time, where the baseline keeps shifting and we don't even realize what we're losing until it's gone. If we can get people to understand how much meaning and value can come from having more experiences with more wild forms of nature, then maybe we can stop this cycle and move toward conserving and restoring what we have left.w"
+     "text": "“It is true that any interaction with nature is better than none, but I don't want people to be satisfied with any small bit of grass and trees,“ Lev says. \"We have been in this cycle of environmental generational amnesia for a long time, where the baseline keeps shifting and we don't even realize what we're losing until it's gone. If we can get people to understand how much meaning and value can come from having more experiences with more wild forms of nature, then maybe we can stop this cycle and move toward conserving and restoring what we have left."
     },
     {
      "letter": "O",
@@ -12861,7 +12861,7 @@ window.CET6_PAPERS = [
     ]
    },
    {
-    "passage": "If there's one rule that most parents cling to in the confusing, fast-changing world of kids and media, it's \"No screens before age 2 .” As of today, that rule has been thrown out the window. The American Academy of Pediatrics (AAP), which first issued that recommendation back in 1999, has extensively updated and revised its guidelines for children and adolescents to reflect new research and new habits. The new guidelines, especially for very young children, shift the focus from WHAT is on the screen to WHO else is in the room. And in doing so, they raise some intriguing points about the future of learning from media. For babies younger than 18 months, AAP still says no screens at all are the best idea一with one notable exception： Live video chat. Surveys indicate that families already popularly believe that ”Face time doesn't c o u n t o r at least that the benefit of virtual visits with grandparents or other relatives outweighs the potential cost of exposing babies to the laptop or smartphone. The AAP doesn't cite positive evidence that infants actually get something out of this kind of “conversation” , the way that they clearly do from live social interaction. But there's some observational research that infants as young as six months old are emotionally engaged by playing live peekaboo (躲猫猫 游戏)with Grandma online. For infants and toddlers (学步儿童)，ages 15 months to 2 years old, there's limited evidence from a couple of very small studies that they can learn new words from educational media, if and. only if parents are watching alongside them, repeating what the video says and/or drawing attention to what is on the screen. In other words, treating a video or an app like a picture book is the best bet. The flip side of this is that many studies have actually shown poorer language skills correlated with earlier solo viewing of “educational“ videos. There's also research that shows language delays in children who watch more TV and start watching earlier. In both cases, the problem seems to be media replacing interaction with people. For this reason, the new AAP guideline has changed from “avoid all screens under age 2\" to \"avoid solo media use in this age group.M For preschoolers ages 2 to 5, there's more evidence that they have the ability to transfer knowledge from screens to the real world, including early literacy and math. For this age group, AAP recommends no more than an hour a day of screen use. And, just as with younger children, they want care-givers to take part in screen time： uCo-view with your children, help children understand what they are seeing, and help them apply what they learn to the world around them.w",
+    "passage": "If there's one rule that most parents cling to in the confusing, fast-changing world of kids and media, it's \"No screens before age 2 .” As of today, that rule has been thrown out the window. The American Academy of Pediatrics (AAP), which first issued that recommendation back in 1999, has extensively updated and revised its guidelines for children and adolescents to reflect new research and new habits. The new guidelines, especially for very young children, shift the focus from WHAT is on the screen to WHO else is in the room. And in doing so, they raise some intriguing points about the future of learning from media. For babies younger than 18 months, AAP still says no screens at all are the best idea一with one notable exception： Live video chat. Surveys indicate that families already popularly believe that ”Face time doesn't c o u n t o r at least that the benefit of virtual visits with grandparents or other relatives outweighs the potential cost of exposing babies to the laptop or smartphone. The AAP doesn't cite positive evidence that infants actually get something out of this kind of “conversation” , the way that they clearly do from live social interaction. But there's some observational research that infants as young as six months old are emotionally engaged by playing live peekaboo (躲猫猫 游戏)with Grandma online. For infants and toddlers (学步儿童)，ages 15 months to 2 years old, there's limited evidence from a couple of very small studies that they can learn new words from educational media, if and. only if parents are watching alongside them, repeating what the video says and/or drawing attention to what is on the screen. In other words, treating a video or an app like a picture book is the best bet. The flip side of this is that many studies have actually shown poorer language skills correlated with earlier solo viewing of “educational“ videos. There's also research that shows language delays in children who watch more TV and start watching earlier. In both cases, the problem seems to be media replacing interaction with people. For this reason, the new AAP guideline has changed from “avoid all screens under age 2\" to \"avoid solo media use in this age group.M For preschoolers ages 2 to 5, there's more evidence that they have the ability to transfer knowledge from screens to the real world, including early literacy and math. For this age group, AAP recommends no more than an hour a day of screen use. And, just as with younger children, they want care-givers to take part in screen time： uCo-view with your children, help children understand what they are seeing, and help them apply what they learn to the world around them.",
     "questions": [
      {
       "no": 51,
@@ -24176,7 +24176,7 @@ window.CET6_PAPERS = [
    "paragraphs": [
     {
      "letter": "A",
-     "text": "alternate B.crown C.determine D.generated"
+     "text": "Though he didn't come from a farming family, from a young age Tim Joseph was fascinated by the idea of living off the land. Reading magazines like The Stockman Grass Farmer and Graze, he \"got hooked on the idea of grass-fed agriculture—that all energy and wealth comes from the sun,\" he explains, \"and the shorter the distance between the sun and the end product, the higher the profit to the farmer.\""
     },
     {
      "letter": "B",
@@ -24221,10 +24221,6 @@ window.CET6_PAPERS = [
     {
      "letter": "L",
      "text": "But after General Mills bought EPIC in 2016, Collins and Forrest suddenly had sources they needed to expand their supply chain. So the company teamed up with Wisconsin-based rancher Northstar Bison. EPIC fronted the money for the purchase of S2.5 million worth of young bison that will be raised according to its grass-fed protocols, with a guaranteed purchase price."
-    },
-    {
-     "letter": "M",
-     "text": "switching N.synonymous O.trend Why more Farmers Are Switching to grass-Fed meat and dairy"
     }
    ],
    "questions": [
@@ -24945,10 +24941,6 @@ window.CET6_PAPERS = [
     {
      "letter": "N",
      "text": "Bottom Line: if you think you need more protein in your diet, consider these questions: Are you are an extreme athlete; are you recovering from injury or surgery; or are you are 60 years or older? If so, adding high protein foods like eggs and meat products to your diet can be beneficial. And, if you're not sure, it is always a good idea to check with your primary care provide."
-    },
-    {
-     "letter": "O",
-     "text": "warrant How Much Protein Do You Really Need?"
     }
    ],
    "questions": [
@@ -32790,7 +32782,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "B",
-     "text": "After revelations by the former National Security Agency contractor Edward"
+     "text": "After revelations by the former National Security Agency contractor Edward J. Snowden in 2013 that the government both cozied up to certain tech companies and hacked into others to gain access to private data on an enormous scale, tech giants began to recognize the United States government as a hostile actor. But if the confrontation has crystallized in this latest battle, it may already be heading toward a predictable conclusion: In the long run, the tech companies are destined to emerge victorious."
     },
     {
      "letter": "C",
@@ -38600,7 +38592,7 @@ window.CET6_PAPERS = [
     },
     {
      "letter": "B",
-     "text": "In some ways, the answer is yes. For years, smartphones, televisions, tablets, laptops and desk-tops have made up a huge part of the market and driven innovation. But now these segments are looking at slower growth curves — or shrinking markets in some cases — as consumers are not as eager to spend money on new gadgets. Meanwhile, emerging technologies — the drones, 3D printers and short-home devices of the world — now seem a bit too old to be called \"the next big thing.w"
+     "text": "In some ways, the answer is yes. For years, smartphones, televisions, tablets, laptops and desk-tops have made up a huge part of the market and driven innovation. But now these segments are looking at slower growth curves — or shrinking markets in some cases — as consumers are not as eager to spend money on new gadgets. Meanwhile, emerging technologies — the drones, 3D printers and short-home devices of the world — now seem a bit too old to be called \"the next big thing."
     },
     {
      "letter": "C",
