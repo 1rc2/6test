@@ -59,6 +59,23 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
   opacity:0;transition:.25s;z-index:100;max-width:82vw;text-align:center}
 .toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
 
+/* 弹窗 */
+.modal-mask{position:fixed;inset:0;background:rgba(20,28,45,.45);z-index:200;
+  display:flex;align-items:center;justify-content:center;padding:18px}
+.modal{background:#fff;border-radius:14px;padding:20px;max-width:440px;width:100%;
+  max-height:88vh;overflow-y:auto}
+.modal h3{margin:0 0 14px;font-size:17px}
+.radio-line{display:flex;gap:10px;align-items:flex-start;border:1px solid var(--line);
+  border-radius:10px;padding:11px 13px;margin-bottom:10px;cursor:pointer}
+.radio-line input{margin-top:4px}
+.radio-line b{display:block;font-size:14px}
+.radio-line small{display:block;color:var(--sub);font-size:12px;margin-top:2px}
+.custom-min{display:flex;gap:8px;align-items:center;font-size:13px;
+  border:1px solid var(--line);border-radius:10px;padding:10px 13px;margin-bottom:14px}
+.custom-min input{width:80px;padding:6px 9px;border:1px solid var(--line);
+  border-radius:8px;font-size:14px;font-family:inherit}
+.modal-actions{display:flex;justify-content:flex-end;gap:10px}
+
 /* 分区导航 */
 .nav-chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
 .nav-chips::-webkit-scrollbar{display:none}
@@ -230,6 +247,30 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
   </div>
 </div>
 
+<!-- 模拟考试配置弹窗 -->
+<div class="modal-mask hidden" id="examModal">
+  <div class="modal">
+    <h3>模拟考试设置</h3>
+    <label class="radio-line">
+      <input type="radio" name="examKind" value="full" checked>
+      <span><b>完整模拟</b><small>含写作、翻译，正常时间 130 分钟</small></span>
+    </label>
+    <label class="radio-line">
+      <input type="radio" name="examKind" value="objective">
+      <span><b>仅客观题</b><small>只做听力、选词、匹配、阅读，默认 70 分钟</small></span>
+    </label>
+    <div class="custom-min hidden" id="customMinBox">
+      <span>自定义时长</span>
+      <input type="number" id="customMin" min="10" max="300" step="5" value="70">
+      <span>分钟</span>
+    </div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" onclick="closeExamModal()">取消</button>
+      <button class="btn btn-primary" onclick="confirmExamModal()">开始考试</button>
+    </div>
+  </div>
+</div>
+
 <script src="data/papers.js"></script>
 <script>
 /* ================= 状态管理 ================= */
@@ -297,16 +338,13 @@ function openPaper(id, mode){
       // 已有完成记录，直接查看报告
     }else if(state.mode==="exam" && state.examStart){
       // 恢复未完成的模拟
-      const remain = state.examStart + EXAM_DURATION - Date.now();
+      const dur = state.examDuration || EXAM_DURATION;
+      const remain = state.examStart + dur - Date.now();
       if(remain <= 0){ state.submitted = true; saveState(); }
     }else{
-      // 开始新模拟
-      if(!confirm("模拟考试总时长 130 分钟。开始后倒计时持续进行，关闭页面也会计时，确定现在开始？")){
-        goHome(); return;
-      }
-      state = {answers:{}, texts:{writing:"", translation:""}, submitted:false,
-               mode:"exam", examStart:Date.now()};
-      saveState();
+      // 新模拟：打开配置弹窗，暂不切换视图
+      openExamModal(id);
+      return;
     }
   }
   document.getElementById("viewHome").classList.add("hidden");
@@ -315,6 +353,60 @@ function openPaper(id, mode){
   document.getElementById("backBtn").style.visibility = "visible";
   document.getElementById("topName").textContent = current.title +
     (activeMode==="exam" ? "（模拟考试）" : "");
+  location.hash = "#/paper/" + id;
+  renderAll();
+}
+
+let pendingExamId = null;
+function openExamModal(id){
+  pendingExamId = id;
+  const modal = document.getElementById("examModal");
+  modal.classList.remove("hidden");
+  // 重置为完整模拟
+  document.querySelector('input[name="examKind"][value="full"]').checked = true;
+  document.getElementById("customMinBox").classList.add("hidden");
+  document.getElementById("customMin").value = 70;
+}
+function closeExamModal(){
+  document.getElementById("examModal").classList.add("hidden");
+  pendingExamId = null;
+}
+document.querySelectorAll('input[name="examKind"]').forEach(r=>{
+  r.addEventListener("change",()=>{
+    const objective = document.querySelector(
+      'input[name="examKind"][value="objective"]').checked;
+    document.getElementById("customMinBox").classList.toggle("hidden", !objective);
+  });
+});
+function confirmExamModal(){
+  const id = pendingExamId;
+  if(!id) return;
+  const objective = document.querySelector(
+    'input[name="examKind"][value="objective"]').checked;
+  let duration;
+  if(objective){
+    let mins = parseInt(document.getElementById("customMin").value, 10);
+    if(isNaN(mins) || mins < 10 || mins > 300){
+      toast("请输入 10–300 之间的分钟数"); return;
+    }
+    duration = mins*60*1000;
+  }else{
+    duration = EXAM_DURATION;
+  }
+  current = window.CET6_PAPERS.find(p=>p.id===id);
+  if(!current){ closeExamModal(); return; }
+  activeMode = "exam";
+  state = {answers:{}, texts:{writing:"", translation:""}, submitted:false,
+           mode:"exam", examStart:Date.now(),
+           examKind: objective ? "objective" : "full",
+           examDuration: duration};
+  saveState();
+  closeExamModal();
+  document.getElementById("viewHome").classList.add("hidden");
+  document.getElementById("viewPaper").classList.remove("hidden");
+  document.getElementById("submitBar").classList.remove("hidden");
+  document.getElementById("backBtn").style.visibility = "visible";
+  document.getElementById("topName").textContent = current.title + "（模拟考试）";
   location.hash = "#/paper/" + id;
   renderAll();
 }
@@ -373,7 +465,8 @@ function stopExamTimer(){
 function startExamTimer(){
   const bar = document.getElementById("examBar");
   function tick(){
-    const remain = state.examStart + EXAM_DURATION - Date.now();
+    const dur = state.examDuration || EXAM_DURATION;
+    const remain = state.examStart + dur - Date.now();
     if(remain <= 0){
       stopExamTimer();
       state.submitted = true; saveState(); renderAll();
@@ -382,7 +475,8 @@ function startExamTimer(){
     }
     bar.classList.remove("hidden");
     bar.classList.toggle("warn", remain <= 10*60*1000);
-    bar.innerHTML = "<span>⏱ 模拟考试进行中</span>" +
+    bar.innerHTML = "<span>⏱ 模拟考试进行中" +
+      (state.examKind==="objective" ? "（仅客观题）" : "") + "</span>" +
       "<span class=\"clock\">剩余 "+fmtClock(remain)+"</span>";
   }
   if(examTimer) clearInterval(examTimer);
@@ -392,7 +486,10 @@ function startExamTimer(){
 
 function renderNav(){
   const nav = document.getElementById("partNav");
-  nav.innerHTML = PART_DEFS.map(d=>'<a onclick="jumpPart(\''+d.id+'\')">'+d.name+'</a>').join("");
+  const defs = activeMode==="exam" && state.examKind==="objective"
+    ? PART_DEFS.filter(d=>d.id!=="writing" && d.id!=="translation")
+    : PART_DEFS;
+  nav.innerHTML = defs.map(d=>'<a onclick="jumpPart(\''+d.id+'\')">'+d.name+'</a>').join("");
 }
 function jumpPart(id){
   const el = document.getElementById(id);
@@ -410,12 +507,13 @@ function renderBody(){
   const prevScroll = [...body.querySelectorAll(".reading-col")].map(c=>c.scrollTop);
   const prevPage = window.scrollY;
   let html = "";
-  html += renderWriting(p);
+  const hideSubjective = activeMode==="exam" && state.examKind==="objective";
+  if(!hideSubjective) html += renderWriting(p);
   html += renderListening(p);
   html += renderBanked(p);
   html += renderMatching(p);
   html += renderCareful(p);
-  html += renderTranslation(p);
+  if(!hideSubjective) html += renderTranslation(p);
   if(state.submitted) html = renderReport() + html;
   body.innerHTML = html;
   [...body.querySelectorAll(".reading-col")].forEach((c,i)=>{
@@ -592,7 +690,8 @@ function resultTag(no, answer){
 }
 function submitPaper(){
   if(activeMode==="exam"){
-    const remain = state.examStart + EXAM_DURATION - Date.now();
+    const dur = state.examDuration || EXAM_DURATION;
+    const remain = state.examStart + dur - Date.now();
     if(!confirm("距离考试结束还有 "+fmtClock(Math.max(0,remain))+"，确定提前交卷吗？")) return;
   }else{
     const unanswered = allObjective().filter(q=>!state.answers[q.no]).length;
@@ -623,11 +722,13 @@ function renderReport(){
   const pct = Math.round(right/items.length*100);
   const stats = Object.keys(byPart).map(k=>
     '<span>'+k+' <b>'+byPart[k].right+'/'+byPart[k].total+'</b></span>').join("");
+  const note = activeMode==="exam" && state.examKind==="objective"
+    ? "说明：本次为仅客观题模拟，分数只含听力、选词、匹配、仔细阅读（共 55 题）的百分制正确率；710 分制经等值换算，无法由单套练习精确折算。"
+    : "说明：四六级考试报道总分为 710 分且经等值换算，无法由单套练习精确折算，这里以百分制正确率反映掌握情况；写作与翻译为主观题，本报告不计分，请对照参考范文/译文另外自评。";
   return '<div class="report-head"><div class="score">'+pct+'<small> 分（百分制正确率）</small></div>'+
     '<div class="stats"><span>✓ 正确 <b>'+right+'</b></span><span>✗ 错误 <b>'+wrong+'</b></span>'+
     '<span>未答 <b>'+skip+'</b></span></div><div class="stats">'+stats+'</div></div>'+
-    '<div class="report-note">说明：四六级考试报道总分为 710 分且经等值换算，无法由单套练习精确折算，'+
-    '这里以百分制正确率反映掌握情况；写作与翻译为主观题，请对照参考范文/译文自评。</div>';
+    '<div class="report-note">'+note+'</div>';
 }
 
 /* ================= 工具 ================= */
