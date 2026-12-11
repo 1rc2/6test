@@ -6551,7 +6551,7 @@ window.CET6_PAPERS = [
         "It is remarkably promising.",
         "It is full of competition. Questions 5 to 8 are based on the conversation you have just heard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -6592,7 +6592,7 @@ window.CET6_PAPERS = [
         "He became a basketball coach.",
         "He was back in the news."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -6633,7 +6633,7 @@ window.CET6_PAPERS = [
         "The sins and flaws of eccentrics.",
         "The manners of fashionable circles."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -6645,7 +6645,7 @@ window.CET6_PAPERS = [
         "They often get rewarded instead of being punished.",
         "They are generally looked down upon in society. Questions 12 to 15 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -6674,7 +6674,7 @@ window.CET6_PAPERS = [
         "Achieve recognition duly.",
         "Accumulate work experience."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -6686,7 +6686,7 @@ window.CET6_PAPERS = [
         "People usually work flexible hours.",
         "People often work in teams."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -6715,7 +6715,7 @@ window.CET6_PAPERS = [
         "Where humans' great cognitive capacity originates.",
         "When being creative becomes a biological mandate."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -6821,7 +6821,7 @@ window.CET6_PAPERS = [
         "Forty percent of them earn less than E25,000 a year.",
         "The majority of them have fairly well-paying jobs."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -6833,7 +6833,7 @@ window.CET6_PAPERS = [
         "The specific degree a student earns.",
         "Britain's defective educational system."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -7012,27 +7012,27 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Research indicates that brain training is likely to boost one's ability at specific tasks, but not one's other cognitive abilities.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 37,
      "statement": "According to estimates, the number of people who speak two languages or more is greater than those who speak one language only.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 38,
      "statement": "For the time being, we do not know what causes people to lose their cognitive abilities, or what we can do to prevent it.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 39,
      "statement": "It is hard to determine whether people who are free from dementia tend to have more social activities, or more social activities keep people away from dementia.",
-     "answer": ""
+     "answer": "K"
     },
     {
      "no": 40,
      "statement": "There is evidence that learning foreign languages might be beneficial to boosting one's cognitive abilities.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 41,
@@ -7042,22 +7042,22 @@ window.CET6_PAPERS = [
     {
      "no": 42,
      "statement": "The brain is different from muscles in that it keeps working even when the body is at rest.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 43,
      "statement": "Pcople who speak two languages do better at a number of cognitive tasks than those who speak only one language.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 44,
      "statement": "Dementia is different from being merely forgetful and entails more serious trouble.",
-     "answer": "A"
+     "answer": "B"
     },
     {
      "no": 45,
      "statement": "It is claimed that more monolinguals suffer from Alzheimer's disease than bilinguals.",
-     "answer": ""
+     "answer": "H"
     }
    ]
   },
@@ -7122,7 +7122,7 @@ window.CET6_PAPERS = [
        "To make their publications correctly understood by the public.",
        "To render their findings acceptable by prominent journals. Passage Two"
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -7187,7 +7187,7 @@ window.CET6_PAPERS = [
        "There would be sufficient corridors for spiders to move along.",
        "There would be more people appreciating spiders' splendour."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -7205,7 +7205,7 @@ window.CET6_PAPERS = [
   "source": "2023.12六级真题第3套.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案19题[4, 7, 10, 11, 13, 14, 16, 24, 25, 36]",
-  "answerCount": 36,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -7305,7 +7305,7 @@ window.CET6_PAPERS = [
         "His engaging personality.",
         "His management capability."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -7387,7 +7387,7 @@ window.CET6_PAPERS = [
         "To improve his mathematical flooding model.",
         "To see the feasibility of his project on flooding."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -7440,7 +7440,7 @@ window.CET6_PAPERS = [
         "The factor of wages.",
         "The impact of inflation."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -7729,52 +7729,52 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Exploration of shipwrecks on the sea floor is crucial in updating our understanding of humanity's past.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 37,
      "statement": "Quite a number of majestic ships sailing from Europe to America were wrecked off the Florida coast over the centuries.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 38,
      "statement": "Pritchett suffered a heavy loss when a US district court ruled against him.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 39,
      "statement": "Recently, people who found treasures in shipwrecks have been sued over their rights to own them.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 40,
      "statement": "Pritchett claims he got support of millions of dollars from investors for his shipwreck exploration.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 41,
      "statement": "Ome pioneer marine scientist thinks archacologists should make greater efforts to publish their findings.",
-     "answer": ""
+     "answer": "L"
     },
     {
      "no": 42,
      "statement": "With technological advancement in recent years, salvors now can detect the invaluable man-made objeets lying buried under the sea.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 43,
      "statement": "According to a lawyer, many treasure hunters are susceptible to loss because they are unaware they face a financially stronger opponent in court.",
-     "answer": ""
+     "answer": "J"
     },
     {
      "no": 44,
      "statement": "Salvors of treasures in sunken ships and marine archaeologists are now hostile to each other.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 45,
      "statement": "Archacologists want to see artifacts help humans understand their past instead of being sold to private collectors at an outrageous price.",
-     "answer": "C"
+     "answer": "K"
     }
    ]
   },
@@ -7803,7 +7803,7 @@ window.CET6_PAPERS = [
        "Most people can hardly get by without the internet due to growing digitisation.",
        "Most people have been seriously addicted to the web without being aware of it."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -7827,7 +7827,7 @@ window.CET6_PAPERS = [
        "They provide a necessary device for a digital detox.",
        "They create a virtual community on the internet."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -7839,7 +7839,7 @@ window.CET6_PAPERS = [
        "Getting more educational resources.",
        "Opening more social media accounts. Passage Two"
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      }
     ]
@@ -7868,7 +7868,7 @@ window.CET6_PAPERS = [
        "Gain extensive recognition without exposing pure indulgence.",
        "Satisfy their own desires while observing social conventions."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -7892,7 +7892,7 @@ window.CET6_PAPERS = [
        "Competition weighs as much as cooperation as a survival strategy.",
        "The strongest species proves to be the fittest in natural selection."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -7921,7 +7921,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2023-12-2.mp3",
   "source": "2023.12六级真题第2套.pdf",
   "answerNote": "缺答案19题[7, 13, 17, 36, 37, 38, 39, 40]",
-  "answerCount": 38,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -7980,7 +7980,7 @@ window.CET6_PAPERS = [
         "It is remarkably promising.",
         "It is full of competition. Questions 5 to 8 are based on the conversation you have just heard."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -8021,7 +8021,7 @@ window.CET6_PAPERS = [
         "He became a basketball coach.",
         "He was back in the news."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -8062,7 +8062,7 @@ window.CET6_PAPERS = [
         "The sins and flaws of eccentrics.",
         "The manners of fashionable circles."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -8074,7 +8074,7 @@ window.CET6_PAPERS = [
         "They often get rewarded instead of being punished.",
         "They are generally looked down upon in society. Questions 12 to 15 are based on the passage you have just heard."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -8103,7 +8103,7 @@ window.CET6_PAPERS = [
         "Achieve recognition duly.",
         "Accumulate work experience."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -8115,7 +8115,7 @@ window.CET6_PAPERS = [
         "People usually work flexible hours.",
         "People often work in teams."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -8262,7 +8262,7 @@ window.CET6_PAPERS = [
         "The specific degree a student earns.",
         "Britain's defective educational system."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -8437,52 +8437,52 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "It is said that agricultural productivity in many African countries has remained low for a century.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 37,
      "statement": "Building connections between farms and major purchasers of their produce can promote African farmers' use of advanced farming techniques.",
-     "answer": ""
+     "answer": "H"
     },
     {
      "no": 38,
      "statement": "Parts of Africa are getting warmer much faster than the average, with southern Africa witnessing roughly twice the global warming rate over the last half century.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 39,
      "statement": "Improved farming practices have enabled Kenyan farmers to increase farm produce remarkably.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 40,
      "statement": "Africa is especially susceptible to the effects of global warming partly because it has difficulty feeding its increasing population even without climate change.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 41,
      "statement": "The use of fertiliser and improved seeds can help Africa's small farmers impressively increase crop yields.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 42,
      "statement": "It has proved even more important to shift from traditional farming to setting up businesses that can bring technology and investment to small farmers in Africa.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 43,
      "statement": "Everyone in the world will have to bear the consequences of climate change, especially Africans.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 44,
      "statement": "Improvement in farm output per worker in Africa falls far short of that in Asia.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 45,
      "statement": "In the long term, the potential for small farms in Africa to increase productivity is quite limited, especially owing to the warming climate and a growing population.",
-     "answer": ""
+     "answer": "J"
     }
    ]
   },
@@ -8588,7 +8588,7 @@ window.CET6_PAPERS = [
        "The proportion of female editors was increasingly lower at senior levels.",
        "There were few female editors who could move up to senior positions."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -8629,7 +8629,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2023-12-1.mp3",
   "source": "2023.12六级真题第1套.pdf",
   "answerNote": "缺答案24题[4, 7, 10, 11, 13, 14, 16, 24]",
-  "answerCount": 37,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
