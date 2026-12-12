@@ -16922,7 +16922,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 30,
-     "answer": "D",
+     "answer": "I",
      "analysis": ""
     },
     {
@@ -16937,17 +16937,17 @@ window.CET6_PAPERS = [
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "M",
      "analysis": ""
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "F",
      "analysis": ""
     }
    ]
@@ -17019,52 +17019,52 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "According to the author, humans can hardly survive if separated from their community.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 37,
      "statement": "People often accept false beliefs because they prioritize social bonds rather than facts.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 38,
      "statement": "Most often people learn from those close to them.",
-     "answer": ""
+     "answer": "M"
     },
     {
      "no": 39,
      "statement": "Sometimes people adopt certain beliefs in order to leave a favorable impression on those dear to them.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 40,
      "statement": "Compared with face-to-face communication, books often provide a better medium for changing people’s beliefs.",
-     "answer": ""
+     "answer": "N"
     },
     {
      "no": 41,
      "statement": "On many occasions in daily life, people benefit more from their social bonds than from knowing the truth.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 42,
      "statement": "If you want to change somebody’s beliefs, you should first establish social connection with them.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 43,
      "statement": "Humans cannot survive without a fair knowledge of the actual world.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 44,
      "statement": "Repetition of bad ideas increases their chances of being accepted.",
-     "answer": ""
+     "answer": "O"
     },
     {
      "no": 45,
      "statement": "Nobody is willing to give up their beliefs at the risk of getting isolated.",
-     "answer": ""
+     "answer": "H"
     }
    ]
   },
@@ -17210,8 +17210,7 @@ window.CET6_PAPERS = [
   "title": "2021年12月大学英语六级真题（第1套）",
   "audio": "assets/audio/2021-12-1.mp3",
   "source": "2021年12月大学英语六级考试题（第1套）.pdf",
-  "answerNote": "缺答案13题[33,34,35,36,37,38,39,40,41,42,43,44,45]",
-  "answerCount": 42,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -17299,7 +17298,7 @@ window.CET6_PAPERS = [
         "She suffered from water shortage.",
         "She had to endure many hardships."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -17646,7 +17645,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 30,
-     "answer": "J",
+     "answer": "O",
      "analysis": ""
     },
     {
@@ -17924,8 +17923,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2021-06-3.mp3",
   "source": "2021.06六级真题第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案1题[6]",
-  "answerCount": 54,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -19386,7 +19384,7 @@ window.CET6_PAPERS = [
         "The woman’s ignorance of the insurance company’s policy.",
         "The woman’s misreading of the insurance company’s letter."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -19451,7 +19449,7 @@ window.CET6_PAPERS = [
         "It will take away humans’ jobs altogether.",
         "Life will become like a science fiction film."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -19492,7 +19490,7 @@ window.CET6_PAPERS = [
         "An optimistic attitude.",
         "A keen interest."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -19533,7 +19531,7 @@ window.CET6_PAPERS = [
         "It helps people succeed in whatever they are doing.",
         "It enhances people’s ability to work independently."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -19545,7 +19543,7 @@ window.CET6_PAPERS = [
         "Do whatever is possible to look smart.",
         "Wear classic pieces to impress their clients."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -19586,7 +19584,7 @@ window.CET6_PAPERS = [
         "They serve multiple purposes.",
         "They benefit the environment."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -19627,7 +19625,7 @@ window.CET6_PAPERS = [
         "They seem intuitive.",
         "They are conclusive. A®. 2020 12 £ 2"
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -19680,7 +19678,7 @@ window.CET6_PAPERS = [
         "Teenagers’ memories are more lasting.",
         "Teenagers’ emotions are more intense."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -19754,12 +19752,12 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "E",
+     "answer": "C",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "H",
+     "answer": "O",
      "analysis": ""
     },
     {
@@ -20063,8 +20061,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2020-12-3.mp3",
   "source": "2020年12月英语六级真题第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案8题[3,8,11,14,15,18,21,25]",
-  "answerCount": 47,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -23716,7 +23713,7 @@ window.CET6_PAPERS = [
         "Answering daily emails",
         "Interviewing job-seekers"
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -23728,7 +23725,7 @@ window.CET6_PAPERS = [
         "It is tiresome.",
         "It is fashionable."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -23740,7 +23737,7 @@ window.CET6_PAPERS = [
         "Her competence",
         "Her confidence"
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -23781,7 +23778,7 @@ window.CET6_PAPERS = [
         "Watch it with the man.",
         "Download and watch it."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -23793,7 +23790,7 @@ window.CET6_PAPERS = [
         "It is a ridiculous piece of satire.",
         "It is against common sense."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -23810,7 +23807,7 @@ window.CET6_PAPERS = [
         "They need to keep moving to avoid getting hurt.",
         "They have to learn how to avoid body contact."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -23822,7 +23819,7 @@ window.CET6_PAPERS = [
         "They do not start enjoying life until full retirement.",
         "They keep themselves busy even after retirement."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -23834,7 +23831,7 @@ window.CET6_PAPERS = [
         "It enables us to accomplish more in life.",
         "It provides us with more chances to learn."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -23851,7 +23848,7 @@ window.CET6_PAPERS = [
         "It has trouble concentrating after a brain injury.",
         "It tends to be affected by their negative feelings."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -23863,7 +23860,7 @@ window.CET6_PAPERS = [
         "To see why daydreaming impacts what one is doing.",
         "To study the relation between heal th and daydreaming."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -23875,7 +23872,7 @@ window.CET6_PAPERS = [
         "It contributes to their creativity.",
         "It contributes to clear thinking."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -23887,7 +23884,7 @@ window.CET6_PAPERS = [
         "Non-daydreamers were more focused on their tasks than daydreamers.",
         "Daydreamers did better than non-daydreamers in task performance."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -23904,7 +23901,7 @@ window.CET6_PAPERS = [
         "They are renovated to attract tourists.",
         "They are in worsening condition."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -23916,7 +23913,7 @@ window.CET6_PAPERS = [
         "They are without foundations.",
         "They consist of several storeys."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -23928,7 +23925,7 @@ window.CET6_PAPERS = [
         "Timber was abundant in Scandinavia.",
         "The Vikings liked wooden strctures."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -23945,7 +23942,7 @@ window.CET6_PAPERS = [
         "Adults influence on children.",
         "Abilities of human babies."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -23957,7 +23954,7 @@ window.CET6_PAPERS = [
         "They fall asleep easily while listening to music.",
         "They are already sensitive to beats and rhythms."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -23986,7 +23983,7 @@ window.CET6_PAPERS = [
         "It may result in unwillingness to take risks.",
         "It may put too much pressure on team members."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -23998,7 +23995,7 @@ window.CET6_PAPERS = [
         "They may find it hard to get their contributions recognized.",
         "They may eventually lose their confidence and creativity."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -24010,7 +24007,7 @@ window.CET6_PAPERS = [
         "They can make the best use of their expertise.",
         "They can complete the project more easily."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -24022,7 +24019,7 @@ window.CET6_PAPERS = [
         "It may give rise to a lot of unnecessary expenses.",
         "It may deprive a team of business opportunities."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -24392,8 +24389,7 @@ window.CET6_PAPERS = [
   "title": "2019年12月大学英语六级真题（第3套）",
   "audio": "assets/audio/2019-12-3.mp3",
   "source": "2019年12月六级（第三套）试题.pdf",
-  "answerNote": "缺答案21题[2,3,4,7,8,9,10,11,12,13,14,15,16,17,18,19,20,22,23,24,25]",
-  "answerCount": 34,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -28000,7 +27996,7 @@ window.CET6_PAPERS = [
         "It describes how some mysteries of physics were solved.",
         "It is one of the most fascinating physics books ever written."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -28036,7 +28032,7 @@ window.CET6_PAPERS = [
         "It demonstrates how they can become physicists.",
         "It provides experiments they can do themselves."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -28130,7 +28126,7 @@ window.CET6_PAPERS = [
         "Emigration of indigenous people.",
         "Better understanding of ecosystems."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -28147,7 +28143,7 @@ window.CET6_PAPERS = [
         "A strong determination.",
         "A scientific approach."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -28159,7 +28155,7 @@ window.CET6_PAPERS = [
         "It is vital to take breaks between demanding mental tasks.",
         "It is most important to have confidence in one’s willpower."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -28171,7 +28167,7 @@ window.CET6_PAPERS = [
         "They found it easier to focus on work at hand.",
         "They held more positive attitudes toward life."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -28183,7 +28179,7 @@ window.CET6_PAPERS = [
         "They are related to culture.",
         "They are beyond control."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -28200,7 +28196,7 @@ window.CET6_PAPERS = [
         "The job market is becoming somewhat unpredictable.",
         "Machine learning would prove disruptive by 2013."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -28212,7 +28208,7 @@ window.CET6_PAPERS = [
         "They could read as many as 10,000 essays in a single minute.",
         "They could grade high-school essays just like human teachers."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -28224,7 +28220,7 @@ window.CET6_PAPERS = [
         "It has to rely on huge amounts of previous data.",
         "It is slow when it comes to tracking novel things."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -28693,8 +28689,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-12-3.mp3",
   "source": "2018年12月6级真题第三套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案10题[1,4,11,12,13,14,15,16,17,18]",
-  "answerCount": 45,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -30159,7 +30154,7 @@ window.CET6_PAPERS = [
         "It is a weird vegetable.",
         "It is a kind of spicy food."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -30171,7 +30166,7 @@ window.CET6_PAPERS = [
         "To add to its appeal.",
         "To replace an ingredient."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -30183,7 +30178,7 @@ window.CET6_PAPERS = [
         "It uses no artificial additives.",
         "It is mainly made of vegetables."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -30195,7 +30190,7 @@ window.CET6_PAPERS = [
         "It comes from a special kind of pig.",
         "It is a delicacy blended with bread."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -30212,7 +30207,7 @@ window.CET6_PAPERS = [
         "They do not vary much in price.",
         "They go well with Italian food."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -30224,7 +30219,7 @@ window.CET6_PAPERS = [
         "$50-$60.",
         "Around $150."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -30236,7 +30231,7 @@ window.CET6_PAPERS = [
         "They symbolize good health and longevity.",
         "They go well with different kinds of food."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -30248,7 +30243,7 @@ window.CET6_PAPERS = [
         "It is far more expensive than he expected.",
         "It is Italy’s most famous type of red wine."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -30265,7 +30260,7 @@ window.CET6_PAPERS = [
         "Decoding secret messages.",
         "Spreading sensational news."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -30289,7 +30284,7 @@ window.CET6_PAPERS = [
         "A military code that was never broken.",
         "Navajo Indians’ contribution to code breaking."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -30306,7 +30301,7 @@ window.CET6_PAPERS = [
         "Technology will revolutionize all sectors of industry.",
         "More information will be available."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -30318,7 +30313,7 @@ window.CET6_PAPERS = [
         "In the personal care sector.",
         "In high-end manufacturing."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -30330,7 +30325,7 @@ window.CET6_PAPERS = [
         "They cater to the needs of young people.",
         "They focus on customers’ specific needs."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -30342,7 +30337,7 @@ window.CET6_PAPERS = [
         "The tremendous changes new technology will bring to people’s lives.",
         "The amazing amount of personal attention people would like to have."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -30359,7 +30354,7 @@ window.CET6_PAPERS = [
         "It lay 8 miles from the monument sites.",
         "It linked a stone pit to some waterways."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -30383,7 +30378,7 @@ window.CET6_PAPERS = [
         "To link the various monument sites.",
         "To connect the villages along the Nile."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -30400,7 +30395,7 @@ window.CET6_PAPERS = [
         "Dr. Gong didn’t ask him any questions about his pain.",
         "Dr. Gong slipped in needles where he felt no pain."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -30412,7 +30407,7 @@ window.CET6_PAPERS = [
         "Previous medical treatments failed to relieve his pain.",
         "He found the expensive medical tests unaffordable."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -30424,7 +30419,7 @@ window.CET6_PAPERS = [
         "It doesn’t need the conventional medical tests.",
         "It does not have any negative side effects."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -30441,7 +30436,7 @@ window.CET6_PAPERS = [
         "They quarreled a lot and never resolved their arguments.",
         "They argued persistently about whether to have children."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -30465,7 +30460,7 @@ window.CET6_PAPERS = [
         "They are often content with what they have.",
         "They tend to be self-assured and responsible."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -30856,8 +30851,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-06-3.mp3",
   "source": "第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案21题[1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,18,19,20,21,22,24]",
-  "answerCount": 34,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
