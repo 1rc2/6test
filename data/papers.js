@@ -16239,7 +16239,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "C",
      "analysis": ""
     },
     {
@@ -16254,7 +16254,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "O",
      "analysis": ""
     }
    ]
@@ -16314,52 +16314,52 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Burberry’s executives are trying hard to attribute their practice of destroying old products to miscalculated production.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 37,
      "statement": "Selling products at a discount will do greater harm to luxury brands than destroying them.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 38,
      "statement": "Imitated Burberry products discouraged luxury consumers from buying its genuine products.",
-     "answer": ""
+     "answer": "K"
     },
     {
      "no": 39,
      "statement": "Staff members of a luxury brand may buy its old stock at cheaper prices, but they are not allowed to resell them.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 40,
      "statement": "In future traditional luxury brands will have to adapt their business strategies to the changing concepts of luxury.",
-     "answer": ""
+     "answer": "L"
     },
     {
      "no": 41,
      "statement": "One luxury brand employee quit her job because she simply couldn't bear to see the destruction of unsold products.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 42,
      "statement": "Destroying old stock is a practice not just of luxury brands but of less prestigious fashion brands.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 43,
      "statement": "Burberry is working with a partner to make foil use of leather materials to reduce waste.",
-     "answer": ""
+     "answer": "J"
     },
     {
      "no": 44,
      "statement": "Burberry’s plan to destroy its unsold products worth millions of dollars aroused public indignation.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 45,
      "statement": "Burberry’s change of marketing strategy to make a product available as soon as consumers see it on the fashion show did not turn out to be as effective as expected.",
-     "answer": ""
+     "answer": "H"
     }
    ]
   },
@@ -16506,7 +16506,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2021-12-2.mp3",
   "source": "2021年12月大学英语六级考试题（第2套）.pdf",
   "answerNote": "缺答案12题[32, 35, 36, 37, 38, 39, 40, 41]",
-  "answerCount": 43,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -16823,7 +16823,7 @@ window.CET6_PAPERS = [
         "The cooperation of the world's agricultural scientists.",
         "The improvement of agricultural infrastructure."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -17230,7 +17230,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2021-12-1.mp3",
   "source": "2021年12月大学英语六级考试题（第1套）.pdf",
   "answerNote": "缺答案13题[33, 34, 35, 36, 37, 38, 39, 40]",
-  "answerCount": 41,
+  "answerCount": 42,
   "totalCount": 55,
   "gradeable": true
  },
@@ -17655,7 +17655,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
@@ -17825,7 +17825,7 @@ window.CET6_PAPERS = [
        "Art courses should be made compulsory for all students.",
        "Students should learn more obviously creative subjects."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -17861,7 +17861,7 @@ window.CET6_PAPERS = [
        "Providing all children with equal access to arts education.",
        "Focusing on meeting the needs of under-privileged students."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -17944,7 +17944,7 @@ window.CET6_PAPERS = [
   "source": "2021.06六级真题第3套.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案7题[6, 28, 36, 39, 41, 47, 50]",
-  "answerCount": 51,
+  "answerCount": 54,
   "totalCount": 55,
   "gradeable": true
  },
@@ -18359,17 +18359,17 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "O",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "F",
      "analysis": ""
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     },
     {
@@ -18587,7 +18587,7 @@ window.CET6_PAPERS = [
        "They pursue individuality and originality in design concept.",
        "They overestimate the potential market of autonomous cars."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -18652,7 +18652,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2021-06-2.mp3",
   "source": "2021.06六级真题第2套.pdf",
   "answerNote": "缺答案6题[26, 27, 28, 36, 42, 51]",
-  "answerCount": 51,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -18675,7 +18675,7 @@ window.CET6_PAPERS = [
         "He will meet his new manager in two weeks.",
         "He will tell the management how he really feels."
        ],
-       "answer": "D",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -18740,7 +18740,7 @@ window.CET6_PAPERS = [
         "She suffered from water shortage.",
         "She had to endure many hardships."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -19077,7 +19077,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "I",
      "analysis": ""
     },
     {
@@ -19173,7 +19173,7 @@ window.CET6_PAPERS = [
     {
      "no": 37,
      "statement": "As an adult, Marconi had an intuition that he had to be loyal to politicians in order to be influential.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 38,
@@ -19203,7 +19203,7 @@ window.CET6_PAPERS = [
     {
      "no": 43,
      "statement": "In his later years, Marconi exerted a tremendous influence on all aspects of people's life.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 44,
@@ -19242,7 +19242,7 @@ window.CET6_PAPERS = [
        "Its influence was rather negligible.",
        "Its conclusions were enlightening."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -19266,7 +19266,7 @@ window.CET6_PAPERS = [
        "Gather gene data from people of all social classes.",
        "Cooperate with social scientists in their research."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -19331,7 +19331,7 @@ window.CET6_PAPERS = [
        "They deem travel an important part of their life.",
        "They subject the effects of tourism to scrutiny."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -19360,7 +19360,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2021-06-1.mp3",
   "source": "2021.06六级真题第1套.pdf",
   "answerNote": "缺答案5题[6, 28, 37, 47, 49]",
-  "answerCount": 48,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -19785,17 +19785,17 @@ window.CET6_PAPERS = [
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
      "no": 29,
-     "answer": "",
+     "answer": "N",
      "analysis": ""
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "H",
      "analysis": ""
     },
     {
@@ -20002,7 +20002,7 @@ window.CET6_PAPERS = [
        "Try to prevent negative thoughts and feelings from getting into the online pages.",
        "Strengthen ties with real-life friends instead of caring about their online image."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -20085,7 +20085,7 @@ window.CET6_PAPERS = [
   "source": "2020年12月英语六级真题第3套.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案13题[3, 8, 11, 14, 15, 18, 21, 25, 28, 29]",
-  "answerCount": 43,
+  "answerCount": 47,
   "totalCount": 55,
   "gradeable": true
  },
@@ -20197,7 +20197,7 @@ window.CET6_PAPERS = [
         "The advantages of permanent full-time employment.",
         "The way to explore employees’ interests and talents."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -20226,7 +20226,7 @@ window.CET6_PAPERS = [
         "Individual association.",
         "Mental visualization."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -20279,7 +20279,7 @@ window.CET6_PAPERS = [
         "It will sharply decrease work efficiency.",
         "It will cause a lot of discomfort."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -20332,7 +20332,7 @@ window.CET6_PAPERS = [
         "It helped increase low-arousal emotions.",
         "It tended to intensify negative emotions."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -20426,7 +20426,7 @@ window.CET6_PAPERS = [
         "Figuring out what benefits the company is able to offer them.",
         "Tailoring their expectations to the company’s long-term goal."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -20515,12 +20515,12 @@ window.CET6_PAPERS = [
     },
     {
      "no": 29,
-     "answer": "",
+     "answer": "J",
      "analysis": ""
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "G",
      "analysis": ""
     },
     {
@@ -20752,7 +20752,7 @@ window.CET6_PAPERS = [
        "Ask them to validate their beliefs with further evidence.",
        "Persuade them to clarify the confusion they have caused."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -20793,7 +20793,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2020-12-2.mp3",
   "source": "2020年12月英语六级真题第2套.pdf",
   "answerNote": "缺答案8题[8, 10, 14, 18, 25, 29, 30, 53]",
-  "answerCount": 47,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -20840,7 +20840,7 @@ window.CET6_PAPERS = [
         "The woman’s ignorance of the insurance company’s policy.",
         "The woman’s misreading of the insurance company’s letter."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -20905,7 +20905,7 @@ window.CET6_PAPERS = [
         "It will take away humans’ jobs altogether.",
         "Life will become like a science fiction film."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -20946,7 +20946,7 @@ window.CET6_PAPERS = [
         "An optimistic attitude.",
         "A keen interest."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -20987,7 +20987,7 @@ window.CET6_PAPERS = [
         "It helps people succeed in whatever they are doing.",
         "It enhances people’s ability to work independently."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -20999,7 +20999,7 @@ window.CET6_PAPERS = [
         "Do whatever is possible to look smart.",
         "Wear classic pieces to impress their clients."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -21040,7 +21040,7 @@ window.CET6_PAPERS = [
         "They serve multiple purposes.",
         "They benefit the environment."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -21081,7 +21081,7 @@ window.CET6_PAPERS = [
         "They seem intuitive.",
         "They are conclusive. A®. 2020 12 £ 2"
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -21134,7 +21134,7 @@ window.CET6_PAPERS = [
         "Teenagers’ memories are more lasting.",
         "Teenagers’ emotions are more intense."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -21228,7 +21228,7 @@ window.CET6_PAPERS = [
     },
     {
      "no": 30,
-     "answer": "",
+     "answer": "G",
      "analysis": ""
     },
     {
@@ -21248,12 +21248,12 @@ window.CET6_PAPERS = [
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "H",
      "analysis": ""
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "O",
      "analysis": ""
     }
    ]
@@ -21447,7 +21447,7 @@ window.CET6_PAPERS = [
        "Help us to see the world from a different perspective.",
        "Urge us to explore the unknown domain of the universe."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -21476,7 +21476,7 @@ window.CET6_PAPERS = [
        "Its agencies in charge of drafting the guidelines have the expertise.",
        "It can raise students’ environmental awareness through its programs."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -21512,7 +21512,7 @@ window.CET6_PAPERS = [
        "Fulfill its mission by closely cooperating with the industries.",
        "Study the long-term impact of climate change on food production."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      }
     ]
@@ -21529,7 +21529,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2020-12-1.mp3",
   "source": "2020年12月英语六级真题第1套.pdf",
   "answerNote": "缺答案14题[3, 8, 11, 14, 15, 18, 21, 25]",
-  "answerCount": 41,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -28427,12 +28427,12 @@ window.CET6_PAPERS = [
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "I",
      "analysis": ""
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "F",
      "analysis": ""
     },
     {
@@ -28531,32 +28531,32 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "It has been found that inadequate recovery often leads to poor health and accidents.",
-     "answer": ""
+     "answer": "D"
     },
     {
      "no": 37,
      "statement": "Mental relaxation is much needed, just as physical relaxation is.",
-     "answer": ""
+     "answer": "J"
     },
     {
      "no": 38,
      "statement": "Adequate rest not only helps one recover, but also increases one’s work efficiency.",
-     "answer": ""
+     "answer": "L"
     },
     {
      "no": 39,
      "statement": "The author always has a hectic time before taking a flight.",
-     "answer": ""
+     "answer": "A"
     },
     {
      "no": 40,
      "statement": "Recovery may not take place even if one seems to have stopped working.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 41,
      "statement": "It is advised that technology be used to prevent people from overworking.",
-     "answer": ""
+     "answer": "K"
     },
     {
      "no": 42,
@@ -28566,17 +28566,17 @@ window.CET6_PAPERS = [
     {
      "no": 43,
      "statement": "The author has come to see that his problem results from a misunderstanding of the meaning of resilience.",
-     "answer": ""
+     "answer": "B"
     },
     {
      "no": 44,
      "statement": "People’s distorted view about resilience may have developed from their upbringing.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 45,
      "statement": "People tend to think the more determined they are, the greater their success will be.",
-     "answer": ""
+     "answer": "C"
     }
    ]
   },
@@ -28605,7 +28605,7 @@ window.CET6_PAPERS = [
        "By preventing them from being affected by factors not under study.",
        "By focusing on the family background of the children being studied."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -28617,7 +28617,7 @@ window.CET6_PAPERS = [
        "Attention deficit hyperactivity disorder accounts for most academic failures.",
        "Children’s academic performance may suffer from even slight inattention."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -28629,7 +28629,7 @@ window.CET6_PAPERS = [
        "They are teachers’ favorites.",
        "They care less about grades."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -28641,7 +28641,7 @@ window.CET6_PAPERS = [
        "Social skills are playing a key role in children’s development.",
        "An all-round approach should be adopted in school education."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -28706,7 +28706,7 @@ window.CET6_PAPERS = [
        "They are conducted in a more rigorous manner.",
        "They are mainly targeted towards undergraduates."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      }
     ]
@@ -28724,7 +28724,7 @@ window.CET6_PAPERS = [
   "source": "2018年12月6级真题第三套.pdf",
   "note": "听力与第1套相同",
   "answerNote": "缺答案26题[1, 4, 11, 12, 13, 14, 15, 16, 17, 18]",
-  "answerCount": 29,
+  "answerCount": 45,
   "totalCount": 55,
   "gradeable": true
  },
@@ -28783,7 +28783,7 @@ window.CET6_PAPERS = [
         "They make an impressive album.",
         "They record her fond memories."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       }
      ]
@@ -28877,7 +28877,7 @@ window.CET6_PAPERS = [
         "Russian.",
         "Australian."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -28894,7 +28894,7 @@ window.CET6_PAPERS = [
         "Stories about women swimmers.",
         "Books about swimming."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -28918,7 +28918,7 @@ window.CET6_PAPERS = [
         "They were prohibited from swimming.",
         "They were fully dressed when swimming."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -28959,7 +28959,7 @@ window.CET6_PAPERS = [
         "They think it is but business promotion.",
         "They celebrate it with great enthusiasm."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       },
       {
@@ -29139,17 +29139,17 @@ window.CET6_PAPERS = [
    "questions": [
     {
      "no": 26,
-     "answer": "",
+     "answer": "F",
      "analysis": ""
     },
     {
      "no": 27,
-     "answer": "",
+     "answer": "C",
      "analysis": ""
     },
     {
      "no": 28,
-     "answer": "",
+     "answer": "A",
      "analysis": ""
     },
     {
@@ -29256,47 +29256,47 @@ window.CET6_PAPERS = [
     {
      "no": 36,
      "statement": "Merian was the first scientist to study a type of American ant.",
-     "answer": ""
+     "answer": "K"
     },
     {
      "no": 37,
      "statement": "The European audience was more interested in Merian's drawings than her gender.",
-     "answer": ""
+     "answer": "I"
     },
     {
      "no": 38,
      "statement": "Merian's masterpiece came under attack a century after its publication.",
-     "answer": ""
+     "answer": "E"
     },
     {
      "no": 39,
      "statement": "Merian’s mistakes in her drawings may be attributed to her shortened stay in South America.",
-     "answer": ""
+     "answer": "M"
     },
     {
      "no": 40,
      "statement": "Merian often sat up the whole night through to observe and draw insects.",
-     "answer": ""
+     "answer": "G"
     },
     {
      "no": 41,
      "statement": "Merian acknowledged the help she got from natives of South America.",
-     "answer": ""
+     "answer": "O"
     },
     {
      "no": 42,
      "statement": "Merian contributed greatly to people's better understanding of medicine and science.",
-     "answer": ""
+     "answer": "C"
     },
     {
      "no": 43,
      "statement": "Merian occasionally made mistakes in her drawings of insects and birds.",
-     "answer": ""
+     "answer": "L"
     },
     {
      "no": 44,
      "statement": "Now, Merian's role as a female forerunner in sciences has been re-established.",
-     "answer": ""
+     "answer": "F"
     },
     {
      "no": 45,
@@ -29342,7 +29342,7 @@ window.CET6_PAPERS = [
        "Lay a solid foundation for advanced math studies.",
        "Help students to develop their analytical abilities."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -29354,7 +29354,7 @@ window.CET6_PAPERS = [
        "Help children work wonders with calculus.",
        "Try to arouse students' curiosity in math."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -29366,7 +29366,7 @@ window.CET6_PAPERS = [
        "To broaden Americans' perspectives on math.",
        "To exert influence on world development."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -29383,7 +29383,7 @@ window.CET6_PAPERS = [
        "It provides retraining for registered nurses.",
        "It sets the trend in future robotics technology."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -29419,7 +29419,7 @@ window.CET6_PAPERS = [
        "It likes to engage in everyday conversations with patients.",
        "It uses body language even more effectively than words."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -29431,7 +29431,7 @@ window.CET6_PAPERS = [
        "Robots will not make nurses redundant.",
        "Collaboration will not replace competition."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      }
     ]
@@ -29448,7 +29448,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-12-2.mp3",
   "source": "2018年12月6级真题第二套.pdf",
   "answerNote": "缺答案23题[4, 11, 12, 14, 17, 26, 27, 28]",
-  "answerCount": 32,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
@@ -29471,7 +29471,7 @@ window.CET6_PAPERS = [
         "It describes how some mysteries of physics were solved.",
         "It is one of the most fascinating physics books ever written."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -29507,7 +29507,7 @@ window.CET6_PAPERS = [
         "It demonstrates how they can become physicists.",
         "It provides experiments they can do themselves."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       }
      ]
@@ -29601,7 +29601,7 @@ window.CET6_PAPERS = [
         "Emigration of indigenous people.",
         "Better understanding of ecosystems."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -29618,7 +29618,7 @@ window.CET6_PAPERS = [
         "A strong determination.",
         "A scientific approach."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       },
       {
@@ -29630,7 +29630,7 @@ window.CET6_PAPERS = [
         "It is vital to take breaks between demanding mental tasks.",
         "It is most important to have confidence in one’s willpower."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -29642,7 +29642,7 @@ window.CET6_PAPERS = [
         "They found it easier to focus on work at hand.",
         "They held more positive attitudes toward life."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -29654,7 +29654,7 @@ window.CET6_PAPERS = [
         "They are related to culture.",
         "They are beyond control."
        ],
-       "answer": "",
+       "answer": "B",
        "analysis": ""
       }
      ]
@@ -29671,7 +29671,7 @@ window.CET6_PAPERS = [
         "The job market is becoming somewhat unpredictable.",
         "Machine learning would prove disruptive by 2013."
        ],
-       "answer": "",
+       "answer": "A",
        "analysis": ""
       },
       {
@@ -29683,7 +29683,7 @@ window.CET6_PAPERS = [
         "They could read as many as 10,000 essays in a single minute.",
         "They could grade high-school essays just like human teachers."
        ],
-       "answer": "",
+       "answer": "D",
        "analysis": ""
       },
       {
@@ -29695,7 +29695,7 @@ window.CET6_PAPERS = [
         "It has to rely on huge amounts of previous data.",
         "It is slow when it comes to tracking novel things."
        ],
-       "answer": "",
+       "answer": "C",
        "analysis": ""
       }
      ]
@@ -29893,22 +29893,22 @@ window.CET6_PAPERS = [
     },
     {
      "no": 32,
-     "answer": "",
+     "answer": "M",
      "analysis": ""
     },
     {
      "no": 33,
-     "answer": "",
+     "answer": "K",
      "analysis": ""
     },
     {
      "no": 34,
-     "answer": "",
+     "answer": "E",
      "analysis": ""
     },
     {
      "no": 35,
-     "answer": "",
+     "answer": "G",
      "analysis": ""
     }
    ]
@@ -30038,7 +30038,7 @@ window.CET6_PAPERS = [
        "Modify the genes of crops.",
        "Cut down farming costs."
       ],
-      "answer": "",
+      "answer": "B",
       "analysis": ""
      },
      {
@@ -30050,7 +30050,7 @@ window.CET6_PAPERS = [
        "Lead the trend in farming the world over.",
        "Improve the quality of pastures for grazing."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -30062,7 +30062,7 @@ window.CET6_PAPERS = [
        "Allow farmers to learn instantly what is occurring on the farm.",
        "Allow farmers to give them real-time instructions on what to do."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -30103,7 +30103,7 @@ window.CET6_PAPERS = [
        "Government regulation helps the public understand science.",
        "Common folks’ scientific knowledge can sway policy making."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      },
      {
@@ -30127,7 +30127,7 @@ window.CET6_PAPERS = [
        "It helps them to establish a more positive public image.",
        "It enables them to apply their findings to public health."
       ],
-      "answer": "",
+      "answer": "A",
       "analysis": ""
      },
      {
@@ -30139,7 +30139,7 @@ window.CET6_PAPERS = [
        "It may give inaccurate or distorted information to the public.",
        "It may provide information open to different interpretations."
       ],
-      "answer": "",
+      "answer": "C",
       "analysis": ""
      },
      {
@@ -30151,7 +30151,7 @@ window.CET6_PAPERS = [
        "Seek timely assistance from the media.",
        "Improve their communication skills."
       ],
-      "answer": "",
+      "answer": "D",
       "analysis": ""
      }
     ]
@@ -30168,7 +30168,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-12-1.mp3",
   "source": "2018年12月6级真题第一套.pdf",
   "answerNote": "缺答案24题[1, 4, 11, 12, 13, 14, 15, 16]",
-  "answerCount": 34,
+  "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
  },
