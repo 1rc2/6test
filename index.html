@@ -217,6 +217,54 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
 .report-note{font-size:12.5px;color:var(--sub);background:#fff8ec;border:1px solid #f5e2bd;
   border-radius:10px;padding:10px 12px;margin-bottom:16px}
 .hidden{display:none}
+
+/* 单项训练 */
+.train-part{background:#fff;border:1px solid var(--line);border-radius:12px;
+  padding:16px 18px;margin-bottom:12px;cursor:pointer;transition:.15s;display:block;width:100%;
+  text-align:left;font-family:inherit;color:var(--text)}
+.train-part:hover{border-color:var(--blue);box-shadow:0 6px 18px rgba(43,92,230,.1);transform:translateY(-1px)}
+.train-part .tp{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.train-part .tn{font-size:16px;font-weight:700}
+.train-part .tn small{font-weight:400;color:var(--sub);font-size:12px;margin-left:6px}
+.train-part .tc{font-size:12px;color:var(--blue);background:#eef3ff;border-radius:20px;
+  padding:3px 11px;white-space:nowrap}
+.train-part .td{font-size:12.5px;color:var(--sub);margin-top:6px}
+.train-part .tl{margin-top:10px;height:6px;background:#edf0f6;border-radius:5px;overflow:hidden}
+.train-part .tl i{display:block;height:100%;background:var(--green);border-radius:5px}
+.train-part .tln{font-size:12px;color:var(--sub);margin-top:6px}
+
+.train-bar{position:sticky;top:57px;z-index:40;background:#eef4ff;border:1px solid #c9d8fb;
+  border-radius:11px;padding:11px 15px;margin-bottom:12px;font-size:13.5px;color:#27418a}
+.train-bar .tb1{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.train-bar .tb1 b{font-size:15px}
+.train-bar .tb2{display:flex;gap:16px;margin-top:7px;font-size:12.5px;color:#3d5499;flex-wrap:wrap}
+.train-bar .tb2 b{color:#1e44b8}
+.train-bar .acc{font-weight:800}
+.train-bar .acc.good{color:var(--green)}
+.train-bar .acc.bad{color:var(--red)}
+
+.train-crumb{display:flex;gap:8px;align-items:center;font-size:13px;margin-bottom:10px;flex-wrap:wrap}
+.train-crumb button{border:1px solid var(--line);background:#fff;border-radius:8px;padding:5px 12px;
+  cursor:pointer;font-family:inherit;font-size:13px;color:var(--sub)}
+.train-crumb button:hover{border-color:var(--blue);color:var(--blue)}
+.train-source{display:flex;justify-content:space-between;align-items:center;gap:10px;
+  background:#f7f9fe;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:14px}
+.train-source .st{font-size:14.5px;font-weight:700}
+.train-source .ss{font-size:12.5px;color:var(--sub)}
+
+.train-nav{display:flex;justify-content:space-between;gap:10px;margin:18px 0 8px;flex-wrap:wrap}
+.train-nav button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 20px;
+  cursor:pointer;font-family:inherit;font-size:14px;color:var(--text)}
+.train-nav button:hover:not(:disabled){border-color:var(--blue);color:var(--blue)}
+.train-nav button:disabled{opacity:.45;cursor:default}
+.train-nav .primary{background:var(--blue);border-color:var(--blue);color:#fff}
+.train-nav .primary:hover{background:var(--blue-d);color:#fff}
+.train-done{background:linear-gradient(135deg,#18a058,#37c078);color:#fff;border-radius:13px;
+  padding:20px;margin:14px 0;text-align:center}
+.train-done .ds{font-size:30px;font-weight:800}
+.train-done .dm{font-size:13.5px;margin-top:8px;opacity:.95}
+.train-restart{background:#fff;border:1px solid var(--red);color:var(--red);border-radius:9px;
+  padding:7px 15px;font-size:13px;cursor:pointer;font-family:inherit}
 </style>
 </head>
 <body>
@@ -246,7 +294,7 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
       </button>
       <button class="mode-item" data-mode="train" onclick="setAppMode('train')">
         <span class="mt">单项训练</span>
-        <span class="md">所有试卷按题型分类（即将上线）</span>
+        <span class="md">按题型跨卷聚合，作答即判分、看解析</span>
       </button>
     </div>
     <div id="paperList"></div>
@@ -257,6 +305,12 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
     <div class="exam-bar hidden" id="examBar"></div>
     <nav class="nav-chips" id="partNav"></nav>
     <div id="paperBody"></div>
+  </section>
+
+  <!-- ===== 视图：单项训练 ===== -->
+  <section id="viewTrain" class="hidden">
+    <div id="trainHome"></div>
+    <div id="trainDoing" class="hidden"></div>
   </section>
 </div>
 
@@ -304,14 +358,11 @@ let activeMode = "practice";   // 本次打开试卷实际使用的模式
 let examTimer = null;
 
 function setAppMode(m){
-  if(m==="train"){
-    toast("单项训练正在开发中：将所有试卷按听力、阅读、写作、翻译等题型聚合，敬请期待");
-    return;
-  }
   appMode = m;
   localStorage.setItem("cet6_app_mode", m);
   document.querySelectorAll(".mode-item").forEach(el=>
     el.classList.toggle("on", el.dataset.mode===m));
+  if(m==="train"){ enterTrain(); return; }
   renderHome();
 }
 function toast(msg){
@@ -342,6 +393,7 @@ function goHome(){
   stopExamTimer();
   document.getElementById("viewHome").classList.remove("hidden");
   document.getElementById("viewPaper").classList.add("hidden");
+  document.getElementById("viewTrain").classList.add("hidden");
   document.getElementById("submitBar").classList.add("hidden");
   document.getElementById("backBtn").style.visibility = "hidden";
   document.getElementById("topName").textContent = "";
@@ -351,7 +403,7 @@ function goHome(){
 function openPaper(id, mode){
   current = window.CET6_PAPERS.find(p => p.id === id);
   if(!current) return;
-  mode = mode || "practice";
+  mode = mode === "exam" ? "exam" : "practice";
   state = {answers:{}, texts:{writing:"", translation:""}, submitted:false};
   loadState();
   activeMode = mode;
@@ -838,6 +890,297 @@ function renderReport(){
     '<div class="report-note">'+note+'</div>';
 }
 
+/* ================= 单项训练 ================= */
+const TRAIN_PARTS = [
+ {id:"listening", name:"听力理解", en:"Listening", per:25,
+  desc:"含音频，按套听写，训练抓主旨与细节"},
+ {id:"banked", name:"选词填空", en:"Banked Cloze", per:10,
+  desc:"15 词选 10，结合上下文与词性判断"},
+ {id:"matching", name:"长篇匹配", en:"Matching", per:10,
+  desc:"段落信息匹配，训练快速定位关键信息"},
+ {id:"careful", name:"仔细阅读", en:"Reading in Depth", per:10,
+  desc:"两篇文章 10 题，深度理解与推断"}
+];
+let train = {part:null, idx:0, answers:{}};
+
+function trainStorageKey(){return "cet6_train_" + train.part;}
+function trainSave(){localStorage.setItem(trainStorageKey(),
+  JSON.stringify({idx:train.idx, answers:train.answers}));}
+function trainLoad(){
+  const s = localStorage.getItem(trainStorageKey());
+  if(s){try{const o=JSON.parse(s); train.idx=o.idx||0; train.answers=o.answers||{};}catch(e){}}
+}
+function tkey(pid,no){return pid+"#"+no;}
+function trainPapers(){
+  return [...window.CET6_PAPERS].sort((a,b)=>{
+    const k=d=>{const m=String(d).match(/(\d{4})年(\d{1,2})月/);return m?(+m[1])*100+(+m[2]):0;};
+    return k(b.date)-k(a.date) || a.set-b.set;
+  });
+}
+function partQuestions(p, part){
+  if(part==="listening") return p.listening.groups.flatMap(g=>g.questions);
+  if(part==="banked") return p.banked.questions;
+  if(part==="matching") return p.matching.questions;
+  return p.careful.flatMap(g=>g.questions);
+}
+function partMeta(part){return TRAIN_PARTS.find(t=>t.id===part);}
+function trainCountRight(part, answers, list){
+  let right=0;
+  list.forEach(p=>partQuestions(p,part).forEach(q=>{
+    const v=answers[tkey(p.id,q.no)];
+    if(v && v===q.answer) right++;
+  }));
+  return right;
+}
+function trainStats(){
+  const list=trainPapers();
+  const done=Object.keys(train.answers).length;
+  const right=trainCountRight(train.part, train.answers, list);
+  const total=partMeta(train.part).per*list.length;
+  return {done, right, total, acc:done?Math.round(right/done*100):0};
+}
+
+function enterTrain(){
+  document.getElementById("viewHome").classList.add("hidden");
+  document.getElementById("viewPaper").classList.add("hidden");
+  document.getElementById("viewTrain").classList.remove("hidden");
+  document.getElementById("submitBar").classList.add("hidden");
+  document.getElementById("backBtn").style.visibility="visible";
+  document.getElementById("topName").textContent="单项训练";
+  if(location.hash !== "#/train") location.hash="#/train";
+  renderTrainHome();
+}
+function renderTrainHome(){
+  const home=document.getElementById("trainHome");
+  document.getElementById("trainDoing").classList.add("hidden");
+  home.classList.remove("hidden");
+  const list=trainPapers();
+  let html='<div class="hero" style="padding-top:18px"><h1 style="font-size:21px">单项训练</h1>'+
+    '<p>选择题型，跨所有试卷逐套精练；作答后立即判分并显示解析，进度自动保存</p></div>';
+  TRAIN_PARTS.forEach(t=>{
+    const total=t.per*list.length;
+    let done=0, right=0;
+    try{
+      const rec=JSON.parse(localStorage.getItem("cet6_train_"+t.id)||"null");
+      if(rec){done=Object.keys(rec.answers||{}).length; right=trainCountRight(t.id,rec.answers,list);}
+    }catch(e){}
+    const pct=total?Math.round(done/total*100):0;
+    const acc=done?Math.round(right/done*100):0;
+    html+='<button class="train-part" onclick="startTrainPart(\''+t.id+'\')">'+
+      '<div class="tp"><span class="tn">'+t.name+'<small>'+t.en+'</small></span>'+
+      '<span class="tc">'+total+' 题 · '+t.per+'/套</span></div>'+
+      '<div class="td">'+t.desc+'</div>'+
+      '<div class="tl"><i style="width:'+pct+'%"></i></div>'+
+      '<div class="tln">'+(done?('已练 '+done+'/'+total+'（'+pct+'%）· 正确率 '+acc+'%')
+        :('尚未开始 · 共 '+total+' 题'))+'</div></button>';
+  });
+  home.innerHTML=html;
+}
+function backTrainHome(){
+  location.hash="#/train";
+  renderTrainHome();
+}
+function startTrainPart(part){
+  if(!partMeta(part)) return;
+  train={part, idx:0, answers:{}};
+  trainLoad();
+  const list=trainPapers();
+  if(train.idx>=list.length) train.idx=0;
+  document.getElementById("trainHome").classList.add("hidden");
+  document.getElementById("trainDoing").classList.remove("hidden");
+  document.getElementById("topName").textContent="单项训练 · "+partMeta(part).name;
+  if(location.hash !== "#/train/"+part) location.hash="#/train/"+part;
+  renderTrainDoing();
+  window.scrollTo(0,0);
+}
+function trainBarHtml(){
+  const st=trainStats();
+  const accCls=st.acc>=60?"good":"bad";
+  return '<div class="train-bar" id="trainBar"><div class="tb1"><b>'+partMeta(train.part).name+'专项</b>'+
+    '<span class="acc '+accCls+'">累计正确率 '+st.acc+'%</span></div>'+
+    '<div class="tb2"><span>套次进度 <b>'+(train.idx+1)+'/'+trainPapers().length+'</b></span>'+
+    '<span>已练 <b>'+st.done+'/'+st.total+'</b></span>'+
+    '<span>答对 <b>'+st.right+'</b></span></div></div>';
+}
+function renderTrainDoing(){
+  const doing=document.getElementById("trainDoing");
+  const list=trainPapers();
+  if(train.idx<0) train.idx=0;
+  if(train.idx>=list.length) train.idx=list.length-1;
+  const p=list[train.idx];
+  const st=trainStats();
+  let html='<div class="train-crumb"><button onclick="backTrainHome()">← 题型选择</button>'+
+    '<button class="train-restart" onclick="restartTrainPart()">重新开始本专项</button></div>';
+  html+=trainBarHtml();
+  html+='<div class="train-source"><span class="st">'+esc(p.title)+'</span>'+
+    '<span class="ss">第 '+(train.idx+1)+' 套 / 共 '+list.length+' 套</span></div>';
+  if(train.part==="listening") html+=trainListeningHtml(p);
+  else if(train.part==="banked") html+=trainBankedHtml(p);
+  else if(train.part==="matching") html+=trainMatchHtml(p);
+  else html+=trainCarefulHtml(p);
+  if(st.done>=st.total){
+    html+='<div class="train-done"><div class="ds">'+st.acc+' 分</div>'+
+      '<div class="dm">已完成本专项全部 '+st.total+' 题，答对 '+st.right+' 题</div></div>';
+  }
+  html+='<div class="train-nav"><button '+(train.idx===0?"disabled":"")+
+    ' onclick="trainGo(-1)">← 上一套</button>'+
+    '<button class="primary" '+(train.idx>=list.length-1?"disabled":"")+
+    ' onclick="trainGo(1)">下一套 →</button></div>';
+  doing.innerHTML=html;
+  bindAudio();
+}
+function trainGo(delta){
+  const list=trainPapers();
+  const ni=train.idx+delta;
+  if(ni<0||ni>=list.length) return;
+  train.idx=ni; trainSave(); renderTrainDoing(); window.scrollTo(0,0);
+}
+function restartTrainPart(){
+  if(!confirm("将清空本专项的全部作答与进度，确定吗？")) return;
+  train.answers={}; train.idx=0; trainSave(); renderTrainDoing(); window.scrollTo(0,0);
+}
+function trainAnswer(pid,no,val){
+  const k=tkey(pid,no);
+  if(train.answers[k]) return;          // 已作答即锁定
+  train.answers[k]=val; trainSave();
+  const p=trainPapers().find(x=>x.id===pid);
+  if(!p) return;
+  const q=partQuestions(p,train.part).find(q=>q.no===no);
+  const el=document.getElementById("tq-"+pid+"-"+no);
+  let h;
+  if(train.part==="banked") h=trainBankedQHtml(p,q);
+  else if(train.part==="matching") h=trainMatchQHtml(p,q);
+  else h=trainMCQHtml(pid,q);
+  if(el) el.outerHTML=h;               // 局部更新，不中断音频、不跳滚动
+  const bar=document.getElementById("trainBar");
+  if(bar) bar.outerHTML=trainBarHtml();
+  if(train.part==="banked") updateBankedLeft(p);
+}
+/* 选词答题后同步左侧词库 used 与文章空格 */
+function updateBankedLeft(p){
+  const b=p.banked;
+  const used=b.questions.map(q=>train.answers[tkey(p.id,q.no)]).filter(Boolean);
+  document.querySelectorAll(".bank-word").forEach(w=>{
+    w.classList.toggle("used",
+      used.includes(w.querySelector(".l").textContent.trim()));
+  });
+  b.questions.forEach(q=>{
+    const v=train.answers[tkey(p.id,q.no)];
+    const slot=document.getElementById("slot-"+p.id+"-"+q.no);
+    if(slot){
+      slot.classList.toggle("empty", !v);
+      slot.textContent=v||q.no;
+    }
+  });
+}
+function trainResultTag(answer,picked){
+  if(!answer) return '<span class="tag skip">暂无答案</span>';
+  return picked===answer?'<span class="tag ok">✓ 正确</span>':'<span class="tag no">✗ 错误</span>';
+}
+function trainMCQHtml(pid,q){
+  const picked=train.answers[tkey(pid,q.no)];
+  const judged=!!picked;
+  const opts=q.options.map((o,i)=>{
+    const letter="ABCD"[i]; let cls="opt";
+    if(judged){cls+=" disabled";
+      if(q.answer===letter) cls+=" correct"; else if(picked===letter) cls+=" wrong";}
+    const click=judged?"":'onclick="trainAnswer(\''+pid+'\','+q.no+',\''+letter+'\')"';
+    return '<div class="'+cls+'" '+click+'><span class="k">'+letter+'</span><span>'+esc(o)+'</span></div>';
+  }).join("");
+  const head=judged?trainResultTag(q.answer,picked):"";
+  const ana=judged?'<div class="ana"><b>答案 '+q.answer+'</b>'+
+    (picked===q.answer?' · 回答正确':' · 回答错误')+
+    (q.analysis?' · '+esc(q.analysis):'')+'</div>':"";
+  return '<div class="q" id="tq-'+pid+'-'+q.no+'"><div class="qhead">'+head+
+    '<span class="num">'+q.no+'.</span><span>'+(q.stem?esc(q.stem):"（听音频作答）")+
+    '</span></div><div class="opts">'+opts+'</div>'+ana+'</div>';
+}
+function trainBankedQHtml(p,q){
+  const b=p.banked;
+  const picked=train.answers[tkey(p.id,q.no)];
+  const judged=!!picked;
+  const wordOf={}; b.bank.forEach(w=>wordOf[w.letter]=w.word);
+  const btns=b.bank.map(w=>{
+    let cls="";
+    if(judged){if(q.answer===w.letter)cls="correct";else if(picked===w.letter)cls="wrong";}
+    const click=judged?"":'onclick="trainAnswer(\''+p.id+'\','+q.no+',\''+w.letter+'\')"';
+    return '<button class="'+cls+'" '+click+'>'+w.letter+'</button>';
+  }).join("");
+  const tag=judged?trainResultTag(q.answer,picked):"";
+  const hint=judged?'<span class="picked-word">'+esc(wordOf[q.answer]||"")+'</span>':"";
+  const ana=judged?'<div class="ana"><b>答案 '+q.answer+'</b> · '+esc(wordOf[q.answer]||"")+
+    (q.analysis?' · '+esc(q.analysis):'')+'</div>':"";
+  return '<div class="q" id="tq-'+p.id+'-'+q.no+'"><div class="qhead">'+tag+
+    '<span class="num">'+q.no+'</span>'+hint+'</div>'+
+    '<div class="letter-picker tight">'+btns+'</div>'+ana+'</div>';
+}
+function trainMatchQHtml(p,q){
+  const m=p.matching;
+  const picked=train.answers[tkey(p.id,q.no)];
+  const judged=!!picked;
+  const btns=m.paragraphs.map(x=>{
+    let cls="";
+    if(judged){if(q.answer===x.letter)cls="correct";else if(picked===x.letter)cls="wrong";}
+    const click=judged?"":'onclick="trainAnswer(\''+p.id+'\','+q.no+',\''+x.letter+'\')"';
+    return '<button class="'+cls+'" '+click+'>'+x.letter+'</button>';
+  }).join("");
+  const tag=judged?trainResultTag(q.answer,picked):"";
+  const ana=judged?'<div class="ana"><b>答案 '+q.answer+'</b>'+
+    (q.analysis?' · '+esc(q.analysis):'')+'</div>':"";
+  return '<div class="q" id="tq-'+p.id+'-'+q.no+'"><div class="qhead">'+tag+
+    '<span class="num">'+q.no+'.</span><span>'+esc(q.statement)+'</span></div>'+
+    '<div class="letter-picker">'+btns+'</div>'+ana+'</div>';
+}
+function trainListeningHtml(p){
+  const audio='<div class="audio-box"><audio id="audioPlayer" controls preload="none" src="'+esc(p.audio)+'"></audio>'+
+    '<div class="speed-btns">'+[0.75,1,1.25,1.5].map((s,i)=>
+      '<button data-speed="'+s+'" class="'+(i===1?"on":"")+'">'+s+'x</button>').join("")+'</div>'+
+    '<div class="audio-note">提示：音频仅保存在本地，在线版可能无法播放</div></div>';
+  let groups="";
+  p.listening.groups.forEach(g=>{
+    groups+='<div class="group-intro">'+esc(g.intro)+'</div>';
+    groups+=g.questions.map(q=>trainMCQHtml(p.id,q)).join("");
+  });
+  return '<div class="part">'+audio+groups+'</div>';
+}
+function trainBankedHtml(p){
+  const b=p.banked;
+  const usedLetters=b.questions.map(q=>train.answers[tkey(p.id,q.no)]).filter(Boolean);
+  const bank='<div class="bank-grid">'+b.bank.map(w=>
+    '<div class="bank-word '+(usedLetters.includes(w.letter)?"used":"")+'"><span class="l">'+w.letter+
+    '</span><span>'+esc(w.word)+'</span></div>').join("")+'</div>';
+  const passage=b.passage.split(/(\{\{\d+\}\})/).map(seg=>{
+    const m=seg.match(/\{\{(\d+)\}\}/);
+    if(!m) return esc(seg);
+    const no=parseInt(m[1]); const v=train.answers[tkey(p.id,no)];
+    return '<span class="blank-slot '+(v?"":"empty")+'" id="slot-'+p.id+'-'+no+'">'+(v||no)+'</span>';
+  }).join("");
+  const qs=b.questions.map(q=>trainBankedQHtml(p,q)).join("");
+  return '<div class="part"><div class="reading-split"><div class="reading-col left">'+
+    '<div class="bank-sticky"><h3>词库 · 15 词选 10</h3>'+bank+'</div>'+
+    '<h3>文章</h3><div class="passage">'+passage+'</div></div>'+
+    '<div class="reading-col right"><h3>作答（'+b.questions.length+' 题）</h3>'+qs+'</div>'+
+    '</div></div>';
+}
+function trainMatchHtml(p){
+  const m=p.matching;
+  const paras='<h3>文章 · 段落（'+m.paragraphs.length+'段）</h3>'+
+    m.paragraphs.map(x=>'<p><b>'+x.letter+'</b>  '+esc(x.text)+'</p>').join("");
+  const qs=m.questions.map(q=>trainMatchQHtml(p,q)).join("");
+  return '<div class="part"><div class="reading-split"><div class="reading-col left">'+paras+'</div>'+
+    '<div class="reading-col right"><h3>题目（'+m.questions.length+'题）</h3>'+qs+'</div></div></div>';
+}
+function trainCarefulHtml(p){
+  const blocks=p.careful.map((g,idx)=>{
+    const title=idx===1?"Two":"One";
+    return '<div class="reading-split"><div class="reading-col left"><h3>Passage '+title+' · 文章</h3>'+
+      '<div class="passage">'+esc(g.passage)+'</div></div>'+
+      '<div class="reading-col right"><h3>Passage '+title+' · 题目</h3>'+
+      g.questions.map(q=>trainMCQHtml(p.id,q)).join("")+'</div></div>';
+  }).join('<div style="height:14px"></div>');
+  return '<div class="part">'+blocks+'</div>';
+}
+
 /* ================= 工具 ================= */
 function updateProgressInfo(){
   const n = Object.keys(state.answers).length;
@@ -860,6 +1203,10 @@ window.addEventListener("hashchange",()=>{
   if(h.startsWith("#/paper/")){
     const id = h.split("/")[2];
     if(!current || current.id !== id) openPaper(id, modeFromStorage(id));
+  }else if(h === "#/train"){
+    enterTrain();
+  }else if(h.startsWith("#/train/")){
+    startTrainPart(h.split("/")[2]);
   }else if(!h.startsWith("#/home")) goHome();
 });
 (function init(){
@@ -868,6 +1215,8 @@ window.addEventListener("hashchange",()=>{
     el.classList.toggle("on", el.dataset.mode===appMode));
   const h = location.hash;
   if(h.startsWith("#/paper/")) openPaper(h.split("/")[2], modeFromStorage(h.split("/")[2]));
+  else if(h === "#/train") enterTrain();
+  else if(h.startsWith("#/train/")) startTrainPart(h.split("/")[2]);
   else goHome();
 })();
 </script>
