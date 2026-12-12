@@ -14366,6 +14366,714 @@ window.CET6_PAPERS = [
   "gradeable": true
  },
  {
+  "id": "2022-06-3",
+  "date": "2022年6月",
+  "set": 3,
+  "title": "2022年6月大学英语六级真题（第3套）",
+  "audio": "assets/audio/2022-06-2.mp3",
+  "source": "2022.06六级真题第3套【可复制可搜索，打印首选】.pdf",
+  "writing": {
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence \"Nowadays more and more people take delight in offering help to the needy.\" You can make comments, cite examples, or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
+   "sample": "Nowadays more and more people take delight in offering help to the needy. Helping others in need is one of the traditional virtues of the Chinese nation. Thus it deserves more attention and applause. In the first place, people who give a helping hand to others are more likely to gain a sense of accomplishment and happiness. Besides, the most remarkable significance of helping the needy is that people who have received warmness and kindness are more likely to pass on this love to others. Last but not least, this sort of exemplary behavior plays a vital role in cultivating children's awareness of caring for others, which makes a lot of sense in creating a more civilized and harmonious society. As the old saying goes, roses given, fragrance in hand. I really believe that a brighter future is awaiting us as long as everyone is ready for giving a hand to other people at any time."
+  },
+  "listening": {
+   "groups": [
+    {
+     "intro": "Questions 1 to 4 are based on the conversation you have just heard.",
+     "questions": [
+      {
+       "no": 1,
+       "stem": "",
+       "options": [
+        "He is a staff writer.",
+        "He is an adventurer.",
+        "He is an author of fiction.",
+        "He is a father of four kids."
+       ],
+       "answer": "C",
+       "analysis": ""
+      },
+      {
+       "no": 2,
+       "stem": "",
+       "options": [
+        "They are interested in fairy tales.",
+        "They are curious and autonomous.",
+        "They are a headache to their parents.",
+        "They are ignorant of politics."
+       ],
+       "answer": "C",
+       "analysis": ""
+      },
+      {
+       "no": 3,
+       "stem": "",
+       "options": [
+        "He offers them ample editorial guidance.",
+        "He recommends model essays to them.",
+        "He gives them encouragement.",
+        "He teaches them proofreading."
+       ],
+       "answer": "B",
+       "analysis": ""
+      },
+      {
+       "no": 4,
+       "stem": "",
+       "options": [
+        "Her tastes in books changed.",
+        "She realized the power of reading.",
+        "Her reading opened her eyes to the world.",
+        "She began to perceive the world differently."
+       ],
+       "answer": "C",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 5 to 8 are based on the conversation you have just heard.",
+     "questions": [
+      {
+       "no": 5,
+       "stem": "",
+       "options": [
+        "She is a website designer.",
+        "She is a university graduate.",
+        "She is a main street store owner.",
+        "She is a successful entrepreneur."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 6,
+       "stem": "",
+       "options": [
+        "They were repeatedly rejected by shops.",
+        "They were popular with her classmates.",
+        "They showed her natural talent.",
+        "They were mostly failures."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 7,
+       "stem": "",
+       "options": [
+        "She had a strong interest in doing it.",
+        "She did not like ready-made clothes.",
+        "She could not find clothes of her size.",
+        "She found clothes in shops unaffordable."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 8,
+       "stem": "",
+       "options": [
+        "Study fashion design at college.",
+        "Improve her marketing strategy.",
+        "Add designs for women.",
+        "Expand her business."
+       ],
+       "answer": "A",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 9 to 11 are based on the passage you have just heard.",
+     "questions": [
+      {
+       "no": 9,
+       "stem": "",
+       "options": [
+        "Utilizing artificial intelligence to find a powerful new antibiotic.",
+        "Discovering bacteria which are resistant to all known antibiotics.",
+        "Identifying bacterial strains that are most harmful to human health.",
+        "Removing a deadly strain of bacteria in humans with a new antibiotic."
+       ],
+       "answer": "B",
+       "analysis": ""
+      },
+      {
+       "no": 10,
+       "stem": "",
+       "options": [
+        "Ever-increasing strains of bacteria.",
+        "Bacteria's resistance to antibiotics.",
+        "The similarity between known drugs.",
+        "The growing threat of bacteria to health."
+       ],
+       "answer": "C",
+       "analysis": ""
+      },
+      {
+       "no": 11,
+       "stem": "",
+       "options": [
+        "Dispense with experimental testing.",
+        "Predict whether compounds are toxic.",
+        "Foresee human reaction to antibiotics.",
+        "Combat bacteria's resistance to antibiotics."
+       ],
+       "answer": "B",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 12 to 15 are based on the passage you have just heard.",
+     "questions": [
+      {
+       "no": 12,
+       "stem": "",
+       "options": [
+        "By theorization.",
+        "By generalization.",
+        "By observation.",
+        "By conversation."
+       ],
+       "answer": "A",
+       "analysis": ""
+      },
+      {
+       "no": 13,
+       "stem": "",
+       "options": [
+        "They are easy to detect.",
+        "They are well intended.",
+        "They are groundless.",
+        "They are harmless."
+       ],
+       "answer": "B",
+       "analysis": ""
+      },
+      {
+       "no": 14,
+       "stem": "",
+       "options": [
+        "Mostly by chance.",
+        "Basically objective.",
+        "Subject to their mental alertness.",
+        "Dependent on their analytical ability."
+       ],
+       "answer": "A",
+       "analysis": ""
+      },
+      {
+       "no": 15,
+       "stem": "",
+       "options": [
+        "Looking the speaker in the eye.",
+        "Listening carefully to the speaker.",
+        "Measuring the speaker's breathing rate.",
+        "Focusing on the speaker's facial expressions."
+       ],
+       "answer": "D",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 16 to 18 are based on the recording you have just heard.",
+     "questions": [
+      {
+       "no": 16,
+       "stem": "",
+       "options": [
+        "They don't treat patients with due respect.",
+        "They witness a lot of doctor-patient conflicts.",
+        "They have to deal with social workers' strikes.",
+        "They don't care how much patients have to pay."
+       ],
+       "answer": "C",
+       "analysis": ""
+      },
+      {
+       "no": 17,
+       "stem": "",
+       "options": [
+        "Appear submissive and grateful to doctors and nurses.",
+        "Express a strong desire to be consulted or informed.",
+        "Refrain from saying anything that sounds negative.",
+        "Note down the names of all the doctors and nurses."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 18,
+       "stem": "",
+       "options": [
+        "Cooperative.",
+        "Appreciative.",
+        "Passive.",
+        "Responsive."
+       ],
+       "answer": "B",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 19 to 21 are based on the recording you have just heard.",
+     "questions": [
+      {
+       "no": 19,
+       "stem": "",
+       "options": [
+        "Its members work together despite risks of failure.",
+        "It prioritizes recruiting young energetic members.",
+        "Its members stay in touch even after it breaks up.",
+        "It grows more and more mature professionally."
+       ],
+       "answer": "A",
+       "analysis": ""
+      },
+      {
+       "no": 20,
+       "stem": "",
+       "options": [
+        "Their differences are likely to impact productivity.",
+        "Their similarity is conducive to future collaboration.",
+        "Their connections strengthen with the passage of time.",
+        "Their mutual understanding stems from a common goal."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 21,
+       "stem": "",
+       "options": [
+        "It is characterized by diversity.",
+        "Its goals are quite inconsistent.",
+        "Its members have similar backgrounds.",
+        "It is connected by a unique mechanism."
+       ],
+       "answer": "A",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 22 to 25 are based on the recording you have just heard.",
+     "questions": [
+      {
+       "no": 22,
+       "stem": "",
+       "options": [
+        "Putting aside twenty percent of one's earnings.",
+        "Spending in anticipation of becoming wealthy.",
+        "Living off a small proportion of one's income.",
+        "Saving as much as one can possibly manage."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 23,
+       "stem": "",
+       "options": [
+        "It empowers them to cope with irrational emotions.",
+        "It will guarantee the profits from their investments.",
+        "It will turn them into successful financial planners.",
+        "It enables them to focus on long-term investments."
+       ],
+       "answer": "B",
+       "analysis": ""
+      },
+      {
+       "no": 24,
+       "stem": "",
+       "options": [
+        "They count on others to take the responsibility.",
+        "They change their investment strategy in time.",
+        "They think they themselves are to blame.",
+        "They persist rather than get discouraged."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 25,
+       "stem": "",
+       "options": [
+        "They do not resist novel lifestyles.",
+        "They do not try to keep up with others.",
+        "They do not care what they have acquired.",
+        "They do not pressure themselves to get rich."
+       ],
+       "answer": "D",
+       "analysis": ""
+      }
+     ]
+    }
+   ]
+  },
+  "banked": {
+   "passage": "You may not use any of the words in the bank more than once. Thinking kind thoughts about yourself and your loved ones can prove beneficial for your overall wellbeing, empirical evidence has shown. Researchers carried out an investigation to explore the {{26}} between having kind thoughts and a person's psychological state. For the study, five groups of participants were presented with a different set of audio instructions, some of which encouraged the participants to think {{27}} about themselves and others which persuaded them to think in a self^critical manner. After listening to the audio instructions, the participants were asked to answer a series of questions. These included whether they felt agitated, how likely they were to show kindness to themselves and how {{28}} they felt to other individuals. The participants who were instructed to think kindly about themselves were more likely to exhibit a bodily response associated with being relaxed and feeling safe. Their heart rates also dropped, which is a healthy sign of a heart that can respond flexibly to situations. Yet, {{29}} , those who listened to the critical audio clips were noted as having a higher heart rate and sweat response afterwards, both of which {{30}} feelings of threat and distress. Having the ability to switch off the body's natural threat response can {{31}} a person's immune system. This, in turn, gives them a greater likelihood of recovering quickly from illness. These findings help us to further understand some of our clinical trials research findings, where we show that individuals with {{32}} depression benefit particularly from self-awareness-based {{33}} therapy. They essentially learn to become more sympathetic to themselves. The sense is that for people {{34}} to depression, meeting their negative thoughts and feelings with {{35}} is a radically different way; that these thoughts are not facts. It introduces a different way of being and knowing that is quite transformative for many people.",
+   "bank": [
+    {
+     "letter": "A",
+     "word": "adversely"
+    },
+    {
+     "letter": "B",
+     "word": "amiably"
+    },
+    {
+     "letter": "C",
+     "word": "boost"
+    },
+    {
+     "letter": "D",
+     "word": "cognitive"
+    },
+    {
+     "letter": "E",
+     "word": "compassion"
+    },
+    {
+     "letter": "F",
+     "word": "connected"
+    },
+    {
+     "letter": "G",
+     "word": "correlation"
+    },
+    {
+     "letter": "H",
+     "word": "fascinated"
+    },
+    {
+     "letter": "I",
+     "word": "indignantly"
+    },
+    {
+     "letter": "J",
+     "word": "insulation"
+    },
+    {
+     "letter": "K",
+     "word": "lavish"
+    },
+    {
+     "letter": "L",
+     "word": "prone"
+    },
+    {
+     "letter": "M",
+     "word": "recurrent"
+    },
+    {
+     "letter": "N",
+     "word": "signify"
+    },
+    {
+     "letter": "O",
+     "word": "surpass"
+    }
+   ],
+   "questions": [
+    {
+     "no": 26,
+     "answer": "G",
+     "analysis": ""
+    },
+    {
+     "no": 27,
+     "answer": "B",
+     "analysis": ""
+    },
+    {
+     "no": 28,
+     "answer": "F",
+     "analysis": ""
+    },
+    {
+     "no": 29,
+     "answer": "A",
+     "analysis": ""
+    },
+    {
+     "no": 30,
+     "answer": "N",
+     "analysis": ""
+    },
+    {
+     "no": 31,
+     "answer": "C",
+     "analysis": ""
+    },
+    {
+     "no": 32,
+     "answer": "M",
+     "analysis": ""
+    },
+    {
+     "no": 33,
+     "answer": "D",
+     "analysis": ""
+    },
+    {
+     "no": 34,
+     "answer": "L",
+     "analysis": ""
+    },
+    {
+     "no": 35,
+     "answer": "E",
+     "analysis": ""
+    }
+   ]
+  },
+  "matching": {
+   "paragraphs": [
+    {
+     "letter": "A",
+     "text": "In the long view, the human relationship with forests has been one of brutal destruction, but even it carries elements of slow hope. In the Middle Ages, there was no shortage of timber in most parts of the world, and few saw cutting down forests as a problem. Yet in 1548 the people of Venice estimated that an important timber supply would last only 30 years at their current rate of usage- but different forest management would make it possible to meet the demand for many centuries to come. The idea of preserving resources came out of a concern for the future: a fear of using up resources faster than they could be replenished (补 充)."
+    },
+    {
+     "letter": "B",
+     "text": "Economic interests were at the core of this understanding of trees and forests. It would take more than three centuries before scientists began to understand that timber production is not the only, and possibly not the most important, function of forests. The late 19th and early 20th century saw an increasing recognition that forests serve as habitats for countless animal and plant species that all rely on each other. They take over protective functions against soil erosion and landslides (塌方)；they make a significant contribution to the water balance as they prevent surface runoff; they filter dirt particles, greenhouse gases and radioactive substances from the air; they produce oxygen; they provide spaces for recreation and they preserve historic and prehistoric remains. As a result, forests around the world have been set aside as parks or wilderness areas."
+    },
+    {
+     "letter": "C",
+     "text": "Recent years have seen a big change in our view of forests. Peter Wohlleben's book The Hidden Life o f Trees (2015), an international bestseller, suggests that trees can warn each other of danger through a “wood wide web“ of roots and fungi (真菌).They support each other through sharing of nutrients and information, and they even keep ancient stumps alive by feeding them solutions of sugars. Such insights have made us aware of deep ecological relationships between humans and the more-than-human world."
+    },
+    {
+     "letter": "D",
+     "text": "Awareness of ecologies is a recent phenomenon. It was not until the 1940s that the concept of the “environment“ embracing all living and nonliving things developed. In the 1970s, the term “environment\" gained currency, becoming widely adopted in the English and Romance languages, and as ccUmwelC (\"'surrounding world^^) in German. The emergence of the idea led to the rise of environmental agencies, regulations and environmental studies, and to environmental science as new, integrated academic disciplines. It was in 1956 that the very first bachelor of science in environmental studies was awarded, at the State University of New York College of Forestry at Syracuse. Since the 1970s- with the rise of “environmentalism\"- environmental studies programmes have sprung up at hundreds of universities. There is (slow) hope in the fact that scholars from many different disciplines have adopted the term “environment\" over the past decades. They are exploring intricate connections within and between complex ecologies, as well as the impact that human environment-making (through techno-industrial, economic and other manipulative developments) has had on the biosphere."
+    },
+    {
+     "letter": "E",
+     "text": "The rise of the idea of the environment and a scholarly understanding of ecological processes has influenced new technologies and also politics. We have come to ask questions about vulnerability and risk, world ecologies, and the relationship between nature and power. The search for an adequate response to climate change occupies centre stage in international diplomacy."
+    },
+    {
+     "letter": "F",
+     "text": "Social and environmental activists, scientists and indigenous groups have called the Paris Agreement of the United Nations Climate Change Conference in December 2015 insufficient, weak, or compromised. To some extent, they are right: climate change has already destroyed tens of thousands of livelihoods, and the situation will worsen in the near future for millions of mostly poorer people, who will join the ranks of those who have already been displaced by climate change and extreme weather events. But the Paris Conference nevertheless marked a historic step toward the recognition of the need for action on climate change, the cutting of carbon emissions, and world cooperation. There were 195 nations that came to the table in Paris and agreed to limits on emissions. Historically, nothing comparable had happened prior to this. Before the 20th century, a handful of scientists had been interested in the theoretical relationship between greenhouse gases and climate change, but only the empirical evidence accumulated since the late 20th century established a clear connection between the burning of fossil fuels and a vastly accelerated rise in global temperatures."
+    },
+    {
+     "letter": "G",
+     "text": "The current crisis is not the first that humans have encountered, and a look at the struggles with pollution in recent history reveals transformations that once seemed unimaginable. The \"London fbg?, that came to define the capital through British novels and thrillers is in reality smog or smoke, a legacy of industrialisation. After a century of ignorance, London was hit by the Great Smog of December 1952- the worst air-pollution event in the history of the United Kingdom which caused the deaths of approximately 12,000 people. Shortly thereafter, public initiatives and political campaigns led to strict regulations and new laws, including the Clean Air Act (1956). Today, London has effectively reduced traffic emissions through the introduction of a Congestion Charge Zone in 2003, and an Ultra Low Emission Zone in 2019."
+    },
+    {
+     "letter": "H",
+     "text": "Scientific evidence that we are living in an era of climate change, resource exhaustion and potential ecological disaster is overwhelming. How do we motivate a public exhausted by never-ending scenarios of doom and disaster, when the challenges seem so huge and so impossible to solve? Statistics about extinction and the gloom of decline will not in themselves get us out of our often self^created ecological traps: instead, they are more likely to result in paralysis and inaction."
+    },
+    {
+     "letter": "I",
+     "text": "We need stories and histories of change and transformation: ecological stories that make us confront the fact that human power is potentially destructive, and that the survival of our species on this planet depends on the preservation of soil and water, and the habitats and ecological systems."
+    },
+    {
+     "letter": "J",
+     "text": "It is time that we showed successes and accelerations in ecological awareness, action and restoration: stories that include past successes and future visions about the rise of urban gardening and of renaturalised riverscapes, of successful protests against polluted air and water, of the rise of regional markets and slow food, and the planting of trees around the globe, of initiatives and enterprises that work towards ecological restoration. The reality of ecological curses seems far greater than the power of the hopes left at the bottom of Pandora's box. But if we believe that nothing can be changed, then we are giving up our opportunity to act."
+    },
+    {
+     "letter": "K",
+     "text": "Today9s saving powers will not come from a deus ex machina (解围之 4中).In an ever-more complex and synthetic world, our saving powers won't come from a single source, and certainly not from a too-big-to-fail approach or from those who have been drawn into the whirlpool of our age of speed. Hope can work as a wakeup call. It acknowledges setbacks. The concept of slow hope suggests that we can't expect things to change overnight. If the ever-faster exhaustion of natural resources (in ecological terms) and the \"'shrinking of the present^^ (in social terms) are urgent problems of humans, then cutting down on exhaustive practices and working towards a \"stretching of the present\" will be ways to move forward."
+    }
+   ],
+   "questions": [
+    {
+     "no": 36,
+     "statement": "Climate change has wrought havoc on the lives of tens of thousands of people.",
+     "answer": "F"
+    },
+    {
+     "no": 37,
+     "statement": "It took scientists a long time to realise that the function of forests goes far beyond providing humans with timber.",
+     "answer": "B"
+    },
+    {
+     "no": 38,
+     "statement": "There is abundant evidence that we are now facing a possible ecological disaster.",
+     "answer": "H"
+    },
+    {
+     "no": 39,
+     "statement": "Environmental science became academic disciplines only some sixty years ago.",
+     "answer": "D"
+    },
+    {
+     "no": 40,
+     "statement": "Things cannot change overnight, but reducing the consumption of natural resources will help solve the ecological crisis.",
+     "answer": "K"
+    },
+    {
+     "no": 41,
+     "statement": "Human perception of forests has undergone a tremendous change in the past years.",
+     "answer": "C"
+    },
+    {
+     "no": 42,
+     "statement": "Recent history shows reduction of pollution, once seemingly impossible, can actually be accomplished.",
+     "answer": "G"
+    },
+    {
+     "no": 43,
+     "statement": "People began to consider preserving natural resources when they feared they would have nothing to use in the future.",
+     "answer": "A"
+    },
+    {
+     "no": 44,
+     "statement": "If we doubt our ability to reverse ecological deterioration, we are throwing away the chance to take action.",
+     "answer": "J"
+    },
+    {
+     "no": 45,
+     "statement": "How to respond effectively to climate change has become the focus of international diplomacy.",
+     "answer": "E"
+    }
+   ]
+  },
+  "careful": [
+   {
+    "passage": "Since American idol star Taryn Southern started composing music with AI in 2017, musicians all over the world have begun wondering about the implications of AI and modem technology where music production is concerned. Using AI in the creation of music is perceived by some as a helpful tool and by others as almost ccthe beginning of the end”. In Taryn's case, AI software enabled her to communicate melodies and chords that she didn't know how to put together herself. The end product was therefore a collaborative effort, rather than a piece entirely produced by technology. Taryn's story has a distinctly positive feel that highlights the advantages of using AI in music production. It can serve as a source of inspiration, and as an ideal jumping-off point should a musician be hit with writer's b/oc左(文思枯竭). Contrary to seeing AI as a tool, some musicians consider it to be hugely detrimental to the music scene. At the moment, because such technology is still so young, the music it's producing is not necessarily what we want to hear. In short, it's not of great quality. Those who have produced their own music, or even fans of authentic, artistic music, will also argue that a computer could never emulate the work (and human touch) of a true musician. Music has been an integral part of the story of humans for ages; in fact, the first known piece of music is believed to be around 3,400 years old. Songs have long been used as a means of communicating messages and folk stories, covering everything from societal ethics to world history. Since many people see music as such an inherently human expression, it is often considered as too precious to impart to technology. The thought of a computer generating a “random“ piece of music that hasn't been painstakingly created by an artist is almost seen as sacrilegious (亵渎神圣的). Regardless of which side of the argument you fall on, it seems likely that the use of AI in music production will only become more frequent. Our modem world is preoccupied with technological advancements. Instead of shying away from the idea of this bleak future, the best approach to take is one of optimism and curiosity. While there are always bound to be stubborn old-school musicians who refuse to use tech, music producers should consider AI as something to be embraced. AI music software is still very much in its infancy, but with more investors interested in the development and outcomes of such technology, and considering the rapid growth rate of other tech advances in recent years, it's only a matter of time before Ai-produced music is seen as the new norm.",
+    "questions": [
+     {
+      "no": 46,
+      "stem": "How do some musicians perceive using AI in creating music?",
+      "options": [
+       "It would help to produce more music idols.",
+       "It would be detrimental to music production.",
+       "It would hinder the understanding of authentic music.",
+       "It would be the beginning of a new era in music creation."
+      ],
+      "answer": "B",
+      "analysis": ""
+     },
+     {
+      "no": 47,
+      "stem": "What does Taryn Southern's story illustrate?",
+      "options": [
+       "AI technology is conducive to music composition.",
+       "Musicians will be unable to create music without high tech.",
+       "Musicians are often at their wits, end in their creative effort.",
+       "AI technology is indispensable to creating melodies and chords."
+      ],
+      "answer": "A",
+      "analysis": ""
+     },
+     {
+      "no": 48,
+      "stem": "Why are some musicians opposed to the use of AI in creating music?",
+      "options": [
+       "Music produced with AI technology lacks humanness.",
+       "Music created with AI technology is easily emulated.",
+       "It will depreciate humans' role in music composition.",
+       "It will deplete young musicians, creative inspiration."
+      ],
+      "answer": "A",
+      "analysis": ""
+     },
+     {
+      "no": 49,
+      "stem": "Why do many people think music is too precious to impart to AI technology?",
+      "options": [
+       "It cannot be created without pains.",
+       "It cannot be produced at random.",
+       "It is part of human life.",
+       "It is human specific."
+      ],
+      "answer": "D",
+      "analysis": ""
+     },
+     {
+      "no": 50,
+      "stem": "What does the author think of the future of AI music?",
+      "options": [
+       "It will continue to arouse the interest of music investors.",
+       "It has the prospect of becoming the norm in the future.",
+       "It will be gradually accepted by old-school musicians.",
+       "It may eventually lose its freshness and appeal."
+      ],
+      "answer": "B",
+      "analysis": ""
+     }
+    ]
+   },
+   {
+    "passage": "A few weeks ago, a well-meaning professor tried to explain the physiological process behind viruses and the human body in a tweet and was immediately criticized for a mistake in his information. He then issued an apology and deleted his erroneous tweet. Communicating science beyond the academic bubble is necessary to augmenting public understanding of health and environmental issues and helping individuals make well-informed personal decisions. However, scientists who engage in science communication must acknowledge that even in their area, their expertise is deep but narrow. They need to recognize the constraints in their own knowledge. That is not to suggest that they only write or present on their own research, but rather, that they consult with an expert if the topic is outside of their discipline. Fact-checking with a scientist who works in the specialty will prevent the unintentional spread of misinformation, and the process of doing so may yield tiny pieces of interesting new information that can be incorporated. Some have argued that the public is not educated enough to understand scientific information, especially for any complex phenomena, but this is absurd. Science instruction can be found at all levels of public education with most secondary schools offering classes on biology, physics, and chemistry. If anything, social media has shown that the public craves knowledge based on a solid scientific foundation. Even the public discourse that follows most scientific articles shows that online readers can understand even the most baffling of scientific principles. It is equally imperative to emphasize that being an expert on a topic does not automatically make a scholar qualified to communicate it to a nonscientific audience. A number of scientists recently have been offering public-aimed explanations of scientific phenomena. Even though they have appropriate credentials, they often do very little in the way of explaining. One biologist shared an intricate analogy involving a library, books, paper, a recipe, ingredients, and a cake to explain the process behind vaccines. Any explanation that requires a written key to keep track of what each item represents is not a clear example for public consumption. Science communication is a science in and of itself. It requires rigorous training and instruction. A scientist should take communication courses that can teach a person how to identify and eliminate jargon and how to develop effective analogies to explain complex concepts. One cannot assume communication expertise-imagine if someone just decided that they were a physicist and started trying to contribute to the field without the necessary background. Doing a poor job communicating science to the public will only create confusion and widen the gap between science and society, a gap that scientists are trying to close.",
+    "questions": [
+     {
+      "no": 51,
+      "stem": "What does the author say about communicating science to the general public?",
+      "options": [
+       "It will help them to keep abreast of the latest scientific developments.",
+       "It is a necessary means to improve their understanding of scientific issues.",
+       "It will get them more involved in academic debates on environmental problems.",
+       "It is an effective way to augment scientists' influence beyond the academic circle."
+      ],
+      "answer": "B",
+      "analysis": ""
+     },
+     {
+      "no": 52,
+      "stem": "What does the author advise scientists do to deal with topics outside of their specialty?",
+      "options": [
+       "Write or present on them from new angles.",
+       "Utilize information from diverse sources.",
+       "Turn to a specialist for professional help.",
+       "Fact-check with colleagues in their field."
+      ],
+      "answer": "B",
+      "analysis": ""
+     },
+     {
+      "no": 53,
+      "stem": "What does the author say we can learn from social media?",
+      "options": [
+       "A solid academic foundation is essential to understanding baffling scientific principles.",
+       "Modem technology has facilitated communication between scientists and the public.",
+       "Scientific articles have gained increasing popularity among the general public.",
+       "The public's understanding of science is much better than some have claimed."
+      ],
+      "answer": "D",
+      "analysis": ""
+     },
+     {
+      "no": 54,
+      "stem": "What does the example of the biologist who shared an intricate analogy show?",
+      "options": [
+       "It is helpful to use illustrations in explaining scientific phenomena.",
+       "It is imperative to have appropriate titles to explain scientific issues.",
+       "A learned scholar is not necessarily a qualified science communicator.",
+       "A nonscientific audience cannot duly understand principles of science."
+      ],
+      "answer": "C",
+      "analysis": ""
+     },
+     {
+      "no": 55,
+      "stem": "What does the author suggest scientists do to close the gap between science and society?",
+      "options": [
+       "Explain complex concepts scientifically.",
+       "Make appropriate use of scientific terms.",
+       "Take courses in public speaking.",
+       "Develop communication skills."
+      ],
+      "answer": "D",
+      "analysis": ""
+     }
+    ]
+   }
+  ],
+  "translation": {
+   "prompt": "赵州桥建于隋朝，公元605年左右，长50.82米，宽9.6米，跨度37.37米。天才建筑师李春设计并监督了桥的建设。赵州桥结构新颖、造型优美。桥有一个大拱，在大拱的两端有两个小拱，帮助排泄洪水、减轻桥梁重量并节省石材。建成以来，该桥经受了多次洪水和地震，但其主体结构仍然完好无损，至今仍在使用。赵州桥是世界桥梁建筑史上的一次创举，是中国古代文明史上的一项杰出成就。类似设计的桥梁直到14世纪才在欧洲出现，比赵州桥晚了700多年。",
+   "reference": "The Zhaozhou Bridge, which was constructed in the Sui Dynasty around 605 AD, is 50.82 meters long, 9.6 meters wide with a span of 37.37 meters. Li Chun, a genius architect, designed and supervised its construction. The Zhaozhou Bridge features a novel structure and graceful shape. The bridge has a main arch with two minor arches on its ends to help release floodwater, reduce the total weight of the bridge and save the stone. Since its completion, the bridge has stood the tests of numerous floods and earthquakes, but its main structure remains intact and still in use today. The Zhaozhou Bridge is a pioneering undertaking in the history of world bridge construction, and an outstanding achievement in the history of the Chinese ancient civilization. Bridges with similar design did not appear in Europe until the 14th century, 700 years later than the Zhaozhou Bridge."
+  },
+  "note": "除写作、翻译外，其余题目与第2套完全一致",
+  "answerCount": 55,
+  "totalCount": 55,
+  "gradeable": true
+ },
+ {
   "writing": {
    "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay that begins with the sentence “Nowadays more and more people keep learning new skills to adapt to a fast-changing world.\" You can make comments, cite examples, or use your personal experiences to develop your essay. You should write at least 150 words but no more than 200 words.",
    "sample": ""
@@ -15776,6 +16484,740 @@ window.CET6_PAPERS = [
   "title": "2022年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2022-06-1.mp3",
   "source": "2022.06六级真题第1套【可复制可搜索，打印首选】.pdf",
+  "answerCount": 55,
+  "totalCount": 55,
+  "gradeable": true
+ },
+ {
+  "id": "2021-12-3",
+  "date": "2021年12月",
+  "set": 3,
+  "title": "2021年12月大学英语六级真题（第3套）",
+  "audio": "assets/audio/2021-12-3.mp3",
+  "source": "2021年12月大学英语六级考试题（第3套）.pdf",
+  "writing": {
+   "prompt": "Directions: For this part, you are allowed 30 minutes to write an essay based on the short passage given below. In your essay, you are to comment on the phenomenon described in the passage and suggest measures to address the issue. You should write at least 150 words but no more than 200 words.",
+   "sample": "Living in an age of the internet, young generations tend to acquire assorted information about the world totally via virtual environment. Convenient as it may seem, the reliability of online information sources can not be guaranteed. Under this circumstance, they might be deliberately misled, to a large extent, by some fake news stories. To avoid youngsters' being misguided by those irresponsible mass media, we need to take several effective measures urgently. To begin with, authorities concerned should enhance their supervision of the information published on the internet. Moreover, parents should encourage their children to develop independent thinking and often discuss with them the issues on the internet to make sure they are growing in a healthy mind state. Last but not least, young people themselves should read more insightful books and learn to think more of the values and attitudes behind online stories. It's important that the young possess the capability of telling real news stories from fake ones. Only when they're equipped with the quality of recognizing false stories in an era of information explosion can they be closer to the genuineness of our modern world."
+  },
+  "listening": {
+   "groups": [
+    {
+     "intro": "Questions 1 to 4 are based on the conversation you have just heard.",
+     "questions": [
+      {
+       "no": 1,
+       "stem": "",
+       "options": [
+        "He was enjoying his holiday.",
+        "He was recovering in hospital.",
+        "He was busy writing his essays.",
+        "He was fighting a throat infection."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 2,
+       "stem": "",
+       "options": [
+        "He broke his wrist.",
+        "He lost his antibiotics.",
+        "He slipped on ice and fell.",
+        "He was laughed at by some girls."
+       ],
+       "answer": "C",
+       "analysis": ""
+      },
+      {
+       "no": 3,
+       "stem": "",
+       "options": [
+        "Turn to her father for help.",
+        "Call the repair shop to fix it.",
+        "Ask the manufacturer for repair.",
+        "Replace it with a brand-new one."
+       ],
+       "answer": "B",
+       "analysis": ""
+      },
+      {
+       "no": 4,
+       "stem": "",
+       "options": [
+        "Help David retrieve his essays.",
+        "Introduce David to her parents.",
+        "Offer David some refreshments",
+        "Accompany David to his home."
+       ],
+       "answer": "C",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 5 to 8 are based on the conversation you have just herd.",
+     "questions": [
+      {
+       "no": 5,
+       "stem": "",
+       "options": [
+        "She is a critic of works on military affairs.",
+        "She is an acclaimed hostess of Book Talk.",
+        "She is a researcher of literary genres.",
+        "She is a historian of military history."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 6,
+       "stem": "",
+       "options": [
+        "It is about the military history of Europe.",
+        "It is set in the 18th and 19th centuries.",
+        "It is her fifth book of military history.",
+        "It is a war novel set in the future."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 7,
+       "stem": "",
+       "options": [
+        "She visited soldiers’ wives and mothers.",
+        "She conducted surveys of many soldiers.",
+        "she met a large number of soldiers in person.",
+        "She looked into the personal lives of soldiers."
+       ],
+       "answer": "B",
+       "analysis": ""
+      },
+      {
+       "no": 8,
+       "stem": "",
+       "options": [
+        "She doesn’t have much freedom for imagination.",
+        "It is not easy to make her readers believe in her.",
+        "It is difficult to attract young readers.",
+        "She has to combine fact with fiction."
+       ],
+       "answer": "A",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 9 to 11 are based on the passage you have just heard.",
+     "questions": [
+      {
+       "no": 9,
+       "stem": "",
+       "options": [
+        "Santa Claus",
+        "Cocoa Seeds",
+        "A polar bear",
+        "A glass bottle"
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 10,
+       "stem": "",
+       "options": [
+        "To attract customer attention.",
+        "To keep up with the times.",
+        "To combat counterfeits.",
+        "To promote its sales."
+       ],
+       "answer": "C",
+       "analysis": ""
+      },
+      {
+       "no": 11,
+       "stem": "",
+       "options": [
+        "It resembles a picture in the encyclopedia.",
+        "It appears in the shape of a cocoa seed.",
+        "It has the drink’s logo in the middle.",
+        "It displays the image of Santa Claus."
+       ],
+       "answer": "B",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 12 to 15 are based on the passage you have just beard.",
+     "questions": [
+      {
+       "no": 12,
+       "stem": "",
+       "options": [
+        "It often occurs among commuters.",
+        "It promotes mutual understanding.",
+        "It improves their mood considerably.",
+        "It takes a great deal of effort to sustain."
+       ],
+       "answer": "C",
+       "analysis": ""
+      },
+      {
+       "no": 13,
+       "stem": "",
+       "options": [
+        "Social anxiety.",
+        "Excessive caution.",
+        "Lack of social skills.",
+        "Preference for solitude."
+       ],
+       "answer": "A",
+       "analysis": ""
+      },
+      {
+       "no": 14,
+       "stem": "",
+       "options": [
+        "People usually regard it as an unforgettable lesson.",
+        "Human brains tend to dwell on negative events.",
+        "Negative events often hurt people deeply.",
+        "People generally resent being rejected."
+       ],
+       "answer": "B",
+       "analysis": ""
+      },
+      {
+       "no": 15,
+       "stem": "",
+       "options": [
+        "Contagious.",
+        "Temporary.",
+        "Unpredictable.",
+        "Measurable."
+       ],
+       "answer": "A",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 16 to 18 are based on the recording you have just heard.",
+     "questions": [
+      {
+       "no": 16,
+       "stem": "",
+       "options": [
+        "It depends heavily on tourism.",
+        "It is flourishing in foreign trade.",
+        "It is mainly based on agriculture.",
+        "It relies chiefly on mineral export."
+       ],
+       "answer": "C",
+       "analysis": ""
+      },
+      {
+       "no": 17,
+       "stem": "",
+       "options": [
+        "Tobacco.",
+        "Bananas.",
+        "Coffee.",
+        "Sugar."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 18,
+       "stem": "",
+       "options": [
+        "They toil on farms.",
+        "They live a poor life.",
+        "They live in Spanish-style houses.",
+        "They hire people to do housework."
+       ],
+       "answer": "B",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 19 to 21 are based on the recording you have just heard.",
+     "questions": [
+      {
+       "no": 19,
+       "stem": "",
+       "options": [
+        "They will be more demanding of their next generation.",
+        "They will end up lonely, dependent and dissatisfied.",
+        "They will experience more setbacks than successes.",
+        "They will find it difficult to get along with others."
+       ],
+       "answer": "B",
+       "analysis": ""
+      },
+      {
+       "no": 20,
+       "stem": "",
+       "options": [
+        "Failure to pay due attention to their behavior.",
+        "Unwillingness to allow them to play with toys.",
+        "Unwillingness to satisfy their wishes immediately.",
+        "Failure to spend sufficient quality time with them."
+       ],
+       "answer": "D",
+       "analysis": ""
+      },
+      {
+       "no": 21,
+       "stem": "",
+       "options": [
+        "It will enable them to learn from mistakes.",
+        "It will help them to handle disappointment.",
+        "It will do much good to their mental health.",
+        "It will build their ability to endure hardships."
+       ],
+       "answer": "B",
+       "analysis": ""
+      }
+     ]
+    },
+    {
+     "intro": "Questions 22 to 25 are based on the recording you have just heard.",
+     "questions": [
+      {
+       "no": 22,
+       "stem": "",
+       "options": [
+        "Failing to make sufficient preparations.",
+        "Looking away from the hiring manager.",
+        "Saying the wrong thing at the wrong time.",
+        "Making a wrong judgment of the interview."
+       ],
+       "answer": "C",
+       "analysis": ""
+      },
+      {
+       "no": 23,
+       "stem": "",
+       "options": [
+        "Complaining about their previous job.",
+        "Inquiring about their salary to be paid.",
+        "Exaggerating their academic background.",
+        "Understanding their previous achievements."
+       ],
+       "answer": "A",
+       "analysis": ""
+      },
+      {
+       "no": 24,
+       "stem": "",
+       "options": [
+        "Those who have both skill and experience.",
+        "Those who get along well with colleagues.",
+        "Those who take initiative in their work.",
+        "Those who are loyal to their managers."
+       ],
+       "answer": "C",
+       "analysis": ""
+      },
+      {
+       "no": 25,
+       "stem": "",
+       "options": [
+        "Ability to shoulder new responsibilities.",
+        "Experience of performing multiple roles.",
+        "Readiness to work to flexible schedules.",
+        "Skills to communicate with colleagues."
+       ],
+       "answer": "A",
+       "analysis": ""
+      }
+     ]
+    }
+   ]
+  },
+  "banked": {
+   "passage": "You may not use any of the words in the bank more than once. If you think life is wonderful and expect it to stay that way, then you may have a good chance of living to a ripe old age, at least that is what the findings of a new study suggest. That study found that participants who reported the highest levels of optimism were far more likely to live to age 85 or {{26}} . This was compared to those participants who reported the lowest levels of optimism. It is {{27}} that the findings held even after the researchers considered factors that could {{28}} the link, including whether participants had health conditions, such as heart disease or cancer, or whether they experienced depression. The results add to a growing body of evidence that certain psychological factors may predict a longer life {{29}} . For example, previous studies have found that more optimistic people have a lower risk of developing chronic diseases, and a lower risk of {{30}} death. However, the new study appears to be the first to {{31}} look at the relationship between optimism and longevity. The researchers {{32}} that the link found in the new study was not as strong when they factored in the effects of certain health behaviors, including exercise levels, sleep habits and diet. This suggests that these behaviors may, at least in part, explain the link. In other words, optimism may {{33}} good habits that bolster health. It is also important to note that the study found only a {{34}} , as researchers did not prove for certain that optimism leads to a longer life. However, if the findings are true, they suggest that optimism could serve as a psychological {{35}} that promotes health and a longer life.",
+   "bank": [
+    {
+     "letter": "A",
+     "word": "affect"
+    },
+    {
+     "letter": "B",
+     "word": "beyond"
+    },
+    {
+     "letter": "C",
+     "word": "conceded"
+    },
+    {
+     "letter": "D",
+     "word": "correlation"
+    },
+    {
+     "letter": "E",
+     "word": "foster"
+    },
+    {
+     "letter": "F",
+     "word": "henceforth"
+    },
+    {
+     "letter": "G",
+     "word": "lofty"
+    },
+    {
+     "letter": "H",
+     "word": "noteworthy"
+    },
+    {
+     "letter": "I",
+     "word": "plausibly"
+    },
+    {
+     "letter": "J",
+     "word": "premature"
+    },
+    {
+     "letter": "K",
+     "word": "reconciled"
+    },
+    {
+     "letter": "L",
+     "word": "span"
+    },
+    {
+     "letter": "M",
+     "word": "specifically"
+    },
+    {
+     "letter": "N",
+     "word": "spiral"
+    },
+    {
+     "letter": "O",
+     "word": "trait"
+    }
+   ],
+   "questions": [
+    {
+     "no": 26,
+     "answer": "B",
+     "analysis": ""
+    },
+    {
+     "no": 27,
+     "answer": "H",
+     "analysis": ""
+    },
+    {
+     "no": 28,
+     "answer": "A",
+     "analysis": ""
+    },
+    {
+     "no": 29,
+     "answer": "L",
+     "analysis": ""
+    },
+    {
+     "no": 30,
+     "answer": "J",
+     "analysis": ""
+    },
+    {
+     "no": 31,
+     "answer": "M",
+     "analysis": ""
+    },
+    {
+     "no": 32,
+     "answer": "C",
+     "analysis": ""
+    },
+    {
+     "no": 33,
+     "answer": "E",
+     "analysis": ""
+    },
+    {
+     "no": 34,
+     "answer": "D",
+     "analysis": ""
+    },
+    {
+     "no": 35,
+     "answer": "O",
+     "analysis": ""
+    }
+   ]
+  },
+  "matching": {
+   "paragraphs": [
+    {
+     "letter": "A",
+     "text": "A recent analysis found that most research mischaracterizes the relationship between music and skills enhancement."
+    },
+    {
+     "letter": "B",
+     "text": "In 2004, a paper appeared in the journal Psychological Science, titled “ Music Lessons Enhance IQ.” The author; composer and psychologist Glenn Schellenberg had conducted an experiment with 144 children randomly assigned to four groups: one learned the keyboard for a year, one took singing lessons, one joined an acting class, and a control group had no extracurricular training. The IQ of the children in the two musical groups rose by an average of seven points in the course of a year; those in the other .two groups gained an average of 4.3 points."
+    },
+    {
+     "letter": "C",
+     "text": "Schellenberg had 1ong been skeptical of the science supporting claims hat music education enhances children’s abstract reasoning, math, or language sills. If children who play the piano are smarter, he says, it doesn’t necessarily mean they are smarter because they play the piano. It could be that the youngsters who play the piano also happen to be more ambitious or better at focusing on a task. Correlation, after all, does not prove causation."
+    },
+    {
+     "letter": "D",
+     "text": "The 2004 paper was specifically designed to address those concerns. And as a passionate musician, Schellenberg was delighted when he turned up credible evidence that music has transfer effects on general intelligence. But nearly a decade later, in 2013, the Education Endowment Foundation funded a bigger study with more than 900 students. That study failed to confirm Schellenberg’s findings, producing no evidence that music lessons improved math and literacy skills."
+    },
+    {
+     "letter": "E",
+     "text": "Schellenberg took that news in stride while continuing to cast a skeptical eye on the research in his field, Recently, he decided to formally investigate just how often his fellow researchers in psychology and neuroscience make what he believes are erroneous—or at least premature—causal connections between music and intelligence. His results, published in May, suggest hat many of his peers do just that."
+    },
+    {
+     "letter": "F",
+     "text": "For his recent study, Schellenberg asked two research assistants to look for correlational studies on the effects of music education. They found a total of 114 papers published since 2000. To assess whether the authors claimed any causation, researchers then looked for telltale verbs in each paper’s title and abstract, verbs like “enhance” ,“promote” ,“facilitate” , and “strengthen” . The papers were categorized as neuroscience if the study employed a brain imaging method like magnetic resonance, or if the study appeared in a journal that had “brain”, “neuroscience”, or a related term in its title. Otherwise the papers were categorized as psychology. Schellenberg didn’t tell his assistants what exactly he was trying to prove."
+    },
+    {
+     "letter": "G",
+     "text": "After computing their assessments, Schellenberg concluded that the majority of the articles erroneously claimed that music training had a causal effect. The overselling, he also found, was more prevalent among neuroscience studies, three quarters of which mischaracterized a mere association between music training and skills enhancement as a cause-and-effect relationship. This may come as a surprise to some. Psychologists have been battling charges that they don’t do “real” science for some time — in large part because many findings from classic experiments have proved unreproducible. Neuroscientists, on the other hand, armed with brain scans and EEGs(脑电图), have not been subject to the same degree of critique."
+    },
+    {
+     "letter": "H",
+     "text": "To argue for a cause-and-effect relationship, scientists must attempt to explain why and how a connection could occur. When it comes to transfer effects of music, scientists frequently point to brain plasticity — the fact that the brain changes according to how we use it. When a child learns to play the violin, for example, several studies have shown that the brain region responsible for the fine motor skills of the left hand’s fingers is likely to grow. And many experiments have shown that musical training improves certain hearing capabilities, like filtering voices from background noise or distinguishing the difference between the consonants (辅音) ‘b’ and ‘g’."
+    },
+    {
+     "letter": "I",
+     "text": "But Schellenberg remains highly critical of how the concept of plasticity has been applied in his field. “Plasticity has become an industry of its own,” he wrote in his May paper. Practice does change the brain, he allows, but what is questionable is the assertion that these changes affect other brain regions, such as those responsible for spatial reasoning or math problems."
+    },
+    {
+     "letter": "J",
+     "text": "Neuropsychologist Lutz Jäncke agrees. “Most of these studies don’t allow for causal inferences,” he said. For over two decades, Jäncke has researched the effects of music lessons, and like Schellenberg, he believes that the only way to truly understand their effects is to run longitudinal studies. In such studies, researchers would need to follow groups of children with and without music lessons over a long period of time—even if the assignments are not completely random. Then they could compare outcomes for each group."
+    },
+    {
+     "letter": "K",
+     "text": "Some researchers are staring to do just that. The neuroscientist Peter Schneider from Heidelberg University in Germany, for example, has been following a group of children for ten years now. Some of them were handed musical instruments and given lessons through a school-based program in the Ruhr region of Germany called Jedem Kind ein Instrument, or“an instrument for every child,” which was carried out with government funding. Among these children, Schneider has found that those who were enthusiastic about music and who practiced voluntarily showed improvements in hearing ability, as well as in more general competencies, such as the ability to concentrate."
+    },
+    {
+     "letter": "L",
+     "text": "To establish whether effects such as improved concentration are caused by music participation itself, and not by investing time in an extracurricular activity of any kind, Assal Habibi, a psychology professor at the s University of Southern California, is conducing a five-year longitudinal study with children from low-income communities in Los Angeles. The youngsters fall into three groups: those who take after school music, those who do after-school sports, and those with no structured after-school program at all. After two years, Habibi and her colleagues reported seeing structural changes in the brains of the musically trained children, both locally and in the pathways connecting different parts of the brain."
+    },
+    {
+     "letter": "M",
+     "text": "That may seem compelling, but Habibi’s children were not selected randomly. Did the children who were drawn to music perhaps have something in them from the start that made them different but eluded the brain scanners? “As somebody who started taking piano lessons at the age of five and got up every morning at seven to practice, that experience changed me and made me part of who I am today,” Schellenberg said. “The question is whether those kinds of experiences do so systematically across individuals and create exactly the same changes. And I think that is that huge leap of faith.”"
+    },
+    {
+     "letter": "N",
+     "text": "Did he have a hidden talent that others didn’t have? Or more endurance than his peers? Music researchers tend, like Schellenberg, to be musicians themselves, and as he noted in his recent paper, “the idea of positive cognitive and neural side effects from music training (and other pleasurable activities) is inherently appealing.” He also admits that if he had children of his own, he would encourage them to take music lessons and go to university. “I would think that it makes them better people, more critical, just wiser in general,” he said."
+    },
+    {
+     "letter": "O",
+     "text": "But those convictions should be checked at the entrance to the lab, he added. Otherwise, the work becomes religion or faith. “You have to let go of your faith if you want to be a scientist.”"
+    }
+   ],
+   "questions": [
+    {
+     "no": 36,
+     "statement": "Glenn Schellenberg’s latest research suggests many psychologists and neuroscientists wrongly believe in the causal relationship between music and IQ.",
+     "answer": "A",
+     "analysis": ""
+    },
+    {
+     "no": 37,
+     "statement": "The belief in the positive effects of music training appeals to many researchers who are musicians themselves.",
+     "answer": "N",
+     "analysis": ""
+    },
+    {
+     "no": 38,
+     "statement": "Glenn Schellenberg was doubtful about the claim that music education helps enhance children’s intelligence.",
+     "answer": "C",
+     "analysis": ""
+    },
+    {
+     "no": 39,
+     "statement": "Glenn Schellenberg came to the conclusion that most of the papers assessed made the wrong claim regarding music’s effect on intelligence.",
+     "answer": "G",
+     "analysis": ""
+    },
+    {
+     "no": 40,
+     "statement": "You must abandon your unverified beliefs before you become a scientist.",
+     "answer": "O",
+     "analysis": ""
+    },
+    {
+     "no": 41,
+     "statement": "Lots of experiments have demonstrated that people with music training can better differentiate certain sounds.",
+     "answer": "H",
+     "analysis": ""
+    },
+    {
+     "no": 42,
+     "statement": "Glenn Schellenberg’s findings at the beginning of this century were not supported by a larger study carried out some ten years later.",
+     "answer": "D",
+     "analysis": ""
+    },
+    {
+     "no": 43,
+     "statement": "One researcher shares Glenn Schellenberg’s view that it is necessary to conduct long-term developmental studies to understand the effects of music training.",
+     "answer": "J",
+     "analysis": ""
+    },
+    {
+     "no": 44,
+     "statement": "Glenn Schellenberg’s research assistants had no idea what he was trying to prove in his new study.",
+     "answer": "F",
+     "analysis": ""
+    },
+    {
+     "no": 45,
+     "statement": "Glenn Schellenberg admits that practice can change certain areas of the brain but doubts that the change can affect other areas.",
+     "answer": "I",
+     "analysis": ""
+    }
+   ]
+  },
+  "careful": [
+   {
+    "passage": "The trend toward rationality and enlightenment was endangered long before the advent of the World Wide Web. As Neil Postman noted in his 1985 book Amusing Ourselves to Death, the rise of television introduced not just a new medium but a new discourse: a gradual shift from a typographic (印刷的) culture to a photographic one, which in turn meant a shift from rationality to emotions, exposition to entertainment. In an image-centered and pleasure-driven world, Postman noted, there is no place for rational thinking, because you simply cannot think with images. It is text that enables us to \"uncover lies, confusions and overgeneralizations, and to detect abuses of logic and common sense. It also means to weigh ideas, to compare and contrast assertions, to connect one generalization to another.\" The dominance of television was not confined to our living rooms. It overturned all of those habits of mind, fundamentally changing our experience of the world, affecting the conduct of politics, religion, business, and culture. It reduced many aspects of modern life to entertainment, sensationalism, and commerce. \"Americans don't talk to each other, we entertain each other,\" Postman wrote. \"They don't exchange ideas, they exchange images. They do not argue with propositions, they argue with good looks, celebrities and commercials.\" At first, the web seemed to push against this trend. When it emerged towards the end of the 1980s as a purely text-based medium, it was seen as a tool to pursue knowledge, not pleasure. Reason and thought were most valued in this garden—all derived from the project of the Enlightenment. Universities around the world were among the first to connect to this new medium, which hosted discussion groups, informative personal or group blogs, electronic magazines, and academic mailing lists and forums. It was an intellectual project, not about commerce or control, created in a scientific research center in Switzerland. And for more than a decade, the web created an alternative space that threatened television's grip on society. Social networks, though, have since colonized the web for television's values. From Facebook to Instagram, the medium refocuses our attention on videos and images, rewarding emotional appeals—'like' buttons—over rational ones. Instead of a quest for knowledge, it engages us in an endless zest (热情) for instant approval from an audience, for which we are constantly but unconsciously performing. (It's telling that, while Google began life as a PhD thesis, Facebook started as a tool to judge classmates' appearances.) It reduces our curiosity by showing us exactly what we already want and think, based on our profiles and preferences. The Enlightenment's motto (座右铭) of 'Dare to know' has become 'Dare not to care to know'.",
+    "questions": [
+     {
+      "no": 46,
+      "stem": "What did Neil Postman say about the rise of television?",
+      "options": [
+       "It initiated a change from dominance of reason to supremacy of pleasure.",
+       "It brought about a gradual shift from cinema going to home entertainment.",
+       "It started a revolution in photographic technology.",
+       "It marked a new age in the entertainment industry."
+      ],
+      "answer": "A",
+      "analysis": ""
+     },
+     {
+      "no": 47,
+      "stem": "According to the passage, what is the advantage of text reading?",
+      "options": [
+       "It gives one access to huge amounts of information.",
+       "It allows more information to be processed quickly.",
+       "It is capable of enriching one's life.",
+       "It is conducive to critical thinking."
+      ],
+      "answer": "D",
+      "analysis": ""
+     },
+     {
+      "no": 48,
+      "stem": "How has television impacted Americans?",
+      "options": [
+       "It has given them a lot more to argue about.",
+       "It has brought celebrities closer to their lives.",
+       "It has made them care more about what they say.",
+       "It has rendered their interactions more superficial."
+      ],
+      "answer": "D",
+      "analysis": ""
+     },
+     {
+      "no": 49,
+      "stem": "What does the passage say about the World Wide Web?",
+      "options": [
+       "It was developed primarily for universities worldwide.",
+       "It was created to connect people in different countries.",
+       "It was viewed as a means to quest for knowledge.",
+       "It was designed as a discussion forum for university students."
+      ],
+      "answer": "C",
+      "analysis": ""
+     },
+     {
+      "no": 50,
+      "stem": "What do we learn about users of social media?",
+      "options": [
+       "They are bent on looking for an alternative space for escape.",
+       "They are constantly seeking approval from their audience.",
+       "They are forever engaged in hunting for new information.",
+       "They are unable to focus their attention on tasks for long."
+      ],
+      "answer": "B",
+      "analysis": ""
+     }
+    ]
+   },
+   {
+    "passage": "According to a recent study, a small but growing proportion of the workforce is affected to some degree by a sense of entitlement. Work is less about what they can contribute but more about what they can take. It can lead to workplace dysfunction and diminish their own job satisfaction. I'm not referring to employees who are legitimately dissatisfied with their employment conditions due to, say, being denied fair pay or flexible work practices. I'm talking about those who consistently believe they deserve special treatment and generous rewards. It's an expectation that exists irrespective of their abilities or levels of performance. As a result of that discrepancy between the privileges they feel they're owed and their inflated sense of self-worth, they don't work as hard for their employer. They prefer instead to slack off. It's a tendency which many scholars believe begins in childhood due to parents who overindulge their kids. This thereby leads them to expect the same kind of spoilt treatment throughout their adult lives. And yet despite how these employees feel, it's obviously important for their manager to nonetheless find out how to keep them motivated. And, by virtue of that heightened motivation, to perform well. The research team from several American universities surveyed more than 240 individuals. They sampled managers as well as team members. Employee entitlement was measured by statements such as \"I honestly feel I'm just more deserving than others\". The respondents had to rate the extent of their agreement. Employee engagement, meanwhile, was assessed with statements like \"I really throw myself into my work.\" The findings revealed ethical leadership is precisely what alleviates the negative effects of employee entitlement. That's because rather than indulging employees or neglecting them, ethical leaders communicate very direct and clear expectations. They also hold employees accountable for their behaviors and are genuinely committed to doing the right thing. Additionally, these leaders are consistent in their standards. They're also less likely to deviate in how they treat employees. This means, when confronted by an entitled team member, an ethical leader is significantly disinclined to accommodate their demands. He or she will instead point out, constructively and tactfully, exactly how their inflated sense of deservingness is somewhat distorted. They'd then go further to explain the specific, and objective, criteria the employee must meet to receive their desired rewards. This shift away from unrealistic expectations is successful because entitled employees feel more confident that ethical leaders will deliver on their promises. This occurs because they're perceived to be fair and trustworthy. The researchers, however, exercise caution by warning no one single response is the perfect remedy. But there's no denying ethical leadership is at least a critical step in the right direction.",
+    "questions": [
+     {
+      "no": 51,
+      "stem": "What does a recent study find about a growing number of workers?",
+      "options": [
+       "They attempt to make more contributions.",
+       "They feel they deserve more than they get.",
+       "They attach importance to job satisfaction.",
+       "They try to diminish workplace dysfunction."
+      ],
+      "answer": "B",
+      "analysis": ""
+     },
+     {
+      "no": 52,
+      "stem": "Why don’t some employees work hard according to many scholars?",
+      "options": [
+       "They lack a strong sense of self-worth.",
+       "They were spoiled when growing up.",
+       "They have received unfair treatment.",
+       "They are overindulged by their boss."
+      ],
+      "answer": "B",
+      "analysis": ""
+     },
+     {
+      "no": 53,
+      "stem": "What is a manager supposed to do to enable workers to do a better job?",
+      "options": [
+       "Be aware of their emotions.",
+       "Give them timely promotions.",
+       "Keep a record of their performance.",
+       "Seek ways to sustain their motivation."
+      ],
+      "answer": "D",
+      "analysis": ""
+     },
+     {
+      "no": 54,
+      "stem": "What do the research findings reveal about ethical leaders?",
+      "options": [
+       "They are held accountable by their employees.",
+       "They are always transparent in their likes and dislikes.",
+       "They convey their requirements in a straightforward way.",
+       "They make it a point to be on good term with their employees."
+      ],
+      "answer": "C",
+      "analysis": ""
+     },
+     {
+      "no": 55,
+      "stem": "What kind of leaders are viewed as ethical by entitled employees?",
+      "options": [
+       "Those who can be counted on to fulfill commitments.",
+       "Those who can do things beyond normal expectations.",
+       "Those who exercise caution in making major decisions.",
+       "Those who know how to satisfy their employees’ needs. 49. What does the passage say about the World Wide Web?"
+      ],
+      "answer": "A",
+      "analysis": ""
+     }
+    ]
+   }
+  ],
+  "translation": {
+   "prompt": "延安位于陕西省北部，地处黄河中游，是中国革命的圣地。毛泽东等老一辈革命家曾在这里生活战斗了十三个春秋，领导了抗日战争和解放战争，培育了延安精神，为中国革命做出了巨大贡献。延安的革命旧址全国数量最大、分布最广、 级别最高。延安是全国爱国主义、革命传统和延安精神教育基地。延安有9 个革命纪念馆，珍藏着中共中央和老一辈革命家在延安时期留存下来的大量重要物品， 因此享有“中国革命博物馆城”的美誉。",
+   "reference": "Yan'an, located in the north of Shaanxi Province and in the middle reaches of the Yellow River, is the holy land of the Chinese revolution. Mao Zedong and other revolutionaries of the older generation had lived and fought here for 13 years, leading the War of Resistance Against Japanese Aggression and the War of Liberation, cultivating the Yan'an Spirit, and making great contributions to the Chinese revolution. Yan'an has the largest number, the widest distribution and the highest level of the revolutionary sites in China, and is a national education base for patriotism, the revolutionary tradition and the Yan'an Spirit. There are nine revolutionary memorial halls in Yan'an, in which a large number of important items left by the CPC Central Committee and the older generation of revolutionaries in the Yan'an period are enshrined. Therefore, it enjoys the reputation of \"the City of Chinese Revolution Museums\"."
+  },
+  "note": "听力与第2套相同",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -40956,17 +42398,4 @@ window.CET6_PAPERS = [
   "gradeable": true
  }
 ];
-window.CET6_PENDING = [
- {
-  "date": "2021年12月",
-  "set": 3,
-  "id": "2021-12-3",
-  "why": "选项不全1题[46]；选词词库1/空0；阅读2篇/6题；缺答案45题[1, 2, 3, 4, 5, 7, 8, 9]"
- },
- {
-  "date": "2022年6月",
-  "set": 3,
-  "id": "",
-  "why": "无文本层或文本过短 900 字符"
- }
-];
+window.CET6_PENDING = [];
