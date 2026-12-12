@@ -720,7 +720,6 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2025-06-3.mp3",
   "source": "2025.06英语六级真题第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案10题[36, 37, 38, 39, 40, 41, 42, 43, 44, 55]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -1448,7 +1447,6 @@ window.CET6_PAPERS = [
   "title": "2025年6月大学英语六级真题（第2套）",
   "audio": "assets/audio/2025-06-2.mp3",
   "source": "2025.06英语六级真题第2套.pdf",
-  "answerNote": "缺答案7题[36, 39, 40, 41, 42, 44, 45]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -2170,7 +2168,6 @@ window.CET6_PAPERS = [
   "title": "2025年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2025-06-1.mp3",
   "source": "2025.06英语六级真题第1套.pdf",
-  "answerNote": "缺答案9题[1, 36, 37, 39, 40, 41, 42, 43]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -2887,7 +2884,6 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2024-12-3.mp3",
   "source": "2024.12英语六级真题第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案7题[26, 28, 30, 44, 48, 54, 55]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -3607,7 +3603,6 @@ window.CET6_PAPERS = [
   "title": "2024年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2024-12-2.mp3",
   "source": "2024.12英语六级真题第2套.pdf",
-  "answerNote": "缺答案8题[32, 33, 39, 42, 44, 49, 50, 51]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -4331,7 +4326,6 @@ window.CET6_PAPERS = [
   "title": "2024年12月大学英语六级真题（第1套）",
   "audio": "assets/audio/2024-12-1.mp3",
   "source": "2024.12英语六级真题第1套.pdf",
-  "answerNote": "缺答案7题[29, 30, 31, 32, 42, 49, 50]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -6486,7 +6480,6 @@ window.CET6_PAPERS = [
   "title": "2024年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2024-06-1.mp3",
   "source": "2024年6月第1套英语六级真题【】.pdf",
-  "answerNote": "缺答案1题[45]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -7199,7 +7192,6 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2023-12-3.mp3",
   "source": "2023.12六级真题第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案19题[4, 7, 10, 11, 13, 14, 16, 24, 25, 36]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -7915,7 +7907,6 @@ window.CET6_PAPERS = [
   "title": "2023年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2023-12-2.mp3",
   "source": "2023.12六级真题第2套.pdf",
-  "answerNote": "缺答案19题[7, 13, 17, 36, 37, 38, 39, 40]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -8623,7 +8614,6 @@ window.CET6_PAPERS = [
   "title": "2023年12月大学英语六级真题（第1套）",
   "audio": "assets/audio/2023-12-1.mp3",
   "source": "2023.12六级真题第1套.pdf",
-  "answerNote": "缺答案24题[4, 7, 10, 11, 13, 14, 16, 24]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -9344,7 +9334,6 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2023-06-3.mp3",
   "source": "2023.06英语六级真题第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案6题[24, 33, 40, 44, 50, 54]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -10052,7 +10041,6 @@ window.CET6_PAPERS = [
   "title": "2023年6月大学英语六级真题（第2套）",
   "audio": "assets/audio/2023-06-2.mp3",
   "source": "2023.06英语六级真题第2套.pdf",
-  "answerNote": "缺答案2题[35, 37]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -10768,7 +10756,6 @@ window.CET6_PAPERS = [
   "title": "2023年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2023-06-1.mp3",
   "source": "2023.06英语六级真题第1套.pdf",
-  "answerNote": "缺答案3题[24, 28, 38]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -11484,7 +11471,6 @@ window.CET6_PAPERS = [
   "title": "2023年3月大学英语六级真题（第1套）",
   "audio": "assets/audio/2023-03-1.mp3",
   "source": "2023年03月六级真题全3套【可复制可划线查词】.pdf",
-  "answerNote": "缺答案23题[15, 16, 17, 19, 22, 23, 24, 25]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -12936,7 +12922,6 @@ window.CET6_PAPERS = [
   "title": "2022年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2022-12-2.mp3",
   "source": "2022.12六级真题第2套【可复制可搜索，打印首选】.pdf",
-  "answerNote": "缺答案3题[30, 41, 51]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -14376,7 +14361,6 @@ window.CET6_PAPERS = [
   "title": "2022年9月大学英语六级真题（第1套）",
   "audio": "assets/audio/2022-09-1.mp3",
   "source": "2022年09月六级真题全3套【可复制可划线查词】.pdf",
-  "answerNote": "缺答案1题[23]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -15085,7 +15069,6 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2022-06-2.mp3",
   "source": "2022.06六级真题第2套【可复制可搜索，打印首选】.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案10题[24, 28, 34, 37, 39, 41, 43, 45, 51, 54]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -15793,7 +15776,6 @@ window.CET6_PAPERS = [
   "title": "2022年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2022-06-1.mp3",
   "source": "2022.06六级真题第1套【可复制可搜索，打印首选】.pdf",
-  "answerNote": "缺答案7题[24, 26, 33, 37, 39, 42, 44]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -16505,7 +16487,6 @@ window.CET6_PAPERS = [
   "title": "2021年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2021-12-2.mp3",
   "source": "2021年12月大学英语六级考试题（第2套）.pdf",
-  "answerNote": "缺答案12题[32, 35, 36, 37, 38, 39, 40, 41]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -17229,7 +17210,7 @@ window.CET6_PAPERS = [
   "title": "2021年12月大学英语六级真题（第1套）",
   "audio": "assets/audio/2021-12-1.mp3",
   "source": "2021年12月大学英语六级考试题（第1套）.pdf",
-  "answerNote": "缺答案13题[33, 34, 35, 36, 37, 38, 39, 40]",
+  "answerNote": "缺答案13题[33,34,35,36,37,38,39,40,41,42,43,44,45]",
   "answerCount": 42,
   "totalCount": 55,
   "gradeable": true
@@ -17943,7 +17924,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2021-06-3.mp3",
   "source": "2021.06六级真题第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案7题[6, 28, 36, 39, 41, 47, 50]",
+  "answerNote": "缺答案1题[6]",
   "answerCount": 54,
   "totalCount": 55,
   "gradeable": true
@@ -18651,7 +18632,6 @@ window.CET6_PAPERS = [
   "title": "2021年6月大学英语六级真题（第2套）",
   "audio": "assets/audio/2021-06-2.mp3",
   "source": "2021.06六级真题第2套.pdf",
-  "answerNote": "缺答案6题[26, 27, 28, 36, 42, 51]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -19359,7 +19339,6 @@ window.CET6_PAPERS = [
   "title": "2021年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2021-06-1.mp3",
   "source": "2021.06六级真题第1套.pdf",
-  "answerNote": "缺答案5题[6, 28, 37, 47, 49]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -20084,7 +20063,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2020-12-3.mp3",
   "source": "2020年12月英语六级真题第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案13题[3, 8, 11, 14, 15, 18, 21, 25, 28, 29]",
+  "answerNote": "缺答案8题[3,8,11,14,15,18,21,25]",
   "answerCount": 47,
   "totalCount": 55,
   "gradeable": true
@@ -20792,7 +20771,6 @@ window.CET6_PAPERS = [
   "title": "2020年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2020-12-2.mp3",
   "source": "2020年12月英语六级真题第2套.pdf",
-  "answerNote": "缺答案8题[8, 10, 14, 18, 25, 29, 30, 53]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -21528,7 +21506,6 @@ window.CET6_PAPERS = [
   "title": "2020年12月大学英语六级真题（第1套）",
   "audio": "assets/audio/2020-12-1.mp3",
   "source": "2020年12月英语六级真题第1套.pdf",
-  "answerNote": "缺答案14题[3, 8, 11, 14, 15, 18, 21, 25]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -22253,7 +22230,6 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2020-09-2.mp3",
   "source": "2020-9-六级真题2.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案51题[1, 3, 4, 5, 6, 7, 8, 9, 10, 11]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -22990,7 +22966,6 @@ window.CET6_PAPERS = [
   "title": "2020年9月大学英语六级真题（第1套）",
   "audio": "assets/audio/2020-09-1.mp3",
   "source": "2020-9-六级真题1.pdf",
-  "answerNote": "缺答案55题[1, 2, 3, 4, 5, 6, 7, 8]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -23706,7 +23681,6 @@ window.CET6_PAPERS = [
   "title": "2020年7月大学英语六级真题（第1套）",
   "audio": "assets/audio/2020-07-1.mp3",
   "source": "2020年7月大学英语六级考试真题试卷.pdf",
-  "answerNote": "缺答案1题[25]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -24418,7 +24392,7 @@ window.CET6_PAPERS = [
   "title": "2019年12月大学英语六级真题（第3套）",
   "audio": "assets/audio/2019-12-3.mp3",
   "source": "2019年12月六级（第三套）试题.pdf",
-  "answerNote": "缺答案38题[2, 3, 4, 7, 8, 9, 10, 11]",
+  "answerNote": "缺答案21题[2,3,4,7,8,9,10,11,12,13,14,15,16,17,18,19,20,22,23,24,25]",
   "answerCount": 34,
   "totalCount": 55,
   "gradeable": true
@@ -25138,7 +25112,6 @@ window.CET6_PAPERS = [
   "title": "2019年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2019-12-2.mp3",
   "source": "2019年12月六级（第二套）试题.pdf",
-  "answerNote": "缺答案19题[18, 19, 24, 25, 34, 36, 37, 38]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -26558,7 +26531,6 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2019-06-3.mp3",
   "source": "2019年6月六级（第三套）真题.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案21题[5, 6, 7, 10, 11, 16, 17, 18, 19, 20]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -27282,7 +27254,6 @@ window.CET6_PAPERS = [
   "title": "2019年6月大学英语六级真题（第2套）",
   "audio": "assets/audio/2019-06-2.mp3",
   "source": "2019年6月六级（第二套）真题.pdf",
-  "answerNote": "缺答案12题[12, 18, 36, 37, 38, 39, 40, 41]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -28006,7 +27977,6 @@ window.CET6_PAPERS = [
   "title": "2019年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2019-06-1.mp3",
   "source": "2019年6月六级（第一套）真题.pdf",
-  "answerNote": "缺答案16题[5, 6, 7, 10, 11, 16, 17, 18]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -28723,7 +28693,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-12-3.mp3",
   "source": "2018年12月6级真题第三套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案26题[1, 4, 11, 12, 13, 14, 15, 16, 17, 18]",
+  "answerNote": "缺答案10题[1,4,11,12,13,14,15,16,17,18]",
   "answerCount": 45,
   "totalCount": 55,
   "gradeable": true
@@ -29447,7 +29417,6 @@ window.CET6_PAPERS = [
   "title": "2018年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2018-12-2.mp3",
   "source": "2018年12月6级真题第二套.pdf",
-  "answerNote": "缺答案23题[4, 11, 12, 14, 17, 26, 27, 28]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -30167,7 +30136,6 @@ window.CET6_PAPERS = [
   "title": "2018年12月大学英语六级真题（第1套）",
   "audio": "assets/audio/2018-12-1.mp3",
   "source": "2018年12月6级真题第一套.pdf",
-  "answerNote": "缺答案24题[1, 4, 11, 12, 13, 14, 15, 16]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -30888,7 +30856,7 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2018-06-3.mp3",
   "source": "第3套.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案24题[1, 2, 3, 4, 5, 6, 7, 8, 9, 11]",
+  "answerNote": "缺答案21题[1,2,3,4,5,6,7,8,9,11,12,13,14,15,16,18,19,20,21,22,24]",
   "answerCount": 34,
   "totalCount": 55,
   "gradeable": true
@@ -31596,7 +31564,6 @@ window.CET6_PAPERS = [
   "title": "2018年6月大学英语六级真题（第2套）",
   "audio": "assets/audio/2018-06-2.mp3",
   "source": "第2套.pdf",
-  "answerNote": "缺答案23题[1, 2, 3, 4, 5, 6, 7, 8]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -32308,7 +32275,6 @@ window.CET6_PAPERS = [
   "title": "2018年6月大学英语六级真题（第1套）",
   "audio": "assets/audio/2018-06-1.mp3",
   "source": "第1套.pdf",
-  "answerNote": "缺答案22题[1, 2, 3, 4, 5, 6, 7, 8]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -33037,7 +33003,6 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2017-12-3.mp3",
   "source": "卷三 2017年12月英语六级真题及答案.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案3题[43, 44, 45]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -33765,7 +33730,6 @@ window.CET6_PAPERS = [
   "title": "2017年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2017-12-2.mp3",
   "source": "卷二 2017年12月英语六级真题及答案.pdf",
-  "answerNote": "缺答案1题[40]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -35214,7 +35178,6 @@ window.CET6_PAPERS = [
   "audio": "assets/audio/2017-06-3.mp3",
   "source": "卷三 2017年6月英语六级真题及答案.pdf",
   "note": "听力与第1套相同",
-  "answerNote": "缺答案1题[45]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -35946,7 +35909,6 @@ window.CET6_PAPERS = [
   "title": "2017年6月大学英语六级真题（第2套）",
   "audio": "assets/audio/2017-06-2.mp3",
   "source": "卷二 2017年6月英语六级真题及答案.pdf",
-  "answerNote": "缺答案1题[45]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -38118,7 +38080,6 @@ window.CET6_PAPERS = [
   "title": "2016年12月大学英语六级真题（第2套）",
   "audio": "assets/audio/2016-12-2.mp3",
   "source": "卷二 2016年12月英语六级真题及答案.pdf",
-  "answerNote": "缺答案2题[44, 45]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
@@ -40273,7 +40234,6 @@ window.CET6_PAPERS = [
   "title": "2016年6月大学英语六级真题（第2套）",
   "audio": "assets/audio/2016-06-2.mp3",
   "source": "卷二 2016年6月英语六级真题及答案.pdf",
-  "answerNote": "缺答案2题[44, 45]",
   "answerCount": 55,
   "totalCount": 55,
   "gradeable": true
