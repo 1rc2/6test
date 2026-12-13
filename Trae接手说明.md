@@ -170,6 +170,8 @@ D:\六级\六级题库\
 | 权限 | 仅 INTERNET（Capacitor 默认），无其他敏感权限 |
 | 内置 Web 资源 | `www\`（index.html、data/papers-index.js、data/papers\*.js、assets/audio\*.m4a），构建时同步到 `android\app\src\main\assets\public` |
 | 最终安装包 | `D:\6test-app\六级题库-v1.1.apk`（242 MB，已签名，v1/v2/v3 均校验通过；内置 33 套音频，离线可听） |
+| 下载发布 | 已作为 Release 资产挂在 6test 仓库：`https://github.com/1rc2/6test/releases/download/v1.1/cet6-v1.1.apk`（GitHub 单文件 100 MB 限制只作用于 git 仓库文件，Release 资产可到 2 GB，所以 242 MB 的包走这里） |
+| 下载入口 | 导航站 `https://1rc2.github.io/` 的「APP」栏，卡片按钮直接指向上面的资产地址 |
 | 旧包 | `D:\6test-app\六级题库-v1.0.apk`（3.5 MB，全量 papers.js，无音频，已被 v1.1 取代） |
 | 签名密钥库 | `D:\6test-app\release.keystore`，别名 `cet6`，库口令与密钥口令均为 `cet6123456`，有效期 10000 天 |
 | 本机 JDK | `D:\android-tools\jdk-17.0.21.1+2`（Temurin 17，便携版；系统默认的 JDK 25 与 AGP 8.2 不匹配，构建时用 JAVA_HOME 指定 17） |
@@ -183,6 +185,7 @@ D:\六级\六级题库\
 - 未做自定义应用图标（当前为 Capacitor 默认图标），可用 `@capacitor/assets` 替换。
 - **APK 已与网页版本对齐**：v1.1 内置的是重构后的索引结构 + 33 套音频，`www\` 内容来自仓库 `2434734`（播放器预加载元数据那一版）。再出包时先把 `index.html`、`data\`、`assets\audio\` 三份从仓库同步进 `www\`，再 `npx cap sync android`。
 - 包体 242 MB 的来源就是 238 MB 音频；已实测 `assets/public` 内 33 个 m4a 全部进包。若以后嫌大，可改「音频不内置、APP 内直接引用 `https://1rc2.github.io/6test/assets/audio/<id>.m4a`」，包体回落 5 MB 以内，代价是听听力需要联网。
+- 发布新包：`gh release create` 或 GitHub 网页「Releases → Draft a new release」新建 tag（如 v1.2），把 APK 作为资产上传；再把导航站 `D:\io页面`（远端 `1rc2/1rc2.github.io`）里 `APPS` 数组的 `url`/`ver`/`size` 改掉。**不要把 >100 MB 的 APK 直接 git add 进仓库**，会被 GitHub 拒绝。
 - 本机无可用模拟器/真机调试环境，APK 已通过结构与签名校验，Web 内容与已验证的线上 ES5 版本完全一致；安装后如遇问题按真机报错排查。
 
 ## 十、安全注意
