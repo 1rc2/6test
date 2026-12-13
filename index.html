@@ -4,6 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>英语六级在线题库</title>
+<link rel="preload" href="data/papers-index.js?v=202612131255" as="script">
 <style>
 :root{
   --blue:#2b5ce6; --blue-d:#1e44b8; --bg:#f4f6fb; --card:#fff;
@@ -509,9 +510,15 @@ function loadPaper(id, cb) {
   }
   pendingPaperReq[id] = [cb];
   var done = false;
+  var timeout = null;
   var finish = function (err) {
     if (done) return;
     done = true;
+    if (timeout) {
+      clearTimeout(timeout);
+      timeout = null;
+    }
+    if (s.parentNode) s.parentNode.removeChild(s);
     var list = pendingPaperReq[id] || [];
     delete pendingPaperReq[id];
     var paper = paperCache[id] || null;
@@ -534,6 +541,9 @@ function loadPaper(id, cb) {
   s.onerror = function () {
     finish(new Error("network"));
   };
+  timeout = setTimeout(function () {
+    finish(new Error("timeout"));
+  }, 15000);
   document.head.appendChild(s);
 }
 
@@ -749,6 +759,7 @@ function confirmExamModal() {
 function renderHome() {
   var list = document.getElementById("paperList");
   list.innerHTML = "";
+  var fragment = document.createDocumentFragment();
   // 按考试日期分组，组内按套号排序
   var groups = {};
   window.CET6_PAPERS.forEach(function (p) {
@@ -765,7 +776,7 @@ function renderHome() {
     var head = document.createElement("div");
     head.className = "date-head";
     head.textContent = date + " · " + groups[date].length + " 套";
-    list.appendChild(head);
+    fragment.appendChild(head);
     groups[date].sort(function (a, b) {
       return a.set - b.set;
     }).forEach(function (p) {
@@ -782,10 +793,15 @@ function renderHome() {
       var card = document.createElement("div");
       card.className = "paper-card";
       card.innerHTML = '<div class="row1"><span class="t">第' + p.set + '套</span>' + '<span class="badge">' + (gradeable ? status : "仅题面") + '</span></div>' + '<div class="progress"><i style="width:' + pct + '%"></i></div>' + '<div class="meta"><span class="ans-tag' + (gradeable && have >= 55 ? " ok" : "") + '">' + ansTag + '</span>' + '<span>' + answered + '/55</span></div>';
+      var prefetch = function () {
+        loadPaper(p.id, function () {});
+      };
+      card.onmouseenter = prefetch;
+      card.ontouchstart = prefetch;
       card.onclick = function () {
         return openPaper(p.id, appMode);
       };
-      list.appendChild(card);
+      fragment.appendChild(card);
     });
   });
   var pend = (window.CET6_PENDING || []).filter(function (x) {
@@ -795,16 +811,17 @@ function renderHome() {
     var head = document.createElement("div");
     head.className = "date-head";
     head.textContent = "待补齐（" + pend.length + " 套）";
-    list.appendChild(head);
+    fragment.appendChild(head);
     pend.sort(function (a, b) {
       return a.date < b.date ? 1 : -1;
     }).forEach(function (x) {
       var card = document.createElement("div");
       card.className = "paper-card pending";
       card.innerHTML = '<div class="row1"><span class="t">' + esc(x.date) + ' 第' + x.set + '套</span>' + '<span class="badge">解析中</span></div>' + '<div class="meta"><span>' + esc(x.why.slice(0, 40)) + '</span></div>';
-      list.appendChild(card);
+      fragment.appendChild(card);
     });
   }
+  list.appendChild(fragment);
 }
 
 /* ================= 做题页渲染 ================= */

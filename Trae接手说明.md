@@ -130,8 +130,9 @@ D:\六级\六级题库\
 4. 在三个入口保留数据守卫调用（`setAppMode` 开头、`hashchange` 回调开头、init IIFE 开头）：`if(cet6Guard()) return;`
 5. 把 polyfill 拼接在转译结果最前面，再替换进 `index.html`。
 6. 转译后检查产物中不得残留 `=>`、`const/let` 声明、模板字符串反引号。
-7. **数据脚本的版本号**：有两个地方要一起递增——首屏 `data/papers-index.js?v=YYYYMMDDHHMM`，以及 `index.html` 里 `loadPaper` 拼的 `PAPER_DIR + id + ".js?v=YYYYMMDDHHMM"`。只改一处会导致部分用户拿到旧缓存或旧索引配新单卷。同时保留索引 `<script>` 上的 `onerror="window.__CET6_DATA_FAIL=true"`。
+7. **数据脚本的版本号**：有三个地方要一起递增——首屏 `<link rel="preload">` 的 `data/papers-index.js?v=YYYYMMDDHHMM`、首屏 `<script>` 的同一地址，以及 `index.html` 里 `loadPaper` 拼的 `PAPER_DIR + id + ".js?v=YYYYMMDDHHMM"`。只改一处会导致预加载不命中或部分用户拿到旧缓存、旧索引配新单卷。同时保留索引 `<script>` 上的 `onerror="window.__CET6_DATA_FAIL=true"`。
 8. 数据加载失败时 `cet6ShowDataError` 会在首页显示「题库数据加载失败 + 重新加载」按钮，修改首页结构时注意不要破坏 `#paperList` 容器。
+9. 首屏已预加载索引，首页卡片用 `DocumentFragment` 一次挂载；鼠标悬停或触摸试卷卡片会提前加载对应单卷。`loadPaper` 带 15 秒超时，修改后需保留重复请求合并与 `paperCache` 缓存。
 
 ## 七、部署与验证流程
 
