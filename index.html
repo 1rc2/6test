@@ -620,6 +620,11 @@ function setText(kind, val) {
   state.texts[kind] = val;
   saveState();
   updateProgressInfo();
+  // 输入时同步刷新字数，否则只停留在打开页面时的旧数字
+  if (kind === "writing") {
+    var el = document.querySelector("#writing .word-count");
+    if (el) el.textContent = (val.trim() ? val.trim().split(/\s+/).length : 0) + " 词（要求150–200词）";
+  }
 }
 
 /* ================= 路由 ================= */
@@ -688,6 +693,7 @@ function openPaperWith(paper, mode) {
     }
   }
   document.getElementById("viewHome").classList.add("hidden");
+  document.getElementById("viewTrain").classList.add("hidden");
   document.getElementById("viewPaper").classList.remove("hidden");
   document.getElementById("submitBar").classList.remove("hidden");
   document.getElementById("backBtn").style.visibility = "visible";
@@ -857,13 +863,14 @@ function renderAll() {
   // 记住滚动位置：每次作答都会重建 DOM，不恢复会让页面跳回顶部
   var sy = window.scrollY,
     sx = window.scrollX;
-  var cols = Array.from(document.querySelectorAll(".reading-col")).map(function (c) {
+  var paperBody = document.getElementById("paperBody");
+  var cols = paperBody ? Array.from(paperBody.querySelectorAll(".reading-col")).map(function (c) {
     return c.scrollTop;
-  });
+  }) : [];
   renderNav();
   renderBody();
   updateProgressInfo();
-  var cols2 = document.querySelectorAll(".reading-col");
+  var cols2 = paperBody ? paperBody.querySelectorAll(".reading-col") : [];
   cols.forEach(function (t, i) {
     if (cols2[i]) cols2[i].scrollTop = t;
   });
@@ -982,7 +989,7 @@ function renderBody() {
     if (prevScroll[i] != null) c.scrollTop = prevScroll[i];
   });
   if (window.scrollY !== prevPage) window.scrollTo(0, prevPage);
-  bindAudio();
+  bindAudio(body);
 }
 
 /* ---------- 写作 ---------- */
@@ -994,18 +1001,19 @@ function renderWriting(p) {
 }
 
 /* ---------- 听力 ---------- */
-function bindAudio() {
-  var au = document.querySelector("audio#audioPlayer");
+function bindAudio(root) {
+  root = root || document;
+  var au = root.querySelector("audio");
   if (!au) return;
   au.onerror = function () {
-    var note = document.querySelector(".audio-note");
+    var note = root.querySelector(".audio-note");
     if (note) note.textContent = "音频加载失败，请检查网络后刷新重试。";
   };
-  document.querySelectorAll(".speed-btns button").forEach(function (b) {
+  root.querySelectorAll(".speed-btns button").forEach(function (b) {
     // 重建 DOM 后按钮默认高亮 1x，这里按播放器实际倍速纠正
     b.classList.toggle("on", parseFloat(b.dataset.speed) === au.playbackRate);
     b.onclick = function () {
-      document.querySelectorAll(".speed-btns button").forEach(function (x) {
+      root.querySelectorAll(".speed-btns button").forEach(function (x) {
         return x.classList.remove("on");
       });
       b.classList.add("on");
@@ -1051,10 +1059,10 @@ function renderMCQ(q) {
 /* ---------- 选词填空 ---------- */
 function renderBanked(p) {
   var b = p.banked;
-  // 词库
-  var usedLetters = Object.values(state.answers).filter(function (v) {
-    return /^[A-O]$/.test(v);
-  });
+  // 词库「已选」只统计选词填空这 10 题的作答；听力、匹配、仔细阅读的答案字母同属 A–O，混进来会误标
+  var usedLetters = b.questions.map(function (q) {
+    return state.answers[q.no];
+  }).filter(Boolean);
   var wordOf = {};
   b.bank.forEach(function (w) {
     wordOf[w.letter] = w.word;
@@ -1486,7 +1494,7 @@ function renderTrainDoing() {
     }
     html += '<div class="train-nav"><button ' + (train.idx === 0 ? "disabled" : "") + ' onclick="trainGo(-1)">← 上一套</button>' + '<button class="primary" ' + (train.idx >= list.length - 1 ? "disabled" : "") + ' onclick="trainGo(1)">下一套 →</button></div>';
     doing.innerHTML = html;
-    bindAudio();
+    bindAudio(doing);
   });
 }
 function trainGo(delta) {
@@ -1587,10 +1595,11 @@ function trainGroupFootHtml(pid, gk, nos) {
 /* 选词答题后同步左侧词库 used 与文章空格 */
 function updateBankedLeft(p) {
   var b = p.banked;
+  var root = document.getElementById("trainDoing") || document;
   var used = b.questions.map(function (q) {
     return train.answers[tkey(p.id, q.no)];
   }).filter(Boolean);
-  document.querySelectorAll(".bank-word").forEach(function (w) {
+  root.querySelectorAll(".bank-word").forEach(function (w) {
     w.classList.toggle("used", used.includes(w.querySelector(".l").textContent.trim()));
   });
   b.questions.forEach(function (q) {
@@ -1662,7 +1671,7 @@ function trainMatchQHtml(p, q) {
   return '<div class="q" id="tq-' + p.id + '-' + q.no + '"><div class="qhead">' + tag + '<span class="num">' + q.no + '.</span><span>' + esc(q.statement) + '</span></div>' + '<div class="letter-picker">' + btns + '</div>' + ana + '</div>';
 }
 function trainListeningHtml(p) {
-  var audio = p.audio ? '<div class="audio-box"><audio id="audioPlayer" controls preload="metadata" src="' + esc(p.audio) + '"></audio>' + '<div class="speed-btns">' + [0.75, 1, 1.25, 1.5].map(function (s, i) {
+  var audio = p.audio ? '<div class="audio-box"><audio id="audioPlayerTrain" controls preload="metadata" src="' + esc(p.audio) + '"></audio>' + '<div class="speed-btns">' + [0.75, 1, 1.25, 1.5].map(function (s, i) {
     return '<button data-speed="' + s + '" class="' + (i === 1 ? "on" : "") + '">' + s + 'x</button>';
   }).join("") + '</div>' + '<div class="audio-note">首次播放需缓冲几秒</div></div>' : '<div class="audio-box"><div class="audio-note">本套听力音频暂缺，可对照原文与答案练习</div></div>';
   var groups = "";
@@ -1760,6 +1769,8 @@ window.addEventListener("hashchange", function () {
   if (h.startsWith("#/paper/")) {
     var id = h.split("/")[2];
     if (!current || current.id !== id) openPaper(id, modeFromStorage(id));
+    // 从训练页/首页回到同一套试卷时 current 未变，也要把视图切回来，否则页面停在旧视图
+    else openPaperWith(current, activeMode || modeFromStorage(id));
   } else if (h === "#/train") {
     enterTrain();
   } else if (h.startsWith("#/train/")) {

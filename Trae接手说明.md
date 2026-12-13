@@ -134,6 +134,7 @@ D:\六级\六级题库\
 8. 数据加载失败时 `cet6ShowDataError` 会在首页显示「题库数据加载失败 + 重新加载」按钮，修改首页结构时注意不要破坏 `#paperList` 容器。
 9. 首屏已预加载索引，首页卡片用 `DocumentFragment` 一次挂载；鼠标悬停或触摸试卷卡片会提前加载对应单卷。`loadPaper` 带 15 秒超时，修改后需保留重复请求合并与 `paperCache` 缓存。
 10. 做题/模拟模式每次作答都会整页重建 `#paperBody`，`renderBody` 会先把 `<audio id="audioPlayer">` 摘出、渲染后原位放回，否则点选项会让听力从头播放。改渲染逻辑时不要删掉这段保留逻辑，并保持 `bindAudio` 按实际倍速回填高亮。
+11. 词库「已选」只按本卷 26–35 的作答统计（`renderBanked` 用 `b.questions` 取值），不要改成全量扫描 `state.answers`，否则听力、匹配、仔细阅读的 A–O 答案会把词库字母误标为已用；`bindAudio(root)` 必须传入当前渲染容器，训练页音频 id 是 `audioPlayerTrain`，避免与试卷页的 `audioPlayer` 重复。写作字数由 `setText` 在输入时同步刷新。
 
 ## 七、部署与验证流程
 
