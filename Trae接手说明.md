@@ -105,7 +105,9 @@ D:\六级\六级题库\
 - 首页与模式：`setAppMode`、`renderHome`、`goHome`
 - 数据加载：`loadPaper`、`getPaperMeta`、`showLoading`、`hideLoading`、`paperCache`
 - 试卷与路由：`openPaper`、`openExamModal`、`confirmExamModal`、`renderAll`、`renderNav`、`jumpPart`
-- 渲染各题型：`renderBody`、`renderWriting`、`renderListening`、`renderMCQ`、`renderBanked`、`renderMatching`、`renderCareful`、`renderTranslation`、`bindAudio`
+- 渲染各题型：`renderBody`、`renderWriting`、`renderListening`、`mcqQHtml`、`bankedQHtml`、`matchingQHtml`、`renderBanked`、`renderMatching`、`renderCareful`、`renderTranslation`、`bindAudio`
+- 作答局部更新：`setAnswer` → `patchAnswered`（`qPatchOf` 按题号找 DOM，`syncBankedMarks` 同步词库与空格），找不到目标节点才回退 `renderSoon` 整卷重渲染
+- 存档：`saveState`（立即写）、`saveStateSoon`（写作/翻译输入 400ms 防抖）、`flushState`（切视图、pagehide、beforeunload 时落盘）
 - 判分：`submitPaper`、`renderReport`、`resultTag`、`allObjective`、`resetPaper`
 - 考试计时：`startExamTimer`、`stopExamTimer`、`fmtClock`
 - 单项训练：`enterTrain`、`renderTrainHome`、`startTrainPart`、`renderTrainDoing`、`trainGo`、`trainAnswer`、`revealTrainGroup`、`trainGroupFootHtml`、`trainPartStat`、`trainStats`、`restartTrainPart`、`partQuestions`
@@ -133,8 +135,10 @@ D:\六级\六级题库\
 7. **数据脚本的版本号**：有三个地方要一起递增——首屏 `<link rel="preload">` 的 `data/papers-index.js?v=YYYYMMDDHHMM`、首屏 `<script>` 的同一地址，以及 `index.html` 里 `loadPaper` 拼的 `PAPER_DIR + id + ".js?v=YYYYMMDDHHMM"`。只改一处会导致预加载不命中或部分用户拿到旧缓存、旧索引配新单卷。同时保留索引 `<script>` 上的 `onerror="window.__CET6_DATA_FAIL=true"`。
 8. 数据加载失败时 `cet6ShowDataError` 会在首页显示「题库数据加载失败 + 重新加载」按钮，修改首页结构时注意不要破坏 `#paperList` 容器。
 9. 首屏已预加载索引，首页卡片用 `DocumentFragment` 一次挂载；鼠标悬停或触摸试卷卡片会提前加载对应单卷。`loadPaper` 带 15 秒超时，修改后需保留重复请求合并与 `paperCache` 缓存。
-10. 做题/模拟模式每次作答都会整页重建 `#paperBody`，`renderBody` 会先把 `<audio id="audioPlayer">` 摘出、渲染后原位放回，否则点选项会让听力从头播放。改渲染逻辑时不要删掉这段保留逻辑，并保持 `bindAudio` 按实际倍速回填高亮。
-11. 词库「已选」只按本卷 26–35 的作答统计（`renderBanked` 用 `b.questions` 取值），不要改成全量扫描 `state.answers`，否则听力、匹配、仔细阅读的 A–O 答案会把词库字母误标为已用；`bindAudio(root)` 必须传入当前渲染容器，训练页音频 id 是 `audioPlayerTrain`，避免与试卷页的 `audioPlayer` 重复。写作字数由 `setText` 在输入时同步刷新。
+10. 做题/模拟模式**作答不再整页重建**：`setAnswer` 只替换被点那道题的 DOM（题号对应的 `#pq-<no>`、`#bq-<no>`、`#mq-<no>`，选词文章空格是 `#pslot-<no>`），这样听力不会被打断、左右栏与页面滚动位置不会跳。整页 `renderBody` 只在打开试卷、交卷、重置时执行，它仍会先把 `<audio id="audioPlayer">` 摘出、渲染后原位放回。改渲染逻辑时别把作答改回 `renderAll`，也别删掉音频保留逻辑，并保持 `bindAudio` 按实际倍速回填高亮。
+11. 写作/翻译输入走 `saveStateSoon`（400ms 防抖），切视图、`pagehide`、`beforeunload` 时 `flushState` 立即补写；`saveState` 会清掉未触发的防抖定时器。若新增其它存储字段，记得走同一套，否则刷新可能丢最后几个字。
+12. `jumpPart` 的分区跳转偏移要同时算顶栏与倒计时条（两者都 sticky）；离开试卷（进训练、回首页）会 `stopExamTimer()`，返回时 `renderAll` 依 `examStart` 重新起表。
+13. 词库「已选」只按本卷 26–35 的作答统计（`renderBanked` 用 `b.questions` 取值），不要改成全量扫描 `state.answers`，否则听力、匹配、仔细阅读的 A–O 答案会把词库字母误标为已用；`bindAudio(root)` 必须传入当前渲染容器，训练页音频 id 是 `audioPlayerTrain`，避免与试卷页的 `audioPlayer` 重复。写作字数由 `setText` 在输入时同步刷新。
 
 ## 七、部署与验证流程
 

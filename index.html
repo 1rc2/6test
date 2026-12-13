@@ -600,7 +600,27 @@ function storageKey() {
   return "cet6_" + current.id;
 }
 function saveState() {
+  if (textSaveTimer) {
+    clearTimeout(textSaveTimer);
+    textSaveTimer = null;
+  }
   localStorage.setItem(storageKey(), JSON.stringify(state));
+}
+// 打字时不必每个键都同步写 localStorage，攒 400ms 再写；切视图或离开页面时立即落盘
+var textSaveTimer = null;
+function saveStateSoon() {
+  if (textSaveTimer) clearTimeout(textSaveTimer);
+  textSaveTimer = setTimeout(function () {
+    textSaveTimer = null;
+    saveState();
+  }, 400);
+}
+function flushState() {
+  if (textSaveTimer) {
+    clearTimeout(textSaveTimer);
+    textSaveTimer = null;
+  }
+  if (current) saveState();
 }
 function loadState() {
   var s = localStorage.getItem(storageKey());
@@ -614,11 +634,12 @@ function setAnswer(no, val) {
   if (state.submitted) return;
   if (state.answers[no] === val) delete state.answers[no];else state.answers[no] = val;
   saveState();
-  renderSoon();
+  // 只重绘这一道题，避免整卷重建：听力不会被打断、阅读栏与页面滚动位置不跳
+  if (!patchAnswered(no)) renderSoon();
 }
 function setText(kind, val) {
   state.texts[kind] = val;
-  saveState();
+  saveStateSoon();
   updateProgressInfo();
   // 输入时同步刷新字数，否则只停留在打开页面时的旧数字
   if (kind === "writing") {
@@ -626,10 +647,66 @@ function setText(kind, val) {
     if (el) el.textContent = (val.trim() ? val.trim().split(/\s+/).length : 0) + " 词（要求150–200词）";
   }
 }
+/* 按题号找到该题应渲染的 DOM 与内容，供作答后局部替换 */
+function qPatchOf(no) {
+  var p = current;
+  var i, j, arr;
+  if (p.listening && p.listening.groups) {
+    for (i = 0; i < p.listening.groups.length; i++) {
+      arr = p.listening.groups[i].questions || [];
+      for (j = 0; j < arr.length; j++) if (arr[j].no === no) return { id: "pq-" + no, html: mcqQHtml(arr[j]) };
+    }
+  }
+  if (p.careful) {
+    for (i = 0; i < p.careful.length; i++) {
+      arr = p.careful[i].questions || [];
+      for (j = 0; j < arr.length; j++) if (arr[j].no === no) return { id: "pq-" + no, html: mcqQHtml(arr[j]) };
+    }
+  }
+  if (p.banked) {
+    arr = p.banked.questions || [];
+    for (j = 0; j < arr.length; j++) if (arr[j].no === no) return { id: "bq-" + no, html: bankedQHtml(p.banked, arr[j]) };
+  }
+  if (p.matching) {
+    arr = p.matching.questions || [];
+    for (j = 0; j < arr.length; j++) if (arr[j].no === no) return { id: "mq-" + no, html: matchingQHtml(p.matching, arr[j]) };
+  }
+  return null;
+}
+function patchAnswered(no) {
+  var info = qPatchOf(no);
+  var el = info && document.getElementById(info.id);
+  if (!el) return false;
+  el.outerHTML = info.html;
+  if (info.id.indexOf("bq-") === 0) syncBankedMarks();
+  updateProgressInfo();
+  return true;
+}
+/* 选词作答后同步左侧词库 used 标记与文章空格 */
+function syncBankedMarks() {
+  var b = current.banked;
+  var root = document.getElementById("banked");
+  if (!b || !root) return;
+  var used = b.questions.map(function (q) {
+    return state.answers[q.no];
+  }).filter(Boolean);
+  root.querySelectorAll(".bank-word").forEach(function (w) {
+    var l = w.querySelector(".l");
+    w.classList.toggle("used", !!l && used.indexOf(l.textContent.trim()) >= 0);
+  });
+  b.questions.forEach(function (q) {
+    var v = state.answers[q.no];
+    var slot = document.getElementById("pslot-" + q.no);
+    if (!slot) return;
+    slot.classList.toggle("empty", !v);
+    slot.textContent = v || q.no;
+  });
+}
 
 /* ================= 路由 ================= */
 function goHome() {
   stopExamTimer();
+  flushState();
   document.getElementById("viewHome").classList.remove("hidden");
   document.getElementById("viewPaper").classList.add("hidden");
   document.getElementById("viewTrain").classList.add("hidden");
@@ -667,6 +744,8 @@ function openPaper(id, mode) {
   });
 }
 function openPaperWith(paper, mode) {
+  // 换卷前把上一篇未落盘的写作/翻译内容写掉，避免计时器把旧内容写进新卷的存档
+  flushState();
   current = paper;
   mode = mode === "exam" ? "exam" : "practice";
   state = {
@@ -800,6 +879,9 @@ function renderHome() {
         saved = JSON.parse(localStorage.getItem("cet6_" + p.id));
       } catch (e) {}
       var answered = saved ? Object.keys(saved.answers || {}).length : 0;
+      // 本地存档可能是旧版或异常写入，夹到 0–55 之间，避免进度条溢出
+      if (answered > 55) answered = 55;
+      if (answered < 0) answered = 0;
       var pct = Math.round(answered / 55 * 100);
       var status = saved && saved.submitted ? "已完成" : answered ? "进行中" : "未开始";
       var have = p.answerCount == null ? 55 : p.answerCount;
@@ -947,7 +1029,10 @@ function jumpPart(id) {
   var el = document.getElementById(id);
   if (!el) return;
   var head = document.querySelector("header.top");
+  var bar = document.getElementById("examBar");
+  // 顶栏与倒计时条都是 sticky，跳转偏移要把两者一起算上，否则标题会被压在它们下面
   var offset = (head ? head.offsetHeight : 56) + 10;
+  if (bar && !bar.classList.contains("hidden")) offset += bar.offsetHeight;
   var y = el.getBoundingClientRect().top + window.scrollY - offset;
   window.scrollTo({
     top: Math.max(0, y),
@@ -1026,7 +1111,7 @@ function renderListening(p) {
   p.listening.groups.forEach(function (g) {
     groups += '<div class="group-intro">' + esc(g.intro) + '</div>';
     groups += g.questions.map(function (q) {
-      return renderMCQ(q);
+      return mcqQHtml(q);
     }).join("");
   });
   var audioBox = p.audio ? '<div class="audio-box"><audio id="audioPlayer" controls preload="metadata" src="' + esc(p.audio) + '"></audio>' + '<div class="speed-btns">' + [0.75, 1, 1.25, 1.5].map(function (s, i) {
@@ -1034,7 +1119,7 @@ function renderListening(p) {
   }).join("") + '</div>' + '<div class="audio-note">首次播放需缓冲几秒；可点上方倍速按钮调速</div></div>' : '<div class="audio-box"><div class="audio-note">本套听力音频暂缺（来源未收录或待核实），可对照原文与答案练习</div></div>';
   return '<div class="part" id="listening"><h2>Part II 听力理解 <span class="en">Listening · 30分钟</span></h2>' + audioBox + groups + '</div>';
 }
-function renderMCQ(q) {
+function mcqQHtml(q) {
   var picked = state.answers[q.no];
   var opts = "";
   q.options.forEach(function (o, i) {
@@ -1053,7 +1138,7 @@ function renderMCQ(q) {
     return !String(o || "").trim();
   }).length;
   var miss = missing ? '<div class="qmiss">本题原卷选项缺失 ' + missing + ' 项（扫描件识别不全），可对照原卷作答</div>' : '';
-  return '<div class="q"><div class="qhead"><span class="num">' + q.no + '.</span><span>' + (q.stem ? esc(q.stem) : q.no >= 46 ? "（题干原卷缺失，请对照原卷）" : "（听音频作答）") + '</span></div><div class="opts">' + opts + '</div>' + miss + ana + '</div>';
+  return '<div class="q" id="pq-' + q.no + '"><div class="qhead"><span class="num">' + q.no + '.</span><span>' + (q.stem ? esc(q.stem) : q.no >= 46 ? "（题干原卷缺失，请对照原卷）" : "（听音频作答）") + '</span></div><div class="opts">' + opts + '</div>' + miss + ana + '</div>';
 }
 
 /* ---------- 选词填空 ---------- */
@@ -1063,10 +1148,6 @@ function renderBanked(p) {
   var usedLetters = b.questions.map(function (q) {
     return state.answers[q.no];
   }).filter(Boolean);
-  var wordOf = {};
-  b.bank.forEach(function (w) {
-    wordOf[w.letter] = w.word;
-  });
   var bank = '<div class="bank-grid">' + b.bank.map(function (w) {
     return '<div class="bank-word ' + (usedLetters.includes(w.letter) ? "used" : "") + '"><span class="l">' + w.letter + '</span><span>' + esc(w.word) + '</span></div>';
   }).join("") + '</div>';
@@ -1077,31 +1158,37 @@ function renderBanked(p) {
     var no = parseInt(m[1]);
     var v = state.answers[no];
     var jump = state.submitted ? "" : ' onclick="jumpBlank(' + no + ')" title="跳到第 ' + no + ' 题"';
-    return '<span class="blank-slot ' + (v ? "" : "empty") + '"' + jump + '>' + (v || no) + '</span>';
+    return '<span class="blank-slot ' + (v ? "" : "empty") + '" id="pslot-' + no + '"' + jump + '>' + (v || no) + '</span>';
   }).join("");
   // 每题字母选择
-  var qs = "";
-  b.questions.forEach(function (q) {
-    var picked = state.answers[q.no];
-    var btns = b.bank.map(function (w) {
-      var cls = picked === w.letter ? "picked" : "";
-      if (state.submitted) {
-        if (q.answer === w.letter) cls = "correct";else if (picked === w.letter) cls = "wrong";
-      }
-      var click = state.submitted ? "" : 'onclick="setAnswer(' + q.no + ',\'' + w.letter + '\')"';
-      return '<button class="' + cls + '" ' + click + '>' + w.letter + '</button>';
-    }).join("");
-    var tag = state.submitted ? resultTag(q.no, q.answer) : "";
-    var ana = state.submitted ? '<div class="ana">' + esc(q.analysis) + '</div>' : "";
-    var hint = "";
-    if (state.submitted) {
-      hint = '<span class="picked-word">' + esc(wordOf[q.answer] || "") + '</span>';
-    } else if (picked) {
-      hint = '<span class="picked-word">' + esc(wordOf[picked] || "") + '</span>';
-    }
-    qs += '<div class="q" id="bq-' + q.no + '"><div class="qhead">' + tag + '<span class="num">' + q.no + '</span>' + hint + '</div>' + '<div class="letter-picker tight">' + btns + '</div>' + ana + '</div>';
-  });
+  var qs = b.questions.map(function (q) {
+    return bankedQHtml(b, q);
+  }).join("");
   return '<div class="part" id="banked"><h2>Part III Section A 选词填空 <span class="en">Banked Cloze</span></h2>' + '<div class="reading-split">' + '<div class="reading-col left">' + '<div class="bank-sticky"><h3>词库 · 15 词选 10</h3>' + bank + '</div>' + '<h3>文章</h3><div class="passage">' + passage + '</div>' + '</div>' + '<div class="reading-col right"><h3>作答（' + b.questions.length + ' 题）</h3>' + qs + '</div>' + '</div></div>';
+}
+function bankedQHtml(b, q) {
+  var picked = state.answers[q.no];
+  var wordOf = {};
+  b.bank.forEach(function (w) {
+    wordOf[w.letter] = w.word;
+  });
+  var btns = b.bank.map(function (w) {
+    var cls = picked === w.letter ? "picked" : "";
+    if (state.submitted) {
+      if (q.answer === w.letter) cls = "correct";else if (picked === w.letter) cls = "wrong";
+    }
+    var click = state.submitted ? "" : 'onclick="setAnswer(' + q.no + ',\'' + w.letter + '\')"';
+    return '<button class="' + cls + '" ' + click + '>' + w.letter + '</button>';
+  }).join("");
+  var tag = state.submitted ? resultTag(q.no, q.answer) : "";
+  var ana = state.submitted ? '<div class="ana">' + esc(q.analysis) + '</div>' : "";
+  var hint = "";
+  if (state.submitted) {
+    hint = '<span class="picked-word">' + esc(wordOf[q.answer] || "") + '</span>';
+  } else if (picked) {
+    hint = '<span class="picked-word">' + esc(wordOf[picked] || "") + '</span>';
+  }
+  return '<div class="q" id="bq-' + q.no + '"><div class="qhead">' + tag + '<span class="num">' + q.no + '</span>' + hint + '</div>' + '<div class="letter-picker tight">' + btns + '</div>' + ana + '</div>';
 }
 
 /* 点文章中的空格，滚动到右栏对应题目 */
@@ -1130,20 +1217,23 @@ function renderMatching(p) {
     return '<p><b>' + x.letter + '</b>  ' + esc(x.text) + '</p>';
   }).join("");
   var qs = m.questions.map(function (q) {
-    var picked = state.answers[q.no];
-    var btns = m.paragraphs.map(function (x) {
-      var cls = picked === x.letter ? "picked" : "";
-      if (state.submitted) {
-        if (q.answer === x.letter) cls = "correct";else if (picked === x.letter) cls = "wrong";
-      }
-      var click = state.submitted ? "" : 'onclick="setAnswer(' + q.no + ',\'' + x.letter + '\')"';
-      return '<button class="' + cls + '" ' + click + '>' + x.letter + '</button>';
-    }).join("");
-    var tag = state.submitted ? resultTag(q.no, q.answer) : "";
-    var ana = state.submitted ? '<div class="ana">' + esc(q.analysis) + '</div>' : "";
-    return '<div class="q"><div class="qhead">' + tag + '<span class="num">' + q.no + '.</span><span>' + esc(q.statement) + '</span></div><div class="letter-picker">' + btns + '</div>' + ana + '</div>';
+    return matchingQHtml(m, q);
   }).join("");
   return '<div class="part" id="matching"><h2>Part III Section B 长篇匹配 <span class="en">Matching</span></h2>' + '<div class="reading-split">' + '<div class="reading-col left">' + paras + '</div>' + '<div class="reading-col right"><h3>题目（' + m.questions.length + '题）</h3>' + qs + '</div>' + '</div></div>';
+}
+function matchingQHtml(m, q) {
+  var picked = state.answers[q.no];
+  var btns = m.paragraphs.map(function (x) {
+    var cls = picked === x.letter ? "picked" : "";
+    if (state.submitted) {
+      if (q.answer === x.letter) cls = "correct";else if (picked === x.letter) cls = "wrong";
+    }
+    var click = state.submitted ? "" : 'onclick="setAnswer(' + q.no + ',\'' + x.letter + '\')"';
+    return '<button class="' + cls + '" ' + click + '>' + x.letter + '</button>';
+  }).join("");
+  var tag = state.submitted ? resultTag(q.no, q.answer) : "";
+  var ana = state.submitted ? '<div class="ana">' + esc(q.analysis) + '</div>' : "";
+  return '<div class="q" id="mq-' + q.no + '"><div class="qhead">' + tag + '<span class="num">' + q.no + '.</span><span>' + esc(q.statement) + '</span></div><div class="letter-picker">' + btns + '</div>' + ana + '</div>';
 }
 
 /* ---------- 仔细阅读 ---------- */
@@ -1151,7 +1241,7 @@ function renderCareful(p) {
   var blocks = p.careful.map(function (g, idx) {
     var title = idx === 1 ? "Two" : "One";
     return '<div class="reading-split">' + '<div class="reading-col left"><h3>Passage ' + title + ' · 文章</h3>' + '<div class="passage">' + esc(g.passage) + '</div></div>' + '<div class="reading-col right"><h3>Passage ' + title + ' · 题目</h3>' + g.questions.map(function (q) {
-      return renderMCQ(q);
+      return mcqQHtml(q);
     }).join("") + '</div></div>';
   }).join('<div style="height:14px"></div>');
   return '<div class="part" id="careful"><h2>Part III Section C 仔细阅读 <span class="en">Reading in Depth</span></h2>' + blocks + '</div>';
@@ -1402,6 +1492,8 @@ function trainStats() {
   };
 }
 function enterTrain() {
+  stopExamTimer();
+  flushState();
   document.getElementById("viewHome").classList.add("hidden");
   document.getElementById("viewPaper").classList.add("hidden");
   document.getElementById("viewTrain").classList.remove("hidden");
@@ -1440,6 +1532,8 @@ function backTrainHome() {
 }
 function startTrainPart(part) {
   if (!partMeta(part)) return;
+  stopExamTimer();
+  flushState();
   train = {
     part: part,
     idx: 0,
@@ -1752,6 +1846,7 @@ function trainCarefulHtml(p) {
 /* ================= 工具 ================= */
 function updateProgressInfo() {
   var n = Object.keys(state.answers).length;
+  if (n > 55) n = 55;
   var info = document.getElementById("progressInfo");
   if (info) info.innerHTML = '客观题已答 <b>' + n + '</b>/55';
 }
@@ -1775,6 +1870,9 @@ function modeFromStorage(id) {
   } catch (e) {}
   return "practice";
 }
+// 离开/刷新页面时把攒着的文字内容立刻写盘
+window.addEventListener("pagehide", flushState);
+window.addEventListener("beforeunload", flushState);
 window.addEventListener("hashchange", function () {
   if (cet6Guard()) return;
   var h = location.hash;
