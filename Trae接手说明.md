@@ -88,7 +88,7 @@ D:\六级\六级题库\
    - 完整模拟：含写作翻译，130 分钟；
    - 仅客观题：默认 70 分钟，可在 10–300 分钟自定义，写作翻译区块自动隐藏。
    - 开始时间与剩余时长持久化，刷新/关闭后继续计时，剩余 10 分钟变红提醒，到点自动交卷。
-3. **单项训练（train）**：按听力、选词、匹配、仔细阅读四个题型跨全部试卷聚合，一次练一套；作答即判分、显示解析，跨套累计正确率，可刷新恢复。
+3. **单项训练（train）**：按听力、选词、匹配、仔细阅读四个题型跨全部试卷聚合，一次练一套；作答只记录选择，点该大题的「显示答案」才统一批改并显示解析（听力每个对话/短文一组，选词、匹配各一组，仔细阅读按两篇各一组），跨套累计正确率，可刷新恢复。
 
 其他已实现特性：阅读类题型桌面端左文右题双栏独立滚动（选词左侧带词库、点文章空格可跳转题目），手机端自动上下堆叠；交卷后生成判分报告（55 道客观题百分制，写作翻译为主观题不计分，需对照范文自评）。
 
@@ -98,7 +98,7 @@ D:\六级\六级题库\
 - localStorage 键：
   - `cet6_app_mode`：当前选择的模式；
   - `cet6_<试卷id>`：该套作答状态（answers、texts、submitted、模拟考试时间等）；
-  - `cet6_train_<part>`：单项训练进度（idx、answers）。
+  - `cet6_train_<part>`：单项训练进度（idx、answers、revealed），revealed 记录已点「显示答案」核对过的题，未核对的作答不计入正确率。
 
 ### 关键函数地图（index.html 内）
 
@@ -108,7 +108,7 @@ D:\六级\六级题库\
 - 渲染各题型：`renderBody`、`renderWriting`、`renderListening`、`renderMCQ`、`renderBanked`、`renderMatching`、`renderCareful`、`renderTranslation`、`bindAudio`
 - 判分：`submitPaper`、`renderReport`、`resultTag`、`allObjective`、`resetPaper`
 - 考试计时：`startExamTimer`、`stopExamTimer`、`fmtClock`
-- 单项训练：`enterTrain`、`renderTrainHome`、`startTrainPart`、`renderTrainDoing`、`trainGo`、`trainAnswer`、`trainStats`、`restartTrainPart`、`partQuestions`
+- 单项训练：`enterTrain`、`renderTrainHome`、`startTrainPart`、`renderTrainDoing`、`trainGo`、`trainAnswer`、`revealTrainGroup`、`trainGroupFootHtml`、`trainPartStat`、`trainStats`、`restartTrainPart`、`partQuestions`
 - 兼容守卫：`cet6DataReady`、`cet6Guard`、`cet6ShowDataError`
 
 ## 六、ES5 兼容与转译（改动代码前必读）
@@ -133,6 +133,7 @@ D:\六级\六级题库\
 7. **数据脚本的版本号**：有三个地方要一起递增——首屏 `<link rel="preload">` 的 `data/papers-index.js?v=YYYYMMDDHHMM`、首屏 `<script>` 的同一地址，以及 `index.html` 里 `loadPaper` 拼的 `PAPER_DIR + id + ".js?v=YYYYMMDDHHMM"`。只改一处会导致预加载不命中或部分用户拿到旧缓存、旧索引配新单卷。同时保留索引 `<script>` 上的 `onerror="window.__CET6_DATA_FAIL=true"`。
 8. 数据加载失败时 `cet6ShowDataError` 会在首页显示「题库数据加载失败 + 重新加载」按钮，修改首页结构时注意不要破坏 `#paperList` 容器。
 9. 首屏已预加载索引，首页卡片用 `DocumentFragment` 一次挂载；鼠标悬停或触摸试卷卡片会提前加载对应单卷。`loadPaper` 带 15 秒超时，修改后需保留重复请求合并与 `paperCache` 缓存。
+10. 做题/模拟模式每次作答都会整页重建 `#paperBody`，`renderBody` 会先把 `<audio id="audioPlayer">` 摘出、渲染后原位放回，否则点选项会让听力从头播放。改渲染逻辑时不要删掉这段保留逻辑，并保持 `bindAudio` 按实际倍速回填高亮。
 
 ## 七、部署与验证流程
 

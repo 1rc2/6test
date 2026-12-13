@@ -264,6 +264,15 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
 .loading-inline{background:#fff;border:1px dashed var(--line);border-radius:12px;padding:34px 16px;
   text-align:center;font-size:13.5px;color:var(--sub)}
 
+/* 训练：大题分组与显示答案 */
+.tgroup{border:1px dashed #dae3f6;background:#fbfcff;border-radius:12px;padding:10px 14px;margin:0 0 14px}
+.tgroup.plain{border:0;background:transparent;padding:0;margin:0}
+.tgroup-foot{display:flex;justify-content:flex-end;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.tgroup-foot .tgs{font-size:12.5px;color:var(--sub)}
+.tgroup-foot button{border:1px solid var(--blue);background:#fff;color:var(--blue);border-radius:9px;
+  padding:7px 16px;font-size:13px;cursor:pointer;font-family:inherit}
+.tgroup-foot button:hover{background:var(--blue);color:#fff}
+
 .train-nav{display:flex;justify-content:space-between;gap:10px;margin:18px 0 8px;flex-wrap:wrap}
 .train-nav button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 20px;
   cursor:pointer;font-family:inherit;font-size:14px;color:var(--text)}
@@ -946,6 +955,14 @@ function renderBody() {
     return c.scrollTop;
   });
   var prevPage = window.scrollY;
+  // 作答会重建整页 DOM，若直接重建 <audio> 会让听力从头开始；
+  // 这里先把正在用的播放器摘出，渲染完成后原位放回，播放不中断
+  var keepAudio = body.querySelector("audio#audioPlayer");
+  if (keepAudio && p && p.audio && keepAudio.getAttribute("src") === p.audio) {
+    if (keepAudio.parentNode) keepAudio.parentNode.removeChild(keepAudio);
+  } else {
+    keepAudio = null;
+  }
   var html = "";
   var hideSubjective = activeMode === "exam" && state.examKind === "objective";
   if (!hideSubjective) html += renderWriting(p);
@@ -959,6 +976,8 @@ function renderBody() {
   if (p.answerNote && p.gradeable !== false) html = '<div class="notice">本卷部分题目参考答案暂缺（' + esc(p.answerNote) + '），这些题不计入判分，可对照原卷自评。</div>' + html;
   if (p.note) html = '<div class="notice">' + esc(p.note) + '</div>' + html;
   body.innerHTML = html;
+  var audioSlot = body.querySelector("audio#audioPlayer");
+  if (audioSlot && keepAudio && audioSlot.parentNode) audioSlot.parentNode.replaceChild(keepAudio, audioSlot);
   [].concat(body.querySelectorAll(".reading-col")).forEach(function (c, i) {
     if (prevScroll[i] != null) c.scrollTop = prevScroll[i];
   });
@@ -983,6 +1002,8 @@ function bindAudio() {
     if (note) note.textContent = "音频加载失败，请检查网络后刷新重试。";
   };
   document.querySelectorAll(".speed-btns button").forEach(function (b) {
+    // 重建 DOM 后按钮默认高亮 1x，这里按播放器实际倍速纠正
+    b.classList.toggle("on", parseFloat(b.dataset.speed) === au.playbackRate);
     b.onclick = function () {
       document.querySelectorAll(".speed-btns button").forEach(function (x) {
         return x.classList.remove("on");
@@ -1271,7 +1292,8 @@ var TRAIN_PARTS = [{
 var train = {
   part: null,
   idx: 0,
-  answers: {}
+  answers: {},
+  revealed: {}
 };
 function trainStorageKey() {
   return "cet6_train_" + train.part;
@@ -1279,7 +1301,8 @@ function trainStorageKey() {
 function trainSave() {
   localStorage.setItem(trainStorageKey(), JSON.stringify({
     idx: train.idx,
-    answers: train.answers
+    answers: train.answers,
+    revealed: train.revealed
   }));
 }
 function trainLoad() {
@@ -1289,6 +1312,7 @@ function trainLoad() {
       var o = JSON.parse(s);
       train.idx = o.idx || 0;
       train.answers = o.answers || {};
+      train.revealed = o.revealed || {};
     } catch (e) {}
   }
 }
@@ -1326,29 +1350,47 @@ function partMeta(part) {
     return t.id === part;
   });
 }
-function trainCountRight(part, answers, list) {
+/* 统计只把「已点显示答案」的题计入正确率，未核对的作答不提前泄露对错 */
+function trainPartStat(part, answers, revealed, list) {
   var range = PART_RANGE[part];
-  if (!range) return 0;
-  var right = 0;
+  var done = 0,
+    judged = 0,
+    right = 0;
+  if (!range || !answers) return {
+    done: done,
+    judged: judged,
+    right: right
+  };
+  var answerMap = {};
   list.forEach(function (p) {
-    var paperAns = p.answers || {};
-    for (var no = range[0]; no <= range[1]; no++) {
-      var v = answers[tkey(p.id, no)];
-      if (v && v === paperAns[no]) right++;
+    answerMap[p.id] = p.answers || {};
+  });
+  Object.keys(answers).forEach(function (k) {
+    var seg = k.split("#");
+    var no = parseInt(seg[1], 10);
+    if (!(no >= range[0] && no <= range[1])) return;
+    done++;
+    if (revealed && revealed[k]) {
+      judged++;
+      if (answers[k] === (answerMap[seg[0]] || {})[no]) right++;
     }
   });
-  return right;
+  return {
+    done: done,
+    judged: judged,
+    right: right
+  };
 }
 function trainStats() {
   var list = trainPapers();
-  var done = Object.keys(train.answers).length;
-  var right = trainCountRight(train.part, train.answers, list);
+  var st = trainPartStat(train.part, train.answers, train.revealed, list);
   var total = partMeta(train.part).per * list.length;
   return {
-    done: done,
-    right: right,
+    done: st.done,
+    judged: st.judged,
+    right: st.right,
     total: total,
-    acc: done ? Math.round(right / done * 100) : 0
+    acc: st.judged ? Math.round(st.right / st.judged * 100) : 0
   };
 }
 function enterTrain() {
@@ -1366,21 +1408,21 @@ function renderTrainHome() {
   document.getElementById("trainDoing").classList.add("hidden");
   home.classList.remove("hidden");
   var list = trainPapers();
-  var html = '<div class="hero" style="padding-top:18px"><h1 style="font-size:21px">单项训练</h1>' + '<p>选择题型，跨所有试卷逐套精练；作答后立即判分并显示解析，进度自动保存</p></div>';
+  var html = '<div class="hero" style="padding-top:18px"><h1 style="font-size:21px">单项训练</h1>' + '<p>选择题型，跨所有试卷逐套精练；每题先作答，点「显示答案」核对本大题并看解析，进度自动保存</p></div>';
   TRAIN_PARTS.forEach(function (t) {
     var total = t.per * list.length;
-    var done = 0,
-      right = 0;
+    var st = {
+      done: 0,
+      judged: 0,
+      right: 0
+    };
     try {
       var rec = JSON.parse(localStorage.getItem("cet6_train_" + t.id) || "null");
-      if (rec) {
-        done = Object.keys(rec.answers || {}).length;
-        right = trainCountRight(t.id, rec.answers, list);
-      }
+      if (rec) st = trainPartStat(t.id, rec.answers, rec.revealed, list);
     } catch (e) {}
-    var pct = total ? Math.round(done / total * 100) : 0;
-    var acc = done ? Math.round(right / done * 100) : 0;
-    html += '<button class="train-part" onclick="startTrainPart(\'' + t.id + '\')">' + '<div class="tp"><span class="tn">' + t.name + '<small>' + t.en + '</small></span>' + '<span class="tc">' + total + ' 题 · ' + t.per + '/套</span></div>' + '<div class="td">' + t.desc + '</div>' + '<div class="tl"><i style="width:' + pct + '%"></i></div>' + '<div class="tln">' + (done ? '已练 ' + done + '/' + total + '（' + pct + '%）· 正确率 ' + acc + '%' : '尚未开始 · 共 ' + total + ' 题') + '</div></button>';
+    var pct = total ? Math.round(st.done / total * 100) : 0;
+    var acc = st.judged ? Math.round(st.right / st.judged * 100) : 0;
+    html += '<button class="train-part" onclick="startTrainPart(\'' + t.id + '\')">' + '<div class="tp"><span class="tn">' + t.name + '<small>' + t.en + '</small></span>' + '<span class="tc">' + total + ' 题 · ' + t.per + '/套</span></div>' + '<div class="td">' + t.desc + '</div>' + '<div class="tl"><i style="width:' + pct + '%"></i></div>' + '<div class="tln">' + (st.done ? '已练 ' + st.done + '/' + total + '（' + pct + '%）· 正确率 ' + (st.judged ? acc + '%' : '—') : '尚未开始 · 共 ' + total + ' 题') + '</div></button>';
   });
   home.innerHTML = html;
 }
@@ -1393,7 +1435,8 @@ function startTrainPart(part) {
   train = {
     part: part,
     idx: 0,
-    answers: {}
+    answers: {},
+    revealed: {}
   };
   trainLoad();
   var list = trainPapers();
@@ -1413,8 +1456,8 @@ function startTrainPart(part) {
 }
 function trainBarHtml() {
   var st = trainStats();
-  var accCls = st.acc >= 60 ? "good" : "bad";
-  return '<div class="train-bar" id="trainBar"><div class="tb1"><b>' + partMeta(train.part).name + '专项</b>' + '<span class="acc ' + accCls + '">累计正确率 ' + st.acc + '%</span></div>' + '<div class="tb2"><span>套次进度 <b>' + (train.idx + 1) + '/' + trainPapers().length + '</b></span>' + '<span>已练 <b>' + st.done + '/' + st.total + '</b></span>' + '<span>答对 <b>' + st.right + '</b></span></div></div>';
+  var accCls = st.judged ? st.acc >= 60 ? "good" : "bad" : "";
+  return '<div class="train-bar" id="trainBar"><div class="tb1"><b>' + partMeta(train.part).name + '专项</b>' + '<span class="acc ' + accCls + '">累计正确率 ' + (st.judged ? st.acc + '%' : '—') + '</span></div>' + '<div class="tb2"><span>套次进度 <b>' + (train.idx + 1) + '/' + trainPapers().length + '</b></span>' + '<span>已练 <b>' + st.done + '/' + st.total + '</b></span>' + '<span>已核对 <b>' + st.judged + '</b></span>' + '<span>答对 <b>' + st.right + '</b></span></div></div>';
 }
 var trainRenderSeq = 0;
 function renderTrainDoing() {
@@ -1458,6 +1501,7 @@ function trainGo(delta) {
 function restartTrainPart() {
   if (!confirm("将清空本专项的全部作答与进度，确定吗？")) return;
   train.answers = {};
+  train.revealed = {};
   train.idx = 0;
   trainSave();
   renderTrainDoing();
@@ -1465,14 +1509,15 @@ function restartTrainPart() {
 }
 function trainAnswer(pid, no, val) {
   var k = tkey(pid, no);
-  if (train.answers[k]) return; // 已作答即锁定
-  train.answers[k] = val;
+  if (train.revealed[k]) return; // 已显示答案后锁定，不能再改
+  if (train.answers[k] === val) delete train.answers[k];else train.answers[k] = val;
   trainSave();
   var p = paperCache[pid];
   if (!p) return;
   var q = partQuestions(p, train.part).find(function (q) {
     return q.no === no;
   });
+  if (!q) return;
   var el = document.getElementById("tq-" + pid + "-" + no);
   var h;
   if (train.part === "banked") h = trainBankedQHtml(p, q);else if (train.part === "matching") h = trainMatchQHtml(p, q);else h = trainMCQHtml(pid, q);
@@ -1480,6 +1525,64 @@ function trainAnswer(pid, no, val) {
   var bar = document.getElementById("trainBar");
   if (bar) bar.outerHTML = trainBarHtml();
   if (train.part === "banked") updateBankedLeft(p);
+}
+/* 一个大题统一核对答案：标记该组所有小题为已显示，再局部重渲染 */
+function revealTrainGroup(pid, gk) {
+  var box = document.getElementById("tg-" + pid + "-" + gk);
+  if (!box) return;
+  var nos = [];
+  String(box.getAttribute("data-nos") || "").split(",").forEach(function (n) {
+    var v = parseInt(n, 10);
+    if (v) nos.push(v);
+  });
+  var p = paperCache[pid];
+  if (!nos.length || !p) return;
+  nos.forEach(function (no) {
+    train.revealed[tkey(pid, no)] = 1;
+  });
+  trainSave();
+  var qs = partQuestions(p, train.part);
+  nos.forEach(function (no) {
+    var q = qs.find(function (x) {
+      return x.no === no;
+    });
+    var el = document.getElementById("tq-" + pid + "-" + no);
+    if (!q || !el) return;
+    var h;
+    if (train.part === "banked") h = trainBankedQHtml(p, q);else if (train.part === "matching") h = trainMatchQHtml(p, q);else h = trainMCQHtml(pid, q);
+    el.outerHTML = h;
+  });
+  var foot = document.getElementById("tgf-" + pid + "-" + gk);
+  if (foot) foot.outerHTML = trainGroupFootHtml(pid, gk, nos);
+  var bar = document.getElementById("trainBar");
+  if (bar) bar.outerHTML = trainBarHtml();
+  if (train.part === "banked") updateBankedLeft(p);
+}
+function trainGroupFootHtml(pid, gk, nos) {
+  var id = "tgf-" + pid + "-" + gk;
+  var allShown = true;
+  nos.forEach(function (no) {
+    if (!train.revealed[tkey(pid, no)]) allShown = false;
+  });
+  if (!allShown) {
+    return '<div class="tgroup-foot" id="' + id + '">' + '<span class="tgs">本大题 ' + nos.length + ' 题，选好后核对答案</span>' + '<button type="button" onclick="revealTrainGroup(\'' + pid + '\',\'' + gk + '\')">显示答案</button></div>';
+  }
+  var p = paperCache[pid];
+  var right = 0,
+    blank = 0;
+  if (p) {
+    var qs = partQuestions(p, train.part);
+    nos.forEach(function (no) {
+      var q = qs.find(function (x) {
+        return x.no === no;
+      });
+      if (!q) return;
+      var v = train.answers[tkey(pid, no)];
+      if (!v) blank++;
+      if (v && v === q.answer) right++;
+    });
+  }
+  return '<div class="tgroup-foot" id="' + id + '">' + '<span class="tgs">本大题答对 ' + right + ' / ' + nos.length + ' 题' + (blank ? '（' + blank + ' 题未作答）' : '') + '</span></div>';
 }
 /* 选词答题后同步左侧词库 used 与文章空格 */
 function updateBankedLeft(p) {
@@ -1501,29 +1604,30 @@ function updateBankedLeft(p) {
 }
 function trainResultTag(answer, picked) {
   if (!answer) return '<span class="tag skip">暂无答案</span>';
+  if (!picked) return '<span class="tag skip">未作答</span>';
   return picked === answer ? '<span class="tag ok">✓ 正确</span>' : '<span class="tag no">✗ 错误</span>';
 }
 function trainMCQHtml(pid, q) {
   var picked = train.answers[tkey(pid, q.no)];
-  var judged = !!picked;
+  var judged = !!train.revealed[tkey(pid, q.no)];
   var opts = q.options.map(function (o, i) {
     var letter = "ABCD"[i];
     var cls = "opt";
     if (judged) {
       cls += " disabled";
       if (q.answer === letter) cls += " correct";else if (picked === letter) cls += " wrong";
-    }
+    } else if (picked === letter) cls += " picked";
     var click = judged ? "" : 'onclick="trainAnswer(\'' + pid + '\',' + q.no + ',\'' + letter + '\')"';
     return '<div class="' + cls + '" ' + click + '><span class="k">' + letter + '</span><span>' + esc(o) + '</span></div>';
   }).join("");
   var head = judged ? trainResultTag(q.answer, picked) : "";
-  var ana = judged ? '<div class="ana"><b>答案 ' + q.answer + '</b>' + (picked === q.answer ? ' · 回答正确' : ' · 回答错误') + (q.analysis ? ' · ' + esc(q.analysis) : '') + '</div>' : "";
+  var ana = judged ? '<div class="ana"><b>答案 ' + q.answer + '</b>' + (picked ? picked === q.answer ? ' · 回答正确' : ' · 回答错误（你选了 ' + picked + '）' : ' · 未作答') + (q.analysis ? ' · ' + esc(q.analysis) : '') + '</div>' : "";
   return '<div class="q" id="tq-' + pid + '-' + q.no + '"><div class="qhead">' + head + '<span class="num">' + q.no + '.</span><span>' + (q.stem ? esc(q.stem) : "（听音频作答）") + '</span></div><div class="opts">' + opts + '</div>' + ana + '</div>';
 }
 function trainBankedQHtml(p, q) {
   var b = p.banked;
   var picked = train.answers[tkey(p.id, q.no)];
-  var judged = !!picked;
+  var judged = !!train.revealed[tkey(p.id, q.no)];
   var wordOf = {};
   b.bank.forEach(function (w) {
     return wordOf[w.letter] = w.word;
@@ -1532,7 +1636,7 @@ function trainBankedQHtml(p, q) {
     var cls = "";
     if (judged) {
       if (q.answer === w.letter) cls = "correct";else if (picked === w.letter) cls = "wrong";
-    }
+    } else if (picked === w.letter) cls = "picked";
     var click = judged ? "" : 'onclick="trainAnswer(\'' + p.id + '\',' + q.no + ',\'' + w.letter + '\')"';
     return '<button class="' + cls + '" ' + click + '>' + w.letter + '</button>';
   }).join("");
@@ -1544,12 +1648,12 @@ function trainBankedQHtml(p, q) {
 function trainMatchQHtml(p, q) {
   var m = p.matching;
   var picked = train.answers[tkey(p.id, q.no)];
-  var judged = !!picked;
+  var judged = !!train.revealed[tkey(p.id, q.no)];
   var btns = m.paragraphs.map(function (x) {
     var cls = "";
     if (judged) {
       if (q.answer === x.letter) cls = "correct";else if (picked === x.letter) cls = "wrong";
-    }
+    } else if (picked === x.letter) cls = "picked";
     var click = judged ? "" : 'onclick="trainAnswer(\'' + p.id + '\',' + q.no + ',\'' + x.letter + '\')"';
     return '<button class="' + cls + '" ' + click + '>' + x.letter + '</button>';
   }).join("");
@@ -1562,11 +1666,15 @@ function trainListeningHtml(p) {
     return '<button data-speed="' + s + '" class="' + (i === 1 ? "on" : "") + '">' + s + 'x</button>';
   }).join("") + '</div>' + '<div class="audio-note">首次播放需缓冲几秒</div></div>' : '<div class="audio-box"><div class="audio-note">本套听力音频暂缺，可对照原文与答案练习</div></div>';
   var groups = "";
-  p.listening.groups.forEach(function (g) {
+  p.listening.groups.forEach(function (g, gi) {
+    var gk = "g" + gi;
+    var nos = g.questions.map(function (q) {
+      return q.no;
+    });
     groups += '<div class="group-intro">' + esc(g.intro) + '</div>';
-    groups += g.questions.map(function (q) {
+    groups += '<div class="tgroup" id="tg-' + p.id + '-' + gk + '" data-nos="' + nos.join(",") + '">' + g.questions.map(function (q) {
       return trainMCQHtml(p.id, q);
-    }).join("");
+    }).join("") + trainGroupFootHtml(p.id, gk, nos) + '</div>';
   });
   return '<div class="part">' + audio + groups + '</div>';
 }
@@ -1588,7 +1696,10 @@ function trainBankedHtml(p) {
   var qs = b.questions.map(function (q) {
     return trainBankedQHtml(p, q);
   }).join("");
-  return '<div class="part"><div class="reading-split"><div class="reading-col left">' + '<div class="bank-sticky"><h3>词库 · 15 词选 10</h3>' + bank + '</div>' + '<h3>文章</h3><div class="passage">' + passage + '</div></div>' + '<div class="reading-col right"><h3>作答（' + b.questions.length + ' 题）</h3>' + qs + '</div>' + '</div></div>';
+  var nos = b.questions.map(function (q) {
+    return q.no;
+  });
+  return '<div class="part"><div class="reading-split"><div class="reading-col left">' + '<div class="bank-sticky"><h3>词库 · 15 词选 10</h3>' + bank + '</div>' + '<h3>文章</h3><div class="passage">' + passage + '</div></div>' + '<div class="reading-col right"><h3>作答（' + b.questions.length + ' 题）</h3>' + '<div class="tgroup plain" id="tg-' + p.id + '-banked" data-nos="' + nos.join(",") + '">' + qs + trainGroupFootHtml(p.id, "banked", nos) + '</div>' + '</div>' + '</div></div>';
 }
 function trainMatchHtml(p) {
   var m = p.matching;
@@ -1598,14 +1709,21 @@ function trainMatchHtml(p) {
   var qs = m.questions.map(function (q) {
     return trainMatchQHtml(p, q);
   }).join("");
-  return '<div class="part"><div class="reading-split"><div class="reading-col left">' + paras + '</div>' + '<div class="reading-col right"><h3>题目（' + m.questions.length + '题）</h3>' + qs + '</div></div></div>';
+  var nos = m.questions.map(function (q) {
+    return q.no;
+  });
+  return '<div class="part"><div class="reading-split"><div class="reading-col left">' + paras + '</div>' + '<div class="reading-col right"><h3>题目（' + m.questions.length + '题）</h3>' + '<div class="tgroup plain" id="tg-' + p.id + '-matching" data-nos="' + nos.join(",") + '">' + qs + trainGroupFootHtml(p.id, "matching", nos) + '</div>' + '</div></div></div>';
 }
 function trainCarefulHtml(p) {
   var blocks = p.careful.map(function (g, idx) {
     var title = idx === 1 ? "Two" : "One";
-    return '<div class="reading-split"><div class="reading-col left"><h3>Passage ' + title + ' · 文章</h3>' + '<div class="passage">' + esc(g.passage) + '</div></div>' + '<div class="reading-col right"><h3>Passage ' + title + ' · 题目</h3>' + g.questions.map(function (q) {
+    var gk = "c" + idx;
+    var nos = g.questions.map(function (q) {
+      return q.no;
+    });
+    return '<div class="reading-split"><div class="reading-col left"><h3>Passage ' + title + ' · 文章</h3>' + '<div class="passage">' + esc(g.passage) + '</div></div>' + '<div class="reading-col right"><h3>Passage ' + title + ' · 题目</h3>' + '<div class="tgroup plain" id="tg-' + p.id + '-' + gk + '" data-nos="' + nos.join(",") + '">' + g.questions.map(function (q) {
       return trainMCQHtml(p.id, q);
-    }).join("") + '</div></div>';
+    }).join("") + trainGroupFootHtml(p.id, gk, nos) + '</div>' + '</div></div>';
   }).join('<div style="height:14px"></div>');
   return '<div class="part">' + blocks + '</div>';
 }
