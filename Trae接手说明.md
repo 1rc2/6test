@@ -94,7 +94,7 @@ D:\六级\六级题库\
 
 ### 路由与本地存储
 
-- Hash 路由：`#/home`（首页）、`#/paper/<id>`（试卷）、`#/train`（训练首页）、`#/train/<part>`（训练答题），监听 `hashchange`，刷新可恢复视图。
+- Hash 路由：`#/home`（首页）、`#/paper/<id>`（试卷）、`#/train`（训练首页）、`#/train/<part>`（训练答题），监听 `hashchange`，刷新可恢复视图。深链里的试卷 id 或训练题型不存在时，弹提示并退回对应列表页（`openPaper`、`startTrainPart` 里各有一处兜底）。
 - localStorage 键：
   - `cet6_app_mode`：当前选择的模式；
   - `cet6_<试卷id>`：该套作答状态（answers、texts、submitted、模拟考试时间等）；

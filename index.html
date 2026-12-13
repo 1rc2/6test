@@ -725,7 +725,12 @@ function hasExamRecord(id) {
   }
 }
 function openPaper(id, mode) {
-  if (!getPaperMeta(id)) return;
+  if (!getPaperMeta(id)) {
+    // 手改网址或旧链接指到不存在的卷：给个提示再退回首页，别把用户晾在空白页
+    toast("这套试卷不存在，已返回试卷列表");
+    goHome();
+    return;
+  }
   mode = mode === "exam" ? "exam" : "practice";
   // 新开模拟考试：先弹配置窗，题面等确认后再加载
   if (mode === "exam" && !hasExamRecord(id)) {
@@ -1531,7 +1536,12 @@ function backTrainHome() {
   renderTrainHome();
 }
 function startTrainPart(part) {
-  if (!partMeta(part)) return;
+  if (!partMeta(part)) {
+    // 深链里的题型写错时，URL 与页面不能一个说训练一个显示试卷
+    toast("该训练专项不存在，已返回训练首页");
+    location.hash = "#/train";
+    return;
+  }
   stopExamTimer();
   flushState();
   train = {
