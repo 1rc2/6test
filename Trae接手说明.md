@@ -181,7 +181,7 @@ D:\六级\六级题库\
 | 权限 | 仅 INTERNET（Capacitor 默认），无其他敏感权限 |
 | 内置 Web 资源 | `www\`（index.html、data/papers-index.js、data/papers\*.js、assets/audio\*.m4a），构建时同步到 `android\app\src\main\assets\public` |
 | 最终安装包 | `D:\6test-app\六级题库-v1.2.apk`（254,031,366 字节，约 242 MB；v1/v2/v3 签名齐全，证书 SHA-256 `2b9a2e9c…1d40` 与 v1.1 相同，可覆盖升级；内置 33 套音频，离线可听） |
-| 下载发布 | v1.1 资产：`https://github.com/1rc2/6test/releases/download/v1.1/cet6-v1.1.apk`；v1.2 上传后为 `https://github.com/1rc2/6test/releases/download/v1.2/cet6-v1.2.apk`（截至本次出包尚未上传，GitHub 单文件 100 MB 限制只作用于 git 仓库文件，Release 资产可到 2 GB） |
+| 下载发布 | v1.2 已上传：`https://github.com/1rc2/6test/releases/download/v1.2/cet6-v1.2.apk`（release id 480231482，资产大小 254,031,366 字节与本地一致）；v1.1 资产保留在 `.../v1.1/cet6-v1.1.apk`（GitHub 单文件 100 MB 限制只作用于 git 仓库文件，Release 资产可到 2 GB） |
 | 下载入口 | 导航站 `https://1rc2.github.io/` 的「APP」栏，卡片按钮直接指向上面的资产地址 |
 | 旧包 | `D:\6test-app\六级题库-v1.1.apk`（242 MB，已被 v1.2 取代）、`D:\6test-app\六级题库-v1.0.apk`（3.5 MB，全量 papers.js，无音频） |
 | 签名密钥库 | `D:\6test-app\release.keystore`，别名 `cet6`，库口令与密钥口令均为 `cet6123456`，有效期 10000 天 |
