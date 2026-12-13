@@ -1468,6 +1468,18 @@ function trainBarHtml() {
   return '<div class="train-bar" id="trainBar"><div class="tb1"><b>' + partMeta(train.part).name + '专项</b>' + '<span class="acc ' + accCls + '">累计正确率 ' + (st.judged ? st.acc + '%' : '—') + '</span></div>' + '<div class="tb2"><span>套次进度 <b>' + (train.idx + 1) + '/' + trainPapers().length + '</b></span>' + '<span>已练 <b>' + st.done + '/' + st.total + '</b></span>' + '<span>已核对 <b>' + st.judged + '</b></span>' + '<span>答对 <b>' + st.right + '</b></span></div></div>';
 }
 var trainRenderSeq = 0;
+/* 底部“已完成”提示 + 套次切换按钮：作答结束即时刷新，不用等整页重渲染 */
+function trainFootHtml() {
+  var st = trainStats();
+  var list = trainPapers();
+  var html = "";
+  if (st.done >= st.total) {
+    var scored = st.judged >= st.total;
+    html += '<div class="train-done">' + '<div class="ds">' + (scored ? st.acc + ' 分' : '已答完') + '</div>' + '<div class="dm">' + (scored ? '已完成本专项全部 ' + st.total + ' 题，答对 ' + st.right + ' 题' : '共 ' + st.total + ' 题已全部作答，尚有 ' + (st.total - st.judged) + ' 题未核对答案') + '</div></div>';
+  }
+  html += '<div class="train-nav"><button ' + (train.idx === 0 ? "disabled" : "") + ' onclick="trainGo(-1)">← 上一套</button>' + '<button class="primary" ' + (train.idx >= list.length - 1 ? "disabled" : "") + ' onclick="trainGo(1)">下一套 →</button></div>';
+  return '<div id="trainFoot">' + html + '</div>';
+}
 function renderTrainDoing() {
   var doing = document.getElementById("trainDoing");
   var list = trainPapers();
@@ -1475,7 +1487,6 @@ function renderTrainDoing() {
   if (train.idx >= list.length) train.idx = list.length - 1;
   var meta = list[train.idx];
   var seq = ++trainRenderSeq;
-  var st = trainStats();
   var head = '<div class="train-crumb"><button onclick="backTrainHome()">← 题型选择</button>' + '<button class="train-restart" onclick="restartTrainPart()">重新开始本专项</button></div>';
   head += trainBarHtml();
   head += '<div class="train-source"><span class="st">' + esc(meta.title) + '</span>' + '<span class="ss">第 ' + (train.idx + 1) + ' 套 / 共 ' + list.length + ' 套</span></div>';
@@ -1489,10 +1500,7 @@ function renderTrainDoing() {
     }
     var html = head;
     if (train.part === "listening") html += trainListeningHtml(p);else if (train.part === "banked") html += trainBankedHtml(p);else if (train.part === "matching") html += trainMatchHtml(p);else html += trainCarefulHtml(p);
-    if (st.done >= st.total) {
-      html += '<div class="train-done"><div class="ds">' + st.acc + ' 分</div>' + '<div class="dm">已完成本专项全部 ' + st.total + ' 题，答对 ' + st.right + ' 题</div></div>';
-    }
-    html += '<div class="train-nav"><button ' + (train.idx === 0 ? "disabled" : "") + ' onclick="trainGo(-1)">← 上一套</button>' + '<button class="primary" ' + (train.idx >= list.length - 1 ? "disabled" : "") + ' onclick="trainGo(1)">下一套 →</button></div>';
+    html += trainFootHtml();
     doing.innerHTML = html;
     bindAudio(doing);
   });
@@ -1532,6 +1540,8 @@ function trainAnswer(pid, no, val) {
   if (el) el.outerHTML = h; // 局部更新，不中断音频、不跳滚动
   var bar = document.getElementById("trainBar");
   if (bar) bar.outerHTML = trainBarHtml();
+  var footBox = document.getElementById("trainFoot");
+  if (footBox) footBox.outerHTML = trainFootHtml();
   if (train.part === "banked") updateBankedLeft(p);
 }
 /* 一个大题统一核对答案：标记该组所有小题为已显示，再局部重渲染 */
@@ -1564,6 +1574,8 @@ function revealTrainGroup(pid, gk) {
   if (foot) foot.outerHTML = trainGroupFootHtml(pid, gk, nos);
   var bar = document.getElementById("trainBar");
   if (bar) bar.outerHTML = trainBarHtml();
+  var footBox = document.getElementById("trainFoot");
+  if (footBox) footBox.outerHTML = trainFootHtml();
   if (train.part === "banked") updateBankedLeft(p);
 }
 function trainGroupFootHtml(pid, gk, nos) {
