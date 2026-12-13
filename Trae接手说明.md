@@ -5,7 +5,7 @@
 
 ## 一、一句话现状
 
-项目**已上线运行，且已打包出 Android 安装包**：59 套大学英语六级真题（2016 年 6 月 – 2025 年 6 月，共 22 个考次），每套 55 道客观题答案 100% 覆盖、均可自动判分；含做题、模拟考试、单项训练三种模式；**33 套听力音频已在网页端上线可直接播放**（其余 26 套因源文件缺失/损坏/存疑暂缺）；网页版手机与电脑端均已验证可用；APP 已出 v1.1 安装包（242 MB），数据与这 33 套音频全部内置，离线可开可听。当前无未完成的功能性缺口，后续以增量优化为主。
+项目**已上线运行，且已打包出 Android 安装包**：59 套大学英语六级真题（2016 年 6 月 – 2025 年 6 月，共 22 个考次），每套 55 道客观题答案 100% 覆盖、均可自动判分；含做题、模拟考试、单项训练三种模式；**33 套听力音频已在网页端上线可直接播放**（其余 26 套因源文件缺失/损坏/存疑暂缺）；网页版手机与电脑端均已验证可用；APP 已出 v1.2 安装包（242 MB），数据与这 33 套音频全部内置，离线可开可听。当前无未完成的功能性缺口，后续以增量优化为主。
 
 ## 二、项目概览
 
@@ -176,14 +176,14 @@ D:\六级\六级题库\
 | APP 工程目录 | `D:\6test-app\`（注意必须是纯英文路径，AGP 拒绝非 ASCII 项目路径） |
 | 框架版本 | Capacitor 6.2.4（要求 Node 18+，故未用需 Node 24 的 Capacitor 7/8） |
 | 应用 ID / 名称 | `com.rc2.cet6` / `六级题库` |
-| 版本 | versionCode 2，versionName 1.1（1.0 为仅数据、无音频的旧包） |
+| 版本 | versionCode 3，versionName 1.2（1.0 仅数据无音频，1.1 首次内置音频） |
 | minSdk / targetSdk / compileSdk | 22（Android 5.1）/ 34 / 34 |
 | 权限 | 仅 INTERNET（Capacitor 默认），无其他敏感权限 |
 | 内置 Web 资源 | `www\`（index.html、data/papers-index.js、data/papers\*.js、assets/audio\*.m4a），构建时同步到 `android\app\src\main\assets\public` |
-| 最终安装包 | `D:\6test-app\六级题库-v1.1.apk`（242 MB，已签名，v1/v2/v3 均校验通过；内置 33 套音频，离线可听） |
-| 下载发布 | 已作为 Release 资产挂在 6test 仓库：`https://github.com/1rc2/6test/releases/download/v1.1/cet6-v1.1.apk`（GitHub 单文件 100 MB 限制只作用于 git 仓库文件，Release 资产可到 2 GB，所以 242 MB 的包走这里） |
+| 最终安装包 | `D:\6test-app\六级题库-v1.2.apk`（254,031,366 字节，约 242 MB；v1/v2/v3 签名齐全，证书 SHA-256 `2b9a2e9c…1d40` 与 v1.1 相同，可覆盖升级；内置 33 套音频，离线可听） |
+| 下载发布 | v1.1 资产：`https://github.com/1rc2/6test/releases/download/v1.1/cet6-v1.1.apk`；v1.2 上传后为 `https://github.com/1rc2/6test/releases/download/v1.2/cet6-v1.2.apk`（截至本次出包尚未上传，GitHub 单文件 100 MB 限制只作用于 git 仓库文件，Release 资产可到 2 GB） |
 | 下载入口 | 导航站 `https://1rc2.github.io/` 的「APP」栏，卡片按钮直接指向上面的资产地址 |
-| 旧包 | `D:\6test-app\六级题库-v1.0.apk`（3.5 MB，全量 papers.js，无音频，已被 v1.1 取代） |
+| 旧包 | `D:\6test-app\六级题库-v1.1.apk`（242 MB，已被 v1.2 取代）、`D:\6test-app\六级题库-v1.0.apk`（3.5 MB，全量 papers.js，无音频） |
 | 签名密钥库 | `D:\6test-app\release.keystore`，别名 `cet6`，库口令与密钥口令均为 `cet6123456`，有效期 10000 天 |
 | 本机 JDK | `D:\android-tools\jdk-17.0.21.1+2`（Temurin 17，便携版；系统默认的 JDK 25 与 AGP 8.2 不匹配，构建时用 JAVA_HOME 指定 17） |
 | Android SDK | `C:\Users\82708\AppData\Local\Android\Sdk`（platform android-34、build-tools 34.0.0、platform-tools、cmdline-tools） |
@@ -194,9 +194,10 @@ D:\六级\六级题库\
 - 全局 `C:\Users\<用户>\.gradle\init.gradle` 配置了阿里云 Maven 镜像加速依赖下载；wrapper 分发包也可换腾讯/阿里镜像。
 - 重新出包流程：更新 `www\` 内容后，在工程目录执行 `npx cap sync android`，再到 `android\` 用 JDK17 跑 `.\gradlew.bat assembleRelease`；产物在 `app\build\outputs\apk\release\app-release-unsigned.apk`，然后用 build-tools 下的 `zipalign` 对齐、`apksigner` 用上述 keystore 签名。
 - 未做自定义应用图标（当前为 Capacitor 默认图标），可用 `@capacitor/assets` 替换。
-- **APK 已与网页版本对齐**：v1.1 内置的是重构后的索引结构 + 33 套音频，`www\` 内容来自仓库 `2434734`（播放器预加载元数据那一版）。再出包时先把 `index.html`、`data\`、`assets\audio\` 三份从仓库同步进 `www\`，再 `npx cap sync android`。
+- **APK 已与网页版本对齐**：v1.2 内置数据版本号 `202612131700`，含 11 套选词填空重建与答案修正、作答局部渲染、异常路由兜底等改动；`assets\audio\` 自 v1.1 起未变。再出包时先把 `index.html`、`data\`、`assets\audio\` 三份从仓库同步进 `www\`，再 `npx cap sync android`。
 - 包体 242 MB 的来源就是 238 MB 音频；已实测 `assets/public` 内 33 个 m4a 全部进包。若以后嫌大，可改「音频不内置、APP 内直接引用 `https://1rc2.github.io/6test/assets/audio/<id>.m4a`」，包体回落 5 MB 以内，代价是听听力需要联网。
 - 发布新包：`gh release create` 或 GitHub 网页「Releases → Draft a new release」新建 tag（如 v1.2），把 APK 作为资产上传；再把导航站 `D:\io页面`（远端 `1rc2/1rc2.github.io`）里 `APPS` 数组的 `url`/`ver`/`size` 改掉。**不要把 >100 MB 的 APK 直接 git add 进仓库**，会被 GitHub 拒绝。
+- 签名实操注意：apksigner 的 `--ks-pass`/`--key-pass` 若用 `pass:` 直接写口令会被本机安全策略拦下，改成 `file:` 读取；该文件按「一行一个」解析，keystore 与 key 各需一行（两行同口令就重复写两遍），只写一行会报 `end of file reached`。命令行窗口手输口令时若输入法是中文全角，会报 `Password is not ASCII`。
 - 本机无可用模拟器/真机调试环境，APK 已通过结构与签名校验，Web 内容与已验证的线上 ES5 版本完全一致；安装后如遇问题按真机报错排查。
 
 ## 十、安全注意
