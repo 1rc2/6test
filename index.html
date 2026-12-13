@@ -84,6 +84,15 @@ header.top{position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
   border-radius:8px;font-size:14px;font-family:inherit}
 .modal-actions{display:flex;justify-content:flex-end;gap:10px}
 
+/* 试卷按需加载 */
+.loading-mask{position:fixed;inset:0;z-index:150;background:rgba(244,246,251,.86);
+  display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px}
+.loading-mask.hidden{display:none}
+.loading-mask .spin{width:26px;height:26px;border:2.5px solid #d7e0f5;border-top-color:var(--blue);
+  border-radius:50%;animation:spin .8s linear infinite}
+.loading-mask .txt{font-size:13px;color:var(--sub)}
+@keyframes spin{to{transform:rotate(360deg)}}
+
 /* 分区导航 */
 .nav-chips{display:flex;gap:8px;overflow-x:auto;padding:12px 0;scrollbar-width:none}
 .nav-chips::-webkit-scrollbar{display:none}
@@ -251,6 +260,8 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
   background:#f7f9fe;border:1px solid var(--line);border-radius:10px;padding:10px 14px;margin-bottom:14px}
 .train-source .st{font-size:14.5px;font-weight:700}
 .train-source .ss{font-size:12.5px;color:var(--sub)}
+.loading-inline{background:#fff;border:1px dashed var(--line);border-radius:12px;padding:34px 16px;
+  text-align:center;font-size:13.5px;color:var(--sub)}
 
 .train-nav{display:flex;justify-content:space-between;gap:10px;margin:18px 0 8px;flex-wrap:wrap}
 .train-nav button{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 20px;
@@ -347,7 +358,13 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
   </div>
 </div>
 
-<script src="data/papers.js?v=202612130115" onerror="window.__CET6_DATA_FAIL=true"></script>
+<!-- 试卷按需加载 -->
+<div class="loading-mask hidden" id="loadingMask" role="status" aria-live="polite">
+  <div class="spin"></div>
+  <div class="txt" id="loadingText">正在加载试卷…</div>
+</div>
+
+<script src="data/papers-index.js?v=202612130115" onerror="window.__CET6_DATA_FAIL=true"></script>
 <script>
 /* ===== ES5 兼容补丁：仅在浏览器原生缺失时补，覆盖老版本安卓/iOS WebView ===== */
 (function () {
@@ -459,6 +476,67 @@ function cet6ShowDataError() {
   }
 }
 var current = null; // 当前试卷对象
+
+/* ================= 试卷按需加载 =================
+   首屏只加载 data/papers-index.js（元数据 + 答案），
+   完整题面/解析在 data/papers/<id>.js，进入某套试卷时再注入。 */
+var PAPER_DIR = "data/papers/";
+var paperCache = {}; // id -> 完整试卷对象
+var pendingPaperReq = {}; // id -> 正在加载的回调队列
+function showLoading(text) {
+  var mask = document.getElementById("loadingMask");
+  if (!mask) return;
+  document.getElementById("loadingText").textContent = text || "正在加载试卷…";
+  mask.classList.remove("hidden");
+}
+function hideLoading() {
+  var mask = document.getElementById("loadingMask");
+  if (mask) mask.classList.add("hidden");
+}
+function getPaperMeta(id) {
+  return (window.CET6_PAPERS || []).find(function (p) {
+    return p.id === id;
+  });
+}
+function loadPaper(id, cb) {
+  if (paperCache[id]) {
+    cb(null, paperCache[id]);
+    return;
+  }
+  if (pendingPaperReq[id]) {
+    pendingPaperReq[id].push(cb);
+    return;
+  }
+  pendingPaperReq[id] = [cb];
+  var done = false;
+  var finish = function (err) {
+    if (done) return;
+    done = true;
+    var list = pendingPaperReq[id] || [];
+    delete pendingPaperReq[id];
+    var paper = paperCache[id] || null;
+    list.forEach(function (fn) {
+      fn(err, paper);
+    });
+  };
+  var s = document.createElement("script");
+  s.async = true;
+  s.src = PAPER_DIR + encodeURIComponent(id) + ".js?v=202612130115";
+  s.onload = function () {
+    var map = window.CET6_PAPER_MAP || {};
+    if (!map[id]) {
+      finish(new Error("empty"));
+      return;
+    }
+    paperCache[id] = map[id];
+    finish(null);
+  };
+  s.onerror = function () {
+    finish(new Error("network"));
+  };
+  document.head.appendChild(s);
+}
+
 var state = {
   answers: {},
   texts: {
@@ -537,11 +615,35 @@ function goHome() {
   if (location.hash !== "#/home") location.hash = "#/home";
   renderHome();
 }
+function hasExamRecord(id) {
+  try {
+    var s = JSON.parse(localStorage.getItem("cet6_" + id) || "null");
+    return !!(s && (s.submitted || (s.mode === "exam" && s.examStart)));
+  } catch (e) {
+    return false;
+  }
+}
 function openPaper(id, mode) {
-  current = window.CET6_PAPERS.find(function (p) {
-    return p.id === id;
+  if (!getPaperMeta(id)) return;
+  mode = mode === "exam" ? "exam" : "practice";
+  // 新开模拟考试：先弹配置窗，题面等确认后再加载
+  if (mode === "exam" && !hasExamRecord(id)) {
+    openExamModal(id);
+    return;
+  }
+  showLoading("正在加载试卷…");
+  loadPaper(id, function (err, paper) {
+    if (err) {
+      hideLoading();
+      toast("试卷加载失败，请检查网络后重试");
+      return;
+    }
+    hideLoading();
+    openPaperWith(paper, mode);
   });
-  if (!current) return;
+}
+function openPaperWith(paper, mode) {
+  current = paper;
   mode = mode === "exam" ? "exam" : "practice";
   state = {
     answers: {},
@@ -564,10 +666,6 @@ function openPaper(id, mode) {
         state.submitted = true;
         saveState();
       }
-    } else {
-      // 新模拟：打开配置弹窗，暂不切换视图
-      openExamModal(id);
-      return;
     }
   }
   document.getElementById("viewHome").classList.add("hidden");
@@ -575,7 +673,7 @@ function openPaper(id, mode) {
   document.getElementById("submitBar").classList.remove("hidden");
   document.getElementById("backBtn").style.visibility = "visible";
   document.getElementById("topName").textContent = current.title + (activeMode === "exam" ? "（模拟考试）" : "");
-  location.hash = "#/paper/" + id;
+  location.hash = "#/paper/" + current.id;
   renderAll();
 }
 var pendingExamId = null;
@@ -613,35 +711,38 @@ function confirmExamModal() {
   } else {
     duration = EXAM_DURATION;
   }
-  current = window.CET6_PAPERS.find(function (p) {
-    return p.id === id;
-  });
-  if (!current) {
-    closeExamModal();
-    return;
-  }
-  activeMode = "exam";
-  state = {
-    answers: {},
-    texts: {
-      writing: "",
-      translation: ""
-    },
-    submitted: false,
-    mode: "exam",
-    examStart: Date.now(),
-    examKind: objective ? "objective" : "full",
-    examDuration: duration
-  };
-  saveState();
   closeExamModal();
-  document.getElementById("viewHome").classList.add("hidden");
-  document.getElementById("viewPaper").classList.remove("hidden");
-  document.getElementById("submitBar").classList.remove("hidden");
-  document.getElementById("backBtn").style.visibility = "visible";
-  document.getElementById("topName").textContent = current.title + "（模拟考试）";
-  location.hash = "#/paper/" + id;
-  renderAll();
+  showLoading("正在加载试卷…");
+  loadPaper(id, function (err, paper) {
+    if (err) {
+      hideLoading();
+      toast("试卷加载失败，请检查网络后重试");
+      return;
+    }
+    hideLoading();
+    current = paper;
+    activeMode = "exam";
+    state = {
+      answers: {},
+      texts: {
+        writing: "",
+        translation: ""
+      },
+      submitted: false,
+      mode: "exam",
+      examStart: Date.now(),
+      examKind: objective ? "objective" : "full",
+      examDuration: duration
+    };
+    saveState();
+    document.getElementById("viewHome").classList.add("hidden");
+    document.getElementById("viewPaper").classList.remove("hidden");
+    document.getElementById("submitBar").classList.remove("hidden");
+    document.getElementById("backBtn").style.visibility = "visible";
+    document.getElementById("topName").textContent = current.title + "（模拟考试）";
+    location.hash = "#/paper/" + current.id;
+    renderAll();
+  });
 }
 
 /* ================= 首页 ================= */
@@ -1195,18 +1296,28 @@ function partQuestions(p, part) {
     return g.questions;
   });
 }
+// 各题型的题号区间（与 partQuestions 一致），用于在只有元数据时统计
+var PART_RANGE = {
+  listening: [1, 25],
+  banked: [26, 35],
+  matching: [36, 45],
+  careful: [46, 55]
+};
 function partMeta(part) {
   return TRAIN_PARTS.find(function (t) {
     return t.id === part;
   });
 }
 function trainCountRight(part, answers, list) {
+  var range = PART_RANGE[part];
+  if (!range) return 0;
   var right = 0;
   list.forEach(function (p) {
-    return partQuestions(p, part).forEach(function (q) {
-      var v = answers[tkey(p.id, q.no)];
-      if (v && v === q.answer) right++;
-    });
+    var paperAns = p.answers || {};
+    for (var no = range[0]; no <= range[1]; no++) {
+      var v = answers[tkey(p.id, no)];
+      if (v && v === paperAns[no]) right++;
+    }
   });
   return right;
 }
@@ -1269,6 +1380,12 @@ function startTrainPart(part) {
   trainLoad();
   var list = trainPapers();
   if (train.idx >= list.length) train.idx = 0;
+  // 直接进深链 #/train/<题型> 时视图仍是隐藏的，这里补齐切换
+  document.getElementById("viewHome").classList.add("hidden");
+  document.getElementById("viewPaper").classList.add("hidden");
+  document.getElementById("viewTrain").classList.remove("hidden");
+  document.getElementById("submitBar").classList.add("hidden");
+  document.getElementById("backBtn").style.visibility = "visible";
   document.getElementById("trainHome").classList.add("hidden");
   document.getElementById("trainDoing").classList.remove("hidden");
   document.getElementById("topName").textContent = "单项训练 · " + partMeta(part).name;
@@ -1281,23 +1398,35 @@ function trainBarHtml() {
   var accCls = st.acc >= 60 ? "good" : "bad";
   return '<div class="train-bar" id="trainBar"><div class="tb1"><b>' + partMeta(train.part).name + '专项</b>' + '<span class="acc ' + accCls + '">累计正确率 ' + st.acc + '%</span></div>' + '<div class="tb2"><span>套次进度 <b>' + (train.idx + 1) + '/' + trainPapers().length + '</b></span>' + '<span>已练 <b>' + st.done + '/' + st.total + '</b></span>' + '<span>答对 <b>' + st.right + '</b></span></div></div>';
 }
+var trainRenderSeq = 0;
 function renderTrainDoing() {
   var doing = document.getElementById("trainDoing");
   var list = trainPapers();
   if (train.idx < 0) train.idx = 0;
   if (train.idx >= list.length) train.idx = list.length - 1;
-  var p = list[train.idx];
+  var meta = list[train.idx];
+  var seq = ++trainRenderSeq;
   var st = trainStats();
-  var html = '<div class="train-crumb"><button onclick="backTrainHome()">← 题型选择</button>' + '<button class="train-restart" onclick="restartTrainPart()">重新开始本专项</button></div>';
-  html += trainBarHtml();
-  html += '<div class="train-source"><span class="st">' + esc(p.title) + '</span>' + '<span class="ss">第 ' + (train.idx + 1) + ' 套 / 共 ' + list.length + ' 套</span></div>';
-  if (train.part === "listening") html += trainListeningHtml(p);else if (train.part === "banked") html += trainBankedHtml(p);else if (train.part === "matching") html += trainMatchHtml(p);else html += trainCarefulHtml(p);
-  if (st.done >= st.total) {
-    html += '<div class="train-done"><div class="ds">' + st.acc + ' 分</div>' + '<div class="dm">已完成本专项全部 ' + st.total + ' 题，答对 ' + st.right + ' 题</div></div>';
-  }
-  html += '<div class="train-nav"><button ' + (train.idx === 0 ? "disabled" : "") + ' onclick="trainGo(-1)">← 上一套</button>' + '<button class="primary" ' + (train.idx >= list.length - 1 ? "disabled" : "") + ' onclick="trainGo(1)">下一套 →</button></div>';
-  doing.innerHTML = html;
-  bindAudio();
+  var head = '<div class="train-crumb"><button onclick="backTrainHome()">← 题型选择</button>' + '<button class="train-restart" onclick="restartTrainPart()">重新开始本专项</button></div>';
+  head += trainBarHtml();
+  head += '<div class="train-source"><span class="st">' + esc(meta.title) + '</span>' + '<span class="ss">第 ' + (train.idx + 1) + ' 套 / 共 ' + list.length + ' 套</span></div>';
+  // 先渲染骨架，题面按需加载后再填入，避免整页白等
+  doing.innerHTML = head + '<div class="loading-inline">正在加载本套题目…</div>';
+  loadPaper(meta.id, function (err, p) {
+    if (seq !== trainRenderSeq) return; // 已切到别的套次，丢弃过期结果
+    if (err) {
+      doing.innerHTML = head + '<div class="notice">题目加载失败，请检查网络后重试。<br><br><button type="button" class="btn btn-primary" onclick="renderTrainDoing()">重新加载</button></div>';
+      return;
+    }
+    var html = head;
+    if (train.part === "listening") html += trainListeningHtml(p);else if (train.part === "banked") html += trainBankedHtml(p);else if (train.part === "matching") html += trainMatchHtml(p);else html += trainCarefulHtml(p);
+    if (st.done >= st.total) {
+      html += '<div class="train-done"><div class="ds">' + st.acc + ' 分</div>' + '<div class="dm">已完成本专项全部 ' + st.total + ' 题，答对 ' + st.right + ' 题</div></div>';
+    }
+    html += '<div class="train-nav"><button ' + (train.idx === 0 ? "disabled" : "") + ' onclick="trainGo(-1)">← 上一套</button>' + '<button class="primary" ' + (train.idx >= list.length - 1 ? "disabled" : "") + ' onclick="trainGo(1)">下一套 →</button></div>';
+    doing.innerHTML = html;
+    bindAudio();
+  });
 }
 function trainGo(delta) {
   var list = trainPapers();
@@ -1321,9 +1450,7 @@ function trainAnswer(pid, no, val) {
   if (train.answers[k]) return; // 已作答即锁定
   train.answers[k] = val;
   trainSave();
-  var p = trainPapers().find(function (x) {
-    return x.id === pid;
-  });
+  var p = paperCache[pid];
   if (!p) return;
   var q = partQuestions(p, train.part).find(function (q) {
     return q.no === no;

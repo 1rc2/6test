@@ -6,12 +6,18 @@
 
 ```
 六级题库/
-├── index.html        # 网页入口（双击即可本地使用）
+├── index.html            # 网页入口（双击即可本地使用）
 ├── data/
-│   └── papers.js     # 题库数据（试卷、选项、答案、解析、范文）
+│   ├── papers-index.js   # 题库索引（元数据 + 答案，首屏只加载它）
+│   └── papers/<id>.js    # 每套试卷的完整题面/解析，按需加载
+├── tools/
+│   └── build-index.js    # 由 papers/ 生成 papers-index.js
 └── assets/
-    └── audio/        # 听力音频（本地使用，默认不入库）
+    └── audio/            # 听力音频（本地使用，默认不入库）
 ```
+
+> 题面拆分为「一套一文件」是为了首屏速度：首页列表与单项训练统计只需要元数据（约 40KB），
+> 完整题面（单套约 30KB）在点进某套试卷时才请求，避免一次拉取全部 2MB 数据。
 
 ## 本地使用
 
@@ -53,7 +59,17 @@ git push -u origin main
 
 ## 新增试卷
 
-将新试卷数据按 `papers.js` 中现有结构追加到 `window.CET6_PAPERS` 数组即可，首页会自动生成卡片。
+1. 在 `data/papers/` 下新建 `<id>.js`（`id` 形如 `2025-06-1`，与文件名一致），内容为：
+
+```js
+window.CET6_PAPER_MAP = window.CET6_PAPER_MAP || {};
+window.CET6_PAPER_MAP["2025-06-1"] = { /* 整套试卷，字段同现有文件 */ };
+```
+
+2. 运行 `node tools/build-index.js` 重新生成 `data/papers-index.js`。
+
+首页会自动生成卡片；索引里只保留列表与判分需要的元数据（`id`/`date`/`set`/`title`/`audio`/`answerCount`/`gradeable` 与各题答案），
+其余题面、解析、范文都留在单套文件里按需加载，因此新增试卷不会拖慢首屏。
 
 ## 题库进度（2026-12）
 
