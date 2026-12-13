@@ -694,12 +694,12 @@ function syncBankedMarks() {
     var l = w.querySelector(".l");
     w.classList.toggle("used", !!l && used.indexOf(l.textContent.trim()) >= 0);
   });
-  b.questions.forEach(function (q) {
-    var v = state.answers[q.no];
-    var slot = document.getElementById("pslot-" + q.no);
-    if (!slot) return;
+  // 用 data-slot 而不是 id：个别试卷文章里同一个号码会出现多次，按 id 只能刷到第一个
+  root.querySelectorAll("[data-slot]").forEach(function (slot) {
+    var no = parseInt(slot.getAttribute("data-slot"), 10);
+    var v = state.answers[no];
     slot.classList.toggle("empty", !v);
-    slot.textContent = v || q.no;
+    slot.textContent = v || no;
   });
 }
 
@@ -1143,7 +1143,7 @@ function mcqQHtml(q) {
     return !String(o || "").trim();
   }).length;
   var miss = missing ? '<div class="qmiss">本题原卷选项缺失 ' + missing + ' 项（扫描件识别不全），可对照原卷作答</div>' : '';
-  return '<div class="q" id="pq-' + q.no + '"><div class="qhead"><span class="num">' + q.no + '.</span><span>' + (q.stem ? esc(q.stem) : q.no >= 46 ? "（题干原卷缺失，请对照原卷）" : "（听音频作答）") + '</span></div><div class="opts">' + opts + '</div>' + miss + ana + '</div>';
+  return '<div class="q" id="pq-' + q.no + '"><div class="qhead">' + head + '<span class="num">' + q.no + '.</span><span>' + (q.stem ? esc(q.stem) : q.no >= 46 ? "（题干原卷缺失，请对照原卷）" : "（听音频作答）") + '</span></div><div class="opts">' + opts + '</div>' + miss + ana + '</div>';
 }
 
 /* ---------- 选词填空 ---------- */
@@ -1163,7 +1163,7 @@ function renderBanked(p) {
     var no = parseInt(m[1]);
     var v = state.answers[no];
     var jump = state.submitted ? "" : ' onclick="jumpBlank(' + no + ')" title="跳到第 ' + no + ' 题"';
-    return '<span class="blank-slot ' + (v ? "" : "empty") + '" id="pslot-' + no + '"' + jump + '>' + (v || no) + '</span>';
+    return '<span class="blank-slot ' + (v ? "" : "empty") + '" data-slot="' + no + '"' + jump + '>' + (v || no) + '</span>';
   }).join("");
   // 每题字母选择
   var qs = b.questions.map(function (q) {
