@@ -364,7 +364,7 @@ details.fold .fold-body{padding:14px;font-size:14px;white-space:pre-wrap}
   <div class="txt" id="loadingText">正在加载试卷…</div>
 </div>
 
-<script src="data/papers-index.js?v=202612130115" onerror="window.__CET6_DATA_FAIL=true"></script>
+<script src="data/papers-index.js?v=202612131238" onerror="window.__CET6_DATA_FAIL=true"></script>
 <script>
 /* ===== ES5 兼容补丁：仅在浏览器原生缺失时补，覆盖老版本安卓/iOS WebView ===== */
 (function () {
@@ -521,7 +521,7 @@ function loadPaper(id, cb) {
   };
   var s = document.createElement("script");
   s.async = true;
-  s.src = PAPER_DIR + encodeURIComponent(id) + ".js?v=202612130115";
+  s.src = PAPER_DIR + encodeURIComponent(id) + ".js?v=202612131238";
   s.onload = function () {
     var map = window.CET6_PAPER_MAP || {};
     if (!map[id]) {
@@ -963,7 +963,7 @@ function bindAudio() {
   if (!au) return;
   au.onerror = function () {
     var note = document.querySelector(".audio-note");
-    if (note) note.textContent = "未找到本卷音频文件（assets/audio/ 下缺少对应 mp3），可自行放入后刷新。";
+    if (note) note.textContent = "音频加载失败，请检查网络后刷新重试。";
   };
   document.querySelectorAll(".speed-btns button").forEach(function (b) {
     b.onclick = function () {
@@ -983,9 +983,10 @@ function renderListening(p) {
       return renderMCQ(q);
     }).join("");
   });
-  return '<div class="part" id="listening"><h2>Part II 听力理解 <span class="en">Listening · 30分钟</span></h2>' + '<div class="audio-box"><audio id="audioPlayer" controls preload="none" src="' + esc(p.audio) + '"></audio>' + '<div class="speed-btns">' + [0.75, 1, 1.25, 1.5].map(function (s, i) {
+  var audioBox = p.audio ? '<div class="audio-box"><audio id="audioPlayer" controls preload="none" src="' + esc(p.audio) + '"></audio>' + '<div class="speed-btns">' + [0.75, 1, 1.25, 1.5].map(function (s, i) {
     return '<button data-speed="' + s + '" class="' + (i === 1 ? "on" : "") + '">' + s + 'x</button>';
-  }).join("") + '</div>' + '<div class="audio-note">提示：音频文件仅保存在本地，部署到 GitHub 后在线版无法播放，需将音频一并上传或在本地练习</div></div>' + groups + '</div>';
+  }).join("") + '</div>' + '<div class="audio-note">首次播放需缓冲几秒；可点上方倍速按钮调速</div></div>' : '<div class="audio-box"><div class="audio-note">本套听力音频暂缺（来源未收录或待核实），可对照原文与答案练习</div></div>';
+  return '<div class="part" id="listening"><h2>Part II 听力理解 <span class="en">Listening · 30分钟</span></h2>' + audioBox + groups + '</div>';
 }
 function renderMCQ(q) {
   var picked = state.answers[q.no];
@@ -1540,9 +1541,9 @@ function trainMatchQHtml(p, q) {
   return '<div class="q" id="tq-' + p.id + '-' + q.no + '"><div class="qhead">' + tag + '<span class="num">' + q.no + '.</span><span>' + esc(q.statement) + '</span></div>' + '<div class="letter-picker">' + btns + '</div>' + ana + '</div>';
 }
 function trainListeningHtml(p) {
-  var audio = '<div class="audio-box"><audio id="audioPlayer" controls preload="none" src="' + esc(p.audio) + '"></audio>' + '<div class="speed-btns">' + [0.75, 1, 1.25, 1.5].map(function (s, i) {
+  var audio = p.audio ? '<div class="audio-box"><audio id="audioPlayer" controls preload="none" src="' + esc(p.audio) + '"></audio>' + '<div class="speed-btns">' + [0.75, 1, 1.25, 1.5].map(function (s, i) {
     return '<button data-speed="' + s + '" class="' + (i === 1 ? "on" : "") + '">' + s + 'x</button>';
-  }).join("") + '</div>' + '<div class="audio-note">提示：音频仅保存在本地，在线版可能无法播放</div></div>';
+  }).join("") + '</div>' + '<div class="audio-note">首次播放需缓冲几秒</div></div>' : '<div class="audio-box"><div class="audio-note">本套听力音频暂缺，可对照原文与答案练习</div></div>';
   var groups = "";
   p.listening.groups.forEach(function (g) {
     groups += '<div class="group-intro">' + esc(g.intro) + '</div>';

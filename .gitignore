@@ -1,5 +1,7 @@
-# 听力音频等大文件保留在本地，不入库（方案A：规避版权与容量限制）
-assets/
+# 原始来源音频（mp3/wav）不入库，只保留转码后的 m4a
+assets/audio/*.mp3
+assets/audio/*.wav
+assets/audio/*.m4a.orig
 # 系统与编辑器文件
 .DS_Store
 Thumbs.db
